@@ -1,0 +1,10 @@
+{
+ "chunk_chars": 1200,
+ "mode": "hybrid",
+ "rrf_k": 60,
+ "w_bm25": 2.0,
+ "w_lsa": 1.0,
+ "candidates": 50,
+ "rerank": true,
+ "lsa_dims": 256
+}

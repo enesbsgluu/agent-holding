@@ -1,0 +1,3460 @@
+# Campbell Soup - Form 10-K FY2010 - Item 7 MD&A
+# source: https://www.sec.gov/Archives/edgar/data/16732/000095012310090083/w79425e10vk.htm
+
+Item 7.
+
+Management's
+Discussion and Analysis of Results of Operations and Financial
+Condition
+
+Overview
+
+Description
+of the Company
+
+Campbell Soup Company is a global manufacturer and marketer of
+high-quality, branded convenience food products. The company is
+organized and reports in the following segments: U.S. Soup,
+Sauces and Beverages; Baking and Snacking; International Soup,
+Sauces and Beverages; and North America Foodservice. See
+Note 6 to the Consolidated Financial Statements for
+additional information on segments.
+
+Key
+Strategies
+
+The company's strategies for driving consistent and
+sustainable sales and earnings growth for long-term total
+shareowner value are:
+
+1. grow its icon brands within simple meals, baked snacks
+and healthy beverages;
+
+2. deliver higher levels of consumer satisfaction through
+superior innovation focused on wellness while providing good
+value, quality and convenience;
+
+3. make its products more broadly available and relevant in
+existing and new markets, consumer segments and eating occasions;
+
+4. strengthen its business through outside partnerships and
+acquisitions;
+
+5. increase margins by improving price realization and
+company-wide total cost management;
+
+6. improve overall organizational excellence, diversity and
+engagement; and
+
+7. advance a powerful commitment to sustainability and
+corporate social responsibility.
+
+12
+
+Table of Contents
+
+Grow the company's icon brands within simple meals,
+baked snacks and healthy
+beverages. Campbell's overarching business
+strategy is to drive profitable growth by focusing on three
+large and growing categories - simple meals, baked
+snacks, and healthy beverages - in geographies where
+it has strong brands, leading share positions and regional
+scale. Most of the company's sales currently are
+attributable to the United States, Australia, Canada, France,
+Germany and Belgium. Its major brands in these categories and
+geographies include Campbell's, Swanson, Pace, Prego,
+Liebig, Erasco, Pepperidge Farm, Arnott's, and V8.
+The company intends to enhance the growth of its healthy
+beverages and baked snacks portfolio of businesses through
+increased innovation and marketing support. The company also
+expects to grow its simple meal businesses by increasing its
+focus on meal-makers, which are ingredients and components used
+to make a meal, such as broth, sauces and cooking soups, while
+continuing investments behind its condensed eating and
+ready-to-serve
+soups.
+
+Deliver higher levels of consumer satisfaction through
+superior innovation focused on wellness while providing good
+value, quality and convenience. Consumers are
+seeking and will continue to seek products with a strong
+value-orientation and with health and wellness benefits.
+Campbell is pursuing initiatives designed to address these
+consumer trends and to drive strong levels of consumer
+satisfaction. For example, in fiscal 2011, building on the
+success of the V8 V-Fusion juice offerings, the company
+will introduce a number of new
+V8 V-Fusion
+Plus Tea products. In the baked snacks category, the company
+plans to continue upgrading the health credentials of its
+cracker (or savory biscuit) offerings. Responding to the
+consumer's value-oriented focus, Campbell's
+condensed soups will be relaunched with a new contemporary
+packaging design and an upgrade to the company's
+gravity-fed shelving system. In the
+ready-to-serve
+soup portfolio, a number of the company's offerings in the
+United States, Canada, Germany, France, Belgium and Australia
+will be enhanced. Finally, all of the company's
+Campbell's-branded U.S. soups will benefit from
+a unified advertising campaign focusing on the taste and
+nutritional attributes of the company's soup products.
+
+Make the company's products more broadly available and
+relevant in existing and new markets, consumer segments and
+eating occasions. Campbell will pursue strategies
+designed to expand the availability and relevance of its
+products in existing and new markets, including new consumer
+segments and eating occasions. Campbell will continue to develop
+its businesses in the emerging markets of Russia and China. In
+addition, to capitalize on the global trend of more in-home meal
+preparation by consumers, the company will focus consumers on
+its extensive portfolio of meal-maker offerings, such as broths,
+sauces and cooking soups.
+
+Strengthen the company's business through outside
+partnerships and acquisitions. Campbell continues
+to explore opportunities to accelerate sales and earnings growth
+through value-creating external development in its core and
+adjacent categories.
+
+Increase margins by improving price realization and
+company-wide total cost management. Over the long
+term, the company is committed to increasing margins though a
+combination of pricing and cost management efforts. In fiscal
+2010, with the assistance of a number of successful supply chain
+initiatives, costs per unit declined. Campbell will continue
+these efforts in fiscal 2011 by leveraging its new SAP
+enterprise-resource planning system and by simplifying the
+soup-making process in its North American manufacturing network.
+The company also will pursue efficiency initiatives in its
+selling and administrative costs.
+
+Improve overall organizational excellence, diversity and
+engagement. Campbell is committed to building a
+world-class organization that is diverse, inclusive and engaged.
+In order to attract, develop and retain the best talent, the
+company focuses on manager quality, employee engagement,
+leadership behavior, employee affinity groups, workplace
+flexibility and employee wellness. As part of these efforts, the
+company recently opened a new 80,000-square foot employee center
+at its world headquarters in Camden, New Jersey.
+
+Advance a powerful commitment to sustainability and corporate
+social responsibility (CSR). The company's
+commitment to sustainability and corporate social responsibility
+is centered around four key pillars: environmental performance,
+community outreach, workplace excellence, and the nutrition and
+wellness attributes of the company's products. The company
+has established long-term destination goals against each of
+these four pillars and developed strategies to attain these
+goals. The goals and strategies are described in the
+company's 2010 CSR report.
+
+13
+
+Table of Contents
+
+Executive
+Summary
+
+This Executive Summary provides significant highlights from the
+discussion and analysis that follows.
+
+-
+
+Net sales increased 1% in 2010 to $7.676 billion.
+
+-
+
+Gross profit, as a percent of sales, increased to 41.0% from
+39.9% a year ago, reflecting cost savings from productivity
+initiatives.
+
+-
+
+Net earnings per share in 2010 were $2.42 compared to $2.05. The
+current year included $.05 per share of expense from items that
+impacted comparability. The prior year included net expense of
+$.16 per share from items that impacted comparability, as
+discussed below.
+
+-
+
+For 2010, cash from operations decreased from
+$1.166 billion a year ago to $1.057 billion.
+
+-
+
+Pension fund contributions were $284 million in 2010
+compared to $13 million in 2009.
+
+Earnings
+from Continuing and Discontinued Operations - 2010
+Compared with 2009
+
+The following items impacted the comparability of net earnings
+and net earnings per share:
+
+Continuing
+Operations
+
+-
+
+In the third quarter of fiscal 2010, the company recorded
+deferred tax expense of $10 million, or $.03 per share, to
+reduce deferred tax assets as a result of the U.S. health
+care legislation enacted in March 2010. The law changed the tax
+treatment of subsidies to companies that provide prescription
+drug benefits to retirees;
+
+-
+
+In the third quarter of fiscal 2010, the company recorded a
+restructuring charge of $12 million ($8 million after
+tax or $.02 per share) for pension benefit costs related to the
+previously announced initiatives to improve operational
+efficiency and long-term profitability. In fiscal 2009, the
+company recorded pre-tax restructuring-related costs of
+$22 million ($15 million after tax or $.04 per share)
+in Cost of products sold associated with the previously
+announced initiatives. See Note 7 to the Consolidated
+Financial Statements and "Restructuring Charges" for
+additional information; and
+
+-
+
+In the fourth quarter of fiscal 2009, as part of the
+company's annual review of intangible assets, an impairment
+charge of $67 million ($47 million after tax or $.13
+per share) was recorded in Other expense/(income) related to
+certain European trademarks, primarily in Germany and the Nordic
+region, used in the International Soup, Sauces and Beverages
+segment. See Note 5 to the Consolidated Financial
+Statements for additional information.
+
+Discontinued
+Operations
+
+-
+
+In the second quarter of fiscal 2009, the company recorded a
+$4 million tax benefit ($.01 per share) related to the sale
+of the Godiva Chocolatier business.
+
+14
+
+Table of Contents
+
+The items impacting comparability are summarized below:
+
+2010
+
+2009
+
+Earnings
+
+EPS
+
+Earnings
+
+EPS
+
+Impact
+
+Impact
+
+Impact
+
+Impact
+
+(Millions, except per share amounts)
+
+Earnings from continuing operations
+
+$
+
+844
+
+$
+
+2.42
+
+$
+
+732
+
+$
+
+2.03
+
+Earnings from discontinued operations
+
+$
+
+-
+
+$
+
+-
+
+$
+
+4
+
+$
+
+.01
+
+Net earnings(1)
+
+$
+
+844
+
+$
+
+2.42
+
+$
+
+736
+
+$
+
+2.05
+
+Continuing operations:
+
+Deferred tax expense from U.S. health care legislation
+
+$
+
+(10
+
+)
+
+$
+
+(.03
+
+)
+
+$
+
+-
+
+$
+
+-
+
+Restructuring charges and related costs
+
+(8
+
+)
+
+(.02
+
+)
+
+(15
+
+)
+
+(.04
+
+)
+
+Impairment charge
+
+-
+
+-
+
+(47
+
+)
+
+(.13
+
+)
+
+Discontinued operations:
+
+Tax benefit from the sale of Godiva Chocolatier business
+
+$
+
+-
+
+$
+
+-
+
+$
+
+4
+
+$
+
+.01
+
+Impact of significant items on net earnings
+
+$
+
+(18
+
+)
+
+$
+
+(.05
+
+)
+
+$
+
+(58
+
+)
+
+$
+
+(.16
+
+)
+
+(1)
+
+The sum of the individual per share amounts does not equal due
+to rounding.
+
+Earnings from continuing operations were $844 million in
+2010 ($2.42 per share) and $732 million ($2.03 per share)
+in 2009. After adjusting for the items impacting comparability,
+Earnings from continuing operations increased primarily due to
+improved gross margin performance and the impact of currency,
+partially offset by lower sales volume. Earnings per share from
+continuing operations benefited from a reduction in the weighted
+average diluted shares outstanding, which was primarily due to
+share repurchases under the company's strategic share
+repurchase program.
+
+Earnings from discontinued operations of $4 million in 2009
+represented an adjustment to the tax liability associated with
+the sale of the Godiva Chocolatier business.
+
+Earnings
+from Continuing and Discontinued Operations - 2009
+Compared with 2008
+
+Net earnings were $736 million in 2009 ($2.05 per share)
+and $1,165 million ($3.03 per share) in 2008.
+
+In addition to the 2009 items that impacted comparability of net
+earnings and net earnings per share, the following items also
+impacted comparability:
+
+Continuing
+Operations
+
+-
+
+In fiscal 2008, the company recorded a pre-tax restructuring
+charge of $175 million ($102 million after tax or $.27
+per share) and $7 million ($5 million after tax or
+$.01 per share) of accelerated depreciation in Cost of products
+sold. The aggregate impact was $182 million
+($107 million after tax or $.28 per share) related to the
+initiatives. See Note 7 to the Consolidated Financial
+Statements and "Restructuring Charges" for additional
+information; and
+
+-
+
+In the second quarter of fiscal 2008, the company recognized a
+non-cash tax benefit of $13 million ($.03 per share) from
+the favorable resolution of a state tax contingency in the
+United States.
+
+Discontinued
+Operations
+
+-
+
+In 2008, the company recognized a pre-tax gain of
+$698 million ($462 million after tax or $1.20 per
+share) from the sale of the Godiva Chocolatier business.
+
+15
+
+Table of Contents
+
+The items impacting comparability are summarized below:
+
+2009
+
+2008
+
+Earnings
+
+EPS
+
+Earnings
+
+EPS
+
+Impact
+
+Impact
+
+Impact
+
+Impact
+
+(Millions, except per share amounts)
+
+Earnings from continuing operations
+
+$
+
+732
+
+$
+
+2.03
+
+$
+
+671
+
+$
+
+1.75
+
+Earnings from discontinued operations
+
+$
+
+4
+
+$
+
+.01
+
+$
+
+494
+
+$
+
+1.28
+
+Net earnings(1)
+
+$
+
+736
+
+$
+
+2.05
+
+$
+
+1,165
+
+$
+
+3.03
+
+Continuing operations:
+
+Impairment charge
+
+$
+
+(47
+
+)
+
+$
+
+(.13
+
+)
+
+$
+
+-
+
+$
+
+-
+
+Restructuring charges and related costs
+
+(15
+
+)
+
+(.04
+
+)
+
+(107
+
+)
+
+(.28
+
+)
+
+Benefit from resolution of state tax contingency
+
+-
+
+-
+
+13
+
+.03
+
+Discontinued operations:
+
+Tax benefit from the sale of Godiva Chocolatier business
+
+$
+
+4
+
+$
+
+.01
+
+$
+
+-
+
+$
+
+-
+
+Gain on sale of Godiva Chocolatier business
+
+-
+
+-
+
+462
+
+1.20
+
+Impact of significant items on net earnings(1)
+
+$
+
+(58
+
+)
+
+$
+
+(.16
+
+)
+
+$
+
+368
+
+$
+
+.96
+
+(1)
+
+The sum of the individual per share amounts does not equal due
+to rounding.
+
+Earnings from continuing operations were $732 million in
+2009 ($2.03 per share) and $671 million ($1.75 per share)
+in 2008. After adjusting for the items impacting comparability,
+Earnings from continuing operations increased primarily due to
+lower interest expense, lower marketing and selling expenses,
+partially offset by the negative impact of currency translation.
+Earnings per share from continuing operations benefited from a
+reduction in the weighted average diluted shares outstanding.
+The reduction was primarily due to share repurchases utilizing
+the net proceeds from the divestiture of the Godiva Chocolatier
+business and the company's strategic share repurchase
+programs. Earnings per share from continuing operations were
+negatively impacted by $.09 from currency translation in 2009.
+
+Earnings from discontinued operations of $4 million in 2009
+represented an adjustment to the tax liability associated with
+the sale of the Godiva Chocolatier business. Earnings from
+discontinued operations were $494 million in 2008 and
+included the $462 million gain from the sale of the Godiva
+Chocolatier business. Earnings per share from discontinued
+operations were $.01 in 2009 and $1.28 in 2008. The operations
+of Godiva contributed to earnings of $.08 per share in 2008.
+
+Basis
+of Presentation
+
+There were 52 weeks in fiscal 2010 and 2009, and
+53 weeks in fiscal 2008.
+
+In June 2008, the Financial Accounting Standards Board (FASB)
+issued accounting guidance related to the calculation of
+earnings per share. The guidance provides that unvested
+share-based payment awards that contain non-forfeitable rights
+to dividends or dividend equivalents (whether paid or unpaid)
+are participating securities and shall be included in the
+computation of earnings per share pursuant to the two-class
+method. The two-class method is an earnings allocation formula
+that determines earnings per share for each class of common
+stock and participating security according to dividends declared
+and participation rights in undistributed earnings. The company
+adopted and retrospectively applied the new guidance in the
+first quarter of 2010. The retrospective application of the
+provision resulted in the following reductions to basic and
+diluted earnings per share for fiscal 2009 and fiscal 2008:
+
+2009
+
+2008
+
+Basic
+
+Diluted
+
+Basic
+
+Diluted
+
+Continuing operations
+
+$
+
+(.03
+
+)
+
+$
+
+(.01
+
+)
+
+$
+
+(.03
+
+)
+
+$
+
+(.01
+
+)
+
+Net earnings
+
+$
+
+(.03
+
+)
+
+$
+
+(.01
+
+)
+
+$
+
+(.06
+
+)
+
+$
+
+(.03
+
+)
+
+16
+
+Table of Contents
+
+See Note 9 to the Consolidated Financial Statements for
+additional information.
+
+In May 2009, the company acquired Ecce Panis, Inc., an artisan
+bread maker, for $66 million. The business is included in
+the Baking and Snacking segment. See Note 8 to the
+Consolidated Financial Statements for additional information.
+
+In June 2008, the company acquired the Wolfgang Puck soup
+business for approximately $10 million. The company also
+entered into a master licensing agreement with Wolfgang Puck
+Worldwide, Inc. for the use of the Wolfgang Puck brand on
+soup, stock, and broth products in North America retail
+locations. This business is included in the U.S. Soup,
+Sauces and Beverages segment. See Note 8 to the
+Consolidated Financial Statements for additional information.
+
+In July 2008, the company entered into an agreement to sell its
+sauce and mayonnaise business comprised of products sold under
+the Lesieur brand in France. The business had annual net
+sales of approximately $70 million. The sale was completed
+on September 29, 2008 and generated $36 million of
+proceeds. The purchase price was subject to working capital and
+other post-closing adjustments, which resulted in an additional
+$6 million of proceeds. See Note 3 to the Consolidated
+Financial Statements for additional information.
+
+In the third quarter of 2008, the company entered into an
+agreement to sell certain Australian salty snack food brands and
+assets. The transaction, which was completed on May 12,
+2008, included salty snack brands such as Cheezels,
+Thins, Tasty Jacks, French Fries, and
+Kettle Chips, certain other assets and the assumption of
+liabilities. Proceeds of the sale were nominal. The business had
+annual net sales of approximately $150 million. This
+transaction is included in the restructuring initiatives
+described in Note 7.
+
+In March 2008, the company completed the sale of its Godiva
+Chocolatier business for $850 million, pursuant to a Sale
+and Purchase Agreement dated December 20, 2007. The
+purchase price was subject to certain post-closing adjustments,
+which resulted in an additional $20 million of proceeds.
+The company has reflected the results of this business as
+discontinued operations in the consolidated statements of
+earnings. The company used approximately $600 million of
+the net proceeds to purchase company stock. See Note 3 to
+the Consolidated Financial Statements for additional information.
+
+Discussion
+and Analysis
+
+Sales
+
+An analysis of net sales by reportable segment follows:
+
+% Change
+
+2010
+
+2009
+
+2008
+
+2010/2009
+
+2009/2008
+
+(Millions)
+
+U.S. Soup, Sauces and Beverages
+
+$
+
+3,700
+
+$
+
+3,784
+
+$
+
+3,674
+
+(2
+
+)
+
+3
+
+Baking and Snacking
+
+1,975
+
+1,846
+
+2,058
+
+7
+
+(10
+
+)
+
+International Soup, Sauces and Beverages
+
+1,423
+
+1,357
+
+1,610
+
+5
+
+(16
+
+)
+
+North America Foodservice
+
+578
+
+599
+
+656
+
+(4
+
+)
+
+(9
+
+)
+
+$
+
+7,676
+
+$
+
+7,586
+
+$
+
+7,998
+
+1
+
+(5
+
+)
+
+17
+
+Table of Contents
+
+An analysis of percent change of net sales by reportable segment
+follows:
+
+International
+
+U.S. Soup,
+
+Baking
+
+Soup,
+
+North
+
+Sauces and
+
+and
+
+Sauces
+
+America
+
+Beverages
+
+Snacking
+
+Beverages
+
+Foodservice
+
+Total
+
+2010/2009
+
+Volume and Mix
+
+(1
+
+)%
+
+2
+
+%
+
+(1
+
+)%
+
+(5
+
+)%
+
+(1
+
+)%
+
+Price and Sales Allowances
+
+1
+
+1
+
+2
+
+1
+
+1
+
+Increased Promotional Spending(1)
+
+(2
+
+)
+
+(3
+
+)
+
+(2
+
+)
+
+(1
+
+)
+
+(2
+
+)
+
+Divestitures/Acquisitions
+
+-
+
+1
+
+(1
+
+)
+
+-
+
+-
+
+Currency
+
+-
+
+6
+
+7
+
+1
+
+3
+
+(2
+
+)%
+
+7
+
+%
+
+5
+
+%
+
+(4
+
+)%
+
+1
+
+%
+
+International
+
+U.S. Soup,
+
+Baking
+
+Soup,
+
+North
+
+Sauces and
+
+and
+
+Sauces and
+
+America
+
+Beverages
+
+Snacking
+
+Beverages
+
+Foodservice
+
+Total
+
+2009/2008
+
+Volume and Mix
+
+(2
+
+)%
+
+(1
+
+)%
+
+(3
+
+)%
+
+(8
+
+)%
+
+(2
+
+)%
+
+Price and Sales Allowances
+
+8
+
+7
+
+5
+
+6
+
+7
+
+Increased Promotional Spending(1)
+
+(2
+
+)
+
+(2
+
+)
+
+(1
+
+)
+
+(3
+
+)
+
+(2
+
+)
+
+Impact of 53rd week
+
+(1
+
+)
+
+(2
+
+)
+
+(2
+
+)
+
+(2
+
+)
+
+(2
+
+)
+
+Divestitures/Acquisitions
+
+-
+
+(6
+
+)
+
+(4
+
+)
+
+-
+
+(2
+
+)
+
+Currency
+
+-
+
+(6
+
+)
+
+(11
+
+)
+
+(2
+
+)
+
+(4
+
+)
+
+3
+
+%
+
+(10
+
+)%
+
+(16
+
+)%
+
+(9
+
+)%
+
+(5
+
+)%
+
+(1)
+
+Represents revenue reductions from trade promotion and consumer
+coupon redemption programs.
+
+In 2010, U.S. Soup, Sauces and Beverages sales decreased
+2%. U.S. soup sales decreased 4%, due to the following:
+
+-
+
+Sales of Campbell's condensed soups declined 2%, as
+declines in eating varieties were partially offset by gains in
+cooking varieties.
+
+-
+
+Sales of
+ready-to-serve
+soups decreased 9% with declines in both canned and microwavable
+varieties.
+
+-
+
+Broth sales increased 3% reflecting benefits from growth of
+in-home eating occasions and consumer demand for 100% natural
+product offerings.
+
+Within the U.S. Soup, Sauces and Beverages segment,
+beverage sales increased 4% in 2010 primarily due to higher
+sales of V8 V-Fusion vegetable and fruit juice and gains
+in V8 Splash juice drinks, partly offset by lower sales
+of V8 vegetable juice. V8 V-Fusion vegetable and
+fruit juice sales increased double digits due to increased
+advertising and new item launches. Prego pasta sauce
+sales increased, reflecting growth of Prego Heart Smart
+varieties, while Pace Mexican sauce sales declined.
+
+In 2009, U.S. Soup, Sauces and Beverages sales increased
+3%. U.S. soup sales increased 5% as
+ready-to-serve
+soup sales increased 4%, condensed soup sales increased 5% and
+broth sales increased 9%. The
+ready-to-serve
+soup sales increase was primarily due to the successful launches
+of Campbell's Select Harvest soups and
+Campbell's V8 soups, partially offset by declines in
+Campbell's Chunky soups. Within
+ready-to-serve,
+sales declined in the convenience platform, which includes soups
+in microwavable bowls and cups. In condensed, sales increased
+with growth in cooking and in eating varieties. The increase in
+broth sales was due to growth in aseptic varieties and the
+introduction of Swanson stock products. The Wolfgang
+Puck soup, stock and broth business acquired in June 2008
+contributed modestly to U.S. soup sales growth. Beverage
+sales decreased due to declines in V8 vegetable juice,
+
+18
+
+Table of Contents
+
+partially offset by gains in V8 V-Fusion vegetable and
+fruit juice. Prego pasta sauce sales increased double
+digits and sales of Pace Mexican sauces increased
+reflecting growth of in-home eating occasions.
+
+In 2010, Baking and Snacking sales increased 7% primarily due to
+currency. Pepperidge Farm sales were comparable to a year ago,
+as the additional sales from the acquisition of Ecce Panis, Inc.
+and volume gains were offset by increased promotional spending.
+Arnott's sales increased due to currency and growth in
+Tim Tam chocolate biscuits and Shapes savory
+crackers.
+
+In 2009, Baking and Snacking sales decreased 10%. Pepperidge
+Farm achieved sales growth with gains in the cookies and
+crackers business, reflecting significant growth in Goldfish
+snack crackers. Arnott's sales declined due to the
+divestiture of certain salty snack food brands in May 2008, the
+unfavorable impact of currency and the impact of one less week
+in 2009. Excluding these items, Arnott's sales increased
+due to growth in savory and chocolate biscuit products and
+growth in Indonesia.
+
+In 2010, International Soup, Sauces and Beverages sales
+increased 5% primarily due to currency, partly offset by the
+divestiture of the company's French sauce and mayonnaise
+business in September 2008. In Europe, sales declined,
+reflecting lower sales in Germany and the impact of the
+divestiture, partly offset by the impact of currency. In Asia
+Pacific, sales increased due to currency and volume-driven gains
+in Japan, Australia and Malaysia. In Canada, sales increased due
+to currency, partially offset by lower sales volume of
+ready-to-serve
+soups.
+
+In 2009, International Soup, Sauces and Beverages sales declined
+16%. In Europe, sales declined due to the divestiture of the
+French sauce and mayonnaise business, the impact of currency,
+one less week in 2009, and lower sales in Germany. In the Asia
+Pacific region, sales declined due to the impact of currency and
+one less week in 2009, partially offset by gains in Malaysia and
+in the Australian soup business. In Canada, sales decreased due
+to currency and one less week in 2009, partially offset by gains
+in the soup business.
+
+In 2010, North America Foodservice sales declined 4% primarily
+due to continued weakness in the food service sector.
+
+In 2009, North America Foodservice sales declined 9% primarily
+due to weakness in the food service sector and the unfavorable
+impact of currency.
+
+Gross
+Profit
+
+Gross profit, defined as Net sales less Cost of products sold,
+increased by $122 million in 2010 from 2009 and decreased
+by $143 million in 2009 from 2008. As a percent of sales,
+gross profit was 41.0% in 2010, 39.9% in 2009, and 39.6% in
+2008. The percentage point increase in 2010 was due to higher
+selling prices (approximately 0.8 percentage point),
+productivity improvements (approximately 2.1 percentage
+points), costs in the prior year related to the initiatives to
+improve operational efficiency and long-term profitability
+(approximately 0.3 percentage point), and mix
+(0.1 percentage point), partially offset by a higher level
+of promotional spending (approximately 1.2 percentage
+points) and the impact of cost inflation and other factors
+(approximately 1 percentage point). The percentage point
+increase in 2009 was due to higher selling prices (approximately
+4.4 percentage points), productivity improvements
+(approximately 1.8 percentage points) and mix
+(0.4 percentage point), partially offset by a higher level
+of promotional spending (approximately 1.1 percentage
+points) and the impact of cost inflation and other factors
+(approximately 5.2 percentage points).
+
+Marketing
+and Selling Expenses
+
+Marketing and selling expenses as a percent of sales were 13.8%
+in 2010, 14.2% in 2009, and 14.5% in 2008. Marketing and selling
+expenses decreased 2% in 2010 from 2009. The decrease was
+primarily due to lower advertising and consumer promotion costs
+(approximately 3 percentage points) and lower marketing
+expenses (approximately 1 percentage point), partially
+offset by the impact of currency (approximately
+2 percentage points). The lower advertising expenses in the
+current year reflected a reduction in media rates and a shift to
+trade promotion in many of the businesses. Marketing and selling
+expenses decreased 7% in 2009 from 2008. The decrease was
+primarily due to the impact of currency (approximately
+3 percentage points), lower marketing expenses
+(approximately 2 percentage points), and lower selling
+expenses (approximately 2 percentage points). In 2009,
+while
+
+19
+
+Table of Contents
+
+advertising expenses increased in U.S. soup to support the
+launch of new products, marketing expenses were reduced in other
+businesses to fund increased promotional activity.
+
+Administrative
+Expenses
+
+Administrative expenses as a percent of sales were 7.9% in 2010,
+7.8% in 2009, and 7.6% in 2008. Administrative expenses
+increased by 2% in 2010 from 2009, primarily due to the impact
+of currency (approximately 2 percentage points), an
+increase in compensation and benefit costs, including pension
+expense (approximately 2 percentage points), partially
+offset by the company's cost management efforts and other
+factors (approximately 2 percentage points). Administrative
+expenses declined 3% in 2009 from 2008 due primarily to the
+impact of currency.
+
+Research
+and Development Expenses
+
+Research and development expenses increased $9 million or
+8% in 2010 from 2009. The increase was primarily due to an
+increase in compensation and benefit costs (approximately
+4 percentage points), costs associated with an initiative
+to simplify the soup-making process in North America
+(approximately 2 percentage points), and the impact of
+currency (approximately 2 percentage points). Research and
+development expenses decreased $1 million or 1% in 2009
+from 2008. The decrease was primarily due to the impact of
+currency (approximately 3 percentage points), partially
+offset by an increase in wages and other costs (approximately
+2 percentage points).
+
+Other
+Expenses/(Income)
+
+Other expense in 2009 included a $67 million impairment
+charge associated with certain European trademarks primarily
+used in Germany and the Nordic region. The charge was recorded
+as a result of the company's annual review of intangible
+assets and was reflected in the International Soup, Sauces and
+Beverages segment. See also Note 5 to the Consolidated
+Financial Statements.
+
+Other expense in 2008 included $6 million of impairment
+charges associated with certain trademarks used in the
+International Soup, Sauces and Beverages segment and the pending
+sale of the sauce and mayonnaise business comprised of products
+sold under the Lesieur brand in France. See also
+Note 3 to the Consolidated Financial Statements.
+
+Operating
+Earnings
+
+Segment operating earnings increased 14% in 2010 from 2009 and
+increased 5% in 2009 from 2008. The 2010 results included
+$12 million of restructuring charges. The 2009 results
+included $22 million of restructuring-related costs and a
+$67 million impairment charge. The 2008 results included
+$182 million of restructuring charges and related costs.
+
+An analysis of operating earnings by reportable segment follows:
+
+% Change
+
+2010(1)
+
+2009(2)
+
+2008(3)
+
+2010/2009
+
+2009/2008
+
+(Millions)
+
+U.S. Soup, Sauces and Beverages
+
+$
+
+943
+
+$
+
+927
+
+$
+
+891
+
+2
+
+4
+
+Baking and Snacking
+
+322
+
+262
+
+120
+
+23
+
+118
+
+International Soup, Sauces and Beverages
+
+161
+
+69
+
+179
+
+133
+
+(61
+
+)
+
+North America Foodservice
+
+43
+
+34
+
+40
+
+26
+
+(15
+
+)
+
+1,469
+
+1,292
+
+1,230
+
+14
+
+5
+
+Unallocated corporate expenses
+
+(121
+
+)
+
+(107
+
+)
+
+(132
+
+)
+
+$
+
+1,348
+
+$
+
+1,185
+
+$
+
+1,098
+
+20
+
+Table of Contents
+
+(1)
+
+Operating earnings for the North America Foodservice segment
+included $12 million of restructuring charges. See
+Note 7 for additional information on restructuring charges.
+
+(2)
+
+Operating earnings by segment included restructuring-related
+costs of $3 million in Baking and Snacking and
+$19 million in North America Foodservice. See Note 7
+for additional information. The International Soup, Sauces and
+Beverages segment included a $67 million impairment charge
+on certain European trademarks. See Note 5 for additional
+information.
+
+(3)
+
+Operating earnings by segment included the effect of a 2008
+restructuring charge and related costs of $182 million as
+follows: Baking and Snacking - $144 million;
+International Soup, Sauces and Beverages -
+$9 million; and North America Foodservice -
+$29 million. See Note 7 for additional information.
+
+Earnings from U.S. Soup, Sauces and Beverages increased 2%
+in 2010 versus 2009 primarily due to an improvement in gross
+margin percentage and lower advertising expenses, partially
+offset by lower sales.
+
+Earnings from U.S. Soup, Sauces, and Beverages increased 4%
+in 2009 from 2008 primarily due to pricing, net of increased
+promotional spending, and productivity improvements, which more
+than offset cost inflation and lower sales volume.
+
+Earnings from Baking and Snacking increased 23% in 2010 versus
+2009. The prior year included $3 million in
+restructuring-related costs. The increase in operating earnings
+was due to the impact of currency and earnings growth in
+Pepperidge Farm and Arnott's.
+
+Earnings from Baking and Snacking increased from
+$120 million in 2008 to $262 million in 2009. Earnings
+in 2009 included $3 million in accelerated depreciation and
+other exit costs and earnings in 2008 included $144 million
+of restructuring charges related to the initiatives to improve
+operational efficiency and long-term profitability. Excluding
+these items, operating earnings growth in Pepperidge Farm and
+Arnott's was mostly offset by the negative impact of
+currency and one less week.
+
+Earnings from International Soup, Sauces and Beverages increased
+to $161 million from $69 million in 2009. Earnings in
+2009 included a $67 million impairment charge on certain
+European trademarks, primarily in Germany and the Nordic region.
+Excluding the impairment charge, the increase in operating
+earnings was primarily due to the impact of currency and growth
+in the businesses in Europe as well as Asia Pacific, partially
+offset by declines in Canada.
+
+Earnings from International Soup, Sauces and Beverages decreased
+from $179 million in 2008 to $69 million in 2009.
+Earnings in 2009 included a $67 million impairment charge
+on certain European trademarks, primarily in Germany and the
+Nordic region. Earnings in 2008 included $9 million of
+restructuring charges related to the initiatives to improve
+operational efficiency and long-term profitability. Excluding
+these items, operating earnings declined, primarily due to the
+impact of currency and costs associated with establishing
+businesses in Russia and China.
+
+Earnings from North America Foodservice increased to
+$43 million in 2010 from $34 million in 2009. The
+current year included $12 million in restructuring charges,
+and the prior year included $19 million in
+restructuring-related costs. Excluding these items, earnings
+increased slightly due to cost reduction efforts.
+
+Earnings from North America Foodservice decreased 15% in 2009
+from 2008. Earnings in 2009 included $19 million in
+restructuring-related costs and earnings in 2008 included
+$29 million of restructuring charges and costs associated
+with the initiatives to improve operational efficiency and
+long-term profitability. Excluding these items, earnings
+decreased reflecting the reduction in sales.
+
+Unallocated corporate expenses increased from $107 million
+in 2009 to $121 million in 2010. The increase was primarily
+due to foreign exchange gains recorded in the prior year and
+higher equity-related benefit costs in the current year.
+
+Unallocated corporate expenses decreased $25 million from
+$132 million in 2008 to $107 million in 2009. The
+decrease was primarily due to lower expenses associated with the
+company's North American SAP implementation.
+
+21
+
+Table of Contents
+
+Interest
+Expense/Income
+
+Interest expense increased to $112 million in 2010 from
+$110 million in 2009 primarily due to an increase in
+fixed-rate debt and higher average debt levels, partially offset
+by lower average short-term rates. Interest income increased to
+$6 million in 2010 from $4 million in 2009 primarily
+due to higher levels of cash and cash equivalents.
+
+Interest expense decreased to $110 million in 2009 from
+$167 million in 2008 primarily due to lower interest rates.
+Interest income declined to $4 million in 2009 from
+$8 million in 2008 primarily due to lower levels of cash
+and cash equivalents.
+
+Taxes
+on Earnings
+
+The effective tax rate was 32.0% in 2010, 32.2% in 2009, and
+28.5% in 2008. The following factors impacted the comparability
+of the tax rate in 2010 versus 2009:
+
+-
+
+In 2010, the company recognized deferred tax expense of
+$10 million as a result of the enactment of
+U.S. health care legislation in March 2010. The law changed
+the tax treatment of subsidies to companies that provide
+prescription drug benefits to retirees. The company recorded the
+adjustment to reduce the value of the deferred tax asset
+associated with the subsidy.
+
+-
+
+In 2009, the company recognized an $11 million benefit
+following the finalization of tax audits.
+
+The effective rate decreased in 2010 from 2009 reflecting
+additional tax expense associated with the repatriation of
+foreign earnings in the prior year.
+
+The following factors impacted the 2008 tax rate:
+
+-
+
+In 2008, the company recognized a tax benefit of
+$75 million on the $182 million pre-tax restructuring
+charge and related costs.
+
+-
+
+In 2008, the company recognized a $13 million benefit from
+the resolution of a state tax contingency.
+
+The effective rate increased in 2009 from 2008 reflecting
+additional tax expense associated with the repatriation of
+foreign earnings. The 2008 effective rate reflects a benefit for
+tax rate changes in foreign jurisdictions.
+
+Restructuring
+Charges
+
+On April 28, 2008, the company announced a series of
+initiatives to improve operational efficiency and long-term
+profitability, including selling certain salty snack food brands
+and assets in Australia, closing certain production facilities
+in Australia and Canada, and streamlining the company's
+management structure. As a result of these initiatives, in 2008,
+the company recorded a restructuring charge of $175 million
+($102 million after tax or $.27 per share). The charge
+consisted of a net loss of $120 million ($64 million
+after tax) on the sale of certain Australian salty snack food
+brands and assets, $45 million ($31 million after tax)
+of employee severance and benefit costs, including the estimated
+impact of curtailment and other pension charges, and
+$10 million ($7 million after tax) of property, plant
+and equipment impairment charges. In addition, approximately
+$7 million ($5 million after tax or $.01 per share) of
+costs related to these initiatives were recorded in Cost of
+products sold, primarily representing accelerated depreciation
+on property, plant and equipment. The aggregate after-tax impact
+of restructuring charges and related costs in 2008 was
+$107 million, or $.28 per share.
+
+In 2009, the company recorded approximately $22 million
+($15 million after tax or $.04 per share) of costs related
+to the 2008 initiatives in Cost of products sold. Approximately
+$17 million ($12 million after tax) of the costs
+represented accelerated depreciation on property, plant and
+equipment; approximately $4 million ($2 million after
+tax) related to other exit costs; and approximately
+$1 million related to employee severance and benefit costs,
+including other pension charges.
+
+In 2010, the company recorded a restructuring charge of
+$12 million ($8 million after tax or $.02 per share)
+for pension benefit costs, which represented the final costs
+associated with the 2008 initiatives.
+
+22
+
+Table of Contents
+
+Details of the components of the initiatives are as follows:
+
+In the third quarter of 2008, as part of the initiatives, the
+company entered into an agreement to sell certain Australian
+salty snack food brands and assets. The transaction was
+completed on May 12, 2008. Proceeds of the sale were
+nominal. In connection with this transaction, the company
+recognized a net loss of $120 million ($64 million
+after tax) in 2008. The terms of the agreement required the
+company to provide a loan facility to the buyer of AUD
+$10 million, or approximately USD $9 million. The
+facility was drawn down in AUD $5 million increments in
+2009. Borrowings under the facility are to be repaid five years
+after the closing date. See also Note 3 to the Consolidated
+Financial Statements for additional information.
+
+In April 2008, as part of the initiatives, the company announced
+plans to close the Listowel, Ontario, Canada food plant. The
+Listowel facility produced primarily frozen products, including
+soup, entrees, and Pepperidge Farm products, as well as ramen
+noodles. The facility employed approximately 500 people.
+The company closed the facility in April 2009. Production was
+transitioned to its network of North American contract
+manufacturers and to its Downingtown, Pennsylvania plant. The
+company recorded $20 million ($14 million after tax)
+of employee severance and benefit costs, including the estimated
+impact of curtailment and other pension charges, and
+$7 million ($5 million after tax) in accelerated
+depreciation of property, plant and equipment in 2008. In 2009,
+the company recorded $1 million of employee severance and
+benefit costs, including other pension charges, $16 million
+($11 million after tax) in accelerated depreciation of
+property, plant and equipment and $2 million
+($1 million after tax) of other exit costs. In 2010, the
+company recorded $12 million ($8 million after tax)
+for pension benefit costs, which represented the final costs
+associated with the initiatives.
+
+In April 2008, as part of the initiatives, the company also
+announced plans to discontinue the private label biscuit and
+industrial chocolate production at its Miranda, Australia
+facility. The company closed the Miranda facility, which
+employed approximately 150 people, in the second quarter of
+2009. In connection with this action, the company recorded
+$10 million ($7 million after tax) of property, plant
+and equipment impairment charges and $8 million
+($6 million after tax) in employee severance and benefit
+costs in 2008. In 2009, the company recorded $1 million in
+accelerated depreciation of property, plant and equipment and
+$2 million ($1 million after tax) of other exit costs.
+
+As part of the 2008 initiatives, the company streamlined its
+management structure and eliminated certain overhead costs.
+These actions began in the fourth quarter of 2008 and were
+substantially completed in 2009. In connection with this action,
+the company recorded $17 million ($11 million after
+tax) in employee severance and benefit costs in 2008.
+
+In aggregate, the company incurred pre-tax costs of
+approximately $216 million in 2008 through 2010 by segment
+as follows: Baking and Snacking - $147 million,
+International Soup, Sauces and Beverages -
+$9 million and North America Foodservice -
+$60 million.
+
+See Note 7 to the Consolidated Financial Statements for
+additional information.
+
+Discontinued
+Operations
+
+On March 18, 2008, the company completed the sale of its
+Godiva Chocolatier business for $850 million, pursuant to a
+Stock Purchase Agreement dated December 20, 2007. The
+purchase price was subject to working capital and other
+post-closing adjustments, which resulted in an additional
+$20 million of proceeds. The company has reflected the
+results of this business as discontinued operations in the
+consolidated statements of earnings. The company used
+$600 million of the net proceeds from the sale to purchase
+company stock. In fiscal 2008, the company recognized a pre-tax
+gain of $698 million ($462 million after tax or $1.20
+per share) on the sale. In fiscal 2009, the company recognized a
+$4 million tax benefit as a result of an adjustment to the
+tax liability associated with the sale.
+
+23
+
+Table of Contents
+
+Results of the operations of the Godiva Chocolatier business are
+summarized below:
+
+2009
+
+2008
+
+(Millions)
+
+Net sales
+
+$
+
+-
+
+$
+
+393
+
+Earnings from operations before taxes
+
+$
+
+-
+
+$
+
+49
+
+Taxes on earnings - operations
+
+-
+
+(17
+
+)
+
+Gain on sale
+
+-
+
+698
+
+Tax impact from sale of business
+
+4
+
+(236
+
+)
+
+Earnings from discontinued operations
+
+$
+
+4
+
+$
+
+494
+
+Liquidity
+and Capital Resources
+
+The company expects that foreseeable liquidity and capital
+resource requirements, including cash outflows to repurchase
+shares, pay dividends and fund pension plan contributions, will
+be met through anticipated cash flows from operations; long-term
+borrowings under its shelf registration statement; short-term
+borrowings, including commercial paper; and cash and cash
+equivalents. Over the last three years, operating cash flows
+totaled approximately $3 billion. This cash generating
+capability provides the company with substantial financial
+flexibility in meeting its operating and investing needs. The
+company expects that its sources of financing are adequate to
+meet its future liquidity and capital resource requirements. The
+cost and terms of any future financing arrangements may be
+negatively impacted by capital and credit market disruptions and
+will depend on the market conditions and the company's
+financial position at the time.
+
+The company generated cash from operations of
+$1.057 billion in 2010, compared to $1.166 billion
+last year. The decline was primarily due to a $260 million
+contribution to a U.S. pension plan in 2010, partially
+offset by improvements in working capital requirements.
+
+Net cash flows from operating activities provided
+$1.166 billion in 2009, compared to $766 million in
+2008. The increase was due to higher cash earnings and lower tax
+payments. In 2008, net cash flows from operations included tax
+payments associated with the divestiture of Godiva.
+
+Capital expenditures were $315 million in 2010,
+$345 million in 2009, and $298 million in 2008.
+Capital expenditures are expected to total approximately
+$300 million in 2011. Capital expenditures in 2010 included
+expansion and enhancements of the company's corporate
+headquarters (approximately $36 million), expansion of
+Arnott's production capacity (approximately
+$21 million), the ongoing implementation of SAP in
+Australia and New Zealand (approximately $15 million) and
+expansion of Pepperidge Farm's production capacity
+(approximately $14 million). Capital expenditures in 2009
+included expansion of the U.S. beverage production capacity
+(approximately $54 million) and expansion and enhancements
+of the company's corporate headquarters (approximately
+$20 million). Capital expenditures in 2008 included
+investments to expand the Pepperidge Farm bakery production
+capacity, implement the SAP enterprise-resource planning system
+in North America, expand the U.S. beverage production
+capacity, and expand the warehouse at the Maxton, North Carolina
+facility.
+
+Business acquired, as presented in the Statements of Cash Flows,
+represented the acquisition of the Ecce Panis, Inc. business in
+the fourth quarter of 2009 and the Wolfgang Puck soup business
+in the fourth quarter of 2008.
+
+Net cash provided by investing activities in 2009 included
+$38 million of proceeds from the sale of the sauce and
+mayonnaise business in France, net of cash divested. Net cash
+provided by investing activities in 2008 included
+$828 million of proceeds from the sale of the Godiva
+Chocolatier business and certain Australian salty snack food
+brands and assets, net of cash divested.
+
+Long-term borrowings in 2010 included the issuance in July of
+$400 million of 3.05% notes that mature in July 2017.
+Long-term borrowings in 2009 included the issuance in January of
+$300 million of 4.5% notes that mature in February
+2019 and the issuance in July of $300 million of
+3.375% notes that mature in August 2014. The net proceeds
+from these issuances were used for the repayment of commercial
+paper borrowings and for other general corporate purposes. There
+were no new long-term borrowings in 2008.
+
+24
+
+Table of Contents
+
+Dividend payments were $365 million in 2010,
+$350 million in 2009, and $329 million in 2008. Annual
+dividends declared in 2010 were $1.075 per share, $1.00 per
+share in 2009, and $.88 per share in 2008. The 2010 fourth
+quarter rate was $.275 per share.
+
+Excluding shares owned and tendered by employees to satisfy tax
+withholding requirements on the vesting of restricted shares and
+for stock option exercises, the company repurchased
+14 million shares at a cost of $472 million during
+2010. Approximately 7 million of the shares repurchased in
+2010 were repurchased pursuant to the company's June 2008
+publicly announced share repurchase program. Under this program,
+the company's Board of Directors authorized the purchase of
+up to $1.2 billion of company stock through the end of
+fiscal 2011. Approximately $550 million remained available
+under the June 2008 repurchase program as of August 1,
+2010. In addition to the June 2008 publicly announced share
+repurchase program, the company also purchased shares to offset
+the impact of dilution from shares issued under the
+company's stock compensation plans. The company expects to
+continue this practice in the future. See "Market for
+Registrant's Capital Stock, Related Shareowner Matters and
+Issuer Purchases of Equity Securities" for more information.
+
+Excluding shares owned and tendered by employees to satisfy tax
+withholding requirements on the vesting of restricted shares,
+the company repurchased 17 million shares at a cost of
+$527 million during 2009. Approximately 13 million of
+the shares repurchased in 2009 were repurchased pursuant to the
+company's June 2008 publicly announced share repurchase
+program. In addition to the June 2008 publicly announced share
+repurchase program, the company also purchased shares to offset
+the impact of dilution from shares issued under the
+company's stock compensation plans.
+
+Excluding shares owned and tendered by employees to satisfy tax
+withholding requirements on the vesting of restricted shares,
+the company repurchased 26 million shares at a cost of
+$903 million during 2008. During fiscal 2008, the company
+purchased shares pursuant to two publicly announced share
+repurchase programs. Under the first program, which was
+announced on November 21, 2005, the company's Board of
+Directors authorized the purchase of up to $600 million of
+company stock through the end of fiscal 2008. The November 2005
+program was completed during the third quarter of fiscal 2008.
+Under the second program, which was announced on March 18,
+2008, the company's Board of Directors authorized using
+approximately $600 million of the net proceeds from the
+sale of the Godiva Chocolatier business to purchase company
+stock. The March 2008 program was completed during the fourth
+quarter of fiscal 2008. In addition to the publicly announced
+share repurchase programs, the company also purchased shares to
+offset the impact of dilution from shares issued under the
+company's stock compensation plans. Of the 2008
+repurchases, approximately 23 million shares at a cost of
+$800 million were made pursuant to publicly announced share
+repurchase programs. The remaining shares were repurchased to
+offset the impact of dilution from shares issued under the
+company's stock compensation plans.
+
+At August 1, 2010, the company had $835 million of
+short-term borrowings due within one year and $25 million
+of standby letters of credit issued on behalf of the company.
+The company had a $1.5 billion committed revolving credit
+facility maturing in September 2011, which was unused at
+August 1, 2010, except for $25 million of standby
+letters of credit. In September 2010, the company entered into a
+$975 million committed
+364-day
+revolving credit facility that contains a one-year term-out
+feature. The company also entered into a $975 million
+revolving credit facility that matures in September 2013. These
+facilities replaced the existing $1.5 billion revolving
+credit facility. These agreements support the company's
+commercial paper programs.
+
+In November 2008, the company filed a registration statement
+with the Securities and Exchange Commission that registered an
+indeterminate amount of debt securities. Under the registration
+statement, the company may issue debt securities, depending on
+market conditions.
+
+The company is in compliance with the covenants contained in its
+revolving credit facilities and debt securities.
+
+Contractual
+Obligations and Other Commitments
+
+Contractual
+Obligations
+
+The following table summarizes the company's obligations
+and commitments to make future payments under certain
+contractual obligations. For additional information on debt, see
+Note 13 to the Consolidated Financial
+
+25
+
+Table of Contents
+
+Statements. Operating leases are primarily entered into for
+warehouse and office facilities and certain equipment. Purchase
+commitments represent purchase orders and long-term purchase
+arrangements related to the procurement of ingredients,
+supplies, machinery, equipment and services. These commitments
+are not expected to have a material impact on liquidity. Other
+long-term liabilities primarily represent payments related to
+deferred compensation obligations. For additional information on
+other long-term liabilities, see Note 19 to the
+Consolidated Financial Statements.
+
+Contractual Payments Due by Fiscal Year
+
+2012 -
+
+2014 -
+
+Total
+
+2011
+
+2013
+
+2015
+
+Thereafter
+
+(Millions)
+
+Debt obligations(1)
+
+$
+
+2,734
+
+$
+
+832
+
+$
+
+402
+
+$
+
+600
+
+$
+
+900
+
+Interest payments(2)
+
+552
+
+114
+
+164
+
+100
+
+174
+
+Purchase commitments
+
+920
+
+539
+
+164
+
+65
+
+152
+
+Operating leases
+
+186
+
+43
+
+63
+
+38
+
+42
+
+Derivative and forward payments(3)
+
+74
+
+19
+
+29
+
+26
+
+-
+
+Other long-term liabilities(4)
+
+160
+
+18
+
+32
+
+22
+
+88
+
+Total long-term cash obligations
+
+$
+
+4,626
+
+$
+
+1,565
+
+$
+
+854
+
+$
+
+851
+
+$
+
+1,356
+
+(1)
+
+Excludes unamortized net discount/premium on debt issuances,
+unamortized gain on a terminated interest rate swap and amounts
+related to interest rate swaps designated as fair-value hedges.
+For additional information on debt obligations, see Note 13
+to the Consolidated Financial Statements.
+
+(2)
+
+Interest payments for short-term borrowings and long-term debt
+are calculated as follows. For short-term borrowings, interest
+is based on par values and rates of contractually obligated
+issuances at fiscal year end. For long-term debt, interest is
+based on principal amounts and fixed coupon rates at fiscal year
+end.
+
+(3)
+
+Represents payments of cross-currency swaps, forward exchange
+contracts, and deferred compensation hedges.
+
+(4)
+
+Represents other long-term liabilities, excluding unrecognized
+tax benefits, postretirement benefits, payments related to
+pension plans and unvested stock-based compensation. For
+additional information on pension and postretirement benefits,
+see Note 11 to the Consolidated Financial Statements.
+
+Off-Balance
+Sheet Arrangements and Other Commitments
+
+The company guarantees approximately 1,900 bank loans to
+Pepperidge Farm independent sales distributors by third party
+financial institutions used to purchase distribution routes. The
+maximum potential amount of the future payments the company
+could be required to make under the guarantees is
+$161 million. The company's guarantees are indirectly
+secured by the distribution routes. The company does not believe
+that it is probable that it will be required to make guarantee
+payments as a result of defaults on the bank loans guaranteed.
+In connection with the sale of certain Australian salty snack
+food brands and assets, the company agreed to provide a loan
+facility to the buyer of AUD $10 million, or approximately
+USD $9 million. The facility was drawn down in AUD
+$5 million increments in 2009. Borrowings under the
+facility are to be repaid five years after the closing date. See
+also Note 18 to the Consolidated Financial Statements for
+information on off-balance sheet arrangements.
+
+Inflation
+
+In fiscal 2008 and 2009, inflation, on average, had been
+significantly higher than in the years preceding 2008, and was
+primarily reflected in Cost of products sold. In 2010, inflation
+was not as significant. The company uses a number of strategies
+to mitigate the effects of cost inflation. These strategies
+include increasing prices, pursuing cost productivity
+initiatives such as global procurement strategies, commodity
+hedging and making capital investments that improve the
+efficiency of operations.
+
+26
+
+Table of Contents
+
+Market
+Risk Sensitivity
+
+The principal market risks to which the company is exposed are
+changes in foreign currency exchange rates, interest rates and
+commodity prices. In addition, the company is exposed to equity
+price changes related to certain deferred compensation
+obligations. The company manages its exposure to changes in
+interest rates by optimizing the use of variable-rate and
+fixed-rate debt and by utilizing interest rate swaps in order to
+maintain its
+variable-to-total
+debt ratio within targeted guidelines. International operations,
+which accounted for approximately 29% of 2010 net sales,
+are concentrated principally in Australia, Canada, France,
+Germany and Belgium. The company manages its foreign currency
+exposures by borrowing in various foreign currencies and
+utilizing cross-currency swaps and forward contracts. Swaps and
+forward contracts are entered into for periods consistent with
+related underlying exposures and do not constitute positions
+independent of those exposures. The company does not enter into
+contracts for speculative purposes and does not use leveraged
+instruments.
+
+The company principally uses a combination of purchase orders
+and various short- and long-term supply arrangements in
+connection with the purchase of raw materials, including certain
+commodities and agricultural products. The company also enters
+into commodity futures and option contracts to reduce the
+volatility of price fluctuations of diesel fuel, wheat, natural
+gas, soybean oil, aluminum, sugar, cocoa, and corn, which impact
+the cost of raw materials.
+
+The information below summarizes the company's market risks
+associated with debt obligations and other significant financial
+instruments as of August 1, 2010. Fair values included
+herein have been determined based on quoted market prices or
+pricing models using current market rates. The information
+presented below should be read in conjunction with Notes 13
+through 15 to the Consolidated Financial Statements.
+
+The table below presents principal cash flows and related
+interest rates by fiscal year of maturity for debt obligations.
+Interest rates disclosed on variable-rate debt maturing in 2010
+represent the weighted-average rates at the period end. Notional
+amounts and related interest rates of interest rate swaps are
+presented by fiscal year of maturity. For the swaps, variable
+rates are the weighted-average forward rates for the term of
+each contract.
+
+Expected Fiscal Year of
+Maturity
+
+2011
+
+2012
+
+2013
+
+2014
+
+2015
+
+Thereafter
+
+Total
+
+Fair Value
+
+(Millions)
+
+Debt(1)
+
+Fixed rate
+
+$
+
+702
+
+$
+
+2
+
+$
+
+400
+
+$
+
+300
+
+$
+
+300
+
+$
+
+900
+
+$
+
+2,604
+
+$
+
+2,829
+
+Weighted-average interest rate
+
+6.74
+
+%
+
+3.29
+
+%
+
+5.00
+
+%
+
+4.88
+
+%
+
+3.38
+
+%
+
+4.83
+
+%
+
+5.21
+
+%
+
+Variable rate
+
+$
+
+130
+
+(2)
+
+$
+
+130
+
+$
+
+130
+
+Weighted-average interest rate
+
+1.47
+
+%
+
+1.47
+
+%
+
+Interest Rate Swaps
+
+Fixed to variable
+
+$
+
+300
+
+(3)
+
+$
+
+200
+
+(4)
+
+$
+
+500
+
+$
+
+46
+
+Average pay rate
+
+1.32
+
+%
+
+1.46
+
+%
+
+1.38
+
+%
+
+Average receive rate
+
+5.00
+
+%
+
+4.88
+
+%
+
+4.95
+
+%
+
+(1)
+
+Excludes unamortized net premium/discount on debt issuances,
+unamortized gain on a terminated interest rate swap, and amounts
+related to interest rate swaps designated as fair-value hedges.
+
+(2)
+
+Represents $96 million of USD borrowings and
+$34 million equivalent of borrowings in other currencies.
+
+(3)
+
+Swaps $300 million of 5.00% notes due in 2013.
+
+(4)
+
+Swaps $200 million of 4.875% notes due in 2014.
+
+As of August 2, 2009, fixed-rate debt of approximately
+$2.2 billion with an average interest rate of 5.50% and
+variable-rate debt of approximately $374 million with an
+average interest rate of 0.58% were outstanding. As of
+August 2, 2009, the company had swapped $500 million
+of fixed-rate debt to variable. The average rate to be
+
+27
+
+Table of Contents
+
+received on these swaps was 4.95% and the average rate paid was
+estimated to be 2.81% over the remaining life of the swaps.
+
+The company is exposed to foreign exchange risk related to its
+international operations, including non-functional currency
+intercompany debt and net investments in subsidiaries. The
+following table summarizes the cross-currency swaps outstanding
+as of August 1, 2010, which hedge such exposures. The
+notional amount of each currency and the related
+weighted-average forward interest rate are presented in the
+Cross-Currency Swaps table.
+
+Cross-Currency
+Swaps
+
+Fiscal Year of
+
+Interest
+
+Notional
+
+Fair
+
+Expiration
+
+Rate
+
+Value
+
+Value
+
+(Millions)
+
+Pay variable EUR
+
+2011
+
+2.60
+
+%
+
+$
+
+69
+
+$
+
+1
+
+Receive variable USD
+
+2.16
+
+%
+
+Pay variable EUR
+
+2011
+
+2.25
+
+%
+
+$
+
+69
+
+$
+
+12
+
+Receive variable USD
+
+1.63
+
+%
+
+Pay fixed EUR
+
+2012
+
+4.33
+
+%
+
+$
+
+102
+
+$
+
+3
+
+Receive fixed USD
+
+5.11
+
+%
+
+Pay variable CAD
+
+2012
+
+1.83
+
+%
+
+$
+
+82
+
+$
+
+-
+
+Receive variable USD
+
+0.88
+
+%
+
+Pay variable CAD
+
+2012
+
+1.85
+
+%
+
+$
+
+37
+
+$
+
+(5
+
+)
+
+Receive variable USD
+
+0.84
+
+%
+
+Pay variable EUR
+
+2013
+
+1.93
+
+%
+
+$
+
+21
+
+$
+
+1
+
+Receive variable USD
+
+1.64
+
+%
+
+Pay variable AUD
+
+2013
+
+5.88
+
+%
+
+$
+
+133
+
+$
+
+(4
+
+)
+
+Receive variable USD
+
+1.58
+
+%
+
+Pay variable EUR
+
+2013
+
+1.90
+
+%
+
+$
+
+41
+
+$
+
+(1
+
+)
+
+Receive variable USD
+
+1.75
+
+%
+
+Pay fixed CAD
+
+2014
+
+6.24
+
+%
+
+$
+
+60
+
+$
+
+(24
+
+)
+
+Receive fixed USD
+
+5.66
+
+%
+
+Pay variable AUD
+
+2015
+
+6.35
+
+%
+
+$
+
+133
+
+$
+
+(4
+
+)
+
+Receive variable USD
+
+2.50
+
+%
+
+Total
+
+$
+
+747
+
+$
+
+(21
+
+)
+
+The cross-currency swap contracts outstanding at August 2,
+2009 represented one pay fixed SEK/receive fixed USD swap with a
+notional value of $32 million, two pay fixed CAD/receive
+fixed USD swaps with notional values totaling $141 million,
+one pay variable CAD/receive variable USD swap with a notional
+value of $37 million, one pay fixed EUR/receive fixed USD
+swap with a notional value totaling $102 million, three pay
+variable EUR/receive variable USD swaps with notional values
+totaling $158 million and two pay variable AUD/receive
+variable USD swaps with notional values totaling
+$249 million. The aggregate notional value of these swap
+contracts was $719 million as of August 2, 2009, and
+the aggregate fair value of these swap contracts was a loss of
+$35 million as of August 2, 2009.
+
+The company is also exposed to foreign exchange risk as a result
+of transactions in currencies other than the functional currency
+of certain subsidiaries, including subsidiary debt. The company
+utilizes foreign exchange forward purchase and sale contracts to
+hedge these exposures. The following table summarizes the
+foreign exchange forward contracts outstanding and the related
+weighted-average contract exchange rates as of August 1,
+2010.
+
+28
+
+Table of Contents
+
+Forward
+Exchange Contracts
+
+Average Contractual
+
+Exchange Rate
+
+Contract
+
+(Currency Paid/
+
+Amount
+
+Currency Received)
+
+(Millions)
+
+Receive USD/Pay CAD
+
+$
+
+137
+
+1.03
+
+Receive CAD/Pay USD
+
+$
+
+45
+
+0.97
+
+Receive AUD/Pay NZD
+
+$
+
+25
+
+1.23
+
+Receive EUR/Pay SEK
+
+$
+
+20
+
+9.46
+
+Receive USD/Pay AUD
+
+$
+
+20
+
+1.15
+
+Receive GBP/Pay AUD
+
+$
+
+10
+
+1.76
+
+The company had an additional $14 million in a number of
+smaller contracts to purchase or sell various other currencies,
+such as the Australian dollar, euro, and Japanese yen, as of
+August 1, 2010. The aggregate fair value of all contracts
+was not material as of August 1, 2010. The total forward
+exchange contracts outstanding as of August 2, 2009 were
+$405 million with a fair value loss of $10 million.
+
+The company enters into commodity futures and options contracts
+to reduce the volatility of price fluctuations for commodities.
+The notional value of these contracts was $50 million and
+the aggregate fair value of these contracts was a gain of
+$3 million as of August 1, 2010. The total notional
+value of these contracts was $51 million and the aggregate
+fair value was not material as of August 2, 2009.
+
+The company had swap contracts outstanding as of August 1,
+2010, which hedge a portion of exposures relating to certain
+deferred compensation obligations linked to the total return of
+the Standard & Poor's 500 Index, the total return
+of the company's capital stock and the total return of the
+Puritan Fund. Under these contracts, the company pays variable
+interest rates and receives from the counterparty either the
+Standard & Poor's 500 Index total return, the
+Puritan Fund total return, or the total return on company
+capital stock. The notional value of the contract that is linked
+to the return on the Standard & Poor's 500 Index
+was $12 million at August 1, 2010 and $8 million
+at August 2, 2009. The average forward interest rate
+applicable to the contract, which expires in 2011, was 0.84% at
+August 1, 2010. The notional value of the contract that is
+linked to the return on the Puritan Fund was $9 million at
+August 1, 2010 and $6 million at August 2, 2009.
+The average forward interest rate applicable to the contract,
+which expires in 2011, was 1.39% at August 1, 2010. The
+notional value of the contract that is linked to the total
+return on company capital stock was $54 million at
+August 1, 2010 and $34 million at August 2, 2009.
+The average forward interest rate applicable to this contract,
+which expires in 2011, was 1.25% at August 1, 2010. The
+fair value of these contracts was a $2 million loss at
+August 1, 2010 and a $4 million gain at August 2,
+2009.
+
+The company's utilization of financial instruments in
+managing market risk exposures described above is consistent
+with the prior year. Changes in the portfolio of financial
+instruments are a function of the results of operations, debt
+repayment and debt issuances, market effects on debt and foreign
+currency, and the company's acquisition and divestiture
+activities.
+
+Significant
+Accounting Estimates
+
+The consolidated financial statements of the company are
+prepared in conformity with accounting principles generally
+accepted in the United States. The preparation of these
+financial statements requires the use of estimates, judgments
+and assumptions that affect the reported amounts of assets and
+liabilities at the date of the financial statements and reported
+amounts of revenues and expenses during the periods presented.
+Actual results could differ from those estimates and
+assumptions. See Note 1 to the Consolidated Financial
+Statements for a discussion of significant accounting policies.
+The following areas all require the use of subjective or complex
+judgments, estimates and assumptions:
+
+Trade and consumer promotion programs - The
+company offers various sales incentive programs to customers and
+consumers, such as cooperative advertising programs, feature
+price discounts, in-store display incentives and coupons. The
+recognition of the costs for these programs, which are
+classified as a reduction of revenue, involves the use of
+judgment related to performance and redemption estimates.
+Estimates are made based
+
+29
+
+Table of Contents
+
+on historical experience and other factors. Actual expenses may
+differ if the level of redemption rates and performance vary
+from estimates.
+
+Valuation of long-lived assets - Fixed assets
+and amortizable intangible assets are reviewed for impairment as
+events or changes in circumstances occur indicating that the
+carrying value of the asset may not be recoverable. Undiscounted
+cash flow analyses are used to determine if an impairment
+exists. If an impairment is determined to exist, the loss is
+calculated based on estimated fair value.
+
+Goodwill and indefinite-lived intangible assets are tested at
+least annually for impairment, or as events or changes in
+circumstances occur indicating that the carrying amount of the
+asset may not be recoverable.
+
+Goodwill impairment testing first requires a comparison of the
+fair value of each reporting unit to the carrying value. Fair
+value is determined based on discounted cash flow analyses. The
+discounted estimates of future cash flows include significant
+management assumptions such as revenue growth rates, operating
+margins, weighted average cost of capital, and future economic
+and market conditions. If the carrying value of the reporting
+unit exceeds fair value, goodwill is considered impaired. The
+amount of the impairment is the difference between the carrying
+value of the goodwill and the "implied" fair value,
+which is calculated as if the reporting unit had just been
+acquired and accounted for as a business combination. As of
+August 1, 2010, the carrying value of goodwill was
+$1.919 billion. The company has not recognized any
+impairment of goodwill as a result of annual testing, which
+began in 2003. As of the 2010 measurement, the fair value of
+each reporting unit exceeded the carrying value by at least 80%.
+Holding all other assumptions used in the 2010 measurement
+constant, a 100-basis-point increase in the weighted average
+cost of capital would not result in the carrying value of any
+reporting unit to be in excess of the fair value.
+
+Indefinite-lived intangible assets are tested for impairment by
+comparing the fair value of the asset to the carrying value.
+Fair value is determined based on discounted cash flow analyses
+that include significant management assumptions such as revenue
+growth rates, operating margins, weighted average cost of
+capital, and assumed royalty rates. If the fair value is less
+than the carrying value, the asset is reduced to fair value. As
+of August 1, 2010, the carrying value of trademarks was
+$496 million. Holding all other assumptions used in the
+2010 measurement constant, a 100-basis-point increase in the
+weighted average cost of capital would reduce the fair value of
+trademarks and result in an impairment charge of approximately
+$13 million. In 2009, as part of the company's annual
+review of intangible assets, an impairment charge of
+$67 million was recognized related to certain European
+trademarks, primarily in Germany and the Nordic region, used in
+the International Soup, Sauces and Beverages segment. The
+trademarks were determined to be impaired as a result of a
+decrease in the fair value of the brands, resulting from reduced
+expectations for discounted cash flows in comparison to prior
+year. The reduction was due in part to a deterioration in market
+conditions and an increase in the weighted average cost of
+capital. See Note 5 to the Consolidated Financial
+Statements for additional information on goodwill and intangible
+assets.
+
+The estimates of future cash flows involve considerable
+management judgment and are based upon assumptions about
+expected future operating performance, economic conditions,
+market conditions, and cost of capital. Assumptions used in
+these forecasts are consistent with internal planning. However,
+inherent in estimating the future cash flows are uncertainties
+beyond the company's control, such as capital markets. The
+actual cash flows could differ from management's estimates
+due to changes in business conditions, operating performance,
+and economic conditions.
+
+Pension and postretirement benefits - The
+company provides certain pension and postretirement benefits to
+employees and retirees. Determining the cost associated with
+such benefits is dependent on various actuarial assumptions,
+including discount rates, expected return on plan assets,
+compensation increases, turnover rates and health care trend
+rates. Independent actuaries, in accordance with accounting
+principles generally accepted in the United States, perform the
+required calculations to determine expense. Actual results that
+differ from the actuarial assumptions are generally accumulated
+and amortized over future periods.
+
+The discount rate is established as of the company's fiscal
+year-end measurement date. In establishing the discount rate,
+the company reviews published market indices of high-quality
+debt securities, adjusted as appropriate for duration. In
+addition, independent actuaries apply high-quality bond yield
+curves to the expected benefit
+
+30
+
+Table of Contents
+
+payments of the plans. The expected return on plan assets is a
+long-term assumption based upon historical experience and
+expected future performance, considering the company's
+current and projected investment mix. This estimate is based on
+an estimate of future inflation, long-term projected real
+returns for each asset class, and a premium for active
+management. Within any given fiscal period, significant
+differences may arise between the actual return and the expected
+return on plan assets. The value of plan assets, used in the
+calculation of pension expense, is determined on a calculated
+method that recognizes 20% of the difference between the actual
+fair value of assets and the expected calculated method. Gains
+and losses resulting from differences between actual experience
+and the assumptions are determined at each measurement date. If
+the net gain or loss exceeds 10% of the greater of plan assets
+or liabilities, a portion is amortized into earnings in the
+following year.
+
+Net periodic pension and postretirement expense was
+$92 million in 2010, $53 million in 2009, and
+$54 million in 2008. The 2010 expense included
+$12 million of pension settlement costs related to the
+closure of a plant in Canada. The 2008 expense included $2
+million of special termination benefits and curtailment costs
+related to the Godiva divestiture, which was recorded in
+discontinued operations. The 2008 expense also included
+$4 million of special termination and curtailment costs
+related to the restructuring initiatives. Significant
+weighted-average assumptions as of the end of the year are as
+follows:
+
+2010
+
+2009
+
+2008
+
+Pension
+
+Discount rate for benefit obligations
+
+5.46
+
+%
+
+6.00
+
+%
+
+6.87
+
+%
+
+Expected return on plan assets
+
+8.15
+
+%
+
+8.13
+
+%
+
+8.60
+
+%
+
+Postretirement
+
+Discount rate for obligations
+
+5.25
+
+%
+
+6.00
+
+%
+
+7.00
+
+%
+
+Initial health care trend rate
+
+8.25
+
+%
+
+8.25
+
+%
+
+9.00
+
+%
+
+Ultimate health care trend rate
+
+4.50
+
+%
+
+4.50
+
+%
+
+4.50
+
+%
+
+Estimated sensitivities to annual net periodic pension cost are
+as follows: a 50 basis point reduction in the discount rate
+would increase expense by approximately $12 million; a
+50 basis point reduction in the estimated return on assets
+assumption would increase expense by approximately
+$10 million. A one percentage point increase in assumed
+health care costs would increase postretirement service and
+interest cost by approximately $1 million.
+
+Net periodic pension and postretirement expense is expected to
+increase to approximately $100 million in 2011 primarily
+due to a reduction in the discount rate for benefit obligations
+and increased amortization of unrecognized losses.
+
+Given the adverse impact of declining financial markets on the
+funding levels of the plans, the company contributed
+$260 million to a U.S. plan in 2010. The company made
+a voluntary contribution of $70 million in 2008 to a
+U.S. plan. Contributions to international plans were
+$24 million in 2010, $13 million in 2009, and
+$8 million in 2008. The company contributed
+$100 million to U.S. plans in the first quarter of
+2011. Additional contributions to U.S. plans are not expected in
+2011. Contributions to
+non-U.S. plans
+are expected to be approximately $43 million in 2011.
+
+See also Note 11 to the Consolidated Financial Statements
+for additional information on pension and postretirement
+expenses.
+
+Income taxes - The effective tax rate reflects
+statutory tax rates, tax planning opportunities available in the
+various jurisdictions in which the company operates and
+management's estimate of the ultimate outcome of various
+tax audits and issues. Significant judgment is required in
+determining the effective tax rate and in evaluating tax
+positions. Income taxes are recorded based on amounts refundable
+or payable in the current year and include the effect of
+deferred taxes. Deferred tax assets and liabilities are
+recognized for the future impact of differences between the
+financial statement carrying amounts of assets and liabilities
+and their respective tax bases, as well as for operating loss
+and tax credit carryforwards. Deferred tax assets and
+liabilities are measured using enacted tax rates expected to
+apply to taxable income in the years in which those differences
+are expected to be recovered or settled. Valuation allowances
+are established for deferred tax assets when it is more likely
+than not that a tax benefit will not be realized.
+
+31
+
+Table of Contents
+
+At the beginning of fiscal 2008, the company adopted revised
+accounting guidance related to accounting for uncertainty in
+income taxes. Upon adoption, the company recognized a
+cumulative-effect adjustment of $6 million as an increase
+in the liability for unrecognized tax benefits, including
+interest and penalties, and a reduction in retained earnings.
+Prior to the adoption, tax reserves were established to reflect
+the probable outcome of known tax contingencies. As of
+August 1, 2010, the liability for unrecognized tax
+benefits, including interest and penalties, was $45 million.
+
+See also Notes 1 and 12 to the Consolidated Financial
+Statements for further discussion on income taxes.
+
+Recent
+Accounting Pronouncements
+
+In addition to the guidance related to the calculation of
+earnings per share described in "Basis of
+Presentation" and in Note 9 to the Consolidated
+Financial Statements, recent accounting pronouncements are as
+follows:
+
+In December 2007, the FASB issued authoritative guidance which
+establishes accounting and reporting standards for the
+noncontrolling interest in a subsidiary and for the
+deconsolidation of a subsidiary. It requires a noncontrolling
+interest in a subsidiary, which was formerly known as minority
+interest, to be classified as a separate component of total
+equity in the consolidated financial statements. The company
+retrospectively adopted the new noncontrolling interest guidance
+in the first quarter of fiscal 2010. The adoption did not have a
+material impact on the financial statements. See Note 10 to
+the Consolidated Financial Statements for additional information.
+
+In January 2010, the FASB issued additional authoritative
+guidance related to fair value measurements and disclosures. The
+guidance requires disclosure of details of significant transfers
+in and out of Level 1 and Level 2 fair value
+measurements. Level 1 fair value measurements are based on
+unadjusted quoted market prices. Level 2 fair value
+measurements are based on significant inputs, other than
+Level 1, that are observable for the asset/liability
+through corroboration with observable market data. The guidance
+also clarifies the existing disclosure requirements for the
+level of disaggregation of fair value measurements and the
+disclosures on inputs and valuation techniques. The company
+adopted these provisions in the third quarter of fiscal 2010.
+The adoption did not have a material impact on the consolidated
+financial statements. In addition, the guidance requires a gross
+presentation of the activity within the Level 3 roll
+forward, separately presenting information about purchases,
+sales, issuances and settlements. The roll forward information
+must be provided by the company for the first quarter of fiscal
+2012, as the provision is effective for annual reporting periods
+beginning after December 15, 2010 and for interim reporting
+periods within those years.
+
+In June 2009, the FASB issued authoritative guidance that
+changed the consolidation model for variable interest entities.
+The provisions are effective for the first quarter of fiscal
+2011. The adoption is not expected to have a material impact on
+the company's consolidated financial statements.
+
+See also Note 2 to the Consolidated Financial Statements
+for further discussion on new accounting standards.
+
+Cautionary
+Factors That May Affect Future Results
+
+This Report contains "forward-looking" statements that
+reflect the company's current expectations regarding future
+results of operations, economic performance, financial condition
+and achievements of the company. The company tries, wherever
+possible, to identify these forward-looking statements by using
+words such as "anticipate," "believe,"
+"estimate," "expect," "will" and
+similar expressions. One can also identify them by the fact that
+they do not relate strictly to historical or current facts.
+These statements reflect the company's current plans and
+expectations and are based on information currently available to
+it. They rely on a number of assumptions regarding future events
+and estimates which could be inaccurate and which are inherently
+subject to risks and uncertainties.
+
+The company wishes to caution the reader that the following
+important factors and those important factors described in
+Part 1, Item 1A and elsewhere in the commentary, or in
+the Securities and Exchange Commission
+
+32
+
+Table of Contents
+
+filings of the company, could affect the company's actual
+results and could cause such results to vary materially from
+those expressed in any forward-looking statements made by, or on
+behalf of, the company:
+
+-
+
+the impact of strong competitive response to the company's
+efforts to leverage its brand power with product innovation,
+promotional programs and new advertising, and of changes in
+consumer demand for the company's products;
+
+-
+
+the risks in the marketplace associated with trade and consumer
+acceptance of product improvements, shelving initiatives, new
+product introductions, and pricing and promotional strategies;
+
+-
+
+the company's ability to achieve sales and earnings
+guidance, which is based on assumptions about sales volume,
+product mix, the development and success of new products, the
+impact of marketing and pricing actions, product costs and
+currency;
+
+-
+
+the company's ability to realize projected cost savings and
+benefits;
+
+-
+
+the company's ability to successfully manage changes to its
+business processes, including selling, distribution,
+manufacturing, information management systems and the
+integration of acquisitions;
+
+-
+
+the increased significance of certain of the company's key
+trade customers;
+
+-
+
+the impact of inventory management practices by the
+company's trade customers;
+
+-
+
+the impact of fluctuations in the supply and inflation in
+energy, raw and packaging materials cost;
+
+-
+
+the impact associated with portfolio changes and completion of
+acquisitions and divestitures;
+
+-
+
+the uncertainties of litigation described from time to time in
+the company's Securities and Exchange Commission filings;
+
+-
+
+the impact of changes in currency exchange rates, tax rates,
+interest rates, debt and equity markets, inflation rates,
+economic conditions and other external factors; and
+
+-
+
+the impact of unforeseen business disruptions in one or more of
+the company's markets due to political instability, civil
+disobedience, armed hostilities, natural disasters or other
+calamities.
+
+This discussion of uncertainties is by no means exhaustive but
+is designed to highlight important factors that may impact the
+company's outlook. The company disclaims any obligation or
+intent to update forward-looking statements made by the company
+in order to reflect new information, events or circumstances
+after the date they are made.

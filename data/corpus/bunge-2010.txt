@@ -1,0 +1,3057 @@
+# Bunge - Form 10-K FY2010 - Item 7 MD&A
+# source: https://www.sec.gov/Archives/edgar/data/1144519/000104746911001636/a2202154z10-k.htm
+
+Item 7. Management's Discussion and Analysis of Financial Condition and Results of Operations
+
+The following should be read in conjunction with "Cautionary Statement Regarding Forward-Looking Statements"
+and our combined consolidated financial statements and notes thereto included as part of this Annual Report on Form 10-K.
+
+Operating Results
+
+Factors Affecting Operating Results
+
+Our results of operations are affected by key factors in each of our business segments as discussed below.
+
+Agribusiness
+
+In the agribusiness segment, we purchase, store, transport, process and sell agricultural commodities and commodity products.
+Profitability in this segment is affected by the availability and market prices of agricultural commodities and processed commodity products and the availability and costs of energy, transportation
+and logistics services. Profitability in our oilseed processing operations is also impacted by capacity utilization rates. Availability of agricultural commodities is affected by many factors,
+including weather, farmer planting decisions, plant disease, governmental policies and agricultural sector economic conditions. Demand for our purchased and processed agribusiness products is affected
+by many factors, including global and regional economic conditions, including changes in per capita incomes, the financial condition of customers, including customer access to credit, worldwide
+consumption of food products, particularly pork and poultry, changes in population growth rates, the relative prices of substitute agricultural products, outbreaks of disease associated with livestock
+and poultry, and, in the past few years, by demand for renewable fuels produced from agricultural commodities and commodity products.
+
+We
+expect that the factors described above will continue to affect global supply and demand for our agribusiness products. We also expect that, from time to time, imbalances may exist
+between oilseed processing capacity and demand for oilseed products in certain regions, which impacts our decisions regarding whether, when and where to purchase, store, transport, process or sell
+these commodities, including whether to change the location of or adjust our own oilseed processing capacity.
+
+Sugar and Bioenergy
+
+Our sugar and bioenergy segment is an integrated business including the procurement and growing of sugarcane and the production of
+sugar, ethanol and electricity in our eight mills in Brazil, five of which were acquired in February 2010 in the Moema acquisition, (see Note 2 of notes to the consolidated financial
+statements), our global sugar trading and merchandising activities and our minority interests in U.S. corn-based ethanol producers.
+
+35
+
+Table of Contents
+
+Profitability in this segment is affected by the availability and quality of sugarcane, which impacts our capacity utilization rates, and by market prices of
+sugarcane, sugar and ethanol. Availability and quality of sugarcane is affected by many factors, including weather, geographical factors, such as soil quality and topography, and agricultural
+practices. Once planted, sugarcane may be harvested for several continuous years, but the usable crop decreases with each subsequent harvest. As a result, the current optimum economic cycle is
+generally five or six consecutive harvests, depending on location. We own and lease land on which we grow and harvest sugarcane and we also purchase sugarcane from third parties. Prices of sugarcane
+in Brazil are established by Consecana, the São Paulo state sugarcane and sugar and ethanol council, based on the sucrose content of the cane and the market prices of sugar and ethanol.
+Demand for our products is affected by many factors, including changes in global or regional economic conditions, the financial condition of customers, including customer access to credit, worldwide
+consumption of food products, changes in population growth rates, changes in per capita incomes, and demand for and governmental support of renewable fuels produced from agricultural commodities,
+including sugarcane. We expect that the factors described above will continue to affect supply and demand for our sugar and bioenergy products.
+
+Food and Ingredients
+
+In the food and ingredients division, which consists of our edible oil products and milling products segments, our operating results
+are affected by changes in the prices of
+raw materials, such as crude vegetable oils and grains, the mix of products we sell, changes in eating habits, changes in per capita incomes, consumer purchasing power levels, availability of credit
+to commercial customers, governmental dietary guidelines and policies, changes in general economic conditions and competitive environment in our markets.
+
+Fertilizer
+
+In the fertilizer segment, demand for our products is affected by the profitability of the agricultural sectors we serve, the
+availability of credit to farmers, agricultural commodity prices, international fertilizer prices, the types of crops planted, the number of acres planted, the quality of the land under cultivation
+and weather-related issues affecting the success of the harvest. In addition, our profitability is impacted by international selling prices for imported fertilizers and fertilizer raw materials, such
+as phosphate, sulfur, ammonia and urea, and ocean freight rates and other import fees. Due to our significant operations in South America, our results in this segment are typically seasonal, with
+fertilizer sales normally concentrated in the third and fourth quarters of the year due to the timing of the agricultural cycle.
+
+In
+addition to the above industry-related factors which impact our business divisions, our results of operations are affected by the following factors:
+
+Foreign Currency Exchange Rates
+
+Due to the global nature of our operations, our operating results can be materially impacted by foreign currency exchange rates. Both
+translation of our foreign subsidiaries' financial statements and foreign currency transactions can affect our results. On a monthly basis, local currency-based subsidiary statements of income and
+cash flows are translated into U.S. dollars for consolidation purposes based on weighted-average exchange rates during the monthly period. As a result, fluctuations of local currencies compared to the
+U.S. dollar during a monthly period impact our consolidated statements of income and cash flows for that period and also affect comparisons between periods. Subsidiary balance sheets are translated
+using exchange rates as of the balance sheet date with the resulting translation adjustments reported in our consolidated balance sheets as a component of other comprehensive income (loss). Included
+in accumulated other comprehensive income for the years ended December 31, 2010 and 2009 were foreign exchange net translation gains of $247 million and $1,062 million,
+
+36
+
+Table of Contents
+
+respectively,
+and for the year ended December 31, 2008 were foreign exchange net translation losses of $1,346 million resulting from the translation of our foreign subsidiaries' assets
+and liabilities.
+
+Additionally,
+we record transaction gains or losses on monetary assets and liabilities that are not denominated in the functional currency of the entity. These amounts are remeasured
+into their respective functional currencies at exchange rates as of the balance sheet date, with the resulting gains or losses included in the entity's statement of income and, therefore, in our
+consolidated statements of income as a foreign exchange gain/(loss).
+
+We
+primarily use a combination of equity and intercompany loans to finance our subsidiaries. Intercompany loans that are of an investment nature with no intention of repayment in the
+foreseeable future are considered permanently invested and as such are treated as analogous to equity for accounting purposes. As a result, any foreign exchange translation gains or losses on such
+permanently invested intercompany loans are reported in accumulated other comprehensive income (loss) in our consolidated balance sheets. In contrast, foreign exchange translation gains or losses on
+intercompany loans that are not of a permanent nature are recorded in our consolidated statements of income as a foreign exchange gain/loss.
+
+Agribusiness Segment-Brazil. Our agribusiness sales are U.S. dollar-denominated or U.S. dollar-linked. In addition, commodity
+inventories
+in our agribusiness segment are stated at market value, which is generally linked to U.S. dollar-based international prices. As a result, these commodity inventories provide a natural offset to our
+exposure to fluctuations in currency exchange rates in our agribusiness segment. Appreciation of the real against the U.S. dollar generally has a
+negative effect on
+our agribusiness segment results in Brazil, as real-denominated industrial costs, which are included in cost of goods sold, and selling, general and
+administrative (SG&A) expenses are translated to U.S. dollars at stronger real-U.S. dollar exchange rates, which results in higher U.S.
+dollar costs. In addition, appreciation of the real generates losses based on the changes in the real-denominated value of our commodity inventories, which
+are reflected in cost of goods sold in our consolidated statements of income. However,
+appreciation of the real also generates offsetting net foreign exchange gains on certain derivative financial instruments and the net U.S. dollar
+monetary liability position of our Brazilian agribusiness subsidiaries, which are reflected in foreign exchange gains (losses) in our consolidated statements of income. As a portion of working capital
+funding for our Brazilian subsidiaries is denominated in U.S. dollars, the mark-to-market losses on the commodity inventories during periods of real appreciation generally offset the foreign exchange
+gains on the U.S. dollar-denominated debt. The converse is true for devaluations of the real and the related effect on our consolidated financial statements.
+
+Sugar and Bioenergy Segment-Brazil. Sales of ethanol and electricity, and certain sugar products produced by our mills are domestic
+and real-denominated, as are our sugarcane growing and harvesting costs and industrial and selling, general and administrative expenses. Sugar produced in
+our Brazilian mills is sold in both the export market and domestic market. Appreciation of the real against the U.S. dollar generally has a negative effect on our sugar and bioenergy results in Brazil
+as real-denominated industrial costs, which are included in cost of goods sold, and selling, general and administrative (SG&A) expenses are translated to
+U.S. dollars at stronger real-U.S. dollar exchange rates, which results in higher U.S. dollar costs. These higher costs are largely offset
+by sales of domestic real-denominated ethanol, energy and certain sugars produced in our mills.
+
+Edible Oil and Milling Products Segments-Brazil. Our food and ingredients businesses are generally local currency businesses. The
+costs
+of raw materials, principally wheat and vegetable oils, are largely U.S. dollar-linked and changes in the costs of these raw materials have historically been passed through to the customer in the form
+of higher or lower selling prices. However, delays or difficulties in passing through changes in raw materials costs into local currency selling prices can affect our margins.
+
+37
+
+Table of Contents
+
+Fertilizer Segment-Brazil. Our fertilizer segment sales prices are linked to U.S. dollar-based international fertilizer prices.
+Industrial and SG&A expenses are real-denominated costs. Inventories in our fertilizer segment are not marked-to-market but are
+accounted at the lower of cost or market. These inventories have generally been financed with U.S.
+dollar-denominated debt, however, during 2010 we replaced a large portion of these liabilities with long-term financing, including a combination of equity and long-term
+intercompany loans, which are treated as analogous to equity for accounting purposes. Appreciation of the real against the U.S. dollar generally results
+in higher industrial and SG&A expenses when translated into U.S. dollars and net foreign exchange gains on the net U.S. dollar monetary liability position of our fertilizer segment subsidiaries. Gross
+profit margins are generally adversely affected if the real appreciates during the year as our local currency sales revenues are based on U.S. dollar
+international fertilizer prices, whereas our cost of goods sold would reflect the higher real cost of inventories acquired and production costs incurred
+when the real was weaker. Inventories are generally acquired in the first half of the year, whereas sales of fertilizer products are generally
+concentrated in the second half of the year. As a result, there is generally a lag between the recording of exchange gains on the net U.S. dollar monetary liability position related to inventory
+purchases and the effects of the appreciating real on our gross profit margins. The converse is true for devaluations of the real and the related effect on
+our consolidated financial statements.
+
+Income Taxes
+
+As a Bermuda exempted company, we are not subject to income taxes on income in our jurisdiction of incorporation. However, our
+subsidiaries, which operate in multiple tax jurisdictions, are subject to income taxes at various statutory rates ranging from 0% to 39%. Determination of taxable income requires the interpretation of
+related and often complex tax laws and regulations in each jurisdiction where we operate and the use of estimates and assumptions regarding future events. As a result of our significant business
+activities in South America, our effective tax rate is impacted by relative foreign exchange differences between the U.S. dollar and the Brazilian real.
+
+At
+December 31, 2010 and 2009, respectively, we recorded uncertain tax liabilities of $98 million and $104 million in other non-current liabilities and
+$4 million and $7 million in current liabilities in our consolidated balance sheets, of which $42 million and $40 million relates to accrued penalties and interest. We
+recognize accrued interest and penalties related to unrecognized tax benefits in income tax expense in the consolidated statements of income. During 2010 and 2009, respectively, we recognized $(2)
+million and $8 million in adjustments to accrued interest and penalties on unrecognized tax benefits in our consolidated statements of income.
+
+Results of Operations
+
+2010 Overview
+
+Net income attributable to Bunge for 2010 was $2,354 million, an increase of $1,993 from $361 in 2009, resulting primarily from
+a $1,901 net gain on the sale in May 2010 of our Brazilian fertilizer nutrients assets. Total segment EBIT of $3,228 million represented an increase of $2,785 from the $443 reported for 2009
+and included $2,440 of pretax gain from the sale of our Brazilian fertilizer nutrients assets. Also included in 2010 total segment EBIT were $90 million of expenses related to
+make-whole payments in connection with the repayment of debt with a portion of the proceeds from the sale of the Brazilian fertilizer nutrients assets. The year 2009 was difficult for our
+fertilizer segment, where segment EBIT declined significantly from a very strong 2008 to a loss in 2009, primarily as a result of declines in both domestic and international prices of our key product
+raw materials and the sales prices of our products over almost all of 2009 which created negative margins for our business as the gradual decline in our inventory costs could not keep pace with the
+more rapidly declining selling prices.
+
+Agribusiness
+segment EBIT increased 3% with solid results comparable to 2009. Oilseed processing margins were solid across all regions. Grain distribution activities benefited from
+strong
+
+38
+
+Table of Contents
+
+Chinese
+demand, particularly in the first half of 2010, and the impact of a weather-related crop shortage in Eastern Europe that increased our distribution volumes from North and South America.
+Volumes for the year were reduced slightly compared to 2009 due to the crop shortage in Eastern Europe, despite a good South American harvest compared to 2009's short crop in that region. Impairment
+and restructuring charges of $40 million were recorded in 2010 compared with $41 million of impairment charges in 2009.
+
+In
+sugar and bioenergy, results were adversely affected by dry weather in Brazil which reduced the volume and quality (sucrose content) of sugarcane available for milling, thus reducing
+the production of sugar and ethanol and lowering our capacity utilization which resulted in increased fixed cost absorption. The drought also damaged our sugarcane plantations, resulting in increased
+depletion of these assets, which will require replanting. In addition, increased costs associated with construction of our Pedro Afonso mill and the expansion of our Santa Juliana mill, as well as
+start-up challenges as these mills became operational in the fourth quarter of 2010 reduced segment results. Results for 2010 included Moema-related acquisition expenses of approximately
+$11 million and restructuring charges of approximately $3 million related to the consolidation of our Brazilian operations.
+
+In
+the food and ingredients division, our edible oil products segment EBIT decreased by $101 million from $181 million in 2009 to $80 million in 2010. This reduction
+related primarily to the sale of our Saipol joint venture in December 2009, which contributed $86 million to 2009 segment EBIT, including a $66 million gain from the sale of Saipol.
+Impairment and restructuring charges of $29 million, including primarily the write-down of an oilseed processing and refining facility in Europe,
+reduced 2010 results. There were $3 million of restructuring charges in 2009. Volumes in the segment grew by 5% largely due to our acquisition of Raisio margarines in Europe in late 2009.
+Results improved in our milling products segment with a 15% increase in segment EBIT, primarily related to better operating conditions for our wheat mills in Brazil compared to 2009, when a very large
+Brazilian wheat crop brought smaller, opportunistic competitors into the market for the crop season, pressuring wheat milling margins.
+
+Segment Results
+
+In the first quarter of 2010, Bunge began reporting the results of its sugar and bioenergy businesss as a reportable segment. Prior to
+the first quarter of 2010, sugar and bioenergy results and assets were included in the agribusiness segment. Accordingly, amounts for prior periods presented have been reclassified to conform to the
+current period segment presentation.
+
+As
+a result, Bunge has five reportable segments-agribusiness, sugar and bioenergy, edible oil products, milling products and fertilizer, which are organized based upon
+similar economic characteristics and are similar in nature of products and services offered, the nature of production processes, the type and class of customer and distribution methods. The
+agribusiness segment is characterized by both inputs and outputs being agricultural commodities and thus high volume and low margin. The sugar and bioenergy segment involves sugarcane cultivation and
+milling to produce sugar, ethanol and electricity, trading and merchandising activities, and corn-based ethanol investments and activities. The edible oil products segment involves the
+manufacturing and marketing of products derived from vegetable oils. The milling products segment involves the manufacturing and marketing of products derived primarily from wheat and corn. Following
+the completion of the sale of our Brazilian fertilizer nutrients assets in May 2010, the activities of the fertilizer segment include fertilizer blending and distribution in Brazil as well as
+operations in Argentina and the United States (see Note 3 of the notes to the consolidated financial statements). Additionally, we retained our 50% interest in its fertilizer joint venture in
+Morocco.
+
+39
+
+Table of Contents
+
+A summary of certain items in our consolidated statements of income and volumes by reportable segment for the periods indicated is set forth below.
+
+Year Ended December 31,
+
+2010
+
+2009
+
+2008
+
+(US$ in millions)
+
+Volume (in thousands of metric tons):
+
+Agribusiness
+
+108,693
+
+111,040
+
+113,448
+
+Sugar and Bioenergy
+
+8,222
+
+6,693
+
+4,213
+
+Edible Oil Products
+
+5,976
+
+5,688
+
+5,736
+
+Milling Products
+
+4,605
+
+4,332
+
+3,932
+
+Fertilizer
+
+7,709
+
+11,634
+
+11,134
+
+Total
+
+135,205
+
+139,387
+
+138,463
+
+Net sales:
+
+Agribusiness
+
+$
+30,138
+
+$
+27,934
+
+$
+35,670
+
+Sugar and Bioenergy
+
+4,455
+
+2,577
+
+1,018
+
+Edible Oil Products
+
+6,783
+
+6,184
+
+8,216
+
+Milling Products
+
+1,605
+
+1,527
+
+1,810
+
+Fertilizer
+
+2,726
+
+3,704
+
+5,860
+
+Total
+
+$
+45,707
+
+$
+41,926
+
+$
+52,574
+
+Cost of goods sold:
+
+Agribusiness
+
+$
+(28,478
+)
+$
+(26,604
+)
+$
+(33,661
+)
+
+Sugar and Bioenergy
+
+(4,354
+)
+
+(2,528
+)
+
+998
+
+Edible Oil Products
+
+(6,356
+)
+
+(5,772
+)
+
+(7,860
+)
+
+Milling Products
+
+(1,437
+)
+
+(1,375
+)
+
+(1,608
+)
+
+Fertilizer
+
+(2,571
+)
+
+(4,443
+)
+
+(4,411
+)
+
+Total
+
+$
+(43,196
+)
+$
+(40,722
+)
+$
+(48,538
+)
+
+Gross profit:
+
+Agribusiness
+
+$
+1,660
+
+$
+1,330
+
+$
+2,009
+
+Sugar and Bioenergy
+
+101
+
+49
+
+20
+
+Edible Oil Products
+
+427
+
+412
+
+356
+
+Milling Products
+
+168
+
+152
+
+202
+
+Fertilizer
+
+155
+
+(739
+)
+
+1,449
+
+Total
+
+$
+2,511
+
+$
+1,204
+
+$
+4,036
+
+Selling, general & administrative expenses:
+
+Agribusiness
+
+$
+(789
+)
+$
+(719
+)
+$
+(819
+)
+
+Sugar and Bioenergy
+
+(139
+)
+
+(39
+)
+
+(39
+)
+
+Edible Oil Products
+
+(332
+)
+
+(296
+)
+
+(368
+)
+
+Milling Products
+
+(108
+)
+
+(96
+)
+
+(103
+)
+
+Fertilizer
+
+(190
+)
+
+(192
+)
+
+(284
+)
+
+Total
+
+$
+(1,558
+)
+$
+(1,342
+)
+$
+(1,613
+)
+
+Gain on sale of fertilizer nutrients assets
+
+$
+2,440
+
+$
+-
+
+$
+-
+
+40
+
+Table of Contents
+
+Year Ended December 31,
+
+2010
+
+2009
+
+2008
+
+(US$ in millions)
+
+Foreign exchange gain (loss):
+
+Agribusiness
+
+$
+(4
+)
+$
+216
+
+$
+(196
+)
+
+Sugar and Bioenergy
+
+30
+
+2
+
+(2
+)
+
+Edible Oil Products
+
+-
+
+(4
+)
+
+(22
+)
+
+Milling Products
+
+(1
+)
+
+(1
+)
+
+1
+
+Fertilizer
+
+(23
+)
+
+256
+
+(530
+)
+
+Total
+
+$
+2
+
+$
+469
+
+$
+(749
+)
+
+Equity in earnings of affiliates:
+
+Agribusiness
+
+$
+18
+
+$
+15
+
+$
+12
+
+Sugar and Bioenergy
+
+(6
+)
+
+(12
+)
+
+(6
+)
+
+Edible Oil Products
+
+-
+
+86
+
+17
+
+Milling Products
+
+3
+
+4
+
+4
+
+Fertilizer
+
+12
+
+(13
+)
+
+7
+
+Total
+
+$
+27
+
+$
+80
+
+$
+34
+
+Noncontrolling interest:
+
+Agribusiness
+
+$
+(47
+)
+$
+(26
+)
+$
+(26
+)
+
+Sugar and Bioenergy
+
+9
+
+6
+
+2
+
+Edible Oil Products
+
+(5
+)
+
+(10
+)
+
+(8
+)
+
+Milling Products
+
+-
+
+-
+
+-
+
+Fertilizer
+
+(35
+)
+
+87
+
+(323
+)
+
+Total
+
+$
+(78
+)
+$
+57
+
+$
+(355
+)
+
+Other income (expense):
+
+Agribusiness
+
+$
+2
+
+$
+(4
+)
+$
+(21
+)
+
+Sugar and Bioenergy
+
+(8
+)
+
+2
+
+15
+
+Edible Oil Products
+
+(10
+)
+
+(7
+)
+
+14
+
+Milling Products
+
+5
+
+(1
+)
+
+-
+
+Fertilizer
+
+(15
+)
+
+(15
+)
+
+2
+
+Total
+
+$
+(26
+)
+$
+(25
+)
+$
+10
+
+Loss on extinguishment of debt:
+
+Other
+
+$
+(90
+)
+$
+-
+
+$
+-
+
+Segment earnings before interest and tax (1):
+
+Agribusiness
+
+$
+840
+
+$
+812
+
+$
+959
+
+Sugar and Bioenergy
+
+(13
+)
+
+8
+
+(10
+)
+
+Edible Oil Products
+
+80
+
+181
+
+(11
+)
+
+Milling Products
+
+67
+
+58
+
+104
+
+Fertilizer
+
+2,344
+
+(616
+)
+
+321
+
+Other
+
+(90
+)
+
+-
+
+-
+
+Total
+
+$
+3,228
+
+$
+443
+
+$
+1,363
+
+41
+
+Table of Contents
+
+Year Ended December 31,
+
+2010
+
+2009
+
+2008
+
+(US$ in millions)
+
+Depreciation, depletion and amortization:
+
+Agribusiness
+
+$
+(179
+)
+$
+(179
+)
+$
+(178
+)
+
+Sugar and Bioenergy
+
+(116
+)
+
+(15
+)
+
+(8
+)
+
+Edible Oil Products
+
+(78
+)
+
+(73
+)
+
+(74
+)
+
+Milling Products
+
+(27
+)
+
+(27
+)
+
+(18
+)
+
+Fertilizer
+
+(43
+)
+
+(149
+)
+
+(161
+)
+
+Total
+
+$
+(443
+)
+$
+(443
+)
+$
+(439
+)
+
+Net income attributable to Bunge
+
+$
+2,354
+
+$
+361
+
+$
+1,064
+
+(1)Total
+segment earnings before interest and tax (EBIT) is an operating performance measure used by Bunge's management to evaluate its segments' operating
+activities. Total segment EBIT is a non-GAAP financial measure and is not intended to replace net income attributable to Bunge, the most directly comparable GAAP financial measure. Bunge's
+management believes EBIT is a useful measure of its segments' operating profitability, since the measure allows for an evaluation of the performance of its segments without regard to its financing
+methods or capital structure. In addition, EBIT is a financial measure that is widely used by analysts and investors in Bunge's industries. Total segment EBIT is not a measure of consolidated
+operating results under U.S. GAAP and should not be considered as an alternative to net income attributable to Bunge or any other measure of consolidated operating results under
+U.S. GAAP.
+
+A
+reconciliation of total segment EBIT to net income attributable to Bunge follows:
+
+Year Ended December 31,
+
+(US$ in millions)
+
+2010
+
+2009
+
+2008
+
+Total segment earnings before interest and tax
+
+$
+3,228
+
+$
+443
+
+$
+1,363
+
+Interest income
+
+69
+
+122
+
+214
+
+Interest expense
+
+(298
+)
+
+(283
+)
+
+(361
+)
+
+Income tax
+
+(689
+)
+
+110
+
+(245
+)
+
+Noncontrolling interest share of interest and tax
+
+44
+
+(31
+)
+
+93
+
+Net income attributable to Bunge
+
+$
+2,354
+
+$
+361
+
+$
+1,064
+
+2010 Compared to 2009
+
+Agribusiness Segment. Agribusiness segment net sales increased 8% due primarily to higher agricultural commodity prices when compared
+to 2009.
+Volumes decreased by 2% from 2009 due to lower grain origination and oilseed processing volumes in Europe as a severe drought and export restrictions in Eastern Europe reduced volumes, which were
+partially offset by strong demand from China in the first half of 2010 and higher South American volumes compared to 2009 when South American crops were reduced due to adverse weather conditions.
+
+Cost
+of goods sold increased 7% primarily due to higher agricultural commodity prices when compared to 2009. Cost of goods sold in 2010 included $36 million in impairment and
+restructuring charges primarily related to the write-down of an oilseed processing and refining facility in Europe and the closure of an older, less efficient North American oilseed
+processing facility. 2009 included $15 million of impairment and restructuring charges.
+
+Gross
+profit increased 25% from 2009 as a result of strong margins in grain origination which more than offset lower oilseed processing margins across all of our geographies in 2010.
+Gross profit in
+
+42
+
+Table of Contents
+
+2010
+included $36 million of impairment and restructuring charges. Risk management strategies performed well overall in a volatile market in 2010.
+
+SG&A
+increased 10% largely due to higher employee related costs and the unfavorable impact of the weaker average U.S. dollar on foreign local currency costs when translated to U.S.
+dollars. Restructuring charges of $4 million were recorded in 2010 compared to $26 million of impairment charges related to certain real estate assets and an equity investment in a North
+American biodiesel company in 2009.
+
+Foreign
+exchange losses were $4 million in 2010 compared to gains of $216 million in 2009, which reflected the impact of the significant Brazilian real appreciation on our net U.S. dollar monetary
+liability position in Brazil in 2009.
+
+Equity
+in earnings of affiliates increased in 2010 due primarily to improved results in our South American oilseed processing joint ventures.
+
+Noncontrolling
+interest was $(47) million in 2010 and $(26) million in 2009 and represents the noncontrolling interest share of period income at our non-wholly owned
+subsidiaries, primarily our oilseed processing operations in China.
+
+Other
+income (expense) for 2010 was income of $2 million compared to a net expense of $(4) million in 2009.
+
+Agribusiness
+segment EBIT increased 3% primarily as a result of the factors discussed above.
+
+Sugar and Bioenergy Segment. Sugar and bioenergy segment net sales increased 73% when compared to 2009 due to the expansion of our sugar
+and ethanol
+production activities in Brazil, driven by our 2010 acquisition of the Moema mills. The increased net sales also reflect increased sugar and ethanol prices in 2010. Volumes increased 23%, mainly from
+this expansion of our sugar industrial business.
+
+Cost
+of goods sold increased 72% due to a number of factors, including the Moema acquisition and increased prices of sugarcane. In addition, cost of goods sold includes the impact of the
+severe drought which reduced the availability and quality of sugarcane for production. The impact of operating our facilities below capacity, including losses from settlement of certain forward
+contracts for which we did not have sufficient sugar production to meet related delivery obligations and higher fixed cost absorption, increased cost of goods sold. Further, the drought impact
+includes a charge for the loss of portions of our growing sugarcane. Increased costs and start-up challenges related to construction and expansion at certain of our mills also contributed to the
+increase. The unfavorable impact of a weaker U.S. dollar on the translation of local currency costs to U.S. dollars also contributed to the increase.
+
+Gross
+profit increased to $101 million in 2010 from $49 million in 2009 primarily as a result of the increased volumes from acquisition of the Moema mills and improved
+margins in our sugar trading and merchandising business, largely offset by the impact of a drought in our primary sugarcane growing areas in Brazil and increased costs incurred in connection with
+construction and expansion projects at two mills that were completed in the fourth quarter of 2010.
+
+SG&A
+expenses increased to $139 million in 2010 from $39 million in 2009 primarily due to the addition of the Moema mills and the related expansion of our industrial
+operations. SG&A was also unfavorably impacted by the impact of a weaker U.S. dollar on the translation of local currency costs into U.S. dollars. In addition, 2010 includes transaction costs of
+$11 million related to the Moema acquisition and restructuring charges of $3 million related to consolidation of our Brazilian operations.
+
+Foreign
+exchange gains increased by $28 million to $30 million in 2010 compared to $2 million in 2009 driven primarily by the volatility of the Brazilian real-U.S. dollar exchange during 2010 on
+our expanded industrial operations in Brazil.
+
+43
+
+Table of Contents
+
+Equity in earnings of affiliates was a loss of $6 million in 2010 compared to a loss of $12 million in 2009 representing the results of our North
+American bioenergy investments.
+
+Noncontrolling
+interest was $9 million in 2010 and $6 million in 2009 and represents the noncontrolling interest share of period losses at our non-wholly owned
+Brazilian sugar cane mills.
+
+Segment
+EBIT decreased by $21 million to a loss of $13 million from income of $8 million in 2009 largely due to the impact of operating our facilities significantly
+below capacity, the related settlement losses on forward contracts, and the destruction of a portion of our growing sugarcane due to the severe drought conditions in Brazil. These impacts reduced
+gross profit to a level that was below our total selling, general and administrative expenses, contributing to the EBIT loss.
+
+Edible Oil Products Segment. Edible oil products segment net sales increased 10% primarily due to higher average selling prices.
+Volumes increased 5%
+primarily driven by higher volumes in North America and Europe.
+
+Cost
+of goods sold increased 10% as a result of higher raw material prices, higher volumes and the unfavorable impact of the weaker U.S. dollar on the translation of local currency costs
+in Brazil into U.S. dollars. Cost of goods sold also included impairment charges of $27 million in 2010 primarily related to the write-down of a European oilseed processing and
+refining facility. Impairment and restructuring charges were $3 million in 2009.
+
+Gross
+profit increased 4%, primarily as a result of improved margins resulting from a better alignment of selling prices and cost of goods sold in Europe and an improved product mix in
+North America in 2010, which were partially offset by the $27 million of impairment and restructuring charges.
+
+SG&A
+increased 12% primarily due to the impact of a weaker average U.S. dollar on foreign local currency costs in Brazil translated into U.S. dollars and restructuring charges of
+$2 million.
+
+Foreign
+exchange results for 2010 were negligible compared with losses of $4 million in 2009.
+
+Equity
+in earnings of affiliates was negligible for 2010 compared to $86 million in 2009, which included a $66 million gain related to Bunge's sale of its 33.34% interest
+in Saipol, a European edible oil joint venture in the fourth quarter of 2009. In addition, our share of Saipol's earnings for 2009 was $20 million. Noncontrolling interest decreased due to
+weaker results in non-wholly owned subsidiaries, mainly in Poland.
+
+Other
+income (expense) was a net expense of $9 million in 2010 compared to net expense of $7 million in 2009.
+
+Segment
+EBIT decreased by $101 million to $80 million from $181 million in 2009. EBIT for 2010 included impairment and restructuring charges of $29 million.
+EBIT for 2009 included $86 million from our share of earnings in Saipol and the gain on the sale of our Saipol investment.
+
+Milling Products Segment. Milling products segment net sales increased 5% from 2009 primarily due to higher volumes and higher average
+selling prices
+in wheat milling as global wheat prices increased due to drought related crop shortages in Eastern Europe.
+
+Cost
+of goods sold increased 5% when compared to 2009 primarily due to higher volumes and impairment and restructuring charges of $12 million related primarily to the
+write-down of a long-term supply agreement that accompanied a wheat mill acquisition.
+
+Gross
+profit increased 11% primarily as a result of better operating conditions for our wheat mills in Brazil compared to 2009, when a very large Brazilian wheat crop brought smaller,
+opportunistic competitors into the market for the crop season, pressuring wheat milling margins. The higher gross profit in wheat milling are partially offset by lower volumes and margins in corn
+milling.
+
+44
+
+Table of Contents
+
+SG&A
+expenses increased 13% primarily due to restructuring charges of $3 million and the unfavorable impact of foreign exchange translation of the Brazilian real into U.S. dollars.
+
+Other
+income of $4 million in 2010 was primarily related to a gain on the sale of a wheat milling facility in Brazil.
+
+Segment
+EBIT increased to $67 million in 2010 from $58 million in 2009 as a result of the factors described above.
+
+Fertilizer Segment. Fertilizer segment net sales declined 26% during 2010 when compared to 2009 primarily due to the sale of our
+Brazilian nutrients
+assets, including our interest in Fosfertil, in the second quarter of 2010. Volumes declined 34% compared to 2009 due primarily to the sale of our Brazilian nutrients assets as well as lost sales
+opportunities and other disruptions as we continued to adjust our footprint and business model following the sale of these assets.
+
+Cost
+of goods sold decreased 42% primarily as a result of lower volumes and raw material costs compared to 2009, 2010 also included restructuring charges of $4 million.
+
+Gross
+profit increased to $155 million in 2010 from a loss of $739 million in 2009 as a result of improved margins resulting from lower raw material and finished product
+inventory costs and lower depreciation, depletion and amortization expenses as a result of the sale of the Brazilian fertilizer nutrients assets. Gross profit also increased as a result of our
+Argentine fertilizer acquisition in January, 2010.
+
+SG&A
+declined slightly to $190 million in 2010 from $192 million in 2009 primarily as a result of the elimination of certain costs associated with the Brazilian nutrients
+assets, which was partially offset by expenses at our Argentine operations and the unfavorable impact of a weaker U.S. dollar on functional currency expenses when translated into U.S. dollars. 2009
+included a transactional tax credit of $32 million due to a law change in Brazil.
+
+Gain
+on sale of fertilizer nutrients assets was $2,440 million in 2010. The disposal of our Brazilian nutrients assets, including our investments in Fosfertil and Fosbrasil, a
+phosphoric acid joint venture, was completed during the second quarter of 2010. The reported gain is net of approximately $152 million of transaction related costs.
+
+Foreign
+exchange losses of $23 million in 2010 decreased from a gain of $256 million in 2009, primarily driven by lower U.S. dollar monetary liability positions funding
+working capital during 2010 when compared to 2009.
+
+Equity
+in earnings of affiliates increased by $25 million to $12 million from 2009 due to improved results in our Moroccan phosphate joint venture which began operations in
+2009.
+
+Noncontrolling
+interest was $(35) million in 2010, which was the noncontrolling interest share of period income at Fosfertil. In 2009, noncontrolling interest was $87 million,
+which was the noncontrolling interest share of period losses at Fosfertil. Our investment in Fosfertil was included in the Brazilian nutrients assets sale in the second quarter of 2010 and
+accordingly, Fosfertil was deconsolidated from our financial statements as of the sale date.
+
+Segment
+EBIT increased to $2,344 million as a result of the gain on the sale of the Brazilian nutrients assets and improved gross profit when compared to losses of
+$616 million in 2009 when results were impacted by high inventory costs in a declining price environment.
+
+Loss on Extinguishment of Debt. In 2010, we recorded an expense of $90 million, primarily related to make-whole payments made in
+connection with the early repayment of approximately $827 million of debt with a portion of the proceeds from the sale of the Brazilian fertilizer nutrients assets.
+
+45
+
+Table of Contents
+
+Interest. A summary of consolidated interest income and expense for the periods indicated follows:
+
+Year Ended
+
+December 31,
+
+(US$ in millions)
+
+2010
+
+2009
+
+Interest income
+
+$
+69
+
+$
+122
+
+Interest expense
+
+(298
+)
+
+(283
+)
+
+Interest
+income decreased 43% primarily due to lower rates on interest bearing cash balances. Interest expense increased 5% due primarily to debt acquired as part of the Moema
+acquisition at higher average borrowing rates and higher average working capital requirements during 2010 when compared to 2009. These increases were partially offset by reduced average borrowings in
+the latter part of 2010 resulting from the early extinguishment of debt noted above. Interest expense includes facility commitment fees, amortization of deferred financing costs and charges on certain
+lending transactions, including certain intercompany loans and foreign currency conversions in Brazil.
+
+Income Tax Expense. In 2010, we recorded an income tax expense of $689 million compared to an income
+tax benefit of $110 million in 2009. The effective tax rate for 2010 was 23% compared to a benefit of 76% for 2009. The higher effective tax rate for 2010 resulted primarily from the gain on
+the Brazilian fertilizer nutrients assets sale in the second quarter of 2010. The benefit for 2009 resulted primarily from a combination of losses in our Brazilian fertilizer operations altering the
+mix of earnings among tax jurisdictions and tax benefits of approximately $25 million primarily related to the reversal of a valuation allowance at a European subsidiary and the receipt of a
+favorable ruling in Brazil regarding an uncertain tax position.
+
+Included
+in our income tax expense for 2010 was the $539 million of tax reported on the gain of the Brazilian fertilizer nutrients assets sale that occurred in the second quarter
+of 2010 and $80 million for valuation allowances related to deferred tax assets which we currently do not expect to fully recover prior to their expiration. 2010 tax expense also included
+$15 million of tax expense related to the new "thin capitalization" tax legislation that was enacted in Brazil in September 2010, which denies income tax deductions for interest payments with
+respect to certain debt to the extent a company's debt-to-equity ratio exceeds a certain threshold or the debt is with related parties located in a tax haven jurisdiction as defined under the law.
+
+Net Income Attributable to Bunge. 2010 net income attributable to Bunge increased by $1,993 million to net income of
+$2,354 million
+from $361 million in 2009. Net income attributable to Bunge for 2010 included the result of the gain on the sale of the Brazilian fertilizer nutrients assets of $1,901 million and net
+impairment and restructuring charges of $76 million. Net income attributable to Bunge for 2009 included $21 million related to the reversal of a provision due to a change in Brazilian
+law and a gain of $66 million related to the disposition of Bunge's interest in Saipol as well as net impairment and restructuring charges of $36 million.
+
+2009 Compared to 2008
+
+Agribusiness Segment. Agribusiness segment net sales decreased 21% due primarily to lower agricultural commodity prices when compared
+to the
+historically high prices experienced during much of 2008. Volumes decreased by 2% from 2008 primarily due to lower overall grain and oilseed distribution volumes as a result of the reduced soybean
+crops in South America. Partially offsetting this decrease was strong demand for soybeans from China, as well as higher oilseed processing volumes in Eastern Europe and Asia, reflecting our
+investments to expand in these high growth areas.
+
+Cost
+of goods sold decreased 20% primarily due to lower agricultural commodity prices when compared to the historically high prices experienced during much of 2008. Cost of goods sold in
+2008
+
+46
+
+Table of Contents
+
+included
+$181 million of mark-to-market valuation adjustments related to counterparty risk on commodity and other derivative contracts, which was partially offset by
+$117 million of transactional tax credits in Brazil. Cost of goods sold in 2009 included $15 million in restructuring and impairment charges compared to $23 million in 2008.
+
+Gross
+profit decreased 34% from the exceptionally strong margins experienced in 2008 as a result of weaker margins in our oilseed processing and distribution businesses primarily in
+Europe. Gross profit in 2008 included $181 million of mark-to-market valuation adjustments related to counterparty risk on commodity and other derivative contracts,
+which were partially offset by transactional tax credits of $117 million as a result of a favorable tax ruling in Brazil.
+
+SG&A
+decreased 12% largely due to lower employee variable compensation related costs, focused cost reduction efforts and the beneficial impact of the stronger U.S. dollar on foreign
+local currency costs when translated to U.S. dollars. These cost reductions were partially offset by $26 million of impairment charges related to certain real estate assets and an equity
+investment in a North American biodiesel company. In 2008, SG&A expenses were reduced by $60 million of transactional tax credits in Brazil resulting from a favorable tax ruling.
+
+Foreign
+exchange gains of $216 million reflected mainly the impact of the Brazilian real appreciation on the net U.S. dollar
+monetary liability position in Brazil compared to $196 million of losses in 2008 resulting from depreciation of the Brazilian real. Foreign
+exchange gains and losses in our agribusiness segment were substantially offset by the currency impact on inventory mark-to-market valuations, which were included in cost of
+goods sold.
+
+Equity
+in earnings of affiliates increased in 2009 due primarily to higher results in Solae, our North American soy ingredients joint venture.
+
+Noncontrolling
+interest increased due to improved results in non-wholly owned subsidiaries, largely in our oilseed processing operations in China, which was partially offset
+by weaker results in Poland.
+
+Other
+income (expense) for 2009 was a net expense of $4 million compared to a net expense of $21 million in 2008. Other income (expense) for 2008 included a provision of
+$19 million for an adverse ruling related to a Brazilian social security claim.
+
+Agribusiness
+segment EBIT decreased 15% primarily as a result of the factors discussed above.
+
+Sugar and Bioenergy Segment. Sugar and Bioenergy segment net sales increased 97% due primarily to the 59% increase in sugar
+merchandising volumes and
+higher average selling prices. Sugar prices in 2009 more than doubled compared to prices in 2008.
+
+Cost
+of goods sold increased 97% primarily due to the increase in sales volumes and higher average raw material costs.
+
+Gross
+profit increased 145% primarily due to the higher sales volumes.
+
+SG&A
+for 2009 and 2008 was $39 million.
+
+Foreign
+exchange gains of $2 million reflected mainly the impact of the Brazilian real appreciation on the net U.S. dollar monetary
+liability position in Brazil compared to $2 million of losses in 2008 resulting from depreciation of the Brazilian real.
+
+Equity
+in earnings of affiliates decreased in 2009 due primarily to lower results in our North American biofuels joint ventures.
+
+Noncontrolling
+interest increased due to lower results in non-wholly owned subsidiaries.
+
+Other
+income (expense) for 2008 of $15 million consisted primarily of a gain relating to the acquisition of certain sugar assets.
+
+Segment
+EBIT increased by 180% primarily as a result of the factors discussed above.
+
+47
+
+Table of Contents
+
+Edible Oil Products Segment. Edible oil products segment net sales decreased 25% primarily due to lower average selling prices as a
+result of lower
+crude vegetable oil prices when compared to the historically high agricultural commodity prices experienced during much of 2008. Volumes decreased 1% largely driven by a highly competitive environment
+and tight crude oil supply in Brazil during the second half of 2009 due to the smaller soybean crop.
+
+Cost
+of goods sold decreased 27% as a result of lower raw material prices, lower volumes and the beneficial effect of the stronger U.S. dollar on the translation of local currency costs
+into U.S. dollars. Cost of goods sold also included restructuring and impairment charges totaling $3 million in 2009 and $2 million in 2008.
+
+Gross
+profit increased 16% primarily as a result of improved margins resulting from a better alignment of selling prices and cost of goods sold primarily in Europe and North America.
+
+SG&A
+decreased 20% primarily due to lower employee variable compensation related costs, focused cost reduction efforts and the beneficial impact of a stronger U.S. dollar on foreign
+local currency costs translated into U.S. dollars. SG&A for 2008 included a $2 million credit resulting from a favorable ruling related to certain transactional taxes in Brazil.
+
+Foreign
+exchange losses totaled $4 million in 2009 compared to losses of $22 million in 2008 primarily due to the impact of fluctuations in certain European currencies
+partially offset by the impact of a stronger Brazilian real on the U.S. dollar-denominated financing of working capital.
+
+Equity
+in earnings of affiliates were $86 million in 2009 compared to $17 million in 2008 primarily due to a gain of $66 million, net of tax, on the sale of Bunge's
+33.34% interest in Saipol, a European edible oil joint venture in the fourth quarter of 2009.
+
+Noncontrolling
+interest increased due to higher results in non-wholly owned subsidiaries, mainly in Poland.
+
+Other
+income (expense) was a net expense of $7 million in 2009 compared to net income of $14 million in 2008. Other income (expense) in 2008 included a $14 million
+gain on a land sale in North America.
+
+Segment
+EBIT increased to $181 million from a loss of $11 million in 2008. EBIT for 2009 included the $66 million gain from the sale of our investment in Saipol. In
+addition, earnings improved significantly in North America and Europe with improved volumes and margins, offset partially by weaker results in Brazil related to a highly competitive environment. EBIT
+for 2009 also benefited from the impact of a stronger U.S. dollar which reduced translated local currency costs and expenses.
+
+Milling Products Segment. Milling products segment net sales decreased 16% primarily due to lower average selling prices when compared
+to the
+historically high wheat and corn raw material prices experienced in 2008. The impact of a weaker average real exchange rate also reduced wheat milling
+net sales when translated into U.S. dollars. These decreases more than offset a volume increase of 10% in 2009 when compared to 2008, due largely to the acquisition of a U.S. mill in the fourth
+quarter of 2008. The corn milling volume increase was partially offset by lower volumes in wheat milling as a result of a larger than expected Brazilian wheat crop which resulted in low wheat prices
+that brought smaller, opportunistic competitors into the wheat milling industry in 2009.
+
+Cost
+of goods sold decreased 14% due primarily to lower raw material costs as a result of lower raw material prices and the beneficial impact of foreign exchange translation of the
+Brazilian real into U.S. dollars. These cost reductions were partially offset by the increased sales volumes. Cost of goods sold for 2008 included an
+$11 million credit resulting from a favorable ruling related to certain transactional taxes in Brazil.
+
+48
+
+Table of Contents
+
+Gross
+profit decreased 25% primarily as a result of the highly competitive environment in Brazil's wheat milling industry, which more than offset increased volumes and margins in corn
+milling. 2008 gross profit included an $11 million transactional tax credit in Brazil.
+
+SG&A
+expenses decreased 7% primarily due to the impact of foreign exchange translation of the Brazilian real into U.S. dollars.
+
+Other
+income (expense) was a net expense of $1 million in 2009.
+
+Segment
+EBIT decreased to $58 million in 2009 from $104 million in 2008 as a result of the factors described above.
+
+Fertilizer Segment. Fertilizer segment net sales decreased 37% as a result of declines in domestic and international fertilizer prices
+when compared
+to the historically high international fertilizer prices experienced throughout most of 2008. The impact of these price declines was partially offset by a 4% increase in volume, primarily during the
+second half of 2009 as farmer purchasing patterns returned to more historical norms compared to 2008. In 2008, farmers accelerated their purchases into the first half of the year due to concerns about
+rising prices. Additionally, the tight credit environment in late 2008, as a result of the global economic crisis, negatively impacted sales volumes in the second half of that year.
+
+Cost
+of goods sold increased 1% compared with 2008 in part due to higher volumes as well as high average cost inventories purchased in 2008. Cost of goods sold also included
+$3 million of restructuring charges in 2009.
+
+Gross
+profit declined from $1,449 million in 2008 to a loss of $739 million for 2009 primarily as a result of the mismatch between sales prices and high inventory costs
+largely due to fertilizer purchases in 2008 prior to the decline in international and domestic prices.
+
+SG&A
+expenses declined 32% in 2009 when compared with 2008 primarily as a result of lower employee variable compensation related costs, focused cost reduction efforts and the beneficial
+impact of a stronger U.S. dollar on foreign local currency costs. In addition, SG&A for 2009 included a $32 million reversal of a transactional tax provision due to a Brazilian law change.
+
+Foreign
+exchange gains were $256 million in 2009 compared to losses of $530 million in 2008. These gains were caused primarily by the impact of the stronger Brazilian real on U.S. dollar denominated
+financings of working capital. The Brazilian real depreciated during
+2008. The exchange results are largely offset in the gross margin when the inventories are sold.
+
+Equity
+in earnings of affiliates was a loss of $13 million in 2009 compared to a gain of $7 million in 2008, due primarily to start-up losses from our Moroccan
+phosphate joint venture.
+
+Noncontrolling
+interest declined by $410 million due to losses at Fosfertil in 2009.
+
+Segment
+EBIT decreased $937 million to a loss of $616 million in 2009 as a result of the factors described above.
+
+Interest. A summary of consolidated interest income and expense for the periods indicated follows:
+
+Year Ended
+
+December 31,
+
+(US$ in millions)
+
+2009
+
+2008
+
+Interest income
+
+$
+122
+
+$
+214
+
+Interest expense
+
+(283
+)
+
+(361
+)
+
+Interest
+income decreased 43% primarily due to lower average interest bearing cash balances. Interest expense decreased 22% due to lower average borrowings resulting from decreased
+working capital requirements as a result of lower commodity prices and also due to lower average interest rates in 2009 compared with 2008. Interest expense includes facility commitment fees,
+amortization of deferred financing costs and charges on certain lending transactions, including certain intercompany loans and foreign currency conversions in Brazil.
+
+49
+
+Table of Contents
+
+Income Tax Expense. Income tax expense decreased $355 million to a benefit of $110 million in 2009 from an expense of
+$245 million in 2008, primarily driven by a decrease in income from operations before income tax of $1,392 million. The effective tax rate for 2009 was a benefit of 76% compared to an
+expense of 16% for 2008 largely as a result of losses in high tax jurisdictions, primarily in our Fertilizer segment in Brazil.
+
+During
+2008, we recorded a reduction of income tax expense relating to unrecognized tax benefits of $27 million, which related primarily to the depreciation of the Brazilian real compared to the U.S.
+dollar on amounts recorded for the possible realization of these Brazilian deferred tax assets. We requested a ruling on the
+realization of these deferred tax assets from the applicable tax authorities in 2007. In 2009, we received a favorable ruling and reversed our liability related to this unrecognized tax benefit. This
+reversal also contributed to the 2009 net tax benefit.
+
+Net Income Attributable to Bunge. Net income attributable to Bunge decreased from a record $1,064 million in 2008 to
+$361 million in
+2009. Net income attributable to Bunge for 2009 included $21 million related to the reversal of a provision due to a change in Brazilian law and a gain of $66 million related to the
+disposition of Bunge's interest in Saipol as well as net impairment and
+restructuring charges of $36 million. Net income attributable to Bunge for 2008 included impairment and restructuring charges of $18 million and a transactional tax credit totaling
+$131 million.
+
+Liquidity and Capital Resources
+
+Liquidity
+
+Our primary financial objective is to maintain sufficient liquidity, balance sheet strength and financial flexibility in order to fund
+the requirements of our business efficiently. We generally finance our ongoing operations with cash flows generated from operations, issuance of commercial paper, borrowings under various revolving
+credit facilities and term loans, as well as proceeds from the issuance of senior notes. Acquisitions and long-lived assets are generally financed with a combination of equity and
+long-term debt.
+
+Our
+current ratio, which is a widely used measure of liquidity and is defined as current assets divided by current liabilities, was 1.58 and 1.90 at December 31, 2010 and 2009,
+respectively.
+
+Cash and Cash Equivalents. Cash and cash equivalents were $578 million at December 31, 2010 and $553 million at
+December 31, 2009. Cash balances are managed in accordance with our investment policy, the objectives of which are to preserve capital, maximize liquidity and provide appropriate returns. Under
+our policy, cash balances have been primarily invested in bank time deposits with highly-rated financial institutions and government securities. We received net cash proceeds of $3.5 billion
+from the sale of our Brazilian fertilizer nutrients assets in the second quarter of 2010. Through December 31, 2010, approximately $1.5 billion has been used to repay short- and
+long-term debt and $354 million to repurchase common shares. The remainder has been used to fund working capital needs.
+
+Readily Marketable Inventories. Readily marketable inventories are agricultural commodity inventories, such as soybeans, soybean meal,
+soybean oil,
+corn, wheat, and sugar that are readily convertible to cash because of their commodity characteristics, widely available markets and international pricing mechanisms. Readily marketable inventories in
+our agribusiness segment were $4,540 million at December 31, 2010 and $3,197 million at December 31, 2009, respectively. Of these agribusiness readily marketable
+inventories, $4,540 and $3,197 million were at fair value at December 31, 2010 and December 31, 2009, respectively. The sugar and bioenergy segment included readily marketable
+sugar inventories of $86 million and $21 million at December 31, 2010 and December 31, 2009, respectively. Of these readily marketable sugar inventories, $66 million
+and $21 million were inventories carried at fair value at December 31, 2010 and December 31, 2009,
+
+50
+
+Table of Contents
+
+respectively,
+in our trading and merchandising business. Sugar inventories in our industrial production business are readily marketable, but are carried at lower of cost or market. Readily marketable
+inventories at fair value in the aggregate amount of $225 million and $162 million at December 31, 2010 and December 31, 2009, respectively, were included in our edible
+oils products and milling products segment inventories.
+
+We
+recorded interest expense on debt financing readily marketable inventories of $90 million and $84 million in the twelve months ended December 31, 2010 and
+December 31, 2009, respectively.
+
+Financing Arrangements and Outstanding Indebtedness. We conduct most of our financing activities through a centralized financing
+structure that
+enables us and our subsidiaries to borrow more efficiently. This structure includes a master trust facility, the primary assets of which consist of intercompany loans made to Bunge Limited and its
+subsidiaries. Certain of Bunge Limited's 100%-owned finance subsidiaries, Bunge Limited Finance Corp., Bunge Finance Europe B.V. and Bunge Asset Funding Corp., fund the master trust with
+long- and short-term debt obtained from third parties, including through our commercial paper program and certain credit facilities, as well as the issuance of senior notes.
+Borrowings by these finance subsidiaries carry full, unconditional guarantees by Bunge Limited.
+
+Revolving Credit Facilities. At December 31, 2010, we had approximately $2,807 million of aggregate committed borrowing
+capacity under
+our commercial paper program and revolving credit facilities, of which all was unused and available. The following table summarizes these facilities as of the periods presented:
+
+Total
+
+Availability
+
+Borrowings Outstanding
+
+Commercial Paper Program
+
+and Revolving Credit Facilities
+
+Maturities
+
+December 31,
+
+2010
+
+December 31,
+
+2010
+
+December 31,
+
+2009
+
+(US$ in millions)
+
+Commercial Paper
+
+2012
+
+$
+575
+
+$
+-
+
+$
+-
+
+Long-Term Revolving Credit Facilities
+
+2011-2012
+
+2,232
+
+-
+
+-
+
+Total
+
+$
+2,807
+
+$
+-
+
+$
+-
+
+Our
+commercial paper program is supported by committed back-up bank credit lines (the liquidity facility) equal to the amount of the commercial paper program provided by
+lending institutions that are rated at least A-1 by Standard & Poor's and P-1 by Moody's Investor Services. The liquidity facility, which matures in June 2012, permits
+Bunge, at its option, to set up direct borrowings or issue commercial paper in an aggregate amount of up to $575 million. The cost of borrowing under the liquidity facility would typically be
+higher than the cost of borrowing under our commercial paper program. At December 31, 2010, no borrowings were outstanding under the commercial paper program.
+
+In
+addition to the committed facilities above, from time to time, we enter into uncommitted short-term credit lines as necessary based on our liquidity requirements. At
+December 31, 2010, $1,075 million was outstanding under these uncommitted short-term credit lines. At December 31, 2009, there were no borrowings outstanding under
+these uncommitted short-term credit lines.
+
+Short- and Long-Term Debt. Our short- and long-term debt increased by $1.1 billion at December 31, 2010 from
+December 31, 2009, primarily due to increased working capital resulting from higher commodity prices and $555 million of debt assumed in the Moema acquisition, partially offset by debt
+repayments made with the proceeds received from the sale of our Brazilian fertilizer nutrients assets.
+
+51
+
+Table of Contents
+
+For
+the year ended December 31, 2010, our average short-and long-term debt outstanding was approximately $4.1 billion compared to
+$4.9 billion at December 31, 2010 due primarily to rising commodity prices. Generally, our debt levels increase at times of rising commodity prices as we borrow to finance increases in
+our working capital requirements. For the year ended December 31, 2010, our average short-term debt outstanding was $646 million compared to $1,718 million at December 31,
+2010. For the three months ended December 31, 2010, our average short-term debt outstanding was $1,446 million. The largest amount of short-term debt outstanding
+at month-end during the three months and year ended December 31, 2010 was $1,718 million. The weighted average interest rate on short-term borrowings for the three months
+ended and as of December 31, 2010 was 2.31% and 2.53%, respectively.
+
+In
+December 2010, we entered into a $300 million syndicated term loan agreement with a group of lending financial institutions. The term loan has a 3-year maturity and carries
+interest at the rate of 3.32% per annum.
+
+Our
+$632 million three-year and $600 million 17-month syndicated revolving credit facilities are scheduled to mature in April 2011. We intend to
+replace these facilities prior to their maturity dates with a single credit facility in the first quarter of 2011. In addition, we have $475 million of term loans and a 10 billion
+Japanese Yen term loan maturing in August and October 2011, respectively. We intend to replace these facilities with term debt prior to their maturity. Depending on prevailing conditions in the credit
+markets, we may face increased borrowing costs as well as higher bank fees in connection with these financings.
+
+We
+may from time to time seek to retire or purchase our outstanding debt in open markets, privately negotiated transactions or otherwise. Such repurchases, if any, will depend on
+prevailing market conditions, our liquidity requirements, contractual restrictions and other factors. The following table summarizes the debt repayments made using proceeds from the sale of our
+Brazilian fertilizer nutrients assets:
+
+(US$ in millions)
+
+Aggregate
+
+Principal
+
+Amount
+
+Aggregate
+
+Repayment
+
+Amount
+
+Repayment
+
+Period
+
+7.44% Senior Guaranteed Notes, Series C, due 2012
+
+$
+351
+
+$
+406
+
+July 2010
+
+7.80% Senior Notes, due 2012
+
+198
+
+230
+
+July 2010
+
+Term Loan, fixed interest rate of 4.33%, due 2011
+
+250
+
+260
+
+July 2010
+
+Other
+
+632
+
+662
+
+May-July 2010
+
+Total
+
+$
+1,431
+
+$
+1,558
+
+On
+July 1, 2010, we redeemed in full our 7.44% Senior Guaranteed Notes, Series C, due September 30, 2012 (the "Senior Guaranteed Notes"), which had a principal
+amount outstanding of $351 million. The redemption price of the Senior Guaranteed Notes consisted of the principal amount of the Senior Guaranteed Notes, accrued and unpaid interest to the
+redemption date and a make-whole amount as provided in the Note Purchase and Guarantee Agreement, dated as of September 25, 2002, governing the Senior Guaranteed Notes. The
+aggregate amount paid to the holders of the Senior Guaranteed Notes upon redemption was $406 million, of which $48 million related to the make-whole payment and
+$7 million to accrued and unpaid interest. Also in July
+2010, in connection with this debt redemption, we recorded a loss of $4 million related to the non-cash write-off of unamortized debt issuance costs and unamortized
+losses on treasury rate lock contracts.
+
+On
+July 14, 2010, we redeemed in full our 7.80% Senior Notes due 2012 (the "Senior Notes"), which had a principal amount outstanding of $198 million. The redemption price
+of the Senior Notes consisted of the aggregate principal amount of the Senior Notes, accrued and unpaid interest to the redemption date and a make-whole amount as provided in the
+Indenture. The aggregate amount paid
+
+52
+
+Table of Contents
+
+to
+the holders of the Senior Notes on July 14, 2010 was $230 million, of which $28 million related to the make-whole payment and $4 million to accrued and
+unpaid interest. Also in July 2010, in connection with this debt redemption, we recorded a loss of $2 million related to the non-cash write-off of unamortized debt
+discount and issuance costs and unamortized losses on treasury rate lock contracts. Prior to the redemption of these notes in July 2010, we repurchased and canceled approximately $2 million of
+this series of notes in February 2010.
+
+On
+July 7, 2010, we repaid in full a $250 million syndicated term loan due 2011. The repayment amount of the syndicated term loan consisted of the aggregate principal
+amount, accrued and unpaid interest to the repayment date and a make-whole amount as provided in the related loan agreement. The aggregate amount paid to the participant banks in the
+syndicated term loan was $260 million, of which $6 million related to the make-whole payment and $4 million to accrued and unpaid interest.
+
+On
+July 19, 2010, one of our subsidiaries redeemed certain senior notes issued by it in full, which had an aggregate principal amount of $28 million. The redemption price
+of the senior notes consisted of the aggregate principal amount of the senior notes, accrued and unpaid interest to the redemption date and a make-whole amount as provided in the note
+agreement governing the senior notes. The aggregate amount paid to the holders of the senior notes was $35 million, of which $7 million related to the make-whole payment.
+There were no unamortized financing costs related to this debt.
+
+In
+2010, as a result of the adoption of a FASB issued standard modifying the treatment of accounts receivable securitization programs, we reduced our utilization of and either terminated
+or allowed certain accounts receivable securitization programs to expire. We have not and do not expect to experience any material liquidity constraints as a result of the termination or expiration of
+these facilities. However, in order to maintain financial flexibility, we are currently negotiating terms for a potential new securitization program to be entered into in 2011.
+
+53
+
+Table of Contents
+
+The
+following table summarizes our short- and long-term indebtedness at December 31, 2010 and 2009:
+
+December 31,
+
+(US$ in millions)
+
+2010
+
+2009
+
+Short-term debt:
+
+Short-term debt (1)
+
+$
+1,718
+
+$
+166
+
+Current portion of long-term debt
+
+612
+
+31
+
+Total short-term debt
+
+2,330
+
+197
+
+Long-term debt (2):
+
+Term loans due 2011-LIBOR (3) plus 1.25% to 1.75%
+
+475
+
+475
+
+Term loan due 2011-fixed interest rate of 4.33%
+
+-
+
+250
+
+Term loan due 2013-fixed interest rate of 3.32%
+
+300
+
+-
+
+Japanese Yen term loan due 2011-Yen LIBOR (4) plus 1.40%
+
+123
+
+108
+
+7.44% Senior Guaranteed Notes, Series C, due 2012
+
+-
+
+351
+
+7.80% Senior Notes due 2012
+
+-
+
+200
+
+5.875% Senior Notes due 2013
+
+300
+
+300
+
+5.35% Senior Notes due 2014
+
+500
+
+500
+
+5.10% Senior Notes due 2015
+
+382
+
+382
+
+5.90% Senior Notes due 2017
+
+250
+
+250
+
+8.50% Senior Notes due 2019
+
+600
+
+600
+
+BNDES (5) loans, variable interest rate indexed to TJLP (6) plus 3.20% to 4.50% payable through 2016
+
+118
+
+106
+
+Others
+
+115
+
+127
+
+Subtotal
+
+3,163
+
+3,649
+
+Less: Current portion of long-term debt
+
+(612
+)
+
+(31
+)
+
+Total long-term debt
+
+2,551
+
+3,618
+
+Total debt
+
+$
+4,881
+
+$
+3,815
+
+(1)Includes
+secured debt of $15 million at December 31, 2010.
+
+(2)Includes
+secured debt of $122 million and $98 million at December 31, 2010 and 2009, respectively.
+
+(3)One-,
+three- and six-month LIBOR at December 31, 2010 were 0.26%, 0.30% and 0.46% per annum, respectively, and at
+December 31, 2009 were 0.23%, 0.25% and 0.43% per annum, respectively.
+
+(4)Three-month
+Yen LIBOR at December 31, 2010 and 2009 was 0.19% and 0.28% per annum, respectively.
+
+(5)Industrial
+development loans provided by BNDES, an agency of the Brazilian government.
+
+(6)TJLP
+is a long-term interest rate published by the Brazilian government on a quarterly basis; TJLP as of December 31, 2010 and 2009 was
+6.00% and 6.13% per annum, respectively.
+
+Credit Ratings. In June 2010, Standard & Poor's Rating Services (S&P), which had placed Bunge's credit ratings on
+'CreditWatch' with negative
+implications in October 2009, removed the 'CreditWatch' and affirmed its BBB- corporate credit rating on Bunge with a negative outlook. In May 2010, Moody's
+
+54
+
+Table of Contents
+
+Investors
+Service affirmed its Baa2 corporate credit ratings on Bunge and changed the rating outlook to stable from negative. In August 2010, Fitch Ratings revised the outlook on our unsecured
+guaranteed senior notes to BBB (negative outlook) from BBB (stable outlook). Our debt agreements do not have any credit rating downgrade triggers that would accelerate maturity of our debt. However,
+credit rating downgrades would increase our borrowing costs under our credit facilities and, depending on their severity, could impede our ability to obtain credit facilities or access the capital
+markets in agreements as a result of such downgrades. A significant increase in our borrowing costs could impair our ability to compete effectively in our business relative to competitors with higher
+credit ratings.
+
+Our
+credit facilities and certain senior notes require us to comply with specified financial covenants, including minimum net worth, minimum current ratio, a maximum debt to
+capitalization ratio and limitations on secured debt. We were in compliance with these covenants as of December 31, 2010.
+
+Interest Rate Swap Agreements. We use interest rate swaps as hedging instruments and record the swaps at fair value in the condensed
+consolidated
+balance sheets with changes in fair value recorded contemporaneously in earnings. Additionally, the carrying amount of the associated debt is adjusted through earnings for changes in the fair value
+due to changes in benchmark interest rates. Ineffectiveness, as defined in the Accounting Standards Codification, is recognized to the extent that these two adjustments do not offset.
+
+In
+December 2010, we entered into an interest rate swap agreement with a notional principal amount of $300 million for the purpose of managing our interest rate exposure related
+to our $300 million, three-year, fixed rate term loan due 2013. Under the terms of the interest rate swap agreement, we make payments based on six-month LIBOR and
+receive payments based on a fixed rate.
+
+In
+addition, in November 2010, we entered into an interest rate swap agreement with a notional principal amount of $175 million for the purpose of managing our interest rate
+exposure related to our $175 million one-year fixed rate bilateral loan maturing in 2011. Under the terms of the interest rate swap agreement, we make payments based on three-month
+LIBOR and receive payments based on a fixed rate.
+
+We
+have accounted for these interest rate swaps as fair value hedges in accordance with a FASB issued standard. The following tables summarize the fair value of our outstanding interest
+rate swap agreements accounted for as fair value hedges as of December 31, 2010.
+
+Maturity
+
+Fair Value Gain
+
+(US$ in millions, except percentages)
+
+December 2013
+
+December 31, 2010
+
+Interest rate swap agreements-notional amount
+
+$
+300
+
+$
+-
+
+Variable rate payable (1)
+
+2.44
+%
+
+Fixed rate receivable (2)
+
+3.32
+%
+
+Maturity
+
+Fair Value Gain
+
+(US$ in millions, except percentages)
+
+November 2011
+
+December 31, 2010
+
+Interest rate swap agreements-notional amount
+
+$
+175
+
+$
+-
+
+Variable rate payable (3)
+
+0.60
+%
+
+Fixed rate receivable (2)
+
+0.76
+%
+
+(1)Interest
+is payable in arrears semi-annually based on six-month LIBOR.
+
+(2)Interest
+is receivable in arrears based on a fixed rate.
+
+(3)Interest
+is payable in arrears based on three-month LIBOR.
+
+55
+
+Table of Contents
+
+On July 7, 2010, we discontinued the hedge relationship between the $250 million term loan due 2011, which was repaid the same day, and the interest
+rate swaps with a notional value of $250 million which had been hedging that exposure.
+
+The
+following table summarizes the fair value of these interest rate swap agreements as of December 31, 2010. The interest rate differential, which settles
+semi-annually, is recorded as an adjustment to interest expense.
+
+Maturity
+
+Fair Value Gain
+
+(US$ in millions, except percentages)
+
+February 2011
+
+December 31, 2010
+
+Interest rate swap agreements-notional amount
+
+$
+250
+
+$
+4
+
+Weighted average variable rate payable (1)
+
+1.18
+%
+
+Weighted average fixed rate receivable (2)
+
+4.33
+%
+
+(1)Interest
+is payable in arrears based on the average daily effective Federal Funds rate prevailing during the respective period plus a spread.
+
+(2)Interest
+is receivable in arrears based on a fixed interest rate.
+
+The
+following table summarizes our outstanding interest rate basis swap agreements as of December 31, 2010. These interest rate basis swap agreements do not
+qualify for hedge accounting, and as a result, changes in fair value of the interest rate basis swap agreements are recorded as an adjustment to earnings.
+
+Maturity
+
+Fair Value Loss
+
+(US$ in millions, except percentages)
+
+August 2011
+
+December 31, 2010
+
+Interest rate swap agreements-notional amount
+
+$
+375
+
+$
+(1
+)
+
+Weighted average variable rate payable (1)
+
+0.61
+%
+
+Weighted average fixed rate receivable (2)
+
+0.26
+%
+
+(1)Interest
+is payable in arrears based on the average daily effective Federal Funds rate prevailing during the respective period plus a spread.
+
+(2)Interest
+is receivable in arrears based on one-month U.S. dollar LIBOR.
+
+In
+addition, we have cross currency interest rate swap agreements with an aggregate notional principal amount of 10 billion Japanese Yen maturing in 2011 for the
+purpose of managing our currency exposure associated with our 10 billion Japanese Yen term loan due 2011. Under the terms of the cross currency interest rate swap agreements, we make U.S.
+dollar payments based on three-month U.S. dollar LIBOR and receive payments based on three-month Yen LIBOR. We have accounted for these cross currency interest rate swap agreements as fair value
+hedges. At December 31, 2010, the fair value of the cross currency interest rate swap agreement was a gain of $21 million.
+
+Shareholders' Equity. Our total shareholders' equity was $12,220 million at December 31, 2010, as set forth in the
+following table:
+
+December 31,
+
+(US$ in millions)
+
+2010
+
+2009
+
+Shareholders' equity:
+
+Mandatory convertible preference shares
+
+$
+-
+
+$
+863
+
+Convertible perpetual preference shares
+
+690
+
+690
+
+Common shares
+
+1
+
+1
+
+Additional paid-in capital
+
+4,793
+
+3,625
+
+Retained earnings
+
+6,153
+
+3,996
+
+Accumulated other comprehensive income
+
+583
+
+319
+
+Total Bunge shareholders' equity
+
+12,220
+
+9,494
+
+Noncontrolling interest
+
+334
+
+871
+
+Total equity
+
+$
+12,554
+
+$
+10,365
+
+56
+
+Table of Contents
+
+Total
+Bunge shareholders' equity increased to $12,220 million at December 31, 2010 from $9,494 million at December 31, 2009. The increase in
+shareholders' equity was due primarily to net income of $2,354 million, which includes the gain on the sale of our fertilizer nutrients assets in Brazil, $600 million attributable to the
+issuance of Bunge Limited common shares in the Moema acquisition and foreign exchange translation gains of $247 million. The increase was partially offset by dividends declared to common
+shareholders and preferred shareholders of $130 million and $67 million, respectively. On June 8, 2010, the Company announced a common share repurchase program and repurchased
+approximately $354 million of shares. The treasury shares were fully utilized to satisfy the conversion of Bunge's 5.125% cumulative mandatory convertible preference shares to common shares on
+December 1, 2010.
+
+Noncontrolling
+interest decreased to $334 million at December 31, 2010 from $871 million at December 31, 2009, due primarily to the deconsolidation of
+Fosfertil and derecognition of $588 million of noncontrolling interests resulting from the sale of our Brazilian fertilizer nutrients assets. In addition, the noncontrolling interest holders
+that have a 49% interest in our joint venture that is developing a grain terminal in Longview, Washington, U.S., made a $61 million capital contribution to this joint venture during the twelve
+months ended December 31, 2010. We have a 51% controlling interest in this joint venture, which we consolidate. We made a proportionate contribution to this joint venture, which resulted in no
+ownership change.
+
+On
+December 1, 2010, Bunge's 5.125% cumulative mandatory convertible preference shares were converted to 8,417,215 common shares pursuant to the terms of the instrument governing
+these
+securities. Bunge utilized the full balance of treasury shares acquired during the year of 6,714,573 shares and issued 1,702,642 shares of common stock to satisfy the mandatory conversion.
+
+As
+of December 31, 2010, we had 6,900,000, 4.875% cumulative convertible perpetual preference shares outstanding with an aggregate liquidation preference of $690 million.
+As a result of adjustments made to the initial conversion price because cash dividends paid on Bunge Limited's common shares exceeded certain specified thresholds, each convertible perpetual
+preference share has an initial liquidation preference of $100, which will be adjusted for any accumulated and unpaid dividends. Convertible perpetual preference shares carry an annual dividend of
+$4.875 per share payable quarterly. Each convertible perpetual preference share is convertible, at the holder's option, at any time into 1.0938 Bunge Limited common shares, based on the conversion
+price of $91.43 per share, subject to certain additional anti-dilution adjustments. At any time on or after December 1, 2011, if the closing price of our common shares equals or
+exceeds 130% of the conversion price for 20 trading days during any consecutive 30 trading days (including the last trading day of such period), we may elect to cause the convertible perpetual
+preference shares to be automatically converted into Bunge Limited common shares at the then prevailing conversion price. The convertible perpetual preference shares are not redeemable by us at any
+time.
+
+Cash Flows
+
+Our cash flow from operations varies depending on, among other items, the market prices and timing of the purchase and sale of our
+inventories. Generally, during periods when commodity prices are rising, our agribusiness operations require increased use of cash to support working capital to acquire inventories and daily
+settlement requirements on exchange traded futures that we use to minimize price risk related to our inventories.
+
+2010 Compared to 2009. In 2010, our cash and cash equivalents increased $25 million, reflecting the net proceeds of
+$3.5 billion
+(included in cash provided by investing activities), net of $144 million transaction costs and $280 million of withholding tax included as a component of cash used for operations, from
+our Brazilian fertilizer nutrients assets sale, offset by utilization of cash to repay debt,
+
+57
+
+Table of Contents
+
+repurchase
+shares and the net impact of cash flows from operating, investing and financing activities. Cash and cash equivalents decreased by $451 million in 2009.
+
+Our
+operating activities used cash of $2,435 million in 2010, compared to cash used of $368 million in 2009. Our cash flow from operations varies depending on the timing of
+the acquisition of, and the
+market prices for our inventories. In 2010, the negative cash flow from operating activities was primarily due to $280 million of withholding taxes and $144 million of transaction
+closing costs paid related to the sale of our Brazilian fertilizer nutrients assets, and increased working capital needs due to increase in commodity prices.
+
+Our
+operating subsidiaries are primarily funded with U.S. dollar-denominated debt. The functional currency of our operating subsidiaries is generally the local currency and the financial
+statements are calculated in the functional currency and translated into U.S. dollars. These U.S. dollar-denominated loans are remeasured into their respective functional currencies at exchange rates
+at the applicable balance sheet date. The resulting gain or loss is included in our consolidated statements of income as a foreign exchange gain or loss. For the years ended December 31, 2010
+and 2009, we had a $75 million loss and a $606 million gain, respectively, on debt denominated in U.S. dollars at our subsidiaries, which was included as an adjustment to reconcile net
+income to cash (used for) provided by operating activities in the line item "Foreign exchange (gain)/loss on debt" in our consolidated statements of cash flows. This adjustment is required because the
+cash flow impacts of these gains or losses are recognized as financing activities when the subsidiary repays the underlying U.S. dollar-denominated debt and therefore have no impact on cash flows from
+operations.
+
+Cash
+generated from investing activities was $2,509 million in 2010, compared to cash used of $952 million in 2009. The positive cash flow reflects net proceeds of
+$3.5 billion, net of $144 million transaction costs and $280 million of withholding tax included as a component of cash used for operations, received from the sale of our
+Brazilian fertilizer nutrients assets, partially offset by cash used for acquisitions and capital expenditures. During 2010, we paid $80 million to acquire the fertilizer business of Petrobras
+Argentina S.A., $48 million, net of $3 million cash acquired, in connection with the Moema acquisition, $5 million representing a purchase price adjustment for the working
+capital true-up for our 2009 European margarine acquisition and $5 million to acquire two crushing plants in Turkey. In addition, we paid $64 million to acquire several grain
+elevators in the U.S., $43 million to acquire a U.S. rice milling business, and $7 million to acquire a Hungarian margarine business. Payments made for capital expenditures in 2010
+included investments related to our export grain terminal facility in Washington state in the United States, construction of oilseed processing facilities in Vietnam and China, and construction and/or
+expansion projects at our sugar mills in Brazil.
+
+During
+2009, we acquired a European margarine business for $115 million, net of $5 million cash acquired, a vegetable shortening business in North America for
+$11 million, additional ownership interest in our wholly-owned subsidiary in Poland for $4 million, provided financing to certain of our agribusiness joint ventures in the United States
+and provided cash as collateral in connection with our guarantee to a financial institution for a loan made by that institution to one of our biofuel joint ventures in the United States.
+
+Investments
+in affiliates in 2010 included a $2 million investment in a joint venture in our biofuels business. Investments in affiliates in 2009 included a $6 million
+investment in a joint venture in our fertilizer business.
+
+Proceeds
+from the disposal of property, plant and equipment of $16 million in 2010 included the sale of certain buildings and other equipment. Proceeds received in 2009 included
+$36 million included the sale of certain marine assets and other equipment.
+
+Cash
+used by financing activities was $30 million in 2010, compared to cash provided of $774 million in 2009. In 2010, we had a net increase of $480 million in
+borrowings, which primarily
+
+58
+
+Table of Contents
+
+financed
+working capital requirements. This net increase in borrowings excludes $555 million of debt assumed in the Moema acquisition but includes $496 million of Moema debt repaid
+following completion of the acquisition. In 2009, we had a net increase in borrowings of $166 million, which primarily financed our working capital requirements. In August 2009, we sold
+12,000,000 common shares of Bunge Limited in a public equity offering, including the exercise in full of the underwriters' over-allotment option, for which we received net proceeds of
+approximately $761 million after deducting underwriting discounts, commissions and expenses. We used the net proceeds of this offering to repay indebtedness and for other general corporate
+purposes. We received $6 million and $2 million in 2010 and 2009, respectively, from the issuance of our common shares relating to the exercise of employee stock options under our
+employee incentive plan. Dividends paid to our common shareholders in 2010 and 2009 were $124 million and $103 million, respectively. Dividends of $78 million were paid to holders
+of our convertible preference shares in 2010 and 2009. Dividends of $9 million and $17 million were paid to certain noncontrolling interest shareholders in 2010 and 2009, respectively.
+Financing activities also included capital contributions of $60 million and $87 million from noncontrolling interests, primarily in our sugar business in 2010 and 2009 respectively. In
+2010, in connection with our common share repurchase program announced on June 8, 2010, we repurchased 6,714,573 of our common shares at a cost of approximately $354 million.
+
+2009 Compared to 2008. In 2009, our cash and cash equivalents decreased $451 million, reflecting the net impact of cash flows from
+operating,
+investing and financing activities, compared to a $23 million increase in our cash and cash equivalents in 2008.
+
+Our
+operating activities used cash of $368 million in 2009, compared to cash provided of $2,543 million in 2008. Our cash flow from operations varies depending on the
+timing of the acquisition of, and the market prices for our inventories. In 2009, the negative cash flow from operating activities was primarily a result of lower fertilizer accounts payable and lower
+net income than in 2008.
+
+Our
+operating subsidiaries are primarily funded with U.S. dollar-denominated debt. The functional currency of our operating subsidiaries is generally the local currency and the financial
+statements are calculated in the functional currency and translated into U.S. dollars. These U.S. dollar-denominated loans are remeasured into their respective functional currencies at exchange rates
+at the applicable balance sheet date. The resulting gain or loss is included in our consolidated statements of income as a foreign exchange gain or loss. For the years ended December 31, 2009
+and 2008, we had a $606 million
+gain and a $472 million loss, respectively, on debt denominated in U.S. dollars at our subsidiaries, which was included as an adjustment to reconcile net income to cash provided by (used for)
+operating activities in the line item "Foreign exchange gain on debt" in our consolidated statements of cash flows. This adjustment is required because the cash flow impacts of these gains or losses
+are recognized as financing activities when the subsidiary repays the underlying U.S. dollar-denominated debt and therefore have no impact on cash flows from operations.
+
+Cash
+used for investing activities was $952 million in 2009, compared to cash used of $1,106 million in 2008. Payments made for capital expenditures in 2009 included
+primarily investments in property, plant and equipment as described under "-Capital Expenditures."
+
+Acquisitions
+of businesses and intangible assets in 2009 included primarily a European margarine business acquired for approximately $115 million, net of $5 million cash
+acquired and a vegetable shortening business in North America for $11 million. We recorded goodwill of $46 million as a result of these acquisitions.
+
+Investments
+in affiliates in 2009 included a $6 million investment in a joint venture in our fertilizer business. In 2008, investments in affiliates included $61 million
+investment for a 50% ownership interest in our Bunge Maroc Phosphore S.A. joint venture. Bunge Maroc Phosphore S.A is accounted for under the equity method of accounting.
+
+59
+
+Table of Contents
+
+Proceeds
+from the disposal of property, plant and equipment of $36 million in 2009 included the sale of certain marine assets and other equipment. Proceeds received in 2008 were
+$39 million, which included $25 million received from the sale of a grain elevator and a sale of land in North America.
+
+Cash
+provided by financing activities was $774 million in 2009, compared to cash used of $1,146 million in 2008. In 2009, we had $166 million of net borrowings,
+which primarily financed our working capital requirements. In 2008, we had a $858 million net repayment of debt. In August 2009, we sold 12,000,000 common shares of Bunge Limited in a public
+offering, including the exercise in full of the underwriters' over-allotment option, for which we received net proceeds of approximately $761 million after deducting underwriter
+discounts, commissions and expenses. We used the net proceeds of this offering to repay indebtedness and for other general corporate purposes. We received $2 million from the issuance of our
+common shares relating to the exercise of employee stock options under our employee incentive plan. Dividends paid to our common shareholders in 2009 and 2008 were $103 million and
+$87 million, respectively. Dividends paid to holders of our convertible preference shares in 2009 and 2008 were $78 million and $81 million, respectively. Dividends of
+$17 million and $154 million were paid to certain noncontrolling interest shareholders in 2009 and 2008, respectively. Financing
+activities also included capital contributions of $87 million from noncontrolling interests primarily in our sugar business.
+
+Brazilian Farmer Credit
+
+Background. We advance funds to farmers, primarily in Brazil, through secured advances to suppliers and prepaid commodity purchase
+contracts. We also
+sell fertilizer to farmers, primarily in Brazil, on credit as described below. All of these activities are generally intended to be short-term in nature. The ability of our customers and suppliers to
+repay these amounts is affected by agricultural economic conditions in the relevant geography, which are, in turn, affected by commodity prices, currency exchange rates, crop input costs and crop
+quality and yields. As a result, these arrangements are typically secured by the farmer's crop and, in many cases, the farmer's land and other assets. On occasion, Brazilian farm economics in certain
+regions and certain years, particularly 2005 and 2006 have been adversely affected by factors including volatility in soybean prices, a steadily appreciating Brazilian real and poor crop quality and
+yields. As a result, certain farmers have defaulted on amounts owed. While Brazilian farm economics have improved over
+the past few years, some Brazilian farmers continue to face economic challenges due to high debt levels and a strong Brazilian real. Upon farmer
+default, we generally initiate legal proceedings to recover the defaulted amounts. However, the legal recovery process through the judicial system is a long-term process, generally spanning a number
+of years. As a result, once accounts have been submitted to the judicial process for recovery, we may also seek to renegotiate certain terms with the defaulting farmer in order to accelerate recovery
+of amounts owed. In addition, we have tightened our credit policies to reduce exposure to higher risk accounts, and have increased collateral requirements for certain customers.
+
+Because
+Brazilian farmer credit exposures are denominated in local currency, reported values are impacted by movements in the value of the Brazilian real when translated into U.S. dollars. From December 31,
+2009 to December 31, 2010, the Brazilian real appreciated by 5%, increasing the reported farmer credit exposure balances when translated into U.S. dollars.
+
+Brazilian Fertilizer Trade Accounts Receivable. In our Brazilian fertilizer operations, customer accounts receivable are intended to be
+short-term in
+nature, and are expected to be repaid either in cash or through delivery to Bunge of agricultural commodities when the related crop is harvested. As the farmer's cash flow is seasonal and is typically
+generated after the crop is harvested, the actual due dates of the accounts receivable are individually determined based upon when a farmer purchases our fertilizer and the anticipated date for the
+harvest and sale of the farmer's crop. These receivables are typically secured by the farmer's crop. We initiate legal proceedings against customers to collect
+
+60
+
+Table of Contents
+
+amounts
+owed which are in default. In some cases, we have renegotiated amounts that were in legal proceedings to secure the subsequent year's crop.
+
+We
+periodically evaluate the collectibility of our trade accounts receivable and record allowances if we determine that collection is doubtful. We base our determination of the allowance
+on analyses of credit quality of individual accounts, considering also the economic and financial condition of the farming industry and other market conditions and the fair value of any collateral
+related to amounts owed. We continuously review defaulted farmer receivables for impairment on an individual account basis. Bunge considers all accounts in legal collection processes to be defaulted
+and past due. For such accounts, Bunge determines the allowance for uncollectible amounts based on the fair value of the associated collateral, net of estimated costs to sell. For all renegotiated
+accounts (current and past due), Bunge considers changes in farm economic conditions and other market conditions, its historical experince related to renegotiated accounts and the fair value of
+collateral in determining the allowance for uncollectible accounts.
+
+In
+addition to our fertilizer trade accounts receivable, we issue guarantees to third parties in Brazil relating to amounts owed these third parties by certain of our customers. These
+guarantees are discussed under the heading "-Guarantees."
+
+The
+table below details our Brazilian fertilizer trade accounts receivable balances and the related allowances for doubtful accounts as of the dates indicated:
+
+December 31,
+
+(US$ in millions, except percentages)
+
+2010
+
+2009
+
+Trade accounts receivable (current)
+
+$
+172
+
+$
+265
+
+Allowance for doubtful accounts (current)
+
+4
+
+7
+
+Trade accounts receivable (non-current) (1) (2)
+
+266
+
+316
+
+Allowance for doubtful accounts (non-current) (1)
+
+117
+
+160
+
+Total trade accounts receivable (current and non-current)
+
+438
+
+581
+
+Total allowance for doubtful accounts (current and non-current)
+
+121
+
+167
+
+Total allowance for doubtful accounts as a percentage of total trade accounts receivable
+
+28
+%
+
+29
+%
+
+(1)Recorded
+in other non-current assets in the consolidated balance sheets.
+
+(2)Includes
+certain amounts related to defaults on customer financing guarantees.
+
+Secured Advances to Suppliers and Prepaid Commodity Contracts. We purchase soybeans through prepaid commodity purchase contracts
+(advance cash
+payments to suppliers against contractual obligations to deliver specified quantities of soybeans in the future) and secured advances to suppliers (advances to suppliers against commitments to deliver
+soybeans in the future), primarily in Brazil. These financing arrangements are typically secured by the farmer's future crop and mortgages on the farmer's land, buildings and equipment, and are
+generally settled after the farmer's crop is harvested and sold.
+
+Interest
+earned on secured advances to suppliers of $25 million, $41 million and $48 million for 2010, 2009 and 2008, respectively, is included in net sales in the
+consolidated statements of income.
+
+61
+
+Table of Contents
+
+The table below shows details of prepaid commodity contracts and secured advances to suppliers outstanding at our Brazilian operations as of the dates indicated.
+See Note 11 of the notes to the consolidated financial statements for more information.
+
+December 31,
+
+(US$ in millions)
+
+2010
+
+2009
+
+Prepaid commodity contracts
+
+$
+255
+
+$
+96
+
+Secured advances to suppliers (current)
+
+248
+
+278
+
+Total (current)
+
+503
+
+374
+
+Soybeans not yet priced (1)
+
+(71
+)
+
+(13
+)
+
+Net
+
+432
+
+361
+
+Secured advances to suppliers (non-current)
+
+312
+
+308
+
+Total (current and non-current)
+
+744
+
+669
+
+Allowance for uncollectible advances (current and non-current)
+
+$
+(87
+)
+$
+(75
+)
+
+(1)Soybeans
+delivered by suppliers that are yet to be priced are reflected at prevailing market prices at December 31, 2010.
+
+Capital Expenditures
+
+Our cash payments made for capital expenditures were $1,072 million in 2010, $918 million in 2009 and $896 million
+in 2008. In 2010, capital expenditures primarily included investments in property, plant and equipment related to expanding our sugar business, constructing, expanding and upgrading port facilities in
+the United States and Brazil, and construction of oilseed processing facilities in Vietnam and China. In 2009, major capital projects included investments in property, plant and equipment related to
+expanding our sugar business, expanding and upgrading port facilities in the U.S. and Brazil and expanding and upgrading our mining and fertilizer production capacity in Brazil. In 2008, major capital
+projects included expansion of our oilseed processing capabilities in the U.S. and construction of new oilseed processing plants in Brazil and Russia, expansion of our Brazilian phosphate rock
+production capacity, and construction and expansion of sugarcane and ethanol production facilities.
+
+We
+intend to make capital expenditures of approximately $1,000 million in 2011. Of this amount, we expect that approximately 30% will be used for sustaining current production
+capacity, as well as for
+safety and environmental programs. The balance primarily relates to investments to continue to expand our sugarcane milling capacity in Brazil, construct our soy processing facilities in Vietnam,
+China and Paraguay and our export grain terminal in the U.S. Pacific Northwest, and expansion of our grain elevator network in the U.S. We intend to fund this level of capital expenditures with cash
+flows from operations and available borrowings.
+
+62
+
+Table of Contents
+
+Off-Balance Sheet Arrangements
+
+Guarantees
+
+We have issued or were party to the following guarantees at December 31, 2010:
+
+(US$ in millions)
+
+Maximum Potential
+
+Future Payments
+
+Customer financing (1)
+
+$
+71
+
+Unconsolidated affiliates financing (2)
+
+56
+
+Total
+
+$
+127
+
+(1)We
+have issued guarantees to third parties in Brazil related to amounts owed these third parties by certain of our customers. The terms of the guarantees
+are equal to the terms of the related financing arrangements, which are generally one year or less, with the exception of guarantees issued under certain Brazilian government programs, primarily from
+2006 and 2007, where terms are up to five years. In the event that the customers default on their payments to the third parties and we would be required to perform under the guarantees, we have
+obtained collateral from the customers. At December 31, 2010, we had approximately $58 million of tangible property that had been pledged to us as collateral against certain of these
+financing arrangements. We evaluate the likelihood of customer repayments of amounts due under these guarantees based upon an expected loss analysis and record the fair value of such guarantees as an
+obligation in our consolidated financial statements. Our recorded obligation related to these guarantees was $8 million at December 31, 2010.
+
+(2)We
+issued guarantees to certain financial institutions related to debt of certain of our unconsolidated joint ventures. The terms of the guarantees are
+equal to the terms of the related financings which have maturity dates in 2012 and 2018. There are no recourse provisions or collateral that would enable us to recover any amounts paid under these
+guarantees. At December 31, 2010, our recorded obligation related to these guarantees was $4 million.
+
+In
+addition, Bunge Limited has provided full and unconditional parent level guarantees of the indebtedness outstanding under certain senior credit facilities and senior
+notes entered into, or issued by, its 100% owned subsidiaries. At December 31, 2010, our consolidated balance sheet includes debt with a carrying amount of $3,405 million related to
+these guarantees. This debt includes the senior notes issued by two of our 100% owned finance subsidiaries, Bunge Limited Finance Corp. and Bunge N.A.
+Finance L.P. There are no significant restrictions on the ability of Bunge Limited Finance Corp., Bunge N.A. Finance L.P. or any other subsidiary of ours to transfer funds to Bunge
+Limited.
+
+Accounts Receivable Securitization Facilities
+
+In January 2010, we adopted a FASB issued standard that resulted in amounts outstanding under our securitization programs being
+accounted for as secured borrowings and reflected as short-term debt on our consolidated balance sheets. As a result of this change in accounting standards, we significantly reduced our
+utilization of these programs and either terminated or allowed these programs to expire.
+
+Certain
+of our European subsidiaries had an accounts receivable securitization facility, through which subsidiaries sold without recourse certain eligible trade accounts receivable up to
+a maximum amount of 200 million Euro. Utilization of these facilities stopped in March 2010 and the facility was allowed to expire in October 2010. The effective yield rates on accounts
+receivable sold were based on monthly EUR LIBOR plus 0.295% per annum, which included the program cost and certain administrative fees. In the years ended December 31, 2010, 2009 and 2008, we
+recognized expenses of approximately $1 million, $5 million and $13 million, respectively, in selling, general and administrative expenses in our consolidated statements of income
+related to this facility. At December 31, 2009, we had sold approximately $198 million of accounts receivable to the facility, of which we had retained $56 million of beneficial
+interests in certain accounts receivable that did not qualify as sales. The
+
+63
+
+Table of Contents
+
+beneficial
+interests were subordinate to investors' interests and were valued at historical cost, which approximated fair value. The beneficial interests were recorded in other current assets in our
+consolidated balance sheets, net of an allowance for doubtful accounts of $8 million against the beneficial interests at December 31, 2009. There were no amounts outstanding under the
+facility at December 31, 2010.
+
+We
+had two revolving accounts receivable securitization facilities through our North American operating subsidiaries, through which we sold, on a revolving basis, undivided percentage
+ownership interests (undivided interests) in designated accounts receivable pools without recourse up to a maximum of approximately $221 million as of December 31, 2009. During 2010, we
+did not utilize these facilities and we terminated the $71 million facility in March 2010 and allowed the $150 million facility to expire in July 2010. The effective rate on these
+facilities approximated the 30 day commercial paper rate plus annual commitment fees ranging from 90 basis points on an undrawn basis to 150 basis points on a drawn basis. During 2009,
+outstanding undivided interests averaged $153 million. There were no outstanding undivided interests in pooled accounts receivable at December 31, 2010 or 2009. We recognized expenses of
+$1 million, $4 million and $7 million for the years ended December 31, 2010, 2009 and 2008, respectively, in selling, general and administrative expenses in our
+consolidated statements of income.
+
+Tabular Disclosure of Contractual Obligations
+
+The following table summarizes our scheduled contractual obligations and their expected maturities at December 31, 2010, and the
+effect such obligations are expected to have on our liquidity and cash flows in the future periods indicated:
+
+At December 31, 2010
+
+Contractual Obligations (1)
+
+Total
+
+Less than 1
+
+Year
+
+1-3 Years
+
+3-5 Years
+
+After 5
+
+Years
+
+(US$ in millions)
+
+Other short-term borrowings (1)
+
+$
+1,718
+
+$
+1,718
+
+$
+-
+
+$
+-
+
+$
+-
+
+Variable interest rate obligations
+
+48
+
+19
+
+17
+
+8
+
+4
+
+Long-term debt (1)
+
+3,163
+
+612
+
+672
+
+989
+
+890
+
+Fixed interest rate obligations
+
+772
+
+140
+
+268
+
+169
+
+195
+
+Non-cancelable lease obligations
+
+642
+
+165
+
+207
+
+83
+
+187
+
+Freight supply agreements (2)
+
+1,805
+
+302
+
+269
+
+188
+
+1,046
+
+Inventory purchase commitments
+
+12
+
+12
+
+-
+
+-
+
+-
+
+Uncertain income tax positions (3)
+
+102
+
+4
+
+18
+
+56
+
+24
+
+Total contractual obligations
+
+$
+8,262
+
+$
+2,972
+
+$
+1,451
+
+$
+1,493
+
+$
+2,346
+
+(1)We
+also have variable interest rate obligations on certain of our outstanding borrowings.
+
+(2)In
+the ordinary course of business, we enter into purchase commitments for time on ocean freight vessels and freight service on railroad lines for the
+purpose of transporting agricultural commodities. In addition, we sell time on these ocean freight vessels when excess freight capacity is available. These agreements range from two months to
+approximately five years in the case of ocean freight vessels and 5 to 17 years in the case of railroad services. Actual amounts paid under these contracts may differ due to the variable
+components of these agreements and the amount of income earned by us on the sale of excess capacity. The railroad freight services agreements require a minimum monthly payment regardless of the actual
+level of freight services used by us. The costs of our freight supply agreements are typically passed through to our customers as a component of the prices we charge for our products. However, changes
+in the market value of
+
+64
+
+Table of Contents
+
+freight
+compared to the rates at which we have contracted for freight may affect margins on the sales of agricultural commodities.
+
+(3)Represents
+estimated payments of liabilities associated with uncertain income tax positions. See Note 14 of the notes to the consolidated financial
+statements.
+
+Also
+in the ordinary course of business, we enter into relet agreements related to ocean freight vessels that we have leased from third parties. These relet agreements are similar to
+sub-leases. Payments to be received by us under such relet agreements are anticipated to be approximately $23 million in 2011.
+
+At
+December 31, 2010, we had $84 million of contractual commitments related to construction in progress.
+
+In
+addition, we have land lease agreements for the production of sugarcane. These agreements have an average life of six to seven years and cover approximately 133,000 hectares of
+land. Amounts owed under these agreements are dependent on several variables including the quantity of sugarcane produced per hectare, the total recoverable sugar (TRS) per ton of sugarcane produced
+and the price for each kilogram of TRS as determined by Consecena, the São Paulo state sugarcane and sugar and ethanol council. The related expense included in cost of goods sold
+in the consolidated statements of income for 2010 was $61 million.
+
+Employee Benefit Plans
+
+We expect to contribute $29 million to our defined benefit pension plans and $10 million to our
+post-retirement healthcare benefit plans in 2011.
+
+Critical Accounting Policies and Estimates
+
+We believe that the application of the following accounting policies, which are important to our financial position and results of
+operations, requires significant judgments and estimates on the part of management. For a summary of all of our accounting policies, including the accounting policies discussed below, see
+Note 1 to our consolidated financial statements included in Part III of this Annual Report on Form 10-K.
+
+Allowances for Uncollectible Accounts
+
+Accounts receivable and secured advances to suppliers are stated at the historical carrying amounts net of write-offs and
+allowances for uncollectible accounts. We establish an allowance for uncollectible trade accounts receivable and secured advances to farmers based on historical experience, farming economic and other
+market conditions as well as specific identified customer collection issues. Uncollectible accounts are written off when a settlement is reached for an amount that is less than the outstanding
+historical balance or when we have determined that collection of the balance is unlikely.
+
+We
+adopted the accounting guidance on disclosure about the credit quality of financing receivables and the allowance for credit losses as of December 31, 2010. This guidance
+requires information to be disclosed at disaggregated levels, defined as portfolio segments and classes. Based upon its analysis of credit losses and risk factors to be considered in determining the
+allowance for credit losses, we have determined that the long-term receivables from farmers in Brazil is a single portfolio segment.
+
+We
+evaluate this single portfolio segment by class of receivables, which is defined as a level of information (below a portfolio segment) in which the receivables have the same initial
+measurement attribute and a similar method for assessing and monitoring risk. We have identified accounts in legal collection processes and renegotiated amounts as classes of long-term
+receivables from farmers. Valuation allowances for accounts in legal collection processes are determined on individual accounts based on the fair value of the collateral provided as security for the
+secured advance or credit sale. The
+
+65
+
+Table of Contents
+
+fair
+value is determined using a combination of internal and external resources, including published information concerning Brazilian land values by region. For determination of the valuation
+allowances for renegotiated amounts, we consider historical experience with the individual farmers, current weather and crop conditions, as well as the fair value of non-crop collateral.
+
+For
+both classes, a long-term receivable from farmers in Brazil is considered impaired, based on current information and events, if we determine it to be probable that all
+amounts due under the original terms of the receivable will not be collected. Recognition of interest income on secured advances to farmers is suspended once the farmer defaults on the originally
+scheduled delivery of agricultural commodities as the collection of future income is determined to not be probable. No additional interest income is accrued from the point of default until ultimate
+recovery, where amounts collected are credited first against the receivable and then to any unrecognized income.
+
+Recoverable Taxes
+
+We evaluate the collectibility of our recoverable taxes and record valuation allowances if we determine that collection is doubtful.
+Recoverable taxes primarily represent value-added or other similar transactional taxes paid on the acquisition of raw materials and other services which can be recovered in cash or as compensation of
+outstanding balances against income taxes or certain other taxes we may owe. Management's assumption about the collectibility of recoverable taxes requires significant judgment because it involves an
+assessment of the ability and willingness of the applicable federal or local government to refund the taxes. The balance of these allowances fluctuates depending on the sales activity of existing
+inventories, purchases of new inventories, percentages of export sales, seasonality, changes in applicable tax rates, cash payment by
+the applicable government agencies and compensation of outstanding balances against income or certain other taxes owed to the applicable governments. At December 31, 2010 and 2009, the
+allowance for recoverable taxes was $118 million and $164 million, respectively. We continue to monitor the economic environment and events taking place in the applicable countries and
+in cases where we determine that recovery is doubtful, recoverable taxes are reduced by allowances for the estimated unrecoverable amounts.
+
+Inventories and Derivatives
+
+We use derivative instruments for the purpose of managing the exposures associated with agricultural commodity prices, transportation
+costs, foreign currency exchange rates, interest rates and energy costs and for positioning our overall portfolio relative to expected market movements in accordance with established policies and
+procedures. We are exposed to loss in the event of non-performance by counterparties to certain of these contracts. The risk of non-performance is routinely monitored and
+adjustments recorded, if necessary, to account for potential non-performance. Different assumptions, changes in economic circumstances or the deterioration of the financial condition of
+the counterparties to these derivative instruments could result in additional fair value adjustments and increased expense reflected in cost of goods sold, foreign exchange or interest expense. We did
+not have significant allowances relating to non-performance by counterparties at December 31, 2010 and 2009. At December 31, 2008, we recorded allowances of
+$181 million for current mark-to-market values of open positions and over-the-counter transactions related to non-performance by
+specific customers, of which $136 million was recorded in cost of goods sold and $45 million was recorded as bad debt expense in selling, general and administrative expenses.
+
+Our
+readily marketable commodity inventories, forward purchase and sale contracts, and exchange traded futures and options are valued at fair value. Readily marketable inventories are
+freely-traded, have quoted market prices, may be sold without significant additional processing and have predictable and insignificant disposal costs. We estimate fair values of commodity inventories
+and forward purchase and sale contracts based on exchange-quoted prices, adjusted for differences in local markets. Changes in the fair values of these inventories and contracts are recognized in our
+consolidated statements of
+
+66
+
+Table of Contents
+
+income
+as a component of cost of goods sold. If we used different methods or factors to estimate fair values, amounts reported as inventories and unrealized gains and losses on derivative contracts in
+the consolidated balance sheets and cost of goods sold could differ. Additionally, if market conditions change subsequent to year-end, amounts reported in future periods as inventories,
+unrealized gains and losses on derivative contracts and cost of goods sold could differ.
+
+Property, Plant and Equipment and Other Intangible Assets
+
+Long-lived assets include property, plant and equipment and intangible assets. When facts and circumstances indicate that
+the carrying values of property, plant and equipment assets may be impaired, an evaluation of recoverability is performed by comparing the carrying value of the assets to the projected future cash
+flows to be generated by such assets. If it appears that the carrying value of our assets is not recoverable, we recognize an impairment loss as a charge against results of operations. Our judgments
+related to the expected useful lives of property, plant and equipment assets and our ability to realize undiscounted cash flows in excess of the carrying amount of such assets are affected by factors
+such as the ongoing maintenance of the assets, changes in economic conditions and changes in operating performance. As we assess the ongoing expected cash flows and carrying amounts of our property,
+plant and equipment assets, changes in these factors could cause us to realize material impairment charges.
+
+In
+2010, we recorded pretax non-cash impairment charges of $77 million in cost of goods sold, which consisted of $42 million related to the
+write-down of a European oilseed processing and refining facility that commenced operations in 2008 but has not reached its expected profitability, $12 million related to the
+closure of an older, less efficient oilseed processing facility in the United States and a co-located corn oil extraction line, $9 million related to the closure of oilseed
+processing and refining facilities in Europe with restructuring of our European footprint, $9 million related to a long-term supply contract acquired in connection with a wheat mill
+acquisition in Brazil, $3 million related to the write-down of an older and less efficient Brazilian distribution center and $2 million related to the write-down
+of an administrative office in Brazil.
+
+In
+2009, we recorded pretax non-cash impairment charges of $5 million in cost of goods sold in our agribusiness segment, relating to the permanent closure of a
+smaller, older and less efficient oilseed processing and refining facility in Brazil. In addition, we recorded $16 million of pretax non-cash impairment charges in selling, general
+and administrative expenses in our agribusiness segment, relating to the write-down of certain real estate assets in South America. The fair values of the real estate assets were
+determined by using third-party valuations.
+
+In
+2008, we recorded pretax non-cash impairment charges of $16 million and $2 million in cost of goods sold in our agribusiness and edible oil products
+segments, respectively, relating to the permanent closures of a smaller, older and less efficient oilseed processing and refining facility in Europe and a smaller, older and less efficient oilseed
+processing plant in the United States. The fair values of land and equipment at these facilities were determined by using third-party valuations.
+
+Investments in Affiliates
+
+We continually review our equity investments to determine whether a decline in fair value below the cost basis is
+other-than-temporary. We consider various factors in determining whether to recognize an impairment charge, including the length of time that the fair value of the investment
+is less than our carrying value, the financial condition, operating performance and near term prospects of the investment, which include general market conditions specific to the investment or the
+industry in which it operates, and our intent and ability to hold the investment for a period of time sufficient to allow for the recovery in fair value. In 2009, we recorded $10 million of
+pretax non-cash impairment charges in selling, general and administrative expenses in our agribusiness segment relating to an equity investment in a U.S. biodiesel producer. The fair value
+of this investment was determined utilizing
+
+67
+
+Table of Contents
+
+projected
+cash flows of the biodiesel producer. We did not have any significant impairment charges relating to our equity investments in 2010 or 2008.
+
+Goodwill and Other Intangible Assets
+
+Goodwill represents the excess of the purchase price over the fair value of tangible and identifiable intangible net assets acquired in
+a business acquisition. Goodwill is not amortized, but is tested for impairment annually in the fourth quarter of each fiscal year or whenever there are indicators that the carrying value of the
+assets may not be fully recoverable. We use a two step process to test goodwill at the reporting unit level. The first step involves a comparison of the estimated fair value of each reporting unit
+with its carrying value. Fair value is estimated using discounted cash flows of the reporting unit based on planned growth rates and estimates of discount rates. If the carrying value exceeds the fair
+value, the second step of the process is necessary. The second step measures the difference between the carrying value and implied fair value of goodwill. To test indefinite-lived intangible assets
+for impairment, we compare the fair value of the intangible assets with their carrying values. The fair values of indefinite-lived intangible assets are determined using estimated discount rates. If
+the carrying value of an intangible asset exceeds its estimated fair value, the intangible asset is considered impaired and is reduced to its fair value. Definite-lived intangible assets are amortized
+over their estimated useful lives. If estimates or related projections of the fair values of reporting units or indefinite-lived intangible assets change in the future, we may be required to record
+impairment charges.
+
+We
+performed our annual impairment tests in the fourth quarters of 2010, 2009 and 2008. For the year ended December 31, 2010, we recorded a goodwill impairment charge of
+$3 million in the milling
+products segment (see Note 9 of the notes to the consolidated financial statements). There were no impairments of goodwill for the years ended December 31, 2009 and 2008.
+
+Contingencies
+
+We are a party to a large number of claims and lawsuits, primarily tax and labor claims in Brazil, arising in the normal course of
+business, and have accrued our estimate of the probable costs to resolve these claims. This estimate has been developed in consultation with in-house and outside counsel and is based on an
+analysis of potential results, assuming a combination of litigation and settlement strategies. Future results of operations for any particular quarterly or annual period could be materially affected
+by changes in our assumptions or the effectiveness of our strategies relating to these proceedings. For more information on tax and labor claims in Brazil, please see "Item 3. Legal
+Proceedings."
+
+Employee Benefit Plans
+
+We sponsor various U.S. and foreign pension and post-retirement benefit plans. In connection with the plans, we make
+various assumptions in the determination of projected benefit obligations and expense recognition related to pension and post-retirement obligations. Key assumptions include discount
+rates, rates of return on plan assets, asset allocations and rates of future compensation increases. Management develops its assumptions based on its experience and by reference to market related
+data. All assumptions are reviewed periodically and adjusted as necessary.
+
+A
+one percentage point decrease in the assumed discount rate on primarily the U.S. and foreign defined benefit pension plans would increase annual expense by $7 million and
+$1 million, respectively, and would increase the projected benefit obligation by $65 million and $18 million, respectively. A one percentage point increase in the assumed discount
+rate would decrease annual expense by $4 million on the U.S. defined pension plans and have an immaterial effect on the expense of the foreign defined benefit plans and would increase the
+projected benefit obligation of the U.S. and foreign defined pension plans by $53 million and $16 million, respectively. A one percentage point increase or decrease
+
+68
+
+Table of Contents
+
+in
+the long-term return assumptions on our defined benefit pension plan assets would increase or decrease annual pension expense by $3 million and $1 million, respectively.
+
+Income Taxes
+
+We record valuation allowances to reduce our deferred tax assets to the amount that we are likely to realize. We consider projections
+of future taxable income and prudent tax planning strategies to assess the need for and the size of the valuation allowances. If we determine that we can realize a deferred tax asset in excess of our
+net recorded amount, we decrease the valuation allowance, thereby increasing net income. Conversely, if we determine that we are unable to realize all or part of our net deferred tax asset, we
+increase the valuation allowance, thereby decreasing net income.
+
+Prior
+to recording a valuation allowance, our deferred tax assets were $1,884 million and $1,748 million at December 31, 2010 and 2009, respectively. However, we
+have recorded valuation allowances of $245 million and $116 million at December 31, 2010 and 2009, respectively, primarily representing the uncertainty regarding the
+recoverability of certain net operating loss carryforwards.
+
+We
+apply a "more likely than not" threshold to the recognition and de-recognition of tax benefits. The calculation of our tax liabilities involves dealing with uncertainties
+in the application of complex tax regulations in a multitude of jurisdictions across our global operations. We recognize potential liabilities and record tax liabilities for anticipated tax audit
+issues in the U.S. and other tax jurisdictions based on our estimate of whether it is more likely than not additional taxes will be due. We adjust these liabilities in light of changing facts and
+circumstances; however, due to the complexity of some of these uncertainties, the ultimate resolution may result in a payment that is materially different from our current estimate of the tax
+liabilities. If our estimate of tax liabilities proves to be less than the ultimate assessment, an additional charge to expense would result. If payment of these amounts ultimately proves to be less
+than the recorded amounts, the reversal of the liabilities would result in tax benefits being recognized in the period when we determined the liabilities are no longer necessary. At
+December 31, 2010 and 2009, we had recorded tax liabilities of $102 million and $111 million, respectively, in our consolidated balance sheets.
+
+Recent Accounting Pronouncements
+
+Adoption of New Accounting Pronouncements-Amendment to Consolidation-In June 2009, the
+FASB issued a standard that requires an enterprise to (1) determine whether an entity is a variable interest entity (VIE), (2) determine whether the enterprise
+has a controlling financial interest indicating it is a primary beneficiary of a VIE, which would result in the enterprise being required to consolidate the VIE in its financial statements, and
+(3) provide enhanced disclosures about the enterprise's involvement in VIEs. As a result of the adoption of this standard on January 1, 2010, we consolidated one of our agribusiness
+joint ventures (see Note 23 of the notes to the consolidated financial statements).
+
+Accounting for Transfers of Financial Assets-In June 2009, the FASB issued a standard that amended a previously issued standard to improve the
+information reported in financial statements related to the transfer of financial assets and the effects of the transfers of such assets on the financial position, results from operations and cash
+flows of the transferor and a transferor's continuing involvement, if any, with transferred financial assets. In addition, the amendment limits the circumstances in which a financial asset or a
+portion of a financial asset should be derecognized in the financial statements of the transferor when the transferor has not transferred the entire original financial asset. Upon adoption of this
+standard on January 1, 2010, all trade accounts receivables sold after that date under our accounts receivable securitization programs (the "securitization programs") are included in trade
+accounts receivable and the amounts outstanding under the securitization programs are accounted for as secured borrowings and are reflected as short-term debt on our consolidated balance
+sheets. As a result of this adoption, we reduced our utilization of these programs and either terminated or allowed certain of these programs to expire. The adoption of this standard did not have a
+material impact on our financial position, results from operations or cash flows.
+
+69
+
+Table of Contents
+
+Disclosures about the Credit Quality of Financing Receivables and the Allowance for Credit Losses -In July 2010, the FASB issued a standard that
+amended a previously issued standard requiring an entity to include additional disaggregated disclosures in their financial statements about their financing receivables, including credit risk
+disclosures and the allowance for credit losses. Entities with financing receivables will be required to disclose a rollforward of the allowance for credit losses, certain credit quality information,
+impaired loan information, modification information and past due information. Trade receivables with maturities of less than one year are excluded from the scope of the new disclosures. As a result of
+the adoption of this standard, we have expanded our disclosures (see Note 11 of the notes to the consolidated financial statements), but the adoption of the standard did not have a material
+impact on our financial position, results from operations or cash flows.

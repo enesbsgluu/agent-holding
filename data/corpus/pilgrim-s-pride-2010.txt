@@ -1,0 +1,2045 @@
+# Pilgrim's Pride - Form 10-K FY2010 - Item 7 MD&A
+# source: https://www.sec.gov/Archives/edgar/data/802481/000119312511032579/d10k.htm
+
+Item 7. Management's Discussion
+and Analysis of Financial Condition and Results of Operations
+
+Description of the Company
+
+We are the second-largest chicken producer in the world with operations in the US, Mexico and Puerto Rico. We are
+primarily engaged in the production, processing, marketing and distribution of fresh, frozen and value-added chicken products to retailers, distributors and foodservice operators. Our primary product types are fresh chicken products, prepared
+chicken products and export chicken products. We sell our fresh chicken products to the foodservice and retail markets. We sell our prepared food products to foodservice customers and retail distributors. We also export products to customers in
+approximately 95 countries, including Mexico, Russia and China. As a vertically integrated company, we control every phase of the production of our products. We operate feed mills, hatcheries, processing plants and distribution centers in 14 US
+states, Puerto Rico and Mexico. We operate in one reportable business segment, as a producer and seller of chicken products we either produce or purchase for resale. Our fresh chicken products consist of refrigerated (non-frozen) whole or cut-up
+chicken, either pre-marinated or non-marinated, and pre-packaged chicken in various combinations of freshly refrigerated, whole chickens and chicken parts. Our prepared chicken products include portion-controlled breast fillets, tenderloins and
+strips, delicatessen products, salads, formed nuggets and patties and bone-in chicken parts. These products are sold either refrigerated or frozen and may be fully cooked, partially cooked or raw. In addition, these products are breaded or
+non-breaded and either pre-marinated or non-marinated.
+
+We have a broad geographic reach, and we offer our
+diverse customer base a balanced portfolio of fresh and prepared chicken products. We have consistently provided our customers with high quality products and service with a focus on delivering higher-value, higher-margin, prepared food products. As
+such, we have become a valuable partner to our customers and a recognized industry leader. Our sales efforts are largely targeted towards the foodservice industry, principally chain restaurants and food processors. In 2010, we sold 6.9 billion
+pounds of dressed chicken and generated net sales of $6.9 billion. Our US operations, including Puerto Rico, accounted for 90.6% of our net sales in 2010. Our Mexico operations generated the remaining 9.4% of our net sales in that year.
+
+In December 2009, we adopted the Restated Bylaws, which changed our fiscal year end from the Saturday nearest
+September 30 of each year to the last Sunday in December of each year. This change aligns our reporting cycle with the fiscal calendar of our majority stockholder, JBS USA. The change was effective for our 2010 fiscal year, which began
+December 28, 2009 and ended December 26, 2010 and resulted in an approximate three-month transition period which began September 27, 2009 and ended December 27, 2009 (the "Transition Period"). We now operate on the
+basis of a 52/53-week fiscal year that ends on the Sunday falling on or before December 31. The reader should assume any reference we make to a particular year (for example, 2010) in this report applies to our fiscal year and not the calendar
+year.
+
+57
+
+Table of Contents
+
+Executive Summary
+
+We reported net income attributable to Pilgrim's Pride Corporation of $87.1 million, or $0.41 per common share, for
+2010. These operating results included gross profit of $461.0 million. During 2010, we received $14.6 million of cash from operations. At December 26, 2010, we had cash and cash equivalents totaling $106.1 million.
+
+Market prices for feed ingredients increased significantly in the last six months of 2010 after decreasing throughout
+2009 and the first six months of 2010. Market prices for feed ingredients remain volatile. Consequently, there can be no assurance that our feed ingredient prices will not continue to increase materially. The following table compares the highest and
+lowest prices reached on nearby futures for one bushel of corn and one ton of soybean meal during the current year and previous three years:
+
+Corn
+
+Soybean Meal
+
+Highest
+Price
+
+Lowest Price
+
+Highest
+Price
+
+Lowest Price
+
+2010:
+
+Fourth Quarter
+
+$
+6.15
+
+$
+4.56
+
+$
+364.90
+
+$
+283.20
+
+Third Quarter
+
+5.24
+
+3.25
+
+321.50
+
+293.00
+
+Second Quarter
+
+3.79
+
+3.36
+
+296.50
+
+260.60
+
+First Quarter
+
+4.26
+
+3.44
+
+321.00
+
+249.60
+
+2009:
+
+Transition Period
+
+4.13
+
+3.31
+
+336.00
+
+272.00
+
+Fourth Quarter
+
+3.83
+
+3.00
+
+424.00
+
+276.00
+
+Third Quarter
+
+4.50
+
+3.61
+
+433.40
+
+278.00
+
+Second Quarter
+
+4.28
+
+3.38
+
+326.00
+
+264.80
+
+First Quarter
+
+5.24
+
+2.90
+
+302.00
+
+237.00
+
+2008
+
+7.60
+
+3.35
+
+455.50
+
+254.10
+
+2007
+
+4.37
+
+2.62
+
+286.50
+
+160.20
+
+Market prices for chicken products have stabilized since the end of 2008 but remain below levels sufficient to offset the
+generally higher costs of feed ingredients. Many producers within the industry, including Pilgrim's Pride, cut production in 2008 and 2009 in an effort to correct the general oversupply of chicken in the US. Despite these production cuts, there
+can be no assurance that chicken prices will not decrease due to such factors as weakening demand for breast meat from food service providers and lower prices for chicken leg quarters in the export market as a result of weakness in world economies
+and restrictive credit markets.
+
+We plan to increase production by a total of 10%, or 3.9 million birds
+per week, over the next two years. We reopened the idled processing plant in Douglas, Georgia, which we plan to have at full capacity by fall 2011. If market conditions are favorable, we plan to further expand production capacity at existing
+facilities later and to possibly reopen a second idled facility.
+
+On January 13, 2010, we started
+purchasing derivative financial instruments, specifically exchange-traded futures and options, in an attempt to mitigate price risk related to our
+
+58
+
+Table of Contents
+
+anticipated consumption of commodity inputs such as corn, soybean meal and natural gas. As of December 26, 2010, we had long derivative positions in place covering 13.8% and 8.7% of
+anticipated corn and soybean meal needs, respectively, through December 2011. At December 26, 2010, the fair values of commodity derivative assets and commodity derivative liabilities totaled $33.4 million and $16.4 million, respectively. Our
+counterparties require that we post cash collateral for changes in the net fair value of the derivative contracts. At December 26, 2010, we had posted $4.5 million of cash collateral with our counterparties to secure our open positions. We do
+not designate derivative financial instruments that we purchase to mitigate commodity purchase exposures as cash flow hedges; therefore, we recognize changes in the fair value of these derivative financial instruments immediately in earnings. During
+2010, we recognized a gain of $69.2 million, and in 2009 and 2008 we recognized losses of $21.1 million and $38.3 million, respectively, related to changes in the fair values of these derivative financial instruments. We did not recognize gains or
+losses related to changes in derivative financial instruments during the Transition Period. At December 26, 2010, we held written put options expiring between May 2011 and December 2011 on 6,775 corn contracts and 760 soybean meal contracts
+with an aggregate fair value of $7.9 million. At December 26, 2010, we were also in short positions on 2,805 corn contracts and 692 soybean meal contracts with an aggregate fair value of $8.5 million.
+
+We recognized net reorganization expenses of $18.5 million during 2010. These expenses included (i) costs associated
+with the elimination of unamortized capitalized finance charges related to our pre-petition secured credit facilities, the 7 5/8% Senior Notes due 2015 and the 8 3/8% Senior Subordinated Notes due 2017, (ii) professional fees charged for
+post-petition reorganization services and (iii) severance and other costs related to post-petition facility closures and reduction-in-force ("RIF") actions. These reorganization costs were partially offset by the recognition during
+the three months ended March 28, 2010 of a previously unrealized gain totaling $4.1 million on a derivative financial instrument designated as a cash flow hedge related to public debt extinguished on December 28, 2009.
+
+During 2010, we recognized $18.2 million in change-in-control compensation and $13.0 million in severance costs
+related to our integration with JBS USA. We also recognized an $11.7 million loss on the early extinguishment of debt during 2010.
+
+From February 2008 through December 2010, we completed the following exit or disposal activities:
+
+-
+
+Closed ten processing facilities/complexes (we reopened a facility in Douglas, Georgia and plan to have it at full capacity by fall 2011) and eight
+distribution centers;
+
+-
+
+Sold one closed processing complex and four closed distribution centers;
+
+-
+
+Reduced or consolidated production at various other processing facilities/complexes;
+
+-
+
+Closed two administrative office buildings; and
+
+-
+
+Reduced our workforce by 898 non-production positions.
+
+59
+
+Table of Contents
+
+As of December 26, 2010, these exit or disposal activities, undertaken
+as part of our reorganizational efforts, have eliminated approximately 12,000 positions and resulted in net charges totaling $84.2 million.
+
+Results of operations for 2010, the Transition Period, 2009 and 2008 included exit or disposal costs totaling $32.0 million, $3.2 million, $30.5 million and $16.2 million, respectively. All exit or
+disposal costs, with the exception of costs related to lease obligations and inventory reserves related to closed facilities, have resulted in cash expenditures or will result in cash expenditures within one year.
+
+Results of operations for 2010, the Transition Period and 2009 included adjustments totaling $11.9 million, $4.1 million,
+$9.2 million, respectively, which reduced accrued costs. There were no significant adjustments in 2008. Adjustments recognized in the year ended 2010 included favorable adjustments to incentive compensation and related excise taxes upon finalization
+of an incentive plan analysis as well as the elimination of accrued severance and other exit or disposal costs at the culmination of the related exit or disposal period. These adjustments also included the assumption of a lease obligation related to
+our closed administrative office by an outside party.
+
+The fair values of our administrative campuses in
+Pittsburg, Texas and Atlanta, Georgia were estimated using the market approach during the fourth quarter of 2010. We recognized impairment charges totaling $17.9 million and $6.9 million, respectively, during 2010 to reduce the carrying amounts of
+certain idled assets located at these campuses to fair value. In 2010, we also recognized operational restructuring charges totaling $1.0 million and administrative restructuring charges totaling $0.7 million to impair the carrying amounts of
+certain idled assets located in Georgia, North Carolina and Texas to fair value.
+
+Since exiting from
+bankruptcy, we have focused on integrating our operations into the existing operations of JBS USA. We have made a series of changes to further this integration, including streamlining administrative functions and sales networks, consolidating
+distribution networks, optimizing freight and storage costs, capturing shared purchasing opportunities, consolidating treasury and risk management systems and implementing best practices throughout the business. We have also continued to streamline
+our operations and sell assets as part of our restructuring. Since our emergence from bankruptcy, we have eliminated 458 corporate and administrative positions across the organization as a result of our integration with JBS USA. As of
+December 26, 2010, the remaining total planned reduction in workforce of non-production positions under our integration is approximately 20 positions.
+
+We continue to review and evaluate various restructuring and other alternatives to streamline our operations, improve efficiencies and reduce costs. Such initiatives may include selling assets,
+consolidating operations and functions, employee relocation and voluntary and involuntary employee separation programs. Any such actions may require us to obtain the pre-approval of the lenders under our secured revolving credit and term loan
+agreement with
+
+60
+
+Table of Contents
+
+CoBank ACB, as Administrative Agent and Collateral Agent, and certain other lenders party thereto (the "Exit Credit Facility"). In addition, such actions will subject us to additional
+short-term costs, which may include asset impairment charges, lease commitment costs, employee retention and severance costs and other costs. Certain of these activities may have a disproportionate impact on our income relative to the cost savings.
+
+We recently participated in antidumping and countervailing duty proceedings initiated by the Ministry of
+Commerce of the People's Republic of China ("MOFCOM"). In these proceedings, MOFCOM examined whether US chicken producers, including us, were dumping certain chicken products into the People's Republic of China (excluding the
+Special Administrative Region of Hong Kong), and whether US chicken producers, including us, were receiving countervailable subsidies in respect to those chicken products. MOFCOM concluded these proceedings in September 2010 and imposed antidumping
+and countervailing duties on the US chicken producers. The duties imposed range from 54.3% to 135.7%. The rate imposed on us is 58.5%. Until these duties are modified or eliminated, the duty rates can be expected to deter Chinese importers from
+purchases of US-origin chicken products, including our chicken products, and can be expected to diminish the volume of such purchases. The basis for imposing the duties may be challenged by the US in dispute settlement proceedings in the World Trade
+Organization.
+
+Russia effectively banned US poultry imports shipped after January 1, 2010 due to residue
+levels left from a chlorine treatment procedure required by US Department of Agriculture regulations. As long as the restrictions remained in place, we were unable to export our chicken products to Russia. On June 24, 2010, Russia and the US
+announced they had reached an agreement to permit the resumption of US poultry exports to Russia. We began exporting products to Russia again in September 2010. No assurances can be given that new disruptions will not arise. For example, Russia has
+indicated that it will develop its own internal poultry production and has set an import quota of 350,000 metric tons of poultry for 2011. We have been able to mitigate the impact of these disruptions by selling our products to other customers.
+
+On February 7, 2011, Mexico, the top foreign buyer of US chicken in calendar year 2010, announced that
+it would investigate US producers over dumping complaints lodged by Mexican chicken processors. Mexican chicken processors allege US producers sold chicken legs and thighs on the Mexican market below their cost of production in 2010.
+
+Emergence from Bankruptcy
+
+On December 1, 2008, we and six of our subsidiaries filed voluntary petitions in the United States Bankruptcy Court for the Northern District of Texas, Fort Worth Division, seeking reorganization
+relief under the provisions of Chapter 11 of Title 11 of the United States Code. We emerged from our Chapter 11 bankruptcy proceedings on December 28, 2009. In connection with our emergence from bankruptcy, our common stock outstanding
+immediately prior to the emergence was cancelled and converted into the right to receive
+
+61
+
+Table of Contents
+
+newly-issued shares of common stock of the reorganized Company based on a one-for-one exchange ratio, which constitutes 36.0% of the total number of shares of our newly-issued common stock. The
+remaining shares of our newly-issued common stock, constituting 64.0% of our total issued and outstanding common stock on the date of our emergence from bankruptcy, were purchased by JBS USA, a wholly-owned indirect subsidiary of JBS S.A., a
+Brazil-based meat producer, for $800.0 million in cash. Subsequently, JBS USA increased its stake in our Company to 67.3%. Upon exiting from bankruptcy, we and certain of our subsidiaries entered into our Exit Credit Facility that provides for an
+aggregate commitment of $1.75 billion. The facility consisted of a three-year $600.0 million revolving credit facility, a three-year $375.0 million Term A facility and a five-year $775.0 million Term B facility. As of December 26, 2010, a
+principal amount of $205.3 million under the revolving loan commitment and a principal amount of $632.5 million under the Term B facility were outstanding.
+
+Upon exiting from bankruptcy, we did not meet the requirements under Accounting Standards Codification ("ASC")
+Topic 852, Reorganizations, to adopt fresh start accounting. Fresh start accounting requires the debtor to use current fair values in its balance sheet for both assets and liabilities and to eliminate all prior earnings or deficits. The two
+requirements to fresh start accounting are (i) the reorganization value of the company's assets immediately before the date of confirmation of the plan of reorganization is less than the total of all post-petition liabilities and allowed
+claims and (ii) the holders of existing voting shares immediately before confirmation of the plan of reorganization receive less than 50.0% of the voting shares upon emergence. Upon exiting from bankruptcy, our fresh start calculation indicated
+that we did not meet the requirements to adopt fresh start accounting because the reorganization value of our assets exceeded the total of post-petition liabilities and allowed claims. Accordingly, we will continue to carry forward our assets and
+liabilities at historical values.
+
+See "Note 2. Chapter 11 Proceedings" of our Consolidated
+Financial Statements included in this Annual Report for additional information on our Chapter 11 filings and proceedings.
+
+Business Segment and Geographic Reporting
+
+We operate in one reportable business segment, as a producer and seller of chicken products we either produce or purchase
+for resale in the US, Puerto Rico and Mexico. We conduct separate operations in the US, Puerto Rico and Mexico; however, for geographic reporting purposes, we include Puerto Rico with our US operations. Corporate expenses are allocated to Mexico
+based upon various apportionment methods for specific expenditures incurred related thereto with the remaining amounts allocated to the US.
+
+During 2010, we announced organizational changes that resulted in the merger of our former other products segment into our chicken segment. Data related to our former other products segment, which
+included primarily non-chicken products sold through our distribution centers, table eggs, animal feed and offal, is no longer reported directly to the
+
+62
+
+Table of Contents
+
+chief operating decision maker. This information is now reported through chicken operations management. We reclassified prior year segment disclosures to conform to the new segment presentation.
+
+Results of Operations
+
+2010 Compared to 2009
+
+Net sales. Net sales
+for 2010 decreased $206.4 million, or 2.9%, from 2009. The following table provides additional information regarding net sales:
+
+Change from 2009
+
+Source
+
+2010
+
+Amount
+
+Percent
+
+(In thousands, except percent data)
+
+United States
+
+$
+6,237,057
+
+$
+(332,595)
+
+(5.1)
+
+% (a)
+
+Mexico
+
+644,572
+
+126,169
+
+24.3
+
+% (b)
+
+Total net sales
+
+$
+6,881,629
+
+$
+(206,426)
+
+(2.9)
+
+%
+
+(a)
+
+US sales generated in 2010 decreased 5.1% from US sales generated in 2009. Sales volume decreased 7.1% primarily because of previously announced
+production cutbacks and subsequent reorganization efforts. Net revenue per pound sold increased 0.8% from the prior year.
+
+(b)
+
+Mexico sales generated in 2010 increased 24.3% from Mexico sales generated in 2009. Sales volume increased 17.9% from the prior year because of
+increased demand. Net revenue per pound sold increased 7.0% from the prior year primarily because of the appreciation of the Mexican peso against the US dollar in 2010.
+
+Gross profit. Gross profit results improved by $150.2 million, or 48.3%, from a gross profit of $310.8
+million incurred in 2009 to gross profit of $461.0 million generated in 2010. The following table provides gross profit information:
+
+Change from 2009
+
+Percent of Net
+Sales
+
+Components
+
+2010
+
+Amount
+
+Percent
+
+2010
+
+2009
+
+(In thousands, except percent data)
+
+Net sales
+
+$
+6,881,629
+
+$
+(206,426)
+
+(2.9)
+
+%
+
+100
+
+%
+
+100
+
+%
+
+Cost of sales
+
+6,416,318
+
+(348,470)
+
+(5.2)
+
+%
+
+93.2
+
+%
+
+95.4
+
+% (a)
+
+Operational restructuring charges
+
+4,318
+
+(8,146)
+
+(65.4)
+
+%
+
+0.1
+
+%
+
+0.2
+
+% (b)
+
+Gross profit
+
+$
+460,993
+
+$
+150,190
+
+48.3
+
+%
+
+6.7
+
+%
+
+4.4
+
+% (c)
+
+(a)
+
+Cost of sales incurred by the US operations during 2010 decreased $429.3 million from cost of sales incurred by the US operations during 2009. This
+decrease occurred primarily because of improved production efficiencies, production cutbacks and aggregate net gain of $69.2 million recognized by the Company during 2010 on derivative financial instruments. Cost of sales incurred by the Mexico
+operations during 2010 increased $80.8 million from cost of sales incurred by the Mexico operations during 2009 primarily because of increased production volume.
+
+(b)
+
+The Company recognized noncash asset impairment charges in 2010 related to the closing of a processing plant in Georgia and a hatchery in North
+Carolina. In addition, the Company recognized relocation charges relating to the integration with JBS USA. In 2009, the Company recognized losses on sales of excess eggs and flock depletion at its operational production complexes.
+
+(c)
+
+Gross profit as a percent of net sales generated in 2010 increased 2.3 percentage points from 2009 primarily because of the cost-savings impact of
+production cutbacks, improved production efficiencies and gains recognized from derivative financial instruments during 2010.
+
+63
+
+Table of Contents
+
+Operating income. Operating income increased $118.1 million, or
+175.4%, from operating income of $67.3 million incurred for 2009 to operating income of $185.4 million generated for 2010. The following tables provide operating income information:
+
+Change from 2009
+
+Source
+
+2010
+
+Amount
+
+Percent
+
+(In thousands, except percent data)
+
+United States
+
+$
+112,146
+
+$
+73,819
+
+192.6
+
+%
+
+Mexico
+
+73,281
+
+44,281
+
+152.7
+
+%
+
+Total operating income
+
+$
+185,427
+
+$
+118,100
+
+175.4
+
+%
+
+Change from 2009
+
+Percent of Net Sales
+
+Components
+
+2010
+
+Amount
+
+Percent
+
+2010
+
+2009
+
+(In thousands, except percent data)
+
+Gross profit
+
+$
+460,993
+
+$
+150,190
+
+48.3
+
+%
+
+6.7
+
+%
+
+4.4
+
+%
+
+SG&A expenses
+
+209,544
+
+(31,945)
+
+(13.2)
+
+%
+
+3.0
+
+%
+
+3.4
+
+%(a)
+
+Administrative restructuring charges
+
+66,022
+
+64,035
+
+3,222.7
+
+%
+
+1.0
+
+%
+
+0.1
+
+%(b)
+
+Operating income
+
+$
+185,427
+
+$
+118,100
+
+175.4
+
+%
+
+2.7
+
+%
+
+0.9
+
+%(c)
+
+(a)
+
+SG&A expenses incurred by the US operations during 2010 decreased 14.9% from SG&A expenses incurred by the US operations during 2009
+primarily because of reductions in employee compensation and related benefit costs resulting from restructuring actions taken in 2009 and 2010.
+
+(b)
+
+In 2010, the Company incurred administrative restructuring charges, composed of cash-based severance, change-in-control compensation, charges
+related to the integration with JBS USA, other facility closure costs and noncash impairment charges related to, (i) a feed mill in Georgia, (ii) land in Texas and (iii) two administrative offices in Texas and Georgia. The Company
+incurred administrative restructuring charges in 2009 composed of cash-based severance, change-in-control compensation, charges related to the integration with JBS USA and other facility closure costs.
+
+(c)
+
+Operating income as a percent of net sales generated in 2010 increased 1.8 percentage points from operating loss as a percent of sales incurred in
+2009 primarily because of improved gross profit performance and reductions in employee compensation and related benefit costs resulting from restructuring actions taken in 2009 and 2010.
+
+Interest expense. Consolidated interest expense decreased 34.8% to $105.6 million in 2010 from $161.9 million in
+2009 primarily because of decreased average borrowings and a decrease in weighted average interest rate. As a percent of net sales, interest expense in 2010 decreased to 1.5% from 2.3% in 2009.
+
+Early extinguishment of debt. The Company incurred expenses of $11.7 million related to the early extinguishment
+of debt in 2010. These expenses included costs associated with the elimination of unamortized capitalized finance charges related to the Term A loan and a portion of the Term B loan of the Exit Credit Facility.
+
+Reorganization items. The Company incurred reorganization costs of $18.5 million in 2010. These expenses included
+(i) costs associated with the elimination of unamortized capitalized finance charges related to our pre-petition secured credit facilities, the
+7 5/8% Senior Notes due 2015 and the
+8 3/8% Senior Subordinated Notes due 2017,
+(ii) professional fees charged for post-petition reorganization services and (iii) severance and other costs related to post-petition facility closures and RIF actions. These reorganization costs were
+
+64
+
+Table of Contents
+
+partially offset by the recognition during the three months ended March 28, 2010 of a previously unrealized gain totaling $4.1 million on a derivative financial instrument designated as a
+cash flow hedge related to public debt extinguished on December 28, 2009.
+
+Income taxes. The
+Company's consolidated income tax benefit in 2010 was $23.8 million, compared to a tax benefit of $21.6 million in 2009. The income tax benefit in 2010 resulted primarily from the deconsolidation for tax purposes of the Mexico operations and a
+decrease in the valuation allowance offset by an increase in reserves for unrecognized tax benefits. The deconsolidation for tax purposes of the Mexico operations was in response to changes in the Mexican tax laws that became effective
+January 1, 2010. The deconsolidation reduces the accrued taxes that had been previously recognized under the consolidated filing status as it eliminates recapturing certain taxes required under the new consolidation laws. The income tax benefit
+in 2009 resulted primarily from a decrease in reserves for unrecognized tax benefits. See "Note 13. Income Taxes" to the Consolidated Financial Statements.
+
+Net income (loss) attributable to noncontrolling interests. For the year ended December 26, 2010, we
+recognized net income attributable to noncontrolling interests in three of our consolidated subsidiaries of $3.2 million. For the year ended September 26, 2009, we recognized net losses attributable to noncontrolling interests in three of our
+consolidated subsidiaries of $82,000.
+
+2009 Compared to 2008
+
+Net sales. Net sales for 2009 decreased $1,430.7 million, or 16.8%, from 2008. The following table provides
+additional information regarding net sales:
+
+Change from 2008
+
+Source
+
+2009
+
+Amount
+
+Percent
+
+(In thousands, except percent data)
+
+United States
+
+$
+6,569,652
+
+$
+(1,370,890)
+
+(17.3
+)
+
+%
+(a)
+
+Mexico
+
+518,403
+
+(59,812)
+
+(10.3
+)
+
+%
+(b)
+
+Total net sales
+
+$
+7,088,055
+
+$
+(1,430,702)
+
+(16.8
+)
+
+%
+
+(a)
+
+US sales generated in 2009 decreased 17.3% from US sales generated in 2008. Sales volume decreased 14.6% primarily because of previously announced
+production cutbacks and subsequent reorganization efforts. Net revenue per pound sold increased 0.3% from the prior year.
+
+(b)
+
+Mexico sales generated in 2009 decreased 10.3% from Mexico sales generated in 2008. Sales volume decreased 4.5% from the prior year because of
+production cutbacks. Net revenue per pound sold decreased 6.0% from the prior year primarily because of the devaluation of the Mexican peso against the US dollar in 2009.
+
+Gross profit. Gross profit results improved by $558.2 million, or 225.6%, from a gross loss of $247.4 million
+incurred in 2008 to gross profit of $310.8 million generated in 2009. The following table provides gross profit information:
+
+Change from 2008
+
+Percent of Net Sales
+
+Components
+
+2009
+
+Amount
+
+Percent
+
+2009
+
+2008
+
+(In thousands, except percent data)
+
+Net sales
+
+$
+7,088,055
+
+$
+(1,430,702)
+
+(16.8
+)
+
+%
+
+100.0
+
+%
+
+100.0
+
+%
+
+Cost of sales
+
+6,764,788
+
+(1,973,338)
+
+(22.6
+)
+
+%
+
+95.4
+
+%
+
+102.6
+
+%
+(a)
+
+Operational restructuring charges
+
+12,464
+
+(15,526)
+
+(55.5
+)
+
+%
+
+0.2
+
+%
+
+0.3
+
+%
+(b)
+
+Gross profit
+
+$
+310,803
+
+$
+558,162
+
+225.6
+
+%
+
+4.4
+
+%
+
+(2.9
+)
+
+%
+(c)
+
+65
+
+Table of Contents
+
+(a)
+
+Cost of sales incurred by the US operations during 2009 decreased $1,870.5 million from cost of sales incurred by the US operations during 2008.
+This decrease occurred primarily because of production cutbacks, decreased feed ingredient purchases, decreased feed ingredient prices, business interruption insurance recoveries recognized in 2009 related to a fire in Mt. Pleasant, Texas protein
+conversion plant (the "Mt. Pleasant Fire") and gain recognized in 2009 related to the disposal of assets lost in the Mt. Pleasant Fire partially offset by an aggregate net loss of $21.1 million recognized by the Company during 2009 on
+derivative financial instruments. Cost of sales incurred by the Mexico operations during 2009 decreased $102.9 million from cost of sales incurred by the Mexico operations during 2008 primarily because of decreased net sales and decreased feed
+ingredient costs.
+
+(b)
+
+In 2009, the Company recognized losses on sales of excess eggs and flock depletion at its operational production complexes. The Company recognized
+noncash asset impairment charges in 2008 related to (i) the closing of two operating complexes in Arkansas and North Carolina, (ii) the closing of seven distribution centers in Florida, Iowa, Mississippi, Ohio, Tennessee and Texas, and
+(iii) the idling of a prepared foods plant in Louisiana.
+
+(c)
+
+Gross profit as a percent of net sales generated in 2009 increased 7.3 percentage points from gross loss as a percent of sales incurred in 2008
+primarily because of the cost-savings impact of production cutbacks, decreased feed ingredient purchases and decreased feed ingredient prices experienced during 2009.
+
+Operating income. Operating income increased $1,125.0 million, or 106.4%, from an operating loss of
+$1,057.7 million incurred for 2008 to operating income of $67.3 million generated for 2009. The following tables provide operating income information:
+
+Change from 2008
+
+Source
+
+2009
+
+Amount
+
+Percent
+
+(In thousands, except percent data)
+
+United States
+
+$
+38,327
+
+$
+1,074,834
+
+103.7
+
+%
+
+Mexico
+
+29,000
+
+50,189
+
+236.9
+
+%
+
+Total operating income
+
+$
+67,327
+
+$
+1,125,023
+
+106.4
+
+%
+
+Change from 2008
+
+Percent of Net Sales
+
+Components
+
+2009
+
+Amount
+
+Percent
+
+2009
+
+2008
+
+(In thousands, except percent data)
+
+Gross profit
+
+$
+310,803
+
+$
+558,162
+
+225.6
+
+%
+
+4.4
+
+%
+
+(2.9
+)
+
+%
+
+SG&A expenses
+
+241,489
+
+(51,246
+)
+
+(17.5
+)
+
+%
+
+3.4
+
+%
+
+3.4
+
+%(a)
+
+Goodwill impairment
+
+-
+
+(501,446
+)
+
+(100.0
+)
+
+%
+
+-
+
+%
+
+5.9
+
+%(b)
+
+Administrative restructuring charges
+
+1,987
+
+(14,169
+)
+
+(87.7
+)
+
+%
+
+0.1
+
+%
+
+0.2
+
+%(c)
+
+Operating income
+
+$
+67,327
+
+$
+1,125,023
+
+106.4
+
+%
+
+0.9
+
+%
+
+(12.4
+)
+
+%(d)
+
+(a)
+
+SG&A expenses incurred by the US operations during 2009 decreased 16.6% from SG&A expenses incurred by the US operations during 2008
+primarily because of reductions in employee compensation and related benefit costs resulting from restructuring actions taken in 2008 and 2009 and reductions in litigation reserves due to pending settlements.
+
+(b)
+
+As the result of the downward pressure placed on earnings by increased feed ingredients costs, weak demand for breast meat and the oversupply of
+chicken and other animal-based proteins in the US, the Company evaluated the carrying amount of its goodwill for potential impairment at September 27, 2008. We obtained valuation reports as of September 27, 2008 that indicated the carrying
+amount of our goodwill should be fully impaired based on current conditions. As a result, we recognized a pretax impairment charge of $501.4 million during 2008.
+
+(c)
+
+We recognized net administrative restructuring charges in 2009 resulting primarily from a November 2008 non-production employee RIF action, the
+closing of an operating complex in Arkansas, production cutbacks at operating complexes in Arkansas and Florida, and the closing of distribution centers in Florida, Iowa, Mississippi, Ohio, Tennessee and Texas. The Company incurred administrative
+restructuring charges, composed entirely of cash-based severance, employee retention, lease commitment and other facility closing charges, in 2008 related to the closing of operating complexes in Arkansas and North Carolina, the closing of
+distribution centers in Florida, Iowa, Mississippi, Ohio, Tennessee and Texas, the idling of a prepared foods plant in Louisiana, production cutbacks at an operating complex in Arkansas, and the closing of an administrative office in Georgia.
+
+(d)
+
+Operating income as a percent of net sales generated in 2009 increased 13.3 percentage points from operating loss as a percent of sales incurred in
+2008 primarily because of improved gross profit performance, goodwill impairment recognized in 2008, charges related to 2008 restructuring actions and reductions in employee compensation and related benefit costs resulting from restructuring actions
+taken in 2008 and 2009.
+
+66
+
+Table of Contents
+
+Interest expense. Consolidated interest expense increased 20.6% to
+$161.9 million in 2009 from $134.2 million in 2008 primarily because of increased average borrowings resulting from draws under the Amended and Restated Post-Petition Credit Agreement dated as of December 31, 2008 among the Company and certain
+of its subsidiaries, Bank of Montreal, as the DIP Agent, and the lenders party thereto, as amended (the "DIP Credit Agreement") and increased interest rates recognized on several of the non-public credit facilities. As a percent of net
+sales, interest expense in 2009 increased to 2.3% from 1.6% in 2008.
+
+Reorganization items. The Company
+incurred reorganization costs of $87.3 million in 2009. These costs included (i) severance and other costs related to post-petition facility closures and RIF actions, (ii) financing fees associated with the DIP Credit Agreement,
+(iii) professional fees charged for post-petition reorganization services, (iv) fees related to the termination of the Restated Receivables Purchase Agreement dated September 26, 2008, as amended (the "RPA"), (v) asset
+impairment costs related to a closed processing complex in Dalton, Georgia, and (vi) a loss recognized on the sale of the Company's interest in a hog farming joint venture. These costs were partially offset by a gain recognized on the sale
+of the Company's closed processing complex in Farmerville, Louisiana, and a gain recognized on the sale of undeveloped land in Camp County, Texas.
+
+Income taxes. The Company's consolidated income tax benefit in 2009 was $21.6 million, compared to a tax benefit of $194.9 million in 2008. The income tax benefit in 2009 resulted primarily
+from a decrease in reserves for unrecognized tax benefits. The income tax benefit in 2008 resulted primarily from net operating losses incurred in 2008 which were offset by valuation allowance and the tax effect of goodwill impairment. See
+"Note 13. Income Taxes" to the Consolidated Financial Statements.
+
+Income (loss) from
+discontinued business. The Company generated income from the operation of its discontinued turkey business of $1.0 million ($0.6 million, net of tax) in 2009 compared to a loss of $11.7 million ($7.3 million, net of tax) incurred in 2008. Net
+sales generated by the discontinued turkey business in 2009 and 2008 were $25.8 million and $86.3 million, respectively. In March 2008, the Company sold certain assets of its discontinued turkey business and recognized a gain of $1.5 million
+($0.9 million, net of tax).
+
+Net income (loss) attributable to noncontrolling interests. For the year
+ended September 26, 2009, we recognized net losses attributable to noncontrolling interests in three of our consolidated subsidiaries of $82,000. For the year ended September 27, 2008, we recognized net income attributable to
+noncontrolling interests in three of our consolidated subsidiaries of $1.2 million.
+
+67
+
+Table of Contents
+
+The Transition Period Compared to the Three Months Ended December 27, 2008
+
+Net sales. Net sales generated in the Transition Period decreased $274.3 million, or 14.6%, from net sales
+generated in the three months ended December 27, 2008. The following table provides net sales information:
+
+Transition
+Period
+
+Change from Three Months
+Ended December 27, 2008
+
+Source
+
+Amount
+
+Percent
+
+(In thousands, except percent data)
+
+United States
+
+$
+1,466,705
+
+$
+(265,044
+)
+
+(15.3
+)
+
+%(a)
+
+Mexico
+
+136,029
+
+(9,213
+)
+
+(6.3
+)
+
+%(b)
+
+Total net sales
+
+$
+1,602,734
+
+$
+(274,257
+)
+
+(14.6
+)
+
+%
+
+(a)
+
+US sales generated in the Transition Period decreased 15.3% from US sales generated in the three months ended December 27, 2008. Sales volume
+decreased 16.5% primarily because of previously announced production cutbacks and subsequent reorganization efforts. Net revenue per pound sold increased 0.7% from the prior year.
+
+(b)
+
+Mexico sales generated in the Transition Period decreased 6.3% from Mexico sales generated in the three months ended December 27, 2008. Sales
+volume increased 3.9% from the prior year because of increased demand during the current winter holiday season over that of the previous year. Net revenue per pound sold decreased 9.8% from the prior year primarily because of current unfavorable
+economic conditions in Mexico. In an effort to increase demand for chicken products, the industry lowered prices.
+
+Gross profit. Gross profit improved by $168.9 million, or 168.7%, from a loss of $100.1 million incurred in the three months ended December 27, 2008 to a profit of $68.8 million generated in
+the Transition Period. The following table provides gross profit information:
+
+Transition
+Period
+
+Change from
+Three Months Ended
+December 27, 2008
+
+Percent of Net Sales
+
+Three Months Ended
+December 27,
+
+Components
+
+Amount
+
+Percent
+
+2009
+
+2008
+
+(In thousands, except percent data)
+
+Net sales
+
+$
+1,602,734
+
+$
+(274,257)
+
+(14.6)
+
+%
+
+100.0
+
+%
+
+100.0
+
+%
+
+Cost of sales
+
+1,531,104
+
+(446,029)
+
+(22.6)
+
+%
+
+95.5
+
+%
+
+105.3
+
+%(a)
+
+Operational restructuring charges
+
+2,877
+
+2,877
+
+NM
+
+0.2
+
+%
+
+-
+
+%(b)
+
+Gross profit
+
+$
+68,753
+
+$
+168,895
+
+168.7
+
+%
+
+4.3
+
+%
+
+(5.3
+)
+
+%(c)
+
+(a)
+
+Cost of sales incurred by the US operations during the Transition Period decreased $434.9 million from cost of sales incurred by the US operations
+during the three months ended December 27, 2008. This decrease occurred primarily because of the cost-savings impact of prior-period production cutbacks, decreased feed ingredient purchases and decreased corn prices during the Transition Period
+and an aggregate net loss of $21.4 million recognized by us during the three months ended December 27, 2008 on derivative financial instruments. We did not participate in any derivative financial instrument transactions in the Transition
+Period. Cost of sales incurred by the Mexico operations during the Transition Period decreased $11.1 million from cost of sales incurred by the Mexico operations during the three months ended December 27, 2008 primarily because of decreased net
+sales and decreased feed ingredient costs.
+
+(b)
+
+During the Transition Period the Company recognized a loss on the sale of excess eggs and flock depletion related to its operational production
+complexes. The Company did not recognize operational restructuring charges in the three months ended December 27, 2008.
+
+(c)
+
+Gross profit as a percent of net sales generated in the Transition Period increased 9.6 percentage points from gross profit as a percent of sales
+generated in the three months ended December 27, 2008 primarily because of the cost-savings impact of prior-period production cutbacks and decreased corn costs experienced during the Transition Period.
+
+NM
+
+Not meaningful
+
+68
+
+Table of Contents
+
+Operating income. Operating income improved by $185.8 million,
+or 104.3%, from a loss of $178.2 million incurred in the three months ended December 27, 2008, to income of $7.6 million generated in the Transition Period. The following tables provide operating loss information:
+
+Transition
+Period
+
+Change from Three Months Ended
+December 27, 2008
+
+Source
+
+Amount
+
+Percent
+
+(In thousands, except percent data)
+
+United States
+
+$
+9,637
+
+$
+181,782
+
+105.6
+
+%
+
+Mexico
+
+(2,048
+)
+
+4,021
+
+66.3
+
+%
+
+Total operating income
+
+$
+7,589
+
+$
+185,803
+
+104.3
+
+%
+
+Components
+
+Transition
+Period
+
+Change
+from
+Three Months Ended
+December 27, 2008
+
+Percent of Net Sales
+
+Three Months Ended
+December 27,
+
+Amount
+
+Percent
+
+2009
+
+2008
+
+(In thousands, except percent data)
+
+Gross profit
+
+$
+68,753
+
+$
+168,895
+
+168.7
+
+%
+
+4.3
+
+%
+
+(5.3)
+
+%
+
+SG&A expenses
+
+62,523
+
+(13,127
+)
+
+(15.3
+)
+
+%
+
+3.9
+
+%
+
+4.0
+
+%(a)
+
+Administrative restructuring charges
+
+(1,359)
+
+(3,781
+)
+
+(156.1
+)
+
+%
+
+(0.1)
+
+%
+
+0.1
+
+%(b)
+
+Operating income
+
+$
+7,589
+
+$
+185,803
+
+104.3
+
+%
+
+0.5
+
+%
+
+(9.4)
+
+%(c)
+
+(a)
+
+SG&A expenses incurred by the US operations during the Transition Period decreased 16.0% from SG&A expenses incurred by the US operations
+during the three months ended December 27, 2008 primarily because of reductions in employee compensation and related benefit costs resulting from restructuring actions taken in 2009.
+
+(b)
+
+During the Transition Period, we recognized an administrative restructuring credit resulting from a positive adjustment to accrued lease obligation
+charges for the closed distribution center in Mississippi. We recognized net administrative restructuring charges in the three months ended December 27, 2008 resulting primarily from a November 2008 non-production employee RIF action,
+production cutbacks at a facility in Florida, and closures of distribution centers in Florida, Iowa, Mississippi, Ohio, Tennessee and Texas.
+
+(c)
+
+Operating income as a percent of net sales incurred in the Transition Period improved 9.9 percentage points from operating loss as a percent of net
+sales incurred in the three months ended December 27, 2008 primarily because of the improvement in gross profit performance and the positive impact of 2009 restructuring actions on SG&A expenses.
+
+Interest expense. Interest expense increased 12.9% to $44.7 million recognized in the Transition
+Period from $39.6 million recognized in the three months ended December 27, 2008 primarily because of increased borrowings and increased interest rates recognized on several of our secured credit facilities. As a percent of net sales,
+interest expense recognized in the Transition Period increased to 2.8% from 2.1% recognized in the three months ended December 27, 2008.
+
+Reorganization items. Net reorganization costs increased 145.9% to $32.7 million recognized in the Transition Period from $13.3 million recognized in the three months ended December 27, 2008.
+Costs recognized in the Transition Period included certain incentive compensation costs that were contingent upon confirmation by the Bankruptcy Court of a plan of reorganization that satisfied the requirements of the Bankruptcy Code, professional
+fees charged for post-petition reorganization services, and severance and other costs related to post-petition facility closures and RIF actions. Costs recognized in the three months ended
+
+69
+
+Table of Contents
+
+December 27, 2008 included professional fees charged for post-petition reorganization services, finance costs related to the DIP Credit Agreement and fees associated with the termination of
+the RPA on December 3, 2008.
+
+Income taxes. We recognized an income tax benefit of $102.4 million
+for the Transition Period compared to income tax expense of $0.3 million for the three months ended December 27, 2008. The income tax benefit for the Transition Period was primarily the result of the Company's release of valuation
+allowance because of new provisions that increased US federal net operating loss carry backs net of tax expense for new legislation enacted in Mexico. The income tax expense for the three months ended December 27, 2008 resulted primarily from
+an increase in valuation allowance.
+
+Income from operation of discontinued business. We generated
+income from the operation of our discontinued turkey business of $0.9 million ($0.6 million, net of tax) in the three months ended December 27, 2008. Net sales generated by the discontinued turkey business in the three months ended
+December 27, 2008, were $26.5 million. There were no net sales or operating results generated by the discontinued turkey business in the three months ended December 27, 2009.
+
+Net income (loss) attributable to noncontrolling interests. For the three months ended December 27, 2009, we
+recognized net income attributable to noncontrolling interests in three of our consolidated subsidiaries of $0.3 million. For the three months ended December 27, 2008, we recognized net losses attributable to noncontrolling interests in three
+of our consolidated subsidiaries of $0.1 million.
+
+Liquidity and Capital Resources
+
+The following table presents our available sources of liquidity as of December 26, 2010:
+
+Source of Liquidity
+
+Facility
+Amount
+
+Amount
+Outstanding
+
+Available
+
+(In millions)
+
+Cash and cash equivalents
+
+$
+-
+
+$
+-
+
+$
+106.1
+
+Investments in available-for-sale securities
+
+-
+
+-
+
+13.1
+
+Debt facilities:
+
+Exit Credit Facility
+
+600.0
+
+205.3
+
+354.2
+
+(a
+)
+
+ING Credit Facility
+
+45.1
+
+-
+
+45.1
+
+(a)
+
+Actual borrowings by the Company under the Exit Credit Facility are subject to a borrowing base, which is a formula based on certain eligible
+inventory and eligible receivables. The borrowing base at December 26, 2010 was $600.0 million. Availability under the Exit Credit Facility is also reduced by the Company's outstanding standby letters of credit. Standby letters of credit
+outstanding at December 26, 2010 totaled $40.5 million. On January 13, 2011, the Company increased the amount of the revolving loan commitments under the Exit Credit Facility to $700.0 million.
+
+Debt Obligations
+
+Senior and Subordinated Notes. On December 15, 2010, the Company closed on the sale of $500.0 million of
+7 7/8% Senior Notes due 2018 (the "2018
+Notes"). The 2018 Notes are unsecured obligations of the Company and are guaranteed by one the Company's subsidiaries.
+
+70
+
+Table of Contents
+
+Interest is payable on December 15 and June 15 of each year, commencing on June 15, 2011. The proceeds from the sale of the notes, after initial purchasers' discounts and
+expenses, were used to (i) repay all indebtedness outstanding under the Term A loan commitments of our Exit Credit Facility and (ii) repay a portion of the indebtedness outstanding under the Term B-1 loans commitments of our Exit Credit
+Facility. The indenture governing the 2018 Notes contains various covenants that may adversely affect our ability, among other things, to incur additional indebtedness, incur liens, pay dividends or make certain restricted payments, consummate
+certain asset sales, enter into certain transactions with JBS USA and our other affiliates, merge, consolidate and/or sell or dispose of all or substantially all of our assets. Additionally, we have $3.6 million of 7 5/8% senior unsecured notes and 8 3/8% senior subordinated unsecured notes outstanding in the aggregate.
+
+Exit Credit Facility. Upon exiting from bankruptcy, the Company and certain of its
+subsidiaries, consisting of To-Ricos, Ltd. and To-Ricos Distribution, Ltd. (collectively, the "To-Ricos Borrowers"), entered into the Exit Credit Facility, which provides for an aggregate commitment of $1.75 billion consisting of
+(i) a revolving loan commitment of $600.0 million, (ii) a Term A loans commitment of $375.0 million and (iii) a Term B loans commitment of $775.0 million. The Exit Credit Facility also includes an accordion feature that
+allows us at any time to increase the aggregate revolving loan commitment by up to an additional $250 million and to increase the aggregate Term B loans commitment by up to an additional $400 million, in each case subject to the satisfaction of
+certain conditions, including an aggregate cap on all commitments under the Exit Credit Facility of $1.85 billion. The proceeds received from the Exit Credit Facility and sale of common stock to JBS USA were used to repay prepetition notes and bank
+debt as well as fund distributions to holders of other allowed claims. On January 13, 2011, we increased the amount of the revolving loan commitments under the Exit Credit Facility to $700.0 million. The Term A loan was repaid on
+December 15, 2010 with proceeds from the 2018 Notes. The revolving loan commitment and the Term B loans will mature on December 28, 2014.
+
+On December 26, 2010, a principal amount of $632.5 million under the Term B loans commitment and $205.3 million under the revolving loan commitment were outstanding. On December 28, 2009, the
+Company also paid loan costs totaling $50.0 million related to the Exit Credit Facility that it recognized as an asset on its balance sheet. The Company amortizes these capitalized costs to expense over the life of the Exit Credit Facility.
+
+Subsequent to the end of each fiscal year, a portion of our cash flow must be used to repay outstanding
+principal amounts under the Term B loans. With respect to 2010, the Company must pay approximately $46.3 million of its cash flow toward the outstanding principal under the Term B loans. After giving effect to this prepayment and other
+prepayments of the Term B Loans, the Term B Loans must be repaid in 16 quarterly installments of approximately $3.9 million beginning on April 15, 2011, with the final installment due on December 28, 2014. The Exit Credit Facility also
+requires us to use the proceeds we receive from certain asset sales and specified debt or equity issuances and upon the occurrence of other events to repay outstanding borrowings under the Exit Credit Facility.
+
+71
+
+Table of Contents
+
+The Exit Credit Facility includes a $50.0 million sub-limit for swingline
+loans and a $200.0 million sub-limit for letters of credit. Outstanding borrowings under the revolving loan commitment bear interest at a per annum rate equal to 3.00% plus the greater of (i) the US prime rate as published by the Wall
+Street Journal, (ii) the average federal funds rate plus 0.5%, and (iii) the one-month LIBOR rate plus 1.0%, in the case of alternate base rate loans, or 4.00% plus the one, two, three or six month LIBOR rate adjusted by the applicable
+statutory reserve, in the case of Eurodollar loans. Outstanding Term B-1 loans bear interest at a per annum rate equal to 3.50% plus greater of (i) the US prime rate, as published by the Wall Street Journal, (ii) the average federal
+funds rate plus 0.5%, and (iii) the one month LIBOR rate plus 1.0%, in the case of alternate base rate loans, or 4.50%, plus the one, two, three or six month LIBOR Rate adjusted by the applicable statutory reserve, in the case of Eurodollar
+loans. Outstanding Term B-2 loans bear interest at a per annum rate equal to 9.00%. Commitment fees charged on the revolving commitments under the Exit Credit Facility accrue at a per annum rate equal to 0.50%.
+
+Actual borrowings by the Company under the revolving credit commitment part of the Exit Credit Facility are subject to a
+borrowing base, which is a formula based on certain eligible inventory, eligible receivables and restricted cash under the control of CoBank ACB, as administrative agent under the Exit Credit Facility. The borrowing base formula is reduced by the
+sum of (i) inventory reserves, (ii) rent and collateral access reserves, and (iii) any amount more than 15 days past due that is owed by the Company or its subsidiaries to any person on account of the purchase price of agricultural
+products or services (including poultry and livestock) if that person is entitled to any grower's or producer's lien or other security arrangement. Revolving loan availability under the borrowing base is also limited to an aggregate of
+$25.0 million with respect to the To-Ricos Borrowers. As of December 26, 2010, the applicable borrowing base was $600.0 million, the amount available for borrowing under the revolving loan commitment was $354.2 million and outstanding
+borrowings and letters of credit under the revolving loan commitment totaled $245.8 million.
+
+72
+
+Table of Contents
+
+The Exit Credit Facility provides that the Company may not incur capital
+expenditures in excess of $275.0 million in 2011 and $350.0 million per fiscal year thereafter. The Company must also maintain a minimum fixed charge coverage ratio and a minimum level of tangible net worth and may not exceed a maximum senior
+secured leverage ratio. The Company must maintain compliance with these covenants at the following levels:
+
+Minimum fixed charge coverage
+ratio(a)
+
+At least 1.05 to 1.00 on or before December 31, 2012 and at least 1.10 to 1.00 after January 1, 2013.
+
+Maximum senior secured leverage
+ratio(b)
+
+No greater than (i) 4.00 to 1.00 on or before December 31, 2012, (ii) 3.75 to 1.00 for the period from January 1, 2013 to December 31,
+2013 and (iii) 3.50 to 1.00 for any period after January 1, 2014.
+
+Minimum consolidated tangible net worth(c)
+
+At least $656.1 million plus 50.0% of the cumulative net income (excluding any losses) of the Company and its subsidiaries from the Effective Date through the
+date of calculation.
+
+(a)
+
+Fixed charge coverage ratio means the ratio of (i) EBITDA, as adjusted, minus the unfinanced portion of capital expenditures, minus taxes paid
+in cash, in each case for the period of eight consecutive fiscal quarters ending as of such date; to (ii) Fixed Charges as of such date, all calculated for the Company on a consolidated basis. EBITDA, as adjusted, means (i) net income
+(loss) for such period plus interest, taxes, depreciation and amortization, plus (ii) cash (if taken in connection with or during the bankruptcy of the Company) and non-cash tangible and intangible asset impairment charges, lease termination
+costs, severance costs, facility shutdown costs, and other related restructuring charges for such period related to a permanent reduction in capacity, plant or facility closures/cut-backs or a significant reconfiguration of a plant or facility and
+extraordinary, unusual or non-recurring non-cash charges or losses (other than for write-down or write-off of inventory); minus (iii) any extraordinary, unusual or nonrecurring income or gains; provided however, that aggregate principal amount
+of Plan Sponsor Subordinated Indebtedness included in the calculating EBITDA shall not exceed $100.0 million. Plan Sponsor Subordinated Indebtedness means additional unsecured Indebtedness owed to JBS USA Holdings, Inc., a Delaware corporation, or
+any wholly-owned subsidiary thereof that is (i) organized under the laws of the United States, any state thereof or the District of Columbia, and (ii) has been formed for the purpose of acquiring a majority of the equity interests of the
+Company, or merging or consolidating with the Company for the purpose of acquiring a majority of the equity interests of the Company. Fixed Charges means all amounts that are required to be paid by the Company during an eight fiscal quarter
+period for scheduled principal payments on indebtedness and capital lease obligations; plus all amounts that were paid in cash by the Company during the preceding eight fiscal quarter period in respect of interest, dividends, contributions to
+certain employee pension benefit plans and non-cancellable operating lease payments not included in the calculation of EBITDA.
+
+(b)
+
+Senior secured leverage ratio means the ratio of Senior Secured Indebtedness on such date to EBITDA, as adjusted, during the preceding four
+consecutive fiscal quarters. Senior Secured Indebtedness means, at any date, the aggregate principal amount of all Indebtedness (other than unsecured Indebtedness) of the Company at such date, determined on a consolidated basis, to the extent
+required to be reflected in the "Liabilities" section of the Consolidated Balance Sheet of the Company. Indebtedness means the aggregate principal amount of all (i) borrowed money and capital lease obligations, (ii) deposits or
+advances owed by the Company, (iii) obligations evidenced by bonds, debentures, notes or similar instruments, (iv) obligations under conditional sale or other title retention agreements, (v) obligations related to the deferred
+purchase price of property or services, (vi) all indebtedness of others secured by liens on property of the Company, (vii) guarantor obligations, (viii) obligations in respect to letters of credit, letters of guaranty, bankers'
+acceptances and liquidated earn-outs and (ix) any other off-balance sheet liability, each to the extent required to be reflected in the Liabilities section of our Consolidated Balance Sheets.
+
+(c)
+
+Consolidated tangible net worth means shareholders' equity minus intangible assets.
+
+The Company is currently in compliance with these covenants. However, chicken prices, commodity prices, access to export
+markets and other factors could affect the Company's ability to maintain compliance with its financial covenants.
+
+73
+
+Table of Contents
+
+Under the Exit Credit Facility, JBS USA, the Company's majority
+stockholder, or its affiliates may make loans to the Company on a subordinated basis on terms reasonably satisfactory to the agents under the Exit Credit Facility and up to $100 million of such subordinated indebtedness may be included in the
+calculation of EBITDA (as defined in the Exit Credit Facility).
+
+The Exit Credit Facility contains various
+covenants that may adversely affect our ability to, among other things, incur additional indebtedness, incur liens, pay dividends or make certain restricted payments, consummate certain assets sales, enter into certain transactions with JBS USA and
+our other affiliates, merge, consolidate and/or sell or dispose of all or substantially all of our assets.
+
+All obligations under the Exit Credit Facility are unconditionally guaranteed by certain of the Company's
+subsidiaries and are secured by a first priority lien on (i) the domestic (including Puerto Rico) accounts and inventory of the Company and its subsidiaries, (ii) 100% of the equity interests in the To-Ricos Borrowers and the
+Company's domestic subsidiaries and 65% of the equity interests in the Company's direct foreign subsidiaries, (iii) substantially all of the personal property and intangibles of the Company, the To-Ricos Borrowers and the guarantor
+subsidiaries, and (iv) substantially all of the real estate and fixed assets of the Company and the subsidiary guarantors.
+
+ING Credit Agreement. On September 25, 2006, a subsidiary of the Company, Avícola Pilgrim's Pride de México, S. de R.L. de C.V. (the "Mexico Borrower"),
+entered into a secured revolving credit agreement (the "ING Credit Agreement") with ING Capital, LLC, as agent (the "Mexico Agent") and the lenders party thereto (the "Mexico Lenders"). The ING Credit Agreement has a
+final maturity date of September 25, 2011 and a revolving commitment of 557.4 million Mexican pesos, a US dollar-equivalent $45.1 million at December 26, 2010. There were no outstanding borrowings under the ING Credit Agreement at
+December 26, 2010. Outstanding amounts under the ING Credit Agreement bear interest at a rate per annum equal to: the LIBOR Rate, the Base Rate, or the Interbank Equilibrium Interest Rate (the "TIIE Rate"), as applicable, plus the
+Applicable Margin (as those terms are defined in the ING Credit Agreement). While the Company was operating in Chapter 11, the Applicable Margin for LIBOR loans, Base Rate loans, and TIIE loans was 6.0%, 4.0%, and 5.8%, respectively. Following the
+Effective Date, the Applicable Margin for LIBOR loans and Base Rate loans is 0.375% higher than the highest applicable interest rate margin under the Exit Credit Facility and for TIIE loans is 0.20% less than the Applicable Margin for LIBOR loans.
+
+The ING Credit Agreement requires the Company to make a mandatory prepayment of the revolving loans, in an
+aggregate amount equal to 100.0% of the net cash proceeds received by any Mexican subsidiary of the Company (a "Mexico Subsidiary"), as applicable, in excess of thresholds specified in the ING Credit Agreement (i) from the occurrence
+of certain asset sales by the Mexico Subsidiaries; (ii) from the occurrence of any casualty or other insured damage to, or any taking under power of eminent domain or by condemnation or similar
+
+74
+
+Table of Contents
+
+proceedings of, any property or asset of any Mexico Subsidiary; or (iii) from the incurrence of certain indebtedness by a Mexico Subsidiary. Any such mandatory prepayments will permanently
+reduce the amount of the commitment under the ING Credit Agreement. The Mexico Subsidiaries have pledged substantially all of their receivables, inventory, and equipment and certain fixed assets. The Mexico Subsidiaries were excluded from the US
+bankruptcy proceedings.
+
+Off-Balance Sheet Arrangements
+
+We maintain operating leases for various types of equipment, some of which contain residual value guarantees for the
+market value of assets at the end of the term of the lease. The terms of the lease maturities range from one to ten years. We estimate the maximum potential amount of the residual value guarantees is approximately $30.6 million; however, the actual
+amount would be offset by any recoverable amount based on the fair market value of the underlying leased assets. No liability has been recorded related to this contingency as the likelihood of payments under these guarantees is not considered to be
+probable, and the fair value of the guarantees is immaterial. We historically have not experienced significant payments under similar residual guarantees.
+
+We are a party to many routine contracts in which we provide general indemnities in the normal course of business to third parties for various risks. Among other considerations, we have not
+recorded a liability for any of these indemnities as, based upon the likelihood of payment, the fair value of such indemnities would not have a material impact on our financial condition, results of operations and cash flows.
+
+Contractual Obligations
+
+In addition to our debt commitments at December 26, 2010, we had other commitments and contractual obligations that obligate us to make specified payments in the future. The following table
+summarizes the total amounts due as of December 26, 2010, under all debt agreements, commitments and other contractual obligations. The table indicates the years in which payments are due under the contractual obligations.
+
+Payments Due By Period
+
+Contractual Obligations(d)
+
+Total
+
+Less than 1
+year
+
+1-3 years
+
+3-5 years
+
+More than 5
+years
+
+(In thousands)
+
+Long-term debt(a)
+
+$
+1,339,304
+
+$
+58,144
+
+$
+31,498
+
+$
+749,290
+
+$
+500,372
+
+Interest(b)
+
+545,422
+
+101,904
+
+189,381
+
+133,292
+
+120,845
+
+Capital leases
+
+1,662
+
+323
+
+372
+
+527
+
+440
+
+Operating leases
+
+51,978
+
+27,385
+
+21,302
+
+3,291
+
+-
+
+Derivative liabilities
+
+16,387
+
+16,387
+
+-
+
+-
+
+-
+
+Purchase obligations(c)
+
+599,428
+
+576,133
+
+23,295
+
+-
+
+-
+
+Total
+
+$
+2,554,181
+
+$
+780,276
+
+$
+265,848
+
+$
+886,400
+
+$
+621,657
+
+(a)
+
+Long-term debt includes an accreted discount of $3.6 million and excludes $40.5 million in letters of credit outstanding related to normal business
+transaction. With respect to 2010, the Company must pay approximately $46.3 million of its cash flow toward the
+
+75
+
+Table of Contents
+
+outstanding principal under the Term B loans. After giving effect to this prepayment and other prepayments of the Term B Loans, the Term B Loans must be repaid in 16 quarterly
+installments of approximately $3.9 million beginning on April 15, 2011, with the final installment due on December 28, 2014.
+
+(b)
+
+Interest expense in the table above assumes the continuation of interest rates and outstanding borrowings under our credit facilities as of
+December 26, 2010.
+
+(c)
+
+Includes agreements to purchase goods or services that are enforceable and legally binding on us and that specify all significant terms, including
+fixed or minimum quantities to be purchased; fixed, minimum, or variable price provisions; and the approximate timing of the transaction.
+
+(d)
+
+The total amount of PPC's unrecognized tax benefits at December 26, 2010 was $66.7 million. We did not include this amount in the
+contractual obligations table above as reasonable estimates cannot be made at this time of the amounts or timing of future cash outflows.
+
+Historical Flow of Funds
+
+Cash provided by
+operating activities was $14.6 million for 2010 as compared to cash provided by operations of $64.9 million for 2009. The decrease in cash flows from operating activities was primarily the result of changes in restricted cash and unfavorable changes
+in net working capital.
+
+Our working capital position increased $113.8 million to a surplus of
+$971.8 million and a current ratio of 2.32 at December 26, 2010 compared with a surplus of $858.0 million and a current ratio of 2.69 at September 27, 2009 primarily because of a significant increase in inventory and assets held
+for sale. This was partially offset by an increase in current maturities on long term debt and trade accounts payable, as most long-term debt and accounts payable were classified as liabilities subject to compromise in 2009 because of the bankruptcy
+proceedings.
+
+Trade accounts and other receivables increased $4.8 million, or 1.5%, to $321.8 million at
+December 26, 2010 from $317.0 million at September 26, 2009. This increase resulted primarily from increased sales in our Mexico operations.
+
+Inventories increased $265.4 million, or 34.7%, to $1,029.3 million at December 26, 2010 from $763.9 million at September 26, 2009 due to an increase in live flock costs, feed inventory
+costs and a surplus of finished inventory products.
+
+Prepaid expenses and other current assets increased $36.7
+million, or 82.4%, to $81.3 million at December 26, 2010 from $44.5 million at September 26, 2009. This increase occurred primarily because the Company started purchasing derivative financial instruments in 2010 in an attempt to mitigate
+price risk.
+
+Accounts payable increased $154.8 million, or 85.0%, to $337.0 million at December 26, 2010
+from $182.2 million at September 26, 2009. This increase occurred for various reasons including the reestablishment of credit terms with vendors as the Company exited from bankruptcy and increased spending on capital expenditures. In addition,
+at September 26, 2009, liabilities totaling $85.3 million that would normally be reflected as accounts payable were classified as liabilities subject to compromise because of the bankruptcy.
+
+76
+
+Table of Contents
+
+Accrued expenses decreased $11.7 million, or 3.8%, to $297.6 million at
+December 26, 2010 from $309.3 million at September 26, 2009. This decrease resulted from reductions in the accrued balances for marketing programs, restructuring, interest, and various retirement accounts. These reductions were partially offset
+by increases in accrued balances for derivative financial instruments, payroll expenses, and other accrued services. In addition, at September 26, 2009, we classified $139.3 million as liabilities subject to compromise due to bankruptcy, which
+was not required at December 26, 2010.
+
+Cash used in investing activities was $113.7 million and $3.5
+million in 2010 and 2009, respectively. Capital expenditures of $179.3 million and $88.2 million for 2010 and 2009, respectively, were primarily incurred for the routine replacement of equipment and to improve efficiencies and reduce costs. Capital
+expenditures for 2010 could not exceed $225 million as allowed under the terms of the Exit Credit Facility. Cash was used to purchase investment securities totaling $17.2 million and $19.9 million in 2010 and 2009, respectively. Cash proceeds in
+2010 and 2009 from the sale or maturity of investment securities were $68.1 million and $18.9 million, respectively. Cash proceeds from property disposals in 2010 and 2009 were $14.7 million and $85.7 million, respectively.
+
+Cash used in financing activities was $29.5 million in 2010. Cash provided by financing activities was $101.2 million in
+2009. Cash proceeds in 2009 from borrowings under the Exit Credit Facility were $430.8 million. Cash was used to repay outstanding borrowings under the DIP Credit Agreement totaling $430.8 million in 2009. Cash proceeds in 2010 and 2009 from
+long-term debt were $2,438.9 million and $833.4 million, respectively. Cash was used to repay long-term debt totaling $3,197.4 million and $719.7 million in 2010 and 2009, respectively. Cash proceeds in 2010 from the sale of common stock were $800.0
+million. Cash used in 2009 because of a decrease in outstanding cash management obligations totaled $11.2 million. Cash was used to pay capitalized loan costs totaling $62.8 million in 2010. Cash used to purchase the remaining interest in a
+subsidiary we did not already own totaled $7.6 million in 2010. Cash was used for other financing activities totaling $0.5 million and $1.3 million in 2010 and 2009, respectively.
+
+Recently Adopted Accounting Pronouncements
+
+On September 27, 2009, the Company adopted guidance under ASC Topic 805, Business Combinations, which
+establishes principles and requirements for how the acquirer (i) recognizes and measures in its financial statements the identifiable assets acquired, the liabilities assumed, and any noncontrolling interest in the acquiree,
+(ii) recognizes and measures the goodwill acquired in the business combination or a gain from a bargain purchase, and (iii) determines what information to disclose to enable users of the financial statements to evaluate the nature and
+financial effects of the business combination. It also requires an acquirer to recognize as expense most transaction and restructuring costs as incurred, rather than include such items in the cost of the acquired entity. Adoption of the subject
+guidance under ASC Topic 805 will impact any future business combinations that occur on or after the adoption date. The Company will evaluate the impact of the subject guidance as each business combination is consummated.
+
+77
+
+Table of Contents
+
+On September 27, 2009, the Company adopted guidance under ASC Subtopic
+810-10, Consolidation-Overall, which establishes standards for how a reporting entity (i) identifies, labels and presents in its consolidated statement of financial position the ownership interests in subsidiaries held by parties other
+than itself, (ii) identifies and presents on the face of its consolidated statement of operations the amount of consolidated net income attributable to itself and to the noncontrolling interest, (iii) accounts for changes in its ownership
+interest while it retains a controlling financial interest in a subsidiary, (iv) initially measures any retained noncontrolling equity investment in a subsidiary that is deconsolidated, and (v) discloses other information about its
+interests and the interests of the noncontrolling owners. The adoption of the subject guidance under ASC Subtopic 810-10 did not have a material impact on the Company's consolidated financial statements.
+
+On September 27, 2009, the Company adopted guidance under ASC Subtopic 715-20, Compensation-Retirement
+Plans-Defined Benefit Plans-General, which establishes standards for an employer's disclosures about plan assets of a defined benefit pension or other postretirement plan, including disclosures about investment policies and strategies,
+categories of plan assets, fair value measurements of plan assets and significant concentrations of risk. Adoption of the subject guidance under ASC Subtopic 715-20 did not have a material impact on the Company's consolidated financial
+statements.
+
+On September 27, 2009, the Company adopted Accounting Standards Update ("ASU")
+2009-05, Measuring Liabilities at Fair Value, which provides amendments to ASC Subtopic 820-10, Fair Value Measurements and Disclosures-General, for the fair value measurement of liabilities and clarifies the techniques required to
+measure fair value when a quoted price in an active market for the identical liability is not available. The adoption of the subject guidance under ASC Subtopic 820-10 did not have a material impact on the Company's consolidated financial
+statements.
+
+On December 28, 2009, the Company adopted a portion of ASU 2010-06, Improving Disclosures
+about Fair Value Measurements, which provides amendments to ASC Subtopic 820-10 that require new disclosures regarding transfers in and out of Level 1 and Level 2 fair value measurements. ASU 2010-06 also clarifies existing disclosures
+regarding (i) the level of asset and liability disaggregation and (ii) fair value measurement inputs and valuation techniques. The adoption of the subject guidance under ASC Subtopic 820-10 did not have a material impact on the
+Company's consolidated financial statements. ASU 2010-06 also provides amendments to ASC Subtopic 820-10 that will require new disclosures regarding activity in Level 3 fair value measurements. The adoption of the subject guidance under ASC
+820-10 did not have a material impact on the Company's consolidated financial statements.
+
+Critical Accounting
+Policies and Estimates
+
+General. Our discussion and analysis of our financial condition and results
+of operations are based upon our financial statements, which have been prepared in accordance with accounting principles generally accepted in the US. The preparation of these financial
+
+78
+
+Table of Contents
+
+statements requires us to make estimates and judgments that affect the reported amounts of assets, liabilities, revenues and expenses. On an ongoing basis, we evaluate our estimates, including
+those related to revenue recognition, customer programs and incentives, allowance for doubtful accounts, inventories, income taxes and product recall accounting. We base our estimates on historical experience and on various other assumptions that
+are believed to be reasonable under the circumstances, the results of which form the basis for making judgments about the carrying values of assets and liabilities that are not readily apparent from other sources. Actual results may differ from
+these estimates under different assumptions or conditions.
+
+We believe the following critical accounting
+policies affect our more significant judgments and estimates used in the preparation of our financial statements.
+
+Revenue Recognition. Revenue is recognized upon shipment and transfer of ownership of the product to the customer and is recorded net of estimated incentive offerings including special pricing
+agreements, promotions and other volume-based incentives. Revisions to these estimates are charged back to net sales in the period in which the facts that give rise to the revision become known.
+
+Inventory. Live chicken inventories are stated at the lower of cost or market and breeder hens at the lower of
+cost, less accumulated amortization, or market. The costs associated with breeder hens are accumulated up to the production stage and amortized over their productive lives using the unit-of-production method. Finished poultry products, feed, eggs
+and other inventories are stated at the lower of cost (average) or market. We record valuations and adjustments for our inventory and for estimated obsolescence at or equal to the difference between the cost of inventory and the estimated market
+value based upon known conditions affecting inventory obsolescence, including significantly aged products, discontinued product lines, or damaged or obsolete products. We allocate meat costs between our various finished chicken products based on a
+by-product costing technique that reduces the cost of the whole bird by estimated yields and amounts to be recovered for certain by-product parts. This primarily includes leg quarters, wings, tenders and offal, which are carried in inventory at the
+estimated recovery amounts, with the remaining amount being reflected as our breast meat cost. Generally, the Company performs an evaluation of whether any lower of cost or market adjustments are required at the country level based on a number of
+factors, including: (i) pools of related inventory, (ii) product continuation or discontinuation, (iii) estimated market selling prices and (iv) expected distribution channels. If actual market conditions or other factors are
+less favorable than those projected by management, additional inventory adjustments may be required.
+
+Property, Plant and Equipment. The Company records impairment charges on long-lived assets used in operations when
+events and circumstances indicate that the assets may be impaired and the undiscounted cash flows estimated to be generated by those assets are less than the carrying amount of those assets. The impairment charge is determined based upon the amount
+the net book value of the assets exceeds their fair market value. In making these determinations, the
+
+79
+
+Table of Contents
+
+Company utilizes certain assumptions, including, but not limited to: (i) future cash flows estimated to be generated by these assets, which are based on additional assumptions such as asset
+utilization, remaining length of service and estimated salvage values; (ii) estimated fair market value of the assets; and (iii) determinations with respect to the lowest level of cash flows relevant to the respective impairment test,
+generally groupings of related operational facilities. Given the interdependency of the Company's individual facilities during the production process, which operate as a vertically integrated network, and the fact that the Company does not
+price transfers of inventory between its vertically integrated facilities at market prices, it evaluates impairment of assets held and used at the country level (i.e., the US and Mexico) within each segment. Management believes this is the lowest
+level of identifiable cash flows for its assets that are held and used in production activities. At the present time, the Company's forecasts indicate that it can recover the carrying value of its assets based on the projected cash flows of the
+operations. A key assumption in management's forecast is that the Company's sales volumes will return to historical margins as supply and demand between commodities and chicken and other animal-based proteins become more balanced. However,
+the exact timing of the return to historical margins is not certain and if the return to historical margins is delayed, impairment charges could become necessary in the future. The Company recognized impairment charges related to certain closed
+production complexes, administrative offices and distribution centers totaling $26.5 million and $5.4 million during 2010 and 2009, respectively.
+
+Goodwill. The Company evaluated goodwill for impairment annually or at other times when events and circumstances indicated the carrying value of this asset might no longer be fully
+recoverable. The Company first compared the fair value of each reporting unit, determined using both income and market approaches, to its carrying value. To determine the fair value of each reporting unit, the Company utilized certain
+assumptions, including, but not limited to: (i) future cash flows estimated to be generated by each reporting unit, which are based on additional assumptions such as future market growth and trends, forecasted revenue and costs, appropriate
+discount rates and other variables, (ii) estimated value of the enterprise in the equity markets, and (iii) determinations with respect to the combination of operations that comprise a reporting unit. If the fair value of a reporting unit
+exceeded the carrying value of the net assets assigned to that unit, goodwill was not impaired and the Company did not perform further testing. If the carrying value of a reporting unit's net assets exceeded the fair value of the reporting
+unit, then the Company determined the implied fair value of the reporting unit's goodwill. If the carrying value of a reporting unit's goodwill exceeded its implied fair value, then an impairment of goodwill had occurred and the Company
+recognized an impairment loss for the difference between the carrying amount and the implied fair value of goodwill.
+
+Litigation and Contingent Liabilities. The Company is subject to lawsuits, investigations and other claims related to employment, environmental, product, and other matters. The Company is required
+to assess the likelihood of any adverse judgments or outcomes, as well as potential ranges of probable losses, to these matters. The Company estimates the amount of reserves required, including anticipated cost of defense, if any, for these
+contingencies when losses are determined to be probable and after considerable analysis of each individual issue.
+
+80
+
+Table of Contents
+
+With respect to our environmental remediation obligations, the accrual for environmental remediation liabilities is measured on an undiscounted basis. These reserves may change in the future due
+to changes in the Company's assumptions, the effectiveness of strategies, or other factors beyond the Company's control.
+
+Accrued Self Insurance. Insurance expense for casualty claims and employee-related health care benefits are estimated using historical and current experience and actuarial estimates. Stop-loss
+coverage is maintained with third-party insurers to limit the Company's total exposure. Certain categories of claim liabilities are actuarially determined. The assumption used to arrive at periodic expenses is reviewed regularly by management.
+However, actual expenses could differ from these estimates and could result in adjustments to be recognized.
+
+Income Taxes. The provision for income taxes has been determined using the asset and liability approach of
+accounting for income taxes. Under this approach, deferred income taxes reflect the net tax effect of temporary differences between the book and tax bases of recorded assets and liabilities, net operating losses and tax credit carry forwards. The
+amount of deferred tax on these temporary differences is determined using the tax rates expected to apply to the period when the asset is realized or the liability is settled, as applicable, based on the tax rates and laws in the respective tax
+jurisdiction enacted as of the balance sheet date.
+
+Realizability of Deferred Tax Assets.
+The Company reviews its deferred tax assets for recoverability and establishes a valuation allowance based on historical taxable income, potential for carry back of tax losses, projected future taxable income, applicable tax
+strategies, and the expected timing of the reversals of existing temporary differences. A valuation allowance is provided when it is more likely than not that some or all of the deferred tax assets will not be realized. Valuation allowances have
+been established primarily for net operating loss carry forwards. See "Note 13. Income Taxes" to the Consolidated Financial Statements.
+
+Indefinite Reinvestment in Foreign Subsidiaries. The Company deems its earnings from Mexico to be permanently reinvested. As such, US deferred income taxes have not been provided on
+these earnings. If such earnings were not considered indefinitely reinvested, certain deferred foreign and US income taxes would be provided. For activity after 2008, the Company did not permanently reinvest its earnings in Puerto Rico. Therefore,
+net earnings generated in Puerto Rico have US taxes provided as if the earnings were distributed.
+
+Accounting for Uncertainty in Income Taxes. The Company follows the provisions under ASC 740-10-25 that provides a
+recognition threshold and measurement criteria for the financial statement recognition of a tax benefit taken or expected to be taken in a tax return. Tax benefits are recognized only when it is more likely than not, based on the technical merits,
+that the benefits will be sustained on examination. Tax benefits that meet the more-likely-than-not recognition threshold are measured using a probability weighting of the largest amount of tax benefit that has greater than 50% likelihood of being
+realized upon settlement.
+
+81
+
+Table of Contents
+
+Whether the more-likely-than-not recognition threshold is met for a particular tax benefit is a matter of judgment based on the individual facts and circumstances evaluated in light of all
+available evidence as of the balance sheet date. See "Note 13. Income Taxes" to the Consolidated Financial Statements.
+
+Pension and Other Postretirement Benefits. The Company's pension and other postretirement benefit costs and obligations are dependent on the various actuarial assumptions used in calculating
+such amounts. These assumptions relate to discount rates, salary growth, long-term return on plan assets, health care cost trend rates and other factors. The Company bases the discount rate assumptions on current investment yields on high-quality
+corporate long-term bonds. The salary growth assumptions reflect our long-term actual experience and future or near-term outlook. Long-term return on plan assets is determined based on historical portfolio results and management's expectation
+of the future economic environment. Our health care cost trend assumptions are developed based on historical cost data, the near-term outlook and an assessment of likely long-term trends. Actual results that differ from our assumptions are
+accumulated and, if in excess of the lesser of 10% of the project benefit obligation or the fair market value of plan assets, amortized over the estimated future working life of the plan participants.
+
+82
+
+Table of Contents

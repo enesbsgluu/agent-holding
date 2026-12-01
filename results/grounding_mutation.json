@@ -1,0 +1,49 @@
+{
+ "released_answers": 59,
+ "originals_passing": 59,
+ "mutations": 168,
+ "caught": 157,
+ "catch_rate": 0.9345,
+ "escaped": [
+  {
+   "id": "q08",
+   "mutated": "The ready-to-serve soup sales increase was primarily due to the successful launches of Campbell's Select Harvest soups and Campbell's V8 soups, partially offset by declines in Campbell's Chunky soups."
+  },
+  {
+   "id": "q39",
+   "mutated": "Sales increases in local currency for our international businesses, particularly in Mexico, Canada, and Brazil, were more than offset by the unfavorable impact of foreign currency exchange rates which"
+  },
+  {
+   "id": "q39",
+   "mutated": "Sales increases in local currency for our international businesses, particularly in Mexico, Canada, and Brazil, were more than offset by the unfavorable impact of foreign currency exchange rates which"
+  },
+  {
+   "id": "q46",
+   "mutated": "Net Earnings and Earnings per Share Attributable to Kraft Foods - Net earnings attributable to Kraft Foods of $4,114 million increased by $1,093 million (36.2%) in 2010. Discontinued operations 0.95 N"
+  },
+  {
+   "id": "q57",
+   "mutated": "Fiscal 2011 compared to 2010 Net sales decreased $28.5 million or 3% in fiscal 2011, as the impact of a 2% decline in overall volumes was partially offset by higher average net selling prices which wa"
+  },
+  {
+   "id": "q28",
+   "mutated": "Volume from the repatriation of the Vernors and Squirt brands associated with the PepsiCo transaction increased our CSD volume 1%. Volume for our Core 4 brands decreased 1%, due to a mid single-digit "
+  },
+  {
+   "id": "q31",
+   "mutated": "Net sales in Canada increased 13 percent due to favorable foreign currency exchange and growth from cereal and Old El Paso. Net sales in Canada decreased 6 percent due to 13 points of unfavorable fore"
+  },
+  {
+   "id": "q32",
+   "mutated": "In fiscal 2009, Big G cereals net sales increased 11 percent driven by growth across the portfolio, including gains on MultiGrain Cheerios, Honey Nut Cheerios, Cinnamon Toast Crunch, and the Fiber One"
+  },
+  {
+   "id": "q43",
+   "mutated": "These targets are low single-digit (1 to 3%) for internal net sales, mid single-digit (1 to 6%) for internal operating profit, and high single-digit (7 to 9%) for diluted net earnings per share (EPS) "
+  },
+  {
+   "id": "q47",
+   "mutated": "Excluding the impacts of foreign currency and the 53rd week of shipments, Organic Net Sales increased 3.0% driven by higher net pricing (6.5 pp), partially offset by unfavorable volume/mix (3.3 pp). P"
+  }
+ ]
+}

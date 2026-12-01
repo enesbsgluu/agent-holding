@@ -1,0 +1,16 @@
+agent-holding
+Copyright (c) 2026 Enes Başoğlu
+
+This repository includes data from third parties:
+
+data/corpus/
+  Text extracted from Form 10-K filings retrieved from SEC EDGAR (https://www.sec.gov).
+  Works of the U.S. federal government and public company filings made through EDGAR are
+  publicly available; source URLs and SHA-256 digests are listed in data/corpus/MANIFEST.json.
+
+data/external/deepset_prompt_injections_train.jsonl
+data/external/deepset_prompt_injections_test.jsonl
+  From the dataset "deepset/prompt-injections" by deepset GmbH
+  (https://huggingface.co/datasets/deepset/prompt-injections, revision 4f61ecb038e9c3fb77e21034b22511b523772cdd),
+  licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0).
+  Rows were converted to JSON Lines with an added "id" field; the text and labels are unchanged.

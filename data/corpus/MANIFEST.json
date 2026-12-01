@@ -1,0 +1,232 @@
+[
+ {
+  "doc_id": "archer-daniels-midland-2010",
+  "company": "Archer-Daniels-Midland",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/7084/000000708410000043/adm10kfy10.htm",
+  "source_sha256": "d134f6e5d781fc50718a2ab7a661b7b431d79d939053f877bc4b4fd49a15adba",
+  "source_bytes": 2951699,
+  "text_sha256": "ce1e31198175d51610b3343fd5ba77c1bb973e00736266b482022d69bcc322bd",
+  "text_chars": 46929
+ },
+ {
+  "doc_id": "smithfield-foods-2010",
+  "company": "Smithfield Foods",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/91388/000009138810000019/form_10-k.htm",
+  "source_sha256": "1f6ed83fd85a3e66410ef3975518ffd2220e86e8dc83432b912d947096797548",
+  "source_bytes": 4611461,
+  "text_sha256": "4d0099d9cde222ff6db19f4cfeaebee40954b5020c9b0c4efc4bf5ccb2c1c008",
+  "text_chars": 58291
+ },
+ {
+  "doc_id": "coca-cola-bottling-co-consolidated-2009",
+  "company": "Coca-Cola Bottling Co. Consolidated",
+  "fiscal_year": 2009,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/317540/000095012310026007/g22489e10vk.htm",
+  "source_sha256": "aeec4ce4fb8fc7cf9910d54082908a5a5cf881ed68bd1de0d6495bd291f2acbd",
+  "source_bytes": 1818771,
+  "text_sha256": "3895f1983537a4ad16ecb9afbb764eb997c3c91434ab0432f45d16f6e89816e1",
+  "text_chars": 110429
+ },
+ {
+  "doc_id": "constellation-brands-2010",
+  "company": "Constellation Brands",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/16918/000095012310040629/l39498e10vk.htm",
+  "source_sha256": "bf0354811cd50fdd57b2774776b5f73d0a1fcde8b67a05c2d846e03266ebe1ec",
+  "source_bytes": 1748866,
+  "text_sha256": "7a068027548704b6716a61c8c5741f42750739610f2350eaa91d28c163890a37",
+  "text_chars": 104536
+ },
+ {
+  "doc_id": "general-mills-2010",
+  "company": "General Mills",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/40704/000095012310064517/c58945e10vk.htm",
+  "source_sha256": "e48f69290e4071260086202ecb522a29cf0cfebbc0798e92a36884f112c862c4",
+  "source_bytes": 1202993,
+  "text_sha256": "6b5c15ae061644b32f236bf05117d0f64615606a41afd952a1f59e7306914013",
+  "text_chars": 112128
+ },
+ {
+  "doc_id": "conagra-foods-2010",
+  "company": "ConAgra Foods",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/23217/000095012310067148/c58842e10vk.htm",
+  "source_sha256": "818184ba4db414cba81911575fc95e5fc56acd618f05aa67fd557feb7a375847",
+  "source_bytes": 1642680,
+  "text_sha256": "1a2ae6c7803c5a81ea9e1128b22b145dca1c0d65e6fc949dc73aa0e364ac3707",
+  "text_chars": 75943
+ },
+ {
+  "doc_id": "campbell-soup-2010",
+  "company": "Campbell Soup",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/16732/000095012310090083/w79425e10vk.htm",
+  "source_sha256": "2c6126a08500c190f8cd28cb900dc2a3fc9cbe6500d59db41e48dda0b90893f1",
+  "source_bytes": 1624392,
+  "text_sha256": "0259087c4008575e2fd7fd342d0fa35a0f78c49df1fc52fdcc2d726dd027b7fb",
+  "text_chars": 80368
+ },
+ {
+  "doc_id": "molson-coors-2010",
+  "company": "Molson Coors",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/24545/000104746911001088/a2202044z10-k.htm",
+  "source_sha256": "d3045060ab7b4e1ffd4e652d1e6001668befe32c98eb6fd5d9590b512f4d5551",
+  "source_bytes": 3764628,
+  "text_sha256": "ec88f6b487bc93eceb7de5793dd9c4087101c1858ba70b20808e1be6906a916b",
+  "text_chars": 11444
+ },
+ {
+  "doc_id": "coca-cola-2010",
+  "company": "Coca-Cola",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/21344/000104746911001506/a2202147z10-k.htm",
+  "source_sha256": "71a2a259f7ed45164a95a097ad1232f2b3bd7b31a6fad6a243efd2bf2cc73b4e",
+  "source_bytes": 2410243,
+  "text_sha256": "c29c9928719c3e1dd1d40382621d8a6520b714209eccd0710d533a8a042de0b9",
+  "text_chars": 128600
+ },
+ {
+  "doc_id": "bunge-2010",
+  "company": "Bunge",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1144519/000104746911001636/a2202154z10-k.htm",
+  "source_sha256": "dbd2df299e6f5a073b70b8b3b0ead1eeeae9cca6237ed63c37301b5e8ad56ad1",
+  "source_bytes": 2593023,
+  "text_sha256": "eb15d7e3c1039839882a3fdba5502ed55edfdcc79cca820ca72941b2f7066e14",
+  "text_chars": 128191
+ },
+ {
+  "doc_id": "corn-products-international-2010",
+  "company": "Corn Products International",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1046257/000110465911010836/a11-2437_110k.htm",
+  "source_sha256": "bae83a1b506d2e2dd3a0887d04a50a349531487b3263508723c46d2d0533cb1e",
+  "source_bytes": 2807266,
+  "text_sha256": "3655c72fc5abaeb54d83e93fe31f518a2dfd159bb220383b7a626abf7e25f008",
+  "text_chars": 74331
+ },
+ {
+  "doc_id": "hansen-natural-2010",
+  "company": "Hansen Natural",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/865752/000110465911011438/a11-2375_110k.htm",
+  "source_sha256": "69d9882fb2768f0ffc0ad4e7af7bde948b3edc20b967f27bd2b72826758cb141",
+  "source_bytes": 2361567,
+  "text_sha256": "e37d7dfc1ef0dd29a9bcee02e19e393617e80e1bfb8f22b11e1624ea0318c81c",
+  "text_chars": 103984
+ },
+ {
+  "doc_id": "kellogg-2009",
+  "company": "Kellogg",
+  "fiscal_year": 2009,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/55067/000119312510042654/d10k.htm",
+  "source_sha256": "e4f54043b95b0299f477aec1dcd3c985d7f0816bf4aecb10789906ee84520b21",
+  "source_bytes": 1566798,
+  "text_sha256": "7d9a2d82ba38b85a1023a9765ef796c172d50de650fa6c29ce5b582d435f27d2",
+  "text_chars": 62756
+ },
+ {
+  "doc_id": "tyson-foods-2010",
+  "company": "Tyson Foods",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/100493/000119312510265708/d10k.htm",
+  "source_sha256": "1acca7a597b98c5751a1d2f377735d9bcf2ed2c4a57d7ea38f99485af6075fae",
+  "source_bytes": 2760648,
+  "text_sha256": "a7667a7ad937ab2a92f59cf960a7b0e26905230b657e0d42caa4ed1de40ae52c",
+  "text_chars": 67669
+ },
+ {
+  "doc_id": "pilgrim-s-pride-2010",
+  "company": "Pilgrim's Pride",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/802481/000119312511032579/d10k.htm",
+  "source_sha256": "a5ccd1c37959a5006bca7b40b51e7c3ad1c07b4ba66b4c9c123fc34c41dab81f",
+  "source_bytes": 2671249,
+  "text_sha256": "51a97faf1a5a8d8f9d838249b681888368051f304fd47375efcc1bbc851995b5",
+  "text_chars": 86009
+ },
+ {
+  "doc_id": "coca-cola-enterprises-2010",
+  "company": "Coca-Cola Enterprises",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1491675/000119312511033197/d10k.htm",
+  "source_sha256": "7da99b346140ed13fb20844a826c375417856290f4ac568fd97a3c72e2f977e3",
+  "source_bytes": 1839271,
+  "text_sha256": "baf477310dc545d6717a1bc3de5fbd9aabf20cff3589e5020b2f3f4967111198",
+  "text_chars": 21426
+ },
+ {
+  "doc_id": "hershey-2010",
+  "company": "Hershey",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/47111/000119312511039789/d10k.htm",
+  "source_sha256": "ff6e3704fbe43bd176fb13d863537b3a6c8b03020d3852061295d9eab0cd481b",
+  "source_bytes": 1960427,
+  "text_sha256": "0315c13c3f3add821c67fb62ce921abd5dabb9470891bb703a27cf846270152a",
+  "text_chars": 109968
+ },
+ {
+  "doc_id": "pepsico-2010",
+  "company": "PepsiCo",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/77476/000119312511040427/d10k.htm",
+  "source_sha256": "f8d335118cd06fe17c430be48633096a2b244385af87142a12c5d56a72fc924a",
+  "source_bytes": 2395498,
+  "text_sha256": "897b0e9de3e326b9539d31e8fd28a31a758c1bdb05213325e798d7fbb5ba1a79",
+  "text_chars": 309769
+ },
+ {
+  "doc_id": "kraft-foods-2010",
+  "company": "Kraft Foods",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312511048979/d10k.htm",
+  "source_sha256": "9012c4a59ca9226a013cc3cebafed57924dfc47379ed1f0684b6c04d8331f7ff",
+  "source_bytes": 2541496,
+  "text_sha256": "62e3770e39b73d5b9abd82e71c1d6c4248daf882047033ccfcd512e49d941d76",
+  "text_chars": 134894
+ },
+ {
+  "doc_id": "dean-foods-2010",
+  "company": "Dean Foods",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/931336/000119312511052076/d10k.htm",
+  "source_sha256": "27f91103470c6a30694fe87ad04d4d23a49cea3063df919de67d4df2c1e87149",
+  "source_bytes": 2507124,
+  "text_sha256": "9fd309d3d9b4f3e099b782843ff7573c195f5c78d206f211b72bf50a56c2ed71",
+  "text_chars": 181693
+ },
+ {
+  "doc_id": "dr-pepper-snapple-2010",
+  "company": "Dr Pepper Snapple",
+  "fiscal_year": 2010,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1418135/000144530511000302/dps2010123110k.htm",
+  "source_sha256": "24ba243b6cb13543dd35b9ab8467ce08adc4d32aa0f9758f3b89c0eabf5af3ac",
+  "source_bytes": 3972198,
+  "text_sha256": "e1375cd89c44eed2172385c7eca94cbc21e31f88e2dd71040d6f6dcd39649720",
+  "text_chars": 110847
+ },
+ {
+  "doc_id": "post-holdings-2012",
+  "company": "Post Holdings",
+  "fiscal_year": 2012,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1530950/000153095012000254/postfy201210-k.htm",
+  "source_sha256": "0fb663eaf24e9e1d50fb479d2e940b28403de8741e08f9c6283f6223e0992d05",
+  "source_bytes": 2702448,
+  "text_sha256": "cd2a9d6533e216542d07a4cd459228e63b4f165be18780aea37c30ecd3e754cb",
+  "text_chars": 46439
+ },
+ {
+  "doc_id": "kraft-heinz-2015",
+  "company": "Kraft Heinz",
+  "fiscal_year": 2015,
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/khc10k1316.htm",
+  "source_sha256": "555c4602a5ab0c0b5826a1a334ab141ecbf812ee61c03b2efeb3fa0dec4db3f1",
+  "source_bytes": 5721366,
+  "text_sha256": "fc9b6298241d6e8ee049a0b320b7acf3f3f2b5aff50875d72d90483ddf6d33a2",
+  "text_chars": 101277
+ }
+]

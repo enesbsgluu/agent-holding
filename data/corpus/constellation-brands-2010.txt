@@ -1,0 +1,2438 @@
+# Constellation Brands - Form 10-K FY2010 - Item 7 MD&A
+# source: https://www.sec.gov/Archives/edgar/data/16918/000095012310040629/l39498e10vk.htm
+
+Item 7. Management's Discussion and Analysis of Financial Condition and Results of Operation.
+
+Overview
+
+The Company is the world's leading wine company with a broad portfolio of consumer-preferred
+premium wine brands complemented by spirits, imported beer and other select beverage alcohol
+products. The Company continues to supply imported beer in the United States ("U.S.") through its
+investment in a joint venture with Grupo Modelo, S.A.B. de C.V. This imported beers joint venture
+operates as Crown Imports LLC and is referred to hereinafter as "Crown Imports." The Company is
+the leading premium wine company in the U.S.; a leading producer and exporter of wine from
+Australia and New Zealand; the leading producer and marketer of wine in Canada; and a major
+supplier of beverage alcohol in the United Kingdom ("U.K."). Through its investment in a joint
+venture with Punch Taverns plc, the Company has an interest in a U.K. wholesale business ("Matthew
+Clark"), which is the U.K.'s leading independent premier drinks wholesaler serving the on-trade
+drinks industry.
+
+In connection with the Company's divestiture of its value spirits business and the integration
+of the retained spirits brands into the Constellation Wines business (see "Divestitures in Fiscal
+2010, Fiscal 2009 and Fiscal 2008" below), the Company changed its internal management financial
+reporting on May 1, 2009, to consist of two business divisions: Constellation Wines and Crown
+Imports. Accordingly, the Company now reports its operating results in three segments:
+Constellation Wines (branded wine, spirits and other), Corporate Operations and Other, and Crown
+Imports (imported beer). Prior to the divestiture of the value spirits business, the Company's
+internal management financial reporting included the Constellation Spirits business division.
+Amounts included in the Corporate Operations and Other segment consist of general corporate
+administration and finance expenses. These amounts include costs of executive management,
+corporate development, corporate finance, human resources, internal audit, investor relations,
+legal, public relations, global information technology and global supply chain. Any costs incurred
+at the corporate office that are applicable to the segments are allocated to the appropriate
+segment. The amounts included in the Corporate Operations and Other segment are general costs that
+are applicable to the consolidated group and are therefore not allocated to the other reportable
+segments. All costs reported within the Corporate Operations and Other segment are not included in
+the chief operating decision maker's evaluation of the operating income performance of the other
+reportable segments.
+
+25
+
+Table of Contents
+
+In addition, the Company excludes acquisition-related integration costs, restructuring
+charges and unusual items that affect comparability from its definition of operating income for
+segment purposes as these items are not reflective of normal continuing operations of the segments.
+The Company excludes these items as segment operating performance and segment management
+compensation is evaluated based upon a normalized segment operating income. As such, the
+performance measures for incentive compensation purposes for segment management do not include the
+impact of these items.
+
+The Company's business strategy is to remain focused on consumer-preferred premium wine
+brands, complemented by premium spirits and imported beers. The Company intends to continue to
+focus on growing premium product categories and expects to capitalize on its size and scale in the
+marketplace to profitably grow the business. During Fiscal 2010 (as defined below), the Company
+began implementation of a strategic project to consolidate its U.S. distributor network in key
+markets and create a new go-to-market strategy designed to focus the full power of its U.S. wine
+and spirits portfolio in order to improve alignment of dedicated, selling resources which is
+expected to drive organic growth. The Company believes that this is the right strategy to take in
+order to position the Company for future growth in a consolidating market. The Company remains
+committed to its long-term financial model of growing sales, expanding margins, increasing cash
+flow and reducing borrowings to achieve earnings per share growth and improve return on invested
+capital.
+
+Worldwide and domestic economies are experiencing adverse conditions, and economic and
+consumer conditions in the Company's key markets, and on a global basis, remain challenging.
+Accordingly, the current competitive environment in the marketplace remains intense. While the
+global credit and capital markets may be showing signs of improvement, the global economic
+situation has or could adversely affect the Company's major suppliers, distributors and retailers.
+The inability of suppliers, distributors or retailers to conduct business or to access liquidity
+could adversely impact the Company's business and financial performance. In order to mitigate the
+impact of these challenging conditions, the Company continues to focus on improving operating
+efficiencies, containing costs, optimizing cash flow, reducing borrowings and increasing return on
+invested capital. The Company has also maintained adequate liquidity to meet current obligations
+and fund capital expenditures. However, changing conditions in the worldwide and domestic
+economies could have a material impact on the Company's business, liquidity, financial condition
+and results of operations.
+
+Marketing, sales and distribution of the Company's products are managed on a geographic basis
+in order to fully leverage leading market positions within each core market. Market dynamics and
+consumer trends vary significantly across the Company's five core markets (U.S., Canada, U.K.,
+Australia and New Zealand) within the Company's three geographic regions (North America, Europe and
+Australia/New Zealand). Within North America, the Company offers a range of beverage alcohol
+products across the branded wine and spirits and, through Crown Imports, imported beer categories
+in the U.S. Within the Company's remaining geographies, the Company offers primarily branded wine.
+
+The environment for the Company's products is competitive in each of the Company's core
+markets, due, in part, to industry and retail consolidation. In particular, the U.K. and
+Australian markets are highly competitive, as further described below.
+
+The U.K. wine market is primarily an import market with Australian wines comprising
+approximately one-fifth of all wine sales in the U.K. off-premise business. The Australian wine
+market is primarily a domestic market. The Company has leading share positions in the Australian
+wine category in both the U.K. and Australian markets.
+
+26
+
+Table of Contents
+
+Due to competitive conditions in the U.K. and Australia, it has been difficult for the Company
+in recent fiscal periods to recover certain cost increases, in particular, the duty increases in
+the U.K. which have been imposed at least annually for the past several years. In the U.K.,
+significant consolidation at the retail level has resulted in a limited number of large retailers
+controlling a significant portion of the off-premise wine business. The continuing surplus of
+Australian wine has made and continues to make very low cost bulk wine available to these U.K.
+retailers which has allowed certain of these large retailers to create and build private label
+brands in the Australian wine category. Periodically, the Company has implemented price increases
+in the U.K. and Australia in an effort to cover certain cost increases, including the U.K. duty
+increases, and to improve profitability; however, the concentrated retail environment, competition
+from private label causing deterioration of retail pricing, foreign exchange volatility and a
+challenging economic environment have all contributed to declining gross margins for the Company's
+U.K. and Australian businesses for the year ended February 28, 2010 ("Fiscal 2010"). The Company
+has recently shifted its strategy within these markets to address some of these long-term
+challenges, including tightening of the portfolio focus, increasing efficiencies, reducing costs
+and improving cash generation.
+
+The three years prior to the calendar 2007 Australian grape harvest were all years of record
+Australian grape harvests which contributed to the current surplus of Australian bulk wine. The
+calendar 2007 Australian grape harvest was significantly lower than the calendar 2006 Australian
+grape harvest as a result of an ongoing drought and late spring frosts in several regions. As a
+result of various conditions surrounding the calendar 2008 Australian grape harvest, the Company
+previously expected the supply of wine to continue to move toward balance with demand. However,
+the calendar 2008 Australian grape harvest was higher than expected. Although the calendar 2009
+Australian grape harvest came in lower than the calendar 2008 Australian grape harvest and the
+calendar 2010 Australian grape harvest is expected to come in lower than the calendar 2009 harvest,
+the total intake continues to exceed the current annual global demand for Australian wine products.
+Accordingly, the current Australian bulk wine surplus and related intense competitive conditions
+in the U.K. and Australian markets are not expected to subside in the near term. In the U.S.,
+while the calendar 2009 grape harvest was larger than the calendar 2008 grape harvest, the Company
+continues to expect the overall supply of wine to remain generally in balance with demand within
+the U.S.
+
+In the fourth quarter of fiscal 2010, pursuant to the Company's accounting policy, the Company
+performed its annual review of indefinite lived intangible assets for impairment. The Company
+determined that certain trademarks associated primarily with the Constellation Wines segment's
+Australian reporting unit were impaired largely due to lower revenue and profitability associated
+with products incorporating these assets included in long-term financial forecasts developed as
+part of the strategic planning cycle conducted during the Company's fourth quarter. The Company
+measured the amount of impairment by calculating the amount by which the carrying value of these
+assets exceeded their estimated fair values, which were based on projected discounted cash
+flows. As a result of this review, the Company recorded impairment losses of $103.2 million, which
+are included in impairment of intangible assets and goodwill on the Company's Consolidated
+Statements of Operations.
+
+In addition, in the third quarter of fiscal 2010, in connection with the Company's review of
+its equity method investments for other-than-temporary impairment, the Company determined that its
+Constellation Wines segment's international equity method investment, Ruffino S.r.l. ("Ruffino"),
+was impaired primarily due to a decline in revenue and profit forecasts for this international
+equity method investee combined with an unfavorable foreign exchange movement between
+the Euro and the U.S. Dollar. The Company measured the amount of impairment by calculating the
+amount by which the carrying value of its investment exceeded its estimated fair value, based on
+projected discounted cash flows of this equity method investee. As a result of this review,
+the Company recorded an impairment loss of $25.4 million in equity in earnings of equity method
+investees on the Company's Consolidated Statements of Operations.
+
+27
+
+Table of Contents
+
+For Fiscal 2010, the Company's net sales decreased 8% over the year ended February 28, 2009
+("Fiscal 2009"), primarily due to the divestitures of certain lower margin value businesses (see
+"Divestitures in Fiscal 2010, Fiscal 2009 and Fiscal 2008" below), predominantly the value spirits
+business, a decrease in U.S. branded wine net sales and an unfavorable year-over-year foreign
+currency translation impact. The decrease in the U.S. branded wine net sales was due primarily to
+the Company's fourth quarter of fiscal 2010 strategic decision to assist U.S. distributors in
+reducing their higher than average inventory levels. The higher inventory levels resulted
+primarily from a planned build in inventory levels during the second quarter of fiscal 2010 in
+advance of the September 1, 2009, U.S. distributor transition program. These actions had the
+planned effect of moving a portion of third quarter of fiscal 2010 sales into the second quarter of
+fiscal 2010. However, during the third quarter of fiscal 2010, distributor depletions were not as
+strong as expected. As a result, U.S. distributor inventory levels were higher than expected at
+the end of the third quarter of fiscal 2010. As such, the Company, in collaboration with certain
+of its newly contracted U.S. distributors, did not require these distributors to purchase the
+original contracted amount during the fourth quarter of fiscal 2010. The Company estimated that
+this decision unfavorably impacted the U.S. branded wine net sales by approximately $60 to $70
+million. The Company's Fiscal 2010 operating income increased significantly over Fiscal 2009,
+primarily due to a decrease in unusual items, which consist of certain amounts that are excluded by
+management in their evaluation of the results of each operating segment, partially offset by lower
+operating income in the Company's Constellation Wines segment. The decrease in unusual items for
+Fiscal 2010 resulted predominantly from lower impairment losses and a decrease in costs recognized
+in connection with the Company's various restructuring plans. The decrease in the Constellation
+Wines segment's operating income was primarily due to the loss of operating income in connection
+with the divestitures and the lower U.S. branded wine net sales discussed above. Net income for
+Fiscal 2010 increased significantly over Fiscal 2009 primarily due to the items discussed above
+combined with lower interest expense and a reduction in the Company's effective tax rate.
+
+The following discussion and analysis summarizes the significant factors affecting (i)
+consolidated results of operations of the Company for Fiscal 2010 compared to Fiscal 2009, and
+Fiscal 2009 compared to the year ended February 29, 2008 ("Fiscal 2008"), and (ii) financial
+liquidity and capital resources for Fiscal 2010. This discussion and analysis also identifies
+certain acquisition-related integration costs, restructuring charges and unusual items expected to
+affect consolidated results of operations of the Company for the year ending February 28, 2011
+("Fiscal 2011"). References to base branded wine gross profit and base business gross profit
+exclude the impact of (i) branded wine acquired in the BWE Acquisition (as defined below) and (ii)
+branded wine divested of in the Almaden and Inglenook and the Pacific Northwest Business
+divestitures, as appropriate. This discussion and analysis should be read in conjunction with the
+Company's consolidated financial statements and notes thereto included herein.
+
+Divestitures in Fiscal 2010, Fiscal 2009 and Fiscal 2008
+
+U.K. Cider Business
+
+In January 2010, the Company sold its U.K. cider business for cash proceeds of £45.0 million
+($73.2 million), net of direct costs to sell, subject to post-closing adjustments. This
+transaction is consistent with the Company's strategic focus on premium higher-growth,
+higher-margin wine, beer and spirits brands. In connection with this divestiture, the Company's
+Constellation Wines segment recorded a gain of $11.2 million for Fiscal 2010 which is included in
+selling, general and administrative expenses on the Company's Consolidated Statements of
+Operations.
+
+28
+
+Table of Contents
+
+Value Spirits Business
+
+In March 2009, the Company sold its value spirits business for $336.4 million, net of direct
+costs to sell. The Company received $276.4 million, net of direct costs to sell, in cash proceeds
+and a note receivable for $60.0 million in connection with this divestiture. Subsequent to
+February 28, 2010, the Company received full payment of the note receivable. The Company retained
+certain premium spirits brands, including SVEDKA Vodka, Black Velvet Canadian Whisky and Paul
+Masson Grande Amber Brandy. This transaction is consistent with the Company's strategic focus on
+premium, higher growth and higher margin brands in its portfolio. In connection with the
+classification of the value spirits business as an asset group held for sale as of February 28,
+2009, the Company's Constellation Wines segment recorded a loss of $15.6 million in the fourth
+quarter of fiscal 2009, primarily related to asset impairments. In the first quarter of fiscal
+2010, the Company's Constellation Wines segment recognized a net gain of $0.2 million, which
+included a gain on settlement of a postretirement obligation of $1.0 million, partially offset by
+an additional loss of $0.8 million. These amounts are included in selling, general and
+administrative expenses on the Company's Consolidated Statements of Operations.
+
+Pacific Northwest Business
+
+In June 2008, the Company sold certain businesses consisting of several California wineries
+and wine brands acquired in the BWE Acquisition, as well as certain wineries and wine brands from
+the states of Washington and Idaho (collectively, the "Pacific Northwest Business") for cash
+proceeds of $204.2 million, net of direct costs to sell. In addition, if certain objectives are
+achieved by the buyer, the Company could receive up to an additional $25.0 million in cash
+payments. This transaction contributes to the Company's streamlining of its U.S. wine portfolio by
+eliminating brand duplication and reducing excess production capacity. In connection with this divestiture,
+the Company's Constellation Wines segment recorded a loss of $23.2 million for Fiscal 2009, which
+included a loss on business sold of $15.8 million and losses on contractual obligations of $7.4
+million. The loss of $23.2 million is included in selling, general and administrative expenses on
+the Company's Consolidated Statements of Operations.
+
+Almaden and Inglenook
+
+In February 2008, as part of ongoing efforts to increase focus on premium wine offerings in
+the U.S., the Company sold its lower margin value-priced wine brands, Almaden and Inglenook, and
+certain other assets for cash proceeds of $133.5 million, net of direct costs to sell. In
+connection with this divestiture, the Company's Constellation Wines segment recorded a loss of
+$27.8 million for Fiscal 2008, which is included in selling, general and administrative expenses on
+the Company's Consolidated Statements of Operations.
+
+Acquisitions in Fiscal 2008
+
+Acquisition of BWE
+
+On December 17, 2007, the Company acquired all of the issued and outstanding capital stock of
+Beam Wine Estates, Inc. ("BWE"), an indirect wholly-owned subsidiary of Fortune Brands, Inc.,
+together with BWE's subsidiaries: Atlas Peak Vineyards, Inc., Buena Vista Winery, Inc., Clos du
+Bois, Inc., Gary Farrell Wines, Inc. and Peak Wines International, Inc. (the "BWE Acquisition").
+As a result of the BWE Acquisition, the Company acquired the U.S. wine portfolio of Fortune Brands,
+Inc., including certain wineries, vineyards or interests therein in the State of California, as
+well as various super-premium and fine California wine brands including Clos du Bois and Wild
+Horse. As previously discussed, in June 2008, the Company sold certain assets acquired in the BWE
+Acquisition in connection with the divestiture of the Pacific Northwest Business.
+
+29
+
+Table of Contents
+
+The BWE Acquisition supports the Company's strategy of strengthening its portfolio with
+fast-growing super-premium and above wines. The BWE Acquisition strengthens the Company's position
+as the leading wine company in the world and the leading premium wine company in the U.S.
+
+Total consideration paid in cash for the BWE Acquisition was $877.3 million. In addition, the
+Company incurred direct acquisition costs of $1.4 million. The purchase price was financed with
+the net proceeds from the Company's December 2007 Senior Notes (as defined below) and revolver
+borrowings under the Company's June 2006 Credit Agreement, as amended in February 2007 and November
+2007 (as defined below). The results of operations of the BWE business are reported in the
+Constellation Wines segment and are included in the consolidated results of operations of the
+Company from the date of acquisition.
+
+Acquisition of Svedka
+
+On March 19, 2007, the Company acquired the SVEDKA Vodka brand ("SVEDKA") in connection with
+the acquisition of Spirits Marque One LLC and related business (the "SVEDKA Acquisition"). SVEDKA
+is a premium Swedish vodka and has become the fastest growing major premium spirits brand in the
+world. At the time of the acquisition, SVEDKA was the fifth largest imported vodka in the U.S.
+and, since the date of the acquisition, SVEDKA has become the third largest imported vodka in the
+U.S. In addition, at the time of the acquisition, the SVEDKA Acquisition supported the Company's
+strategy of expanding the Company's premium spirits business and provided a
+foundation from which the Company looked to leverage its existing and future premium spirits
+portfolio for growth. In addition, SVEDKA complemented the Company's then existing portfolio of
+super-premium and value vodka brands by adding a premium vodka brand that had experienced and
+continues to experience rapid growth.
+
+Total consideration paid in cash for the SVEDKA Acquisition was $385.8 million. In addition,
+the Company incurred direct acquisition costs of $1.3 million. The purchase price was financed
+with revolver borrowings under the Company's June 2006 Credit Agreement, as amended in February
+2007. The results of operations of the SVEDKA business are reported in the Constellation Wines
+segment and are included in the consolidated results of operations of the Company from the date of
+acquisition.
+
+Equity Method Investments in Fiscal 2008
+
+Investment in Matthew Clark
+
+On April 17, 2007, the Company and Punch Taverns plc ("Punch") commenced operations of a joint
+venture for the U.K. wholesale business ("Matthew Clark"). The U.K. wholesale business was
+formerly owned entirely by the Company. Under the terms of the arrangement, the Company and Punch,
+directly or indirectly, each have a 50% voting and economic interest in Matthew Clark. The joint
+venture reinforces Matthew Clark's position as the U.K.'s
+leading independent premier drinks
+wholesaler serving the on-trade drinks industry. The Company received $185.6 million of cash
+proceeds from the formation of the joint venture.
+
+Upon formation of the joint venture, the Company discontinued consolidation of the U.K.
+wholesale business and accounts for the investment in Matthew Clark under the equity method.
+Accordingly, the results of operations of Matthew Clark are included in equity in earnings of
+equity method investees on the Company's Consolidated Statements of Operations from the date of
+investment.
+
+The Company recorded an impairment of its investment in Matthew Clark during the fourth
+quarter of fiscal 2009. This impairment loss of $30.1 million is included in equity in earnings of
+equity method investees on the Company's Consolidated Statements of Operations.
+
+30
+
+Table of Contents
+
+Results of Operations
+
+Fiscal 2010 Compared to Fiscal 2009
+
+Net Sales
+
+The following table sets forth the net sales (in millions of dollars) by operating segment of
+the Company for Fiscal 2010 and Fiscal 2009.
+
+Fiscal 2010 Compared to Fiscal 2009
+
+Net Sales
+
+% (Decrease)
+
+2010
+
+2009
+
+Increase
+
+Constellation Wines:
+
+Branded wine
+
+$
+2,928.0
+
+$
+3,015.3
+
+(3
+)%
+
+Spirits
+
+223.9
+
+418.7
+
+(47
+)%
+
+Other
+
+212.9
+
+220.6
+
+(3
+)%
+
+Constellation Wines net sales
+
+3,364.8
+
+3,654.6
+
+(8
+)%
+
+Crown Imports net sales
+
+2,256.2
+
+2,395.4
+
+(6
+)%
+
+Consolidations and eliminations
+
+(2,256.2
+)
+
+(2,395.4
+)
+
+6
+%
+
+Consolidated Net Sales
+
+$
+3,364.8
+
+$
+3,654.6
+
+(8
+)%
+
+Net sales for Fiscal 2010 decreased to $3,364.8 million from $3,654.6 million for Fiscal
+2009, a decrease of $289.8 million, or (8%). This decrease resulted primarily from a decrease in
+spirits net sales of $194.8 million, a decrease in U.S. branded wine net sales of $87.2 million and
+an unfavorable year-over-year foreign currency translation impact of $74.1 million. The decrease in
+spirits net sales resulted predominantly from the divestiture of the value spirits business. As
+discussed previously, the decrease in U.S. branded wine net sales was due primarily to the
+Company's strategic decision in the fourth quarter of fiscal 2010 to work with certain of its U.S.
+distributors to reduce their U.S. branded wine inventory levels.
+
+Constellation Wines
+
+Net sales for Constellation Wines decreased to $3,364.8 million for Fiscal 2010 from $3,654.6
+million in Fiscal 2009, a decrease of $289.8 million, or (8%). Branded wine net sales decreased
+$87.3 million primarily due to the decrease in U.S. branded wine net sales of $87.2 million and an
+unfavorable year-over-year foreign currency translation impact of $56.2 million, partially offset
+by $37.1 million of U.K. branded wine growth on a constant currency basis. The decrease in U.S.
+branded wine net sales was driven primarily by the Company's strategic decision, in collaboration
+with certain of its newly contracted U.S. distributors, to not require these distributors to
+purchase the originally contracted branded wine amounts during the fourth quarter of fiscal 2010.
+As previously mentioned, the Company estimates that this decision negatively impacted U.S. branded
+wine net sales by approximately $60 to $70 million. The Company expects this strategic decision
+will help its U.S. distributors improve depletion trends and consumer takeaway as distributor cost
+savings associated with carrying lower levels of inventory will be reinvested by the U.S.
+distributors in additional marketing and promotional programming behind the Constellation Wines
+U.S. branded wine portfolio. The increase in U.K. branded wine net sales on a constant currency
+basis was driven primarily by volume growth of lower priced products. Spirits net sales decreased $194.8 million primarily due to a decrease in net sales of $230.0
+million in connection with the divestitures of the value spirits business and a Canadian distilling
+facility, partially offset by growth within the retained spirits brands which was driven largely by
+volume growth of SVEDKA Vodka. Other net sales decreased $7.7 million primarily due to an
+unfavorable year-over-year foreign currency translation impact.
+
+31
+
+Table of Contents
+
+Crown Imports
+
+As this segment is eliminated in consolidation, see "Equity in Earnings of Equity Method
+Investees" below for a discussion of Crown Imports' net sales, gross profit, selling, general and
+administrative expenses, and operating income.
+
+Gross Profit
+
+The Company's gross profit decreased to $1,144.8 million for Fiscal 2010 from $1,230.0 million
+for Fiscal 2009, a decrease of $85.2 million, or (7%). This decrease was primarily due to a
+decrease in gross profit of $78.3 million related to the divestitures of certain lower margin
+businesses, primarily the value spirits business, a decrease in gross profit on a constant currency
+basis in the Australian and U.K. businesses of $48.1 million, and a decrease in U.S. base business
+gross profit of $36.4 million, partially offset by a reduction of $94.9 million in unusual items,
+which consist of certain amounts that are excluded by management in their evaluation of the results
+of each operating segment. The decrease in the Australian and U.K. gross profit was due largely to
+the flow through of higher Australian calendar 2008 harvest costs and an unfavorable mix of sales
+towards lower margin products. The decrease in U.S. base business gross profit was largely due to
+the lower net sales to certain U.S. distributors. The lower unusual items was primarily due to a
+decrease in inventory write-downs of $92.2 million in Fiscal 2010 compared to Fiscal 2009 due
+largely to (i) inventory write-downs of $53.9 million recorded in Fiscal 2009 in connection with
+the Company's plan (announced in August 2008) to sell certain assets and implement operational
+changes designed to improve the efficiencies and returns associated with the Australian business,
+primarily by consolidating certain winemaking and packaging operations and reducing the Company's
+overall grape supply due to reduced capacity needs resulting from a streamlining of the Company's
+product portfolio (the "Australian Initiative") and (ii) a loss of $37.0 million on the adjustment
+of certain inventory, primarily Australian, related to prior years.
+
+Gross profit as a percent of net sales increased to 34.0% for Fiscal 2010 from 33.7% for
+Fiscal 2009 primarily due to the lower unusual items, partially offset by the decrease in the
+Australian and U.K. businesses gross profit resulting primarily from the flow through of higher
+Australian calendar 2008 harvest costs and the unfavorable mix of
+sales towards lower margin
+products.
+
+32
+
+Table of Contents
+
+Selling, General and Administrative Expenses
+
+Selling, general and administrative expenses decreased to $682.3 million for Fiscal 2010 from
+$823.8 million for Fiscal 2009, a decrease of $141.5 million, or (17.2%). This decrease was due to
+a decrease of $143.6 million in the Constellation Wines segment and a $5.8 million decrease in
+unusual items, which consist of certain amounts that are excluded by management in their evaluation
+of the results of each operating segment, partially offset by an increase in the Corporate
+Operations and Other segment of $7.9 million. The decrease in the Constellation Wines segment's
+selling, general and administrative expenses was primarily due to decreases in general and
+administrative expenses of $55.2 million, selling expenses of $44.9 million and advertising
+expenses of $43.2 million. These decreases are largely attributable to (i) the divestitures of
+certain lower margin value businesses; (ii) cost savings in connection with the Company's various
+restructuring activities; (iii) planned reductions in marketing and advertising spend; and (iv)
+an overlap of prior year losses on foreign currency transactions. The
+decrease in unusual items
+was primarily due to the recognition in Fiscal 2010 of (i) a loss of $34.3 million on the
+contractual obligation created by the notification by the 9.9% shareholder of Ruffino to exercise
+the option to put its entire equity interest in Ruffino to the Company for a specified minimum
+value of €23.5 million ($32.1 million as of February 28, 2010); (ii) $34.9 million of other costs
+in connection with the Company's plan (announced in April 2009) to simplify its business, increase
+efficiencies and reduce its cost structure on a global basis (the "Global Initiative"); and (iii)
+a gain of $11.2 million in connection with the January 2010 sale of the U.K. cider business. These
+items were more than offset by the unusual items recognized in Fiscal 2009 consisting primarily of
+the recognition of losses of $23.2 million and $15.6 million in connection with the June 2008 sale
+of the Pacific Northwest Business and the loss, primarily on assets held for sale, in connection
+with the March 2009 sale of the value spirits business, respectively, and $16.0 million of costs in
+connection with the Company's plan (announced in August 2006) to invest in new distribution and
+bottling facilities in the U.K. and to streamline certain Australian wine operations (collectively,
+the "Fiscal 2007 Wine Plan"). The increase in the Corporate Operations and Other segment's
+selling, general and administrative expenses was due to an increase in general and administrative
+expenses resulting primarily from the Company's initiative to implement a comprehensive, multi-year
+program to strengthen and enhance the Company's global business capabilities and processes through
+the creation of an integrated technology platform to improve the accessibility of information and
+visibility of global data ("Project Fusion").
+
+Selling, general and administrative expenses as a percent of net sales decreased to 20.3% for
+Fiscal 2010 as compared to 22.5% for Fiscal 2009 primarily due to cost savings in connection with
+the Company's various restructuring activities, the planned reductions in marketing and advertising
+spend and the overlap of prior year losses on foreign currency
+transactions.
+
+Impairment of Intangible Assets and Goodwill
+
+During Fiscal 2010, the Company recorded impairment losses of $103.2 million, consisting of
+impairment of certain trademarks related primarily to its Constellation Wines segment's
+Australian reporting unit as more fully discussed in the Overview above. During Fiscal 2009, the
+Company recorded impairment losses of $300.4 million, consisting of impairments of goodwill and
+certain trademarks of $252.8 million and $47.6 million, respectively, related primarily to
+its Constellation Wines segment's U.K. reporting unit.
+
+33
+
+Table of Contents
+
+Restructuring Charges
+
+The Company recorded $47.6 million of restructuring charges for Fiscal 2010 associated
+primarily with the Company's Global Initiative and Australian Initiative. Restructuring charges
+included $25.0 million of employee termination benefit costs, $7.6 million of contract termination
+costs, $1.6 million of facility consolidation/relocation costs, and $13.4 million of impairment
+charges on assets sold or held for sale in Australia. The Company recorded $68.0 million of
+restructuring charges for Fiscal 2009 associated primarily with the Company's Australian
+Initiative.
+
+In addition, the Company incurred additional costs for Fiscal 2010 and Fiscal 2009 in
+connection with the Company's restructuring and acquisition-related integration plans. Total costs
+incurred in connection with these plans for Fiscal 2010 and Fiscal 2009 are as follows:
+
+Fiscal
+
+2010
+
+2009
+
+(in millions)
+
+Cost of Product Sold
+
+Accelerated depreciation
+
+$
+17.7
+
+$
+11.2
+
+Inventory write-downs
+
+$
+1.6
+
+$
+56.8
+
+Other
+
+$
+4.7
+
+$
+-
+
+Selling, General and Administrative Expenses
+
+Other costs
+
+$
+42.4
+
+$
+24.2
+
+Impairment of Intangible Assets
+
+$
+-
+
+$
+22.2
+
+Restructuring Charges
+
+$
+47.6
+
+$
+68.0
+
+Acquisition-Related Integration Costs (see below)
+
+$
+0.2
+
+$
+8.2
+
+The Company expects to incur the following costs in connection with its restructuring and
+acquisition-related integration plans for Fiscal 2011:
+
+Expected
+
+Fiscal
+
+2011
+
+(in millions)
+
+Cost of Product Sold
+
+Accelerated depreciation
+
+$
+5.2
+
+Other
+
+$
+0.3
+
+Selling, General and Administrative Expenses
+
+Other costs
+
+$
+7.6
+
+Restructuring Charges
+
+$
+31.4
+
+Acquisition-Related Integration Costs
+
+$
+0.3
+
+34
+
+Table of Contents
+
+Acquisition-Related Integration Costs
+
+Acquisition-related integration costs decreased to $0.2 million for Fiscal 2010 from $8.2
+million for Fiscal 2009. Acquisition-related integration costs for Fiscal 2010 consisted of
+facilities and other one-time costs recorded primarily in connection with the Company's Fiscal 2008
+Plan. The Fiscal 2008 Plan consists of (i) the Company's plans (announced in November 2007) to
+streamline certain of its international operations, including the consolidation of certain
+winemaking and packaging operations in Australia, the buy-out of certain grape processing and wine
+storage contracts in Australia, equipment relocation costs in Australia, and certain employee
+termination costs; (ii) certain other restructuring charges incurred during the third quarter of
+fiscal 2008 in connection with the consolidation of certain spirits production processes in the
+U.S.; and (iii) the Company's plans (announced in January 2008) to streamline certain of its
+operations in the U.S., primarily in connection with the restructuring and integration of the
+operations acquired in the BWE Acquisition. These initiatives are collectively referred to as the
+"Fiscal 2008 Plan." Acquisition-related integration costs for Fiscal 2009 consisted of costs
+recorded primarily in connection with the Company's Fiscal 2008 plan.
+
+Operating Income (Loss)
+
+The following table sets forth the operating income (loss) (in millions of dollars) by
+operating segment of the Company for Fiscal 2010 and Fiscal 2009.
+
+Fiscal 2010 Compared to Fiscal 2009
+
+Operating Income (Loss)
+
+% (Decrease)
+
+2010
+
+2009
+
+Increase
+
+Constellation Wines
+
+$
+654.9
+
+$
+691.4
+
+(5
+)%
+
+Corporate Operations and Other
+
+(94.7
+)
+
+(86.8
+)
+
+9
+%
+
+Crown Imports
+
+444.1
+
+504.1
+
+(12
+)%
+
+Consolidations and eliminations
+
+(444.1
+)
+
+(504.1
+)
+
+12
+%
+
+Total Operating Segments
+
+560.2
+
+604.6
+
+(7
+)%
+
+Acquisition-Related Integration Costs,
+
+Restructuring Charges
+
+and Unusual Items
+
+(248.7
+)
+
+(575.0
+)
+
+NM
+
+Consolidated Operating Income
+
+$
+311.5
+
+$
+29.6
+
+NM
+
+NM = Not Meaningful
+
+As a result of the factors discussed above, consolidated operating income increased to
+$311.5 million for Fiscal 2010 from $29.6 million for Fiscal 2009, an increase of $281.9 million.
+Acquisition-related integration costs, restructuring charges and unusual items of $248.7 million
+and $575.0 million for Fiscal 2010 and Fiscal 2009, respectively, consist of certain costs that are
+excluded by management in their evaluation of the results of each operating segment. These costs
+include:
+
+Fiscal
+
+2010
+
+2009
+
+(in millions)
+
+Cost of Product Sold
+
+Accelerated depreciation
+
+$
+17.7
+
+$
+11.2
+
+Flow through of inventory step-up
+
+8.4
+
+22.2
+
+Inventory write-downs
+
+1.6
+
+56.8
+
+Other
+
+4.7
+
+37.1
+
+Cost of Product Sold
+
+32.4
+
+127.3
+
+35
+
+Table of Contents
+
+Fiscal
+
+2010
+
+2009
+
+(in millions)
+
+Selling, General and Administrative Expenses
+
+Loss on contractual obligation from put option of
+
+Ruffino shareholder
+
+34.3
+
+-
+
+(Gain) loss on sale of nonstrategic business/assets
+
+(11.2
+)
+
+8.1
+
+Net (gain) loss on March 2009 sale of value
+spirits
+business
+
+(0.2
+)
+
+15.6
+
+Loss on sale of Pacific Northwest Business
+
+-
+
+23.2
+
+Other costs
+
+42.4
+
+24.2
+
+Selling, General and Administrative Expenses
+
+65.3
+
+71.1
+
+Impairment of Intangible Assets and Goodwill
+
+103.2
+
+300.4
+
+Restructuring Charges
+
+47.6
+
+68.0
+
+Acquisition-Related Integration Costs
+
+0.2
+
+8.2
+
+Acquisition-Related Integration Costs, Restructuring
+
+Charges and Unusual Items
+
+$
+248.7
+
+$
+575.0
+
+Equity in Earnings of Equity Method Investees
+
+The Company's equity in earnings of equity method investees increased to $213.6 million in
+Fiscal 2010 from $186.6 million in Fiscal 2009, an increase of $27.0 million, or 14%. This
+increase is primarily due to the recognition of a $25.4 million impairment loss recognized in
+Fiscal 2010 related to the Company's Constellation Wines segment's international equity method
+investment in Ruffino (as more fully discussed in the Overview above) as compared to $83.3 million
+of impairment losses recognized in Fiscal 2009. The increase in equity in earnings of equity
+method investees from lower impairment losses in Fiscal 2010 was partially offset by a decrease of
+$30.4 million in equity in earnings from the Company's Crown Imports joint venture.
+
+Net sales for Crown Imports decreased to $2,256.2 million for Fiscal 2010 from $2,395.4
+million for Fiscal 2009, a decrease of $139.2 million, or (6%). This decrease resulted primarily
+from lower volumes within the Crown Imports Mexican beer portfolio. Crown Imports gross profit
+decreased $59.0 million, or (8%), primarily due to these lower sales volumes and a contractual
+price increase in Mexican beer costs. Selling, general and administrative expenses increased $1.0
+million, primarily due to an increase in selling expenses as increased advertising spend by Crown
+Imports in connection with certain Fiscal 2010 national media programs was offset by contributions
+from the brand owner for this increased advertising spend in Fiscal 2010. Operating income
+decreased $60.0 million, or (12%), primarily due to these factors.
+
+Interest Expense, Net
+
+Interest expense, net of interest income of $10.4 million and $3.8 million, for Fiscal 2010
+and Fiscal 2009, respectively, decreased to $265.1 million for Fiscal 2010 from $323.0 million for
+Fiscal 2009, a decrease of $57.9 million, or (18%). This decrease was primarily due to lower
+average borrowings for Fiscal 2010 resulting predominantly from the repayment of a portion of the
+Company's outstanding borrowings using the proceeds from the sale of the value spirits business and
+the U.K. cider business.
+
+36
+
+Table of Contents
+
+Provision for Income Taxes
+
+The Company's effective tax rate for Fiscal 2010 of 61.7% was driven largely by (i) a
+nondeductible portion of the impairment loss related to certain
+trademarks of $93.7
+million, (ii) the recognition of nondeductible charges of $59.7 million related to the Company's
+Ruffino investment; and (iii) $37.5 million of taxes associated with the sale of the value spirits
+business, primarily related to the write-off of nondeductible goodwill; partially offset by a
+decrease in uncertain tax positions of $33.0 million in connection with the completion of various
+income tax examinations during Fiscal 2010. The Company's effective tax rate for Fiscal 2009 of
+(182.2%) was impacted primarily by (i) a nondeductible portion of the impairment losses related to
+goodwill, equity method investments and certain trademarks of $268.8 million, $83.3
+million and $23.6 million, respectively; (ii) the recognition of a valuation allowance of $67.4
+million against net operating losses primarily in Australia resulting largely from the Australian
+Initiative; and (iii) the recognition of income tax expense in connection with the gain on
+settlement of certain foreign currency economic hedges.
+
+Net (Loss) Income
+
+As a result of the above factors, net income increased to $99.3 million for Fiscal 2010 from a
+net loss of $301.4 million for Fiscal 2009, or $400.7 million.
+
+Fiscal 2009 Compared to Fiscal 2008
+
+Net Sales
+
+The following table sets forth the net sales (in millions of dollars) by operating segment of
+the Company for Fiscal 2009 and Fiscal 2008.
+
+Fiscal 2009 Compared to Fiscal 2008
+
+Net Sales
+
+% Increase
+
+2009
+
+2008
+
+(Decrease)
+
+Constellation Wines:
+
+Branded wine
+
+$
+3,015.3
+
+$
+3,016.9
+
+-
+
+Spirits
+
+418.7
+
+414.2
+
+1
+%
+
+Other
+
+220.6
+
+341.9
+
+(35
+)%
+
+Constellation Wines net sales
+
+3,654.6
+
+3,773.0
+
+(3
+)%
+
+Crown Imports net sales
+
+2,395.4
+
+2,391.0
+
+-
+
+Consolidations and eliminations
+
+(2,395.4
+)
+
+(2,391.0
+)
+
+-
+
+Consolidated Net Sales
+
+$
+3,654.6
+
+$
+3,773.0
+
+(3
+)%
+
+Net sales for Fiscal 2009 decreased to $3,654.6 million from $3,773.0 million for Fiscal
+2008, a decrease of $118.4 million, or (3%). This decrease was driven primarily by a reduction in
+wholesale and other net sales resulting largely from the accounting for the Matthew Clark
+investment under the equity method of accounting. A decrease in branded wine net sales due to the
+divestitures of the Almaden and Inglenook wine brands and the Pacific Northwest wine brands of
+$128.4 million and an unfavorable year-over-year foreign currency translation impact of $108.8
+million was partially offset by net sales of branded wine acquired in the BWE Acquisition of $147.3
+million and the Company's Fiscal 2008 initiative to reduce distributor wine inventory levels in the
+U.S.
+
+37
+
+Table of Contents
+
+The Company's Constellation Wines segment implemented a program to reduce distributor
+wine inventory levels in the U.S. during the first half of fiscal 2008, in response to the
+consolidation of distributors over the past few years and supply chain technology improvements. As
+distributors were looking to operate with lower levels of inventory while maintaining appropriate
+service levels to retailers, the Company has worked closely with its distributors to improve
+supply-chain efficiencies. The Company substantially completed its reduction of distributor wine
+inventory levels during the second quarter of fiscal 2008. This initiative had a significant
+impact on the Company's Fiscal 2008 financial performance, including a reduction of net sales of
+approximately $110 million.
+
+Constellation Wines
+
+Net sales for Constellation Wines decreased to $3,654.6 million for Fiscal 2009 from $3,773.0
+million in Fiscal 2008, a decrease of $118.4 million, or (3%). Branded wine net sales decreased
+$1.6 million primarily due to the decrease in net sales associated with the divestitures of the
+Almaden and Inglenook wine brands and the Pacific Northwest wine brands of $128.4 million and an
+unfavorable year-over-year foreign currency translation impact of $108.8 million substantially
+offset by the net sales of branded wine acquired in the BWE Acquisition of $147.3 million and the
+benefit from the distributor wine inventory reduction initiative discussed above. Spirits net
+sales increased $4.5 million primarily due to net sales growth within the Company's branded spirits portfolio, which was driven primarily by SVEDKA, partially offset by a
+decrease in contract production services net sales of $21.3 million resulting predominantly from
+the Company's August 2008 sale of a nonstrategic Canadian distilling facility. Other net sales
+decreased $121.3 million primarily due to the accounting for the Matthew Clark investment under the
+equity method of accounting.
+
+Crown Imports
+
+As this segment is eliminated in consolidation, see "Equity in Earnings of Equity Method
+Investees" below for a discussion of Crown Imports net sales, gross profit, selling, general and
+administrative expenses, and operating income.
+
+Gross Profit
+
+The Company's gross profit decreased to $1,230.0 million for Fiscal 2009 from $1,281.5 million
+for Fiscal 2008, a decrease of $51.5 million, or (4%). This decrease was driven primarily by an
+increase in unusual items, which consist of certain amounts that are excluded by management in their
+evaluation of the results of each operating segment, which were higher by $93.7 million in Fiscal
+2009 versus Fiscal 2008. This increase resulted predominantly from (i) an increase in inventory
+write-downs of $83.7 million in Fiscal 2009 in connection primarily with the Company's Australian
+Initiative of $53.9 million and a loss of $37.0 million on the adjustment of certain inventory,
+primarily Australian, related to prior years; and (ii) increased flow through of inventory
+step-up of $10.8 million associated primarily with the BWE Acquisition. The Constellation Wines
+segment's gross profit increased $42.2 million primarily due to higher U.S. base branded wine gross
+profit resulting largely from increased gross profit of $69.5 million due to the BWE Acquisition
+and the benefit from the Company's Fiscal 2008 distributor wine inventory reduction initiative,
+partially offset by reduced gross profit in the U.K. largely attributed to the increasing duty and
+an unfavorable year-over-year foreign currency translation impact of $28.7 million.
+
+Gross profit as a percent of net sales decreased to 33.7% for Fiscal 2009 from 34.0% for
+Fiscal 2008 primarily due to the higher unusual items, partially offset by (i) the benefit of
+reporting the lower margin U.K. wholesale business under the equity method of accounting for Fiscal
+2009, (ii) the benefit from the divestiture of the lower margin Almaden and Inglenook wine brands
+and the Pacific Northwest wine brands, and (iii) sales of higher margin wine brands acquired in
+the BWE Acquisition.
+
+38
+
+Table of Contents
+
+Selling, General and Administrative Expenses
+
+Selling, general and administrative expenses increased to $823.8 million for Fiscal 2009 from
+$800.8 million for Fiscal 2008, an increase of $23.0 million, or 2.9%. This increase is due to an
+increase in unusual items which consist of certain amounts that are excluded by management in their
+evaluation of the results of each operating segment of $34.0 million and an increase of $7.8
+million in the Corporate Operations and Other segment, partially offset by a decrease of $18.8
+million in the Constellation Wines segment. The increase in unusual items was primarily due to the
+recognition in Fiscal 2009 of losses of $23.2 million and $15.6 million in connection with the June
+2008 sale of the Pacific Northwest Business and the loss, primarily on assets held for sale, in
+connection with the March 2009 sale of the value spirits business, respectively, and an increase of
+$14.3 million of costs in connection with the Company's Fiscal 2007 Wine Plan, partially offset by the loss
+on the sale of the Company's Almaden and Inglenook wine brands and certain other assets of $27.8
+million recognized in Fiscal 2008. The increase in the Corporate Operations and Other segment's
+selling, general and administrative expenses is primarily due to higher consulting service fees
+associated with the Company's review of its businesses and process improvement opportunities and an
+increase of $6.7 million of stock-based compensation expense, partially offset by lower annual
+management incentive compensation expense. The decrease in the Constellation Wines segment's
+selling, general and administrative expenses is largely due to (i) a favorable year-over-year
+foreign currency translation impact and (ii) lower general and administrative expenses resulting
+primarily from increased cost reduction efforts, partially offset by higher losses on foreign
+currency transactions and higher selling expenses within the Constellation Wines segment.
+
+Selling, general and administrative expenses as a percent of net sales increased to 22.5% for
+Fiscal 2009 as compared to 21.2% for Fiscal 2008 primarily due to the higher unusual items,
+combined with increased losses on foreign currency transactions within the Constellation Wines
+segment and higher stock-based compensation expense, partially offset by the incremental benefit
+from the BWE Acquisition and the lower annual management incentive compensation expense.
+
+Impairment of Intangible Assets and Goodwill
+
+During Fiscal 2009, the Company recorded impairment losses of $300.4 million, consisting of
+impairments of goodwill and intangible assets of $252.8 million and $47.6 million, respectively,
+related primarily to its Constellation Wines segment's U.K. reporting unit. During Fiscal 2008,
+the Company recorded impairment losses of $812.2 million, consisting of impairments of goodwill and
+intangible assets of $599.9 million and $212.3 million, respectively, related primarily to its
+Constellation Wines segment's Australian and U.K. reporting units.
+
+Restructuring Charges
+
+The Company recorded $68.0 million of restructuring charges for Fiscal 2009 associated
+primarily with the Australian Initiative. Restructuring charges included $16.5 million of employee
+termination benefit costs, $3.2 million of contract termination costs, $1.8 million of facility
+consolidation/relocation costs, and $46.5 million of impairment charges on assets sold or held for
+sale in Australia. The Company recorded $6.9 million of restructuring charges for Fiscal 2008
+associated primarily with the Company's Fiscal 2008 Plan and the Company's Fiscal 2006 Plan (as
+defined below) of $12.0 million, partially offset by the reversal of prior accruals of $5.1 million
+related primarily to the Company's plan to restructure and integrate the operations of Vincor
+International Inc. ("Vincor") (the "Vincor Plan"). The Company acquired all of the issued and
+outstanding common shares of Vincor, Canada's premier wine company, in June 2006 (the "Vincor
+Acquisition"). The Fiscal 2006 Plan consists of the Company's worldwide wine reorganizations and
+the Company's program to consolidate certain west coast production processes in the U.S., both
+announced during Fiscal 2006.
+
+39
+
+Table of Contents
+
+In addition, the Company incurred additional costs for Fiscal 2009 and Fiscal 2008 in
+connection with the Company's restructuring and acquisition-related integration plans. Total costs
+incurred in connection with these plans for Fiscal 2009 and Fiscal 2008 are as follows:
+
+Fiscal
+
+2009
+
+2008
+
+(in millions)
+
+Cost of Product Sold
+
+Inventory write-downs
+
+$
+56.8
+
+$
+10.1
+
+Accelerated depreciation
+
+$
+11.2
+
+$
+12.0
+
+Selling, General and Administrative Expenses
+
+Other costs
+
+$
+24.2
+
+$
+2.2
+
+Impairment of Intangible Assets
+
+$
+22.2
+
+$
+7.4
+
+Restructuring Charges
+
+$
+68.0
+
+$
+6.9
+
+Acquisition-Related Integration Costs (see below)
+
+$
+8.2
+
+$
+11.8
+
+Acquisition-Related Integration Costs
+
+Acquisition-related integration costs decreased to $8.2 million for Fiscal 2009 from $11.8
+million for Fiscal 2008. Acquisition-related integration costs for Fiscal 2009 consisted of costs
+recorded primarily in connection with the Company's Fiscal 2008 Plan. The Fiscal 2009 costs
+included $2.5 million of employee-related costs and $5.7 million of facilities and other one-time
+costs. Acquisition-related integration costs for Fiscal 2008 consisted of costs recorded primarily
+in connection with the Vincor Plan.
+
+Operating Income (Loss)
+
+The following table sets forth the operating income (loss) (in millions of dollars) by
+operating segment of the Company for Fiscal 2009 and Fiscal 2008.
+
+Fiscal 2009 Compared to Fiscal 2008
+
+Operating Income (Loss)
+
+% Increase
+
+2009
+
+2008
+
+(Decrease)
+
+Constellation Wines
+
+$
+691.4
+
+$
+630.4
+
+10 %
+
+Corporate Operations and Other
+
+(86.8
+)
+
+(79.0
+)
+
+(10)%
+
+Crown Imports
+
+504.1
+
+509.0
+
+(1) %
+
+Consolidations and eliminations
+
+(504.1
+)
+
+(509.0
+)
+
+1 %
+
+Total Operating Segments
+
+604.6
+
+551.4
+
+10 %
+
+Acquisition-Related Integration Costs,
+
+Restructuring Charges
+
+and Unusual Items
+
+(575.0
+)
+
+(901.6
+)
+
+NM
+
+Consolidated Operating Income (Loss)
+
+$
+29.6
+
+$
+(350.2
+)
+
+NM
+
+40
+
+Table of Contents
+
+As a result of the factors discussed above, consolidated operating income increased to
+$29.6 million for Fiscal 2009 from a consolidated operating loss of $350.2 million for Fiscal 2008,
+an increase of $379.8 million. Acquisition-related integration costs, restructuring charges and
+unusual items of $575.0 million and $901.6 million for Fiscal 2009 and Fiscal 2008, respectively,
+consist of certain amounts that are excluded by management in their evaluation of the results of
+each operating segment. These amounts include:
+
+Fiscal
+
+2009
+
+2008
+
+(in millions)
+
+Cost of Product Sold
+
+Flow through of inventory step-up
+
+$
+22.2
+
+$
+11.4
+
+Inventory write-downs
+
+56.8
+
+10.1
+
+Accelerated depreciation
+
+11.2
+
+12.0
+
+Other
+
+37.1
+
+0.1
+
+Cost of Product Sold
+
+127.3
+
+33.6
+
+Selling, General and Administrative Expenses
+
+Loss on sale of Pacific Northwest Business
+
+23.2
+
+-
+
+Loss, primarily on assets held for sale,
+in connection
+with the March 2009 sale of
+the value spirits business
+
+15.6
+
+-
+
+Loss (gain) on sale of nonstrategic assets
+
+8.1
+
+(4.8
+)
+
+Loss on sale of Almaden and Inglenook
+wine brands and
+certain other assets
+
+-
+
+27.8
+
+Loss on the contribution of the U.K.
+wholesale business
+
+-
+
+6.6
+
+Other costs
+
+24.2
+
+7.5
+
+Selling, General and Administrative Expenses
+
+71.1
+
+37.1
+
+Impairment of Goodwill and Intangible Assets
+
+300.4
+
+812.2
+
+Restructuring Charges
+
+68.0
+
+6.9
+
+Acquisition-Related Integration Costs
+
+8.2
+
+11.8
+
+Acquisition-Related Integration Costs,
+Restructuring
+Charges and Unusual Items
+
+$
+575.0
+
+$
+901.6
+
+Equity in Earnings of Equity Method Investees
+
+The Company's equity in earnings of equity method investees decreased to $186.6 million in
+Fiscal 2009 from $257.9 million in Fiscal 2008, a decrease of $71.3 million, or (28%). This
+decrease is primarily due to $83.3 million of impairment losses recognized in Fiscal 2009 on
+certain of the Company's international equity method investments, primarily in the fourth quarter
+of fiscal 2009, as compared to a $15.1 million impairment loss recognized in the fourth quarter of
+fiscal 2008.
+
+Net sales for Crown Imports increased slightly to $2,395.4 million for Fiscal 2009 from
+$2,391.0 million for Fiscal 2008, an increase of $4.4 million. Crown Imports gross profit
+decreased $21.3 million, as the slight increase in net sales was more than offset by a contractual
+price increase in Mexican beer costs. Selling, general and administrative expenses decreased $16.4
+million, primarily due to a decrease in advertising spend resulting from timing of marketing
+activities. Operating income decreased $4.9 million, or (1%), primarily due to these factors.
+
+41
+
+Table of Contents
+
+Interest Expense, Net
+
+Interest expense, net of interest income of $3.8 million and $5.7 million, for Fiscal 2009 and
+Fiscal 2008, respectively, decreased to $323.0 million for Fiscal 2009 from $348.3 million for
+Fiscal 2008, a decrease of $25.3 million, or (7%). This was primarily due to lower average
+interest rates for Fiscal 2009.
+
+Provision for Income Taxes
+
+The Company's effective tax rate for Fiscal 2009 of (182.2%) was driven largely by (i) a
+nondeductible portion of the impairment losses related to goodwill, equity method investments and
+certain trademarks of $268.8 million, $83.3 million and $23.6 million, respectively;
+(ii) the recognition of a valuation allowance of $67.4 million against net operating losses
+primarily in Australia resulting largely from the Australian Initiative; and (iii) the recognition
+of income tax expense in connection with the gain on settlement of certain foreign currency
+economic hedges. The Company's effective tax rate for Fiscal 2008 of (39.2%) was impacted
+primarily by a nondeductible portion of the impairment losses related to goodwill and certain other
+intangible assets of $599.9 million and $177.0 million, respectively. In addition, the Company
+recorded a valuation allowance against net operating loss carryforwards in Australia of $51.7
+million for Fiscal 2008.
+
+Net (Loss) Income
+
+As a result of the above factors, net loss decreased to a net loss of $301.4 million for
+Fiscal 2009 from a net loss of $613.3 million for Fiscal 2008, or $311.9 million.
+
+Financial Liquidity and Capital Resources
+
+General
+
+The Company's principal use of cash in its operating activities is for purchasing and carrying
+inventories and carrying seasonal accounts receivable. The Company's primary source of liquidity
+has historically been cash flow from operations, except during annual grape harvests when the
+Company has relied on short-term borrowings. In the U.S. and Canada, the annual grape crush
+normally begins in August and runs through October. In Australia and New Zealand, the annual grape
+crush normally begins in February and runs through May. The Company generally begins taking
+delivery of grapes at the beginning of the crush season with payments for such grapes beginning to
+come due one month later. The Company's short-term borrowings to support such purchases generally
+reach their highest levels one to two months after the crush season has ended. Historically, the
+Company has used cash flow from operating activities to repay its short-term borrowings and fund
+capital expenditures. The Company will continue to use its short-term borrowings to support its
+working capital requirements.
+
+While certain conditions in the worldwide and domestic economies may be showing signs of
+improvement, there continues to be volatility in the capital markets, diminished liquidity and
+credit availability, and increased counterparty risk. Nevertheless, the Company has maintained
+adequate liquidity to meet current working capital requirements, fund capital expenditures, repay
+scheduled principal and interest payments on debt, and prepay certain future principal payments on
+debt. Absent further severe deterioration of market conditions, the Company believes that cash
+flows from operating activities and its financing activities, primarily short-term borrowings,
+will provide adequate resources to satisfy its working capital, scheduled principal and interest
+payments on debt, and anticipated capital expenditure requirements for both its short-term and
+long-term capital needs.
+
+42
+
+Table of Contents
+
+As of April 21, 2010, the Company had $308.0 million in revolving loans available to be drawn
+under its 2006 Credit Agreement. The member financial institutions participating in the Company's
+2006 Credit Agreement have complied with prior funding requests and the Company believes the member
+financial institutions will comply with ongoing funding requests. However, there can be no
+assurances that any particular financial institution will continue to do so in the future.
+
+Fiscal 2010 Cash Flows
+
+Operating Activities
+
+Net cash provided by operating activities for Fiscal 2010 was $402.5 million, which resulted
+primarily from net income of $99.3 million, plus $312.0 million of net non-cash items charged to
+the Consolidated Statements of Operations and $47.1 million of other, net, less $55.9 million
+representing the net change in the Company's operating assets and liabilities.
+
+The net non-cash items consisted primarily of depreciation expense, impairment of intangible
+assets and goodwill, stock-based compensation expense and loss on the contractual obligation from
+the put option of a Ruffino shareholder.
+
+Other, net, consists primarily of cash proceeds from the settlement of certain derivative
+instruments designated to hedge foreign currency risk associated with certain foreign currency
+denominated transactions. The net change in operating assets and liabilities resulted primarily from a decrease in other accrued expenses and liabilities of $110.6 million and
+a decrease of $42.7 million in accounts payable, partially offset by a decrease in accounts
+receivable, net, and inventories of $61.9 million and $51.0 million, respectively. The decrease in
+other accrued expenses and liabilities of $110.6 million is primarily due to higher income tax payments for Fiscal
+2010 and lower accrued interest resulting primarily from the timing of interest payments. The
+decrease in accounts payable of $42.7 million is due largely to
+lower grape grower payables in Australia associated with the calendar 2010 harvest and the timing of payments in the U.K. business. The
+decrease in accounts receivable, net, of $61.9 million primarily reflects the impact of the
+reduced branded wine net sales in the U.S. during the fourth quarter
+of fiscal 2010 and the liquidation of the accounts receivable
+balances associated with the January 2010
+divestiture of the U.K. cider business. The decrease in inventories
+of $51.0 million is primarily due to the flow through of the higher
+calendar 2008 Australian harvest costs in Fiscal 2010, partially offset by an increase in the Company's U.S. branded wine inventory levels resulting largely from the reduced branded wine net sales in the U.S. during the fourth quarter of fiscal 2010.
+
+Investing Activities
+
+Net cash provided by investing activities for Fiscal 2010 was $256.6 million, which resulted
+primarily from the proceeds of $349.6 million from the divestitures of the value spirits business
+and the U.K. cider business, both net of direct costs to sell, partially offset by $107.7 million
+of capital expenditures.
+
+Financing Activities
+
+Net cash used in financing activities for Fiscal 2010 was $623.0 million resulting primarily
+from principal payments of long-term debt of $781.3 million, partially offset by proceeds from
+notes payable of $117.1 million and proceeds from maturity of a derivative instrument of $33.2
+million.
+
+43
+
+Table of Contents
+
+Fiscal 2009 Cash Flows
+
+Operating Activities
+
+Net cash provided by operating activities for Fiscal 2009 was $506.9 million, which resulted
+primarily from a net loss of $301.4 million, plus $748.0 million of net non-cash items charged to
+the Consolidated Statements of Operations and $159.3 million of other, net, less $99.0 million
+representing the net change in the Company's operating assets and liabilities.
+
+The net non-cash items consisted primarily of impairment losses of goodwill and intangible
+assets; depreciation of property, plant and equipment; equity in earnings of equity method
+investees, net of distributed earnings; and the write-down of inventory in Australia.
+
+The net change in operating assets and liabilities resulted primarily from an increase in
+inventories of $86.0 million and a decrease in other accrued expenses and liabilities of $95.0
+million, partially offset by a decrease in accounts receivable of $87.4 million. The offsetting
+increase in inventories and decrease in accounts receivable are both attributable primarily to
+lower net sales for the Company's fourth quarter of fiscal 2009 compared to the Company's fourth
+quarter of fiscal 2008. The decrease in other accrued expenses and liabilities is primarily
+attributable to an increase in cash paid for income taxes.
+
+Other, net, consisted primarily of (i) cash proceeds of $94.8 million from the settlement of
+certain foreign currency hedges which were designed to economically hedge foreign currency risk
+associated with certain foreign currency denominated intercompany balances; (ii) cash proceeds of
+$27.5 million for tenant allowances received in connection with the Company's 19.5 year lease of a
+new warehousing and production facility in the U.K. as part of the Fiscal 2007 Wine Plan; (iii)
+$11.5 million of non-cash losses on certain foreign currency denominated intercompany balances, net
+of non-cash gains on certain foreign currency hedges which were designed to economically hedge
+foreign currency risk associated with these certain foreign currency denominated intercompany
+balances; (iv) a $9.1 million non-cash loss associated with the settlement of pension and
+postretirement liabilities as a result of the sale of a nonstrategic Canadian distilling facility;
+and (v) $7.4 million of non-cash losses on contractual obligations recorded in connection with the
+sale of the Pacific Northwest Business.
+
+Investing Activities
+
+Net cash provided by investing activities for Fiscal 2009 was $128.6 million, which resulted
+primarily from the proceeds from the sale of the Pacific Northwest Business of $204.2 million, net
+of direct costs to sell, less $128.6 million of capital expenditures.
+
+Financing Activities
+
+Net cash used in financing activities for Fiscal 2009 was $647.4 million resulting primarily
+from principal payments of long-term debt of $577.6 million and net repayment of notes payable of
+$109.7 million.
+
+44
+
+Table of Contents
+
+Share Repurchase Programs
+
+During February 2007, the Company's Board of Directors authorized the repurchase of up to
+$500.0 million of the Company's Class A Common Stock and Class B Convertible Common Stock. During
+Fiscal 2008, the Company repurchased 21,332,468 shares of Class A Common Stock pursuant to this
+authorization at an aggregate cost of $500.0 million, or an average cost of $23.44 per share,
+through a combination of open market transactions and an accelerated share repurchase ("ASR")
+transaction that was announced in May 2007. The repurchased shares include 933,206 shares of Class
+A Common Stock that were received by the Company in July 2007 in connection with the early
+termination of the calculation period for the ASR transaction by the counterparty to the ASR
+transaction. The Company used revolver borrowings under the June 2006 Credit Agreement, as amended
+in February 2007, to pay the purchase price for the repurchased shares. The repurchased shares
+became treasury shares.
+
+In
+April 2010, the Company's Board of Directors authorized the
+repurchase of up to $300.0 million of the Company's Class A Common Stock and Class B
+Convertible Common Stock. Pursuant to this authorization, in April 2010, the Company entered
+into a collared accelerated stock buyback
+("ASB") transaction under which the Company repurchased
+$300.0 million of the Company's Class A Common Stock. The ASB transaction is
+designed to enable the Company to repurchase a large number of shares at
+price that represents a discount to the trading price of the
+shares over a reasonable period so long as the average price stays
+above a negotiated level. The actual number of shares to which the Company
+is entitled will generally be based on the average of the daily volume weighted
+average prices ("VWAP") of the Company's Class A Common Stock over a
+calculation period (scheduled to end on November 24, 2010, subject to being shortened
+by the counterparty to the ASB transaction), subject to a minimum and maximum number of shares
+based on the average of the daily VWAP of the Company's Class A Common Stock over a hedge period
+(scheduled to end on May 17, 2010, subject to being shortened by the counterparty to the ASB transaction)
+and subject to the other terms of the ASB transaction. The Company paid the purchase price under the
+ASB transaction on April 21, 2010, at which time it received an initial installment of 11,016,451 shares,
+which have become treasury shares. The Company will be entitled to receive additional shares pursuant
+to the ASB transaction following the end of the hedge period, absent
+extraordinary circumstances, and may
+be entitled to receive additional shares following the end of the calculation period.
+The Company used revolver borrowings under the 2006 Credit Agreement to pay the purchase price
+for the repurchased shares.
+
+Debt
+
+Total debt outstanding as of February 28, 2010, amounted to $3,835.5 million, a decrease of
+$598.1 million from February 28, 2009. The ratio of total debt to total capitalization decreased
+to 59.8% as of February 28, 2010, from 69.9% as of February 28, 2009, primarily as a result of the
+decrease in total debt outstanding.
+
+45
+
+Table of Contents
+
+Senior Credit Facility
+
+2006 Credit Agreement
+
+On June 5, 2006, the Company and certain of its U.S. subsidiaries, JPMorgan Chase Bank, N.A.
+as a lender and administrative agent, and certain other agents, lenders, and financial institutions
+entered into a new credit agreement (the "June 2006 Credit Agreement"). On February 23, 2007,
+November 19, 2007, and January 25, 2010, the June 2006 Credit Agreement was amended (collectively,
+the "June 2006 Credit Agreement Amendments"). The June 2006 Credit Agreement together with the
+June 2006 Credit Agreement Amendments is referred to as the "2006 Credit Agreement." The 2006
+Credit Agreement provides for aggregate credit facilities of $3,842.0 million, consisting of (i) a
+$1,200.0 million tranche A term loan facility with a final maturity in June 2011 (the "Tranche A
+Term Loans"), (ii) a $1,800.0 million tranche B term loan facility, of which $1,500.0 million has a
+final maturity in June 2013 (the "2013 Tranche B Term Loans") and $300.0 million has a final
+maturity in June 2015 (the "2015 Tranche B Term Loans"), and (iii) an $842.0 million revolving
+credit facility (including a sub-facility for letters of credit of up to $200 million), of which
+$192.0 million terminates in June 2011 (the "2011 Revolving Facility") and $650.0 million
+terminates in June 2013 (the "2013 Revolving Facility"). The Company uses its revolving credit
+facility under the 2006 Credit Agreement for general corporate purposes.
+
+As of February 28, 2010, the required principal repayments of the tranche A term loan
+facility and the tranche B term loan facility for each of the five succeeding fiscal years and
+thereafter are as follows:
+
+Tranche A
+
+Tranche B
+
+Term Loan
+
+Term Loan
+
+Facility
+
+Facility
+
+Total
+
+(in millions)
+
+2011
+
+$
+171.1
+
+$
+-
+
+$
+171.1
+
+2012
+
+150.0
+
+5.5
+
+155.5
+
+2013
+
+-
+
+466.4
+
+466.4
+
+2014
+
+-
+
+465.1
+
+465.1
+
+2015
+
+-
+
+146.3
+
+146.3
+
+Thereafter
+
+-
+
+144.7
+
+144.7
+
+$
+321.1
+
+$
+1,228.0
+
+$
+1,549.1
+
+The rate of interest on borrowings under the 2006 Credit Agreement is a function of LIBOR
+plus a margin, the federal funds rate plus a margin, or the prime rate plus a margin. The margin
+is adjustable based upon the Company's debt ratio (as defined in the 2006 Credit Agreement) with
+respect to the Tranche A Term Loans, the 2011 Revolving Facility and the 2013 Revolving Facility,
+and is fixed with respect to the 2013 Tranche B Term Loans and the 2015 Tranche B Term Loans. As
+of February 28, 2010, the LIBOR margin for the Tranche A Term Loan and the 2011 Revolving Facility
+is 1.25%; the LIBOR margin for the 2013 Revolving Facility is 2.50%; the LIBOR margin for the 2013
+Tranche B Term Loans is 1.50%; and the LIBOR margin on the 2015 Tranche B Term Loans is 2.75%.
+
+46
+
+Table of Contents
+
+The February 23, 2007, amendment amended the June 2006 Credit Agreement to, among other
+things, (i) increase the revolving credit facility from $500.0 million to $900.0 million, which
+increased the aggregate credit facilities from $3,500.0 million to $3,900.0 million; (ii) increase
+the aggregate amount of cash payments the Company is permitted to make in respect or on account of
+its capital stock; (iii) remove certain limitations on the incurrence of senior unsecured
+indebtedness and the application of proceeds thereof; (iv) increase the maximum permitted total
+"Debt Ratio" and decrease the required minimum "Interest Coverage Ratio"; and (v) eliminate the
+"Senior Debt Ratio" covenant and the "Fixed Charges Ratio" covenant. The November 19, 2007,
+amendment clarified certain provisions governing the incurrence of senior unsecured indebtedness
+and the application of proceeds thereof under the June 2006 Credit Agreement, as previously
+amended. The January 25, 2010, amendment, among other things, (i) decreased the revolving credit
+facility from $900.0 million to $842.0 million through June 2011, which decreased the aggregate
+credit facilities from $3,900.0 million to $3,842.0 million; (ii) extended the maturity date with
+respect to $650.0 million of the revolving credit facility from June 2011 to June 2013; (iii)
+extended the maturity date with respect to $300.0 million of the tranche B term loan facility from
+June 2013 to June 2015; (iv) increased the margin applicable to the 2013 Revolving Facility and
+the 2015 Tranche B Term Loans by 1.25%; (v) permitted the Company to make an optional prepayment
+of its January 2002 Senior Subordinate Notes (as defined below) using proceeds from borrowings
+under the revolving credit facility; and (vi) excluded certain non-cash charges from the
+calculation of the Company's consolidated net income, which is used for purposes of determining the
+amount of certain cash payments that the Company is permitted to make in respect of its capital
+stock.
+
+The Company's obligations are guaranteed by certain of its U.S. subsidiaries. These
+obligations are also secured by a pledge of (i) 100% of the ownership interests in certain of the
+Company's U.S. subsidiaries and (ii) 65% of the voting capital stock of certain of the Company's
+foreign subsidiaries.
+
+The Company and its subsidiaries are also subject to covenants that are contained in the 2006
+Credit Agreement, including those restricting the incurrence of additional indebtedness (including
+guarantees of indebtedness), additional liens, mergers and consolidations, the disposition or
+acquisition of property, the payment of dividends, transactions with affiliates and the making of
+certain investments, in each case subject to numerous conditions, exceptions and thresholds. The
+financial covenants are limited to maintaining a maximum total debt coverage ratio and minimum
+interest coverage ratio.
+
+As of February 28, 2010, under the 2006 Credit Agreement, the Company had outstanding Tranche
+A Term Loans of $321.1 million bearing an interest rate of 1.5%, 2013 Tranche B Term Loans of
+$928.0 million bearing an interest rate of 1.8%, 2015 Tranche B Term Loans of $300.0 million
+bearing an interest rate of 3.0%, 2011 Revolving Facility of $104.6 million bearing an interest
+rate of 2.0%, 2013 Revolving Facility of $184.7 million bearing an interest rate of 3.1%,
+outstanding letters of credit of $34.8 million, and $517.9 million in revolving loans available to
+be drawn.
+
+As of April 21, 2010, under the 2006 Credit Agreement, the Company had outstanding Tranche A
+Term Loans of $321.1 million bearing an interest rate of 1.5%, 2013 Tranche B Term Loans of $928.0
+million bearing an interest rate of 1.8%, 2015 Tranche B Term Loans of $300.0 million bearing an
+interest rate 3.0%, 2011 Revolving Facility of $103.7 million bearing an interest rate of 1.7%,
+2013 Revolving Facility of $396.2 million bearing an interest rate of 2.9%, outstanding letters of
+credit of $34.1 million, and $308.0 million in revolving loans available to be drawn.
+
+47
+
+Table of Contents
+
+In April 2009, the Company transitioned its interest rate swap agreements to a one-month LIBOR
+base rate versus the then existing three-month LIBOR base rate. Accordingly, the Company entered
+into new interest rate swap agreements which were designated as cash flow hedges of $1,200.0
+million of the Company's floating LIBOR rate debt. In addition, the then existing interest rate
+swap agreements were dedesignated by the Company and the Company entered into additional
+undesignated interest rate swap agreements for $1,200.0 million to offset the prospective impact of
+the newly undesignated interest rate swap agreements. As a result, the Company fixed its interest
+rates on $1,200.0 million of the Company's floating LIBOR rate debt at an average rate of 4.0%
+through February 28, 2010. For Fiscal 2010, Fiscal 2009 and Fiscal 2008, the Company reclassified net losses of
+$27.7 million, $12.6 million and $7.1 million, net of income tax effect, respectively, from Accumulated Other
+Comprehensive Income to interest expense, net on the Company's Consolidated Statements of
+Operations.
+
+Senior Notes
+
+In February 2001, the Company issued $200.0 million aggregate principal amount of 8% Senior
+Notes due February 2008 (the "February 2001 Senior Notes"). On February 15, 2008, the Company
+repaid the February 2001 Senior Notes with proceeds from its revolving credit facility under the
+June 2006 Credit Agreement, as amended in February 2007 and November 2007.
+
+In November 1999, the Company issued £75.0 million ($121.7 million upon issuance) aggregate
+principal amount of 8 1/2% Senior Notes due November 2009 (the "Sterling Senior Notes"). In March
+2000, the Company exchanged £75.0 million aggregate principal amount of 8 1/2% Series B Senior
+Notes due November 2009 (the "Sterling Series B Senior Notes") for all of the Sterling Senior
+Notes. In October 2000, the Company exchanged £74.0 million aggregate principal amount of Sterling
+Series C Senior Notes (as defined below) for £74.0 million of the Sterling Series B Notes. On May
+15, 2000, the Company issued £80.0 million ($120.0 million upon issuance) aggregate principal
+amount of 8 1/2% Series C Senior Notes due November 2009 (the "Sterling Series C Senior Notes").
+In November 2009, the Company repaid the Sterling Series B Senior Notes and the Sterling Series C
+Senior Notes with proceeds from its revolving credit facility under the June 2006 Credit Agreement,
+as amended in February 2007 and November 2007, and cash flows from operating activities.
+
+In February 2009, the Company entered into a foreign currency forward contract to fix the U.S.
+dollar payment of the Sterling Series B Senior Notes and Sterling Series C Senior Notes. In
+accordance with the Financial Accounting Standards Board ("FASB") guidance for derivatives and
+hedging, this foreign currency forward contract qualified for cash flow hedge accounting treatment.
+In November 2009, the Company received $33.2 million of proceeds from the maturity of this
+derivative instrument. This amount is reported in cash flows from financing activities on
+the Company's Consolidated Statements of Cash Flows for Fiscal 2010.
+
+As of February 28, 2010, the Company had outstanding $695.0 million (net of $5.0 million
+unamortized discount) aggregate principal amount of 7 1/4% Senior Notes due September 2016 (the
+"August 2006 Senior Notes").
+
+48
+
+Table of Contents
+
+On May 14, 2007, the Company issued $700.0 million aggregate principal amount of 7 1/4% Senior
+Notes due May 2017 (the "Original May 2007 Senior Notes"). The net proceeds of the offering
+($693.9 million) were used to reduce a corresponding amount of borrowings under the revolving
+portion of the Company's June 2006 Credit Agreement, as amended in February 2007. In January 2008,
+the Company exchanged $700.0 million aggregate principal amount of 7 1/4% Senior Notes due May 2017
+(the "May 2007 Senior Notes") for all of the Original May 2007 Senior Notes. The terms of the May
+2007 Senior Notes are substantially identical in all material respects to the Original May 2007
+Senior Notes, except that the May 2007 Senior Notes are registered under the Securities Act of
+1933, as amended. As of February 28, 2010, the Company had outstanding $700.0 million aggregate
+principal amount of May 2007 Senior Notes.
+
+On December 5, 2007, the Company issued $500.0 million aggregate principal amount of 8 3/8%
+Senior Notes due December 2014 at an issuance price of $496.7 million (net of $3.3 million
+unamortized discount, with an effective interest rate of 8.5%) (the "December 2007 Senior Notes").
+The net proceeds of the offering ($492.2 million) were used to fund a portion of the purchase price
+of BWE. As of February 28, 2010, the Company had outstanding $497.6 million (net of $2.4 million
+unamortized discount) aggregate principal amount of December 2007 Senior Notes.
+
+The senior notes described above are redeemable, in whole or in part, at the option of the
+Company at any time at a redemption price equal to 100% of the outstanding principal amount plus a
+make whole payment based on the present value of the future payments at the adjusted Treasury Rate
+plus 50 basis points. The senior notes are senior unsecured obligations and rank equally in right
+of payment to all existing and future senior unsecured indebtedness of the Company. Certain of the
+Company's significant U.S. operating subsidiaries guarantee the senior notes, on a senior unsecured
+basis.
+
+Senior Subordinated Notes
+
+On January 23, 2002, the Company issued $250.0 million aggregate principal amount of 8 1/8%
+Senior Subordinated Notes due January 2012 (the "January 2002 Senior Subordinated Notes"). On
+February 25, 2010, the Company repaid the January 2002 Senior Subordinated Notes with proceeds from
+its revolving credit facility under the 2006 Credit Agreement and cash flows from operating
+activities.
+
+Subsidiary Credit Facilities
+
+The Company has additional credit arrangements totaling $266.3 million as of February 28,
+2010. These arrangements primarily support the financing needs of the Company's domestic and
+foreign subsidiary operations. Interest rates and other terms of these borrowings vary from
+country to country, depending on local market conditions. As of February 28, 2010, amounts
+outstanding under these arrangements were $104.5 million.
+
+49
+
+Table of Contents
+
+Contractual Obligations and Commitments
+
+The following table sets forth information about the Company's long-term contractual
+obligations outstanding at February 28, 2010. The table brings together data for easy reference
+from the consolidated balance sheet and from individual notes to the Company's consolidated
+financial statements. See Notes 10, 11, 12, 13, 14, and 15 to the Company's consolidated financial
+statements located in Item 8 of this Annual Report on Form 10-K for a detailed discussion of the
+items noted in the following table.
+
+PAYMENTS DUE BY PERIOD
+
+Less than
+
+After
+
+Total
+
+1 year
+
+1-3 years
+
+3-5 years
+
+5 years
+
+(in millions)
+
+Contractual obligations
+
+Notes payable to banks
+
+$
+371.2
+
+$
+371.2
+
+$
+-
+
+$
+-
+
+$
+-
+
+Interest payments on notes
+payable to banks(1)
+
+9.4
+
+9.4
+
+-
+
+-
+
+-
+
+Long-term debt (excluding
+unamortized discount)
+
+3,471.7
+
+187.2
+
+625.5
+
+1,114.2
+
+1,544.8
+
+Interest payments on long-term debt(2)
+
+1,045.7
+
+183.6
+
+331.2
+
+301.1
+
+229.8
+
+Operating leases
+
+546.5
+
+81.3
+
+113.5
+
+74.3
+
+277.4
+
+Other long-term liabilities(3)
+
+283.6
+
+87.6
+
+76.9
+
+38.7
+
+80.4
+
+Unconditional purchase
+obligations(4)
+
+1,782.9
+
+386.5
+
+536.7
+
+265.7
+
+594.0
+
+Total contractual
+obligations
+
+$
+7,511.0
+
+$
+1,306.8
+
+$
+1,683.8
+
+$
+1,794.0
+
+$
+2,726.4
+
+(1)
+
+Interest payments on notes payable to banks include interest on both revolving
+loans under the Company's senior credit facility and on foreign subsidiary credit facilities.
+The weighted average interest rate on the revolving loans under the Company's senior credit
+facility was 2.7% as of February 28, 2010. Interest rates on foreign subsidiary credit
+facilities range from 0.3% to 3.9% as of February 28, 2010.
+
+(2)
+
+Interest rates on long-term debt obligations range from 1.9% to 8.4% as of February
+28, 2010. Interest payments on long-term debt obligations include amounts associated with
+the Company's outstanding interest rate swap agreements to fix LIBOR interest rates on
+$1,200.0 million of the Company's floating LIBOR rate debt. Interest payments on long-term
+debt do not include interest related to capital lease obligations or certain foreign credit
+arrangements, which represent approximately 0.7% of the Company's total long-term debt, as
+amounts are not material.
+
+(3)
+
+Other long-term liabilities include $23.0 million associated with expected payments
+for unrecognized tax benefit liabilities as of February 28, 2010, including $12.7 million in
+the less than one year period. The payments are reflected in the period in which the Company
+believes they will ultimately be settled based on the Company's experience in these matters.
+Other long-term liabilities do not include payments for unrecognized tax benefit liabilities
+of $101.0 million due to the uncertainty of the timing of future cash flows associated with
+these unrecognized tax benefit liabilities. In addition, other long-term liabilities do not
+include expected payments for interest and penalties associated with unrecognized tax benefit
+liabilities as amounts are not material. See Note 12 to the Company's consolidated financial
+statements located in Item 8 of this Annual Report on Form 10-K for a detailed discussion of
+these items.
+
+(4)
+
+Total unconditional purchase obligations consist of $1,578.2 million for contracts
+to purchase grapes over the next twenty-one fiscal years, $79.3 million for contracts to
+purchase bulk wine over the next four fiscal years, $121.1 million for a contract to purchase
+a certain raw material over the next three fiscal years, and $4.3 million for processing
+contracts over the next three fiscal years. See Note 15 to the Company's consolidated
+financial statements located in Item 8 of this Annual Report on Form 10-K for a detailed
+discussion of these items.
+
+50
+
+Table of Contents
+
+Capital Expenditures
+
+During Fiscal 2010, the Company incurred $107.7 million for capital expenditures. The Company
+plans to spend from $110 million to $130 million for capital expenditures in Fiscal 2011. Included
+within the planned expenditures for Fiscal 2011 are amounts associated with the Company's
+Project Fusion. Management reviews the capital expenditure program
+periodically and modifies it as required to meet current business needs.
+
+Effects of Inflation and Changing Prices
+
+The Company's results of operations and financial condition have not been significantly
+affected by inflation and changing prices. The Company intends to pass along rising costs through
+increased selling prices, subject to normal
+competitive conditions. There can be no assurances, however, that the Company will be able to pass
+along rising costs through increased selling prices. In addition, the Company continues to identify on-going cost savings initiatives.
+
+Critical Accounting Policies
+
+The Company's significant accounting policies are more fully described in Note 1 to the
+Company's consolidated financial statements located in Item 8 of this Annual Report on Form 10-K.
+However, certain of the Company's accounting policies are particularly important to the portrayal
+of the Company's financial position and results of operations and require the application of
+significant judgment by the Company's management; as a result they are subject to an inherent
+degree of uncertainty. In applying those policies, the Company's management uses its judgment to
+determine the appropriate assumptions to be used in the determination of certain estimates. Those
+estimates are based on the Company's historical experience, the Company's observance of trends in
+the industry, information provided by the Company's customers and information available from other
+outside sources, as appropriate. On an ongoing basis, the Company reviews its estimates to ensure
+that they appropriately reflect changes in the Company's business. The Company's critical
+accounting policies include:
+
+-
+
+Inventory valuation. Inventories are stated at the lower of cost or market, cost
+being determined on the first-in, first-out method. The Company assesses the valuation
+of its inventories and reduces the carrying value of those inventories that are
+obsolete or in excess of the Company's forecasted usage to their estimated net
+realizable value. The Company estimates the net realizable value of such inventories
+based on analyses and assumptions including, but not limited to, historical usage,
+future demand and market requirements. Reductions to the carrying value of inventories
+are recorded in cost of product sold. If the future demand for the Company's products
+is less favorable than the Company's forecasts, then the value of the inventories may
+be required to be reduced, which could result in material additional expense to the
+Company and have a material adverse impact on the Company's financial statements.
+Inventories were $1,879.9 million and $1,828.7 million as of February 28, 2010, and
+February 28, 2009, respectively.
+
+51
+
+Table of Contents
+
+-
+
+Impairment of intangible assets and goodwill with indefinite lives. The Company is
+required to analyze its goodwill and other intangible assets with indefinite lives,
+which consist primarily of trademarks, for impairment on an annual basis as well as when
+events and circumstances indicate that an impairment may have occurred. Certain factors
+that may occur and indicate that an impairment exists include, but are not limited to,
+operating results that are lower than expected and adverse industry or market economic
+trends. The impairment testing requires management to estimate the fair value of the
+assets, including the reporting unit goodwill, and record an impairment loss for the
+excess of the carrying value over the fair value. The estimate of fair value of the
+reporting unit is generally determined on the basis of discounted cash flows
+supplemented by the market approach. The Company's reporting units include U.S., Canada, New Zealand, U.K. and Australia. The estimate of fair value of the intangible
+assets is generally determined on the basis of discounted cash flows. In
+estimating the fair value, management must make assumptions and projections regarding
+such items as future cash flows, future revenues, future earnings and other factors.
+The assumptions used in the estimate of fair value are consistent with historical trends
+and the projections and assumptions that are used in current operating plans. These
+assumptions reflect management's estimates of future economic and competitive conditions
+and are, therefore, subject to change as a result of changing market conditions. If
+these estimates or their related assumptions change in the future, the Company may be
+required to record an impairment loss for these assets. The recording of any resulting
+impairment loss could have a material adverse impact on the Company's financial
+statements. The most significant assumptions used in the discounted cash flows
+calculation to determine the fair value of the Company's reporting units and the fair
+value of intangible assets with indefinite lives in connection with impairment testing
+are: (i) the discount rate, (ii) the expected long-term growth rate and (iii) the annual
+cash flow projections.
+
+If the Company used a discount rate that was 50 basis points higher or used an expected
+long-term growth rate that was 50 basis points lower or used annual cash flow
+projections that were 100 basis points lower in its impairment testing of goodwill, then
+the changes individually would not have resulted in the carrying value of the respective
+reporting unit's net assets, including its goodwill, exceeding its fair value, which
+would indicate the potential for impairment and the requirement to measure the amount of
+impairment, if any. If the Company used a discount rate that was 50 basis points higher
+or used an expected long-term growth rate that was 50 basis points lower or used annual
+cash flow projections that were 100 basis points lower in its impairment testing of
+intangible assets with indefinite lives, then each change individually would not have
+resulted in any non-impaired unit of accounting's carrying value exceeding its fair
+value.
+
+52
+
+Table of Contents
+
+In the fourth quarter of fiscal 2010, pursuant to the Company's accounting policy, the
+Company performed its annual goodwill impairment analysis. No indication of impairment
+was noted for any of the Company's reporting units for the year ended February 28, 2010,
+as the fair value of each of the Company's reporting units with
+goodwill exceeded their carrying
+value.
+Based on this analysis, the fair value of the Company's Canada, New Zealand and U.S.
+reporting units exceeded their carrying value by approximately 21%, 14% and 14%, respectively.
+
+In the fourth quarter of fiscal 2009, as a result of its annual goodwill
+impairment analysis, the Company concluded that the carrying amount of goodwill assigned
+to the Constellation Wines segment's U.K. reporting unit exceeded its implied fair value
+and recorded an impairment loss of $252.7 million, which is included in impairment of
+intangible assets and goodwill on the Company's Consolidated Statements of Operations.
+In the fourth quarter of fiscal 2008, as a result of its annual goodwill impairment
+analysis, the Company concluded that the carrying amounts of goodwill assigned to the
+Constellation Wines segment's Australian and U.K. reporting units exceeded their implied
+fair values and recorded impairment losses of $599.9 million, which are included in
+impairment of intangible assets and goodwill on the Company's Consolidated Statements of
+Operations. Goodwill was $2,570.6 million and $2,615.0 million as of February 28, 2010,
+and February 28, 2009, respectively.
+
+In the fourth quarter of fiscal 2010, pursuant to the Company's accounting policy, the
+Company performed its annual review of indefinite lived intangible assets for
+impairment. The Company determined that certain trademarks associated primarily with
+the Constellation Wines segment's Australian reporting unit were impaired. As a result
+of this review, the Company recorded impairment losses of $103.2 million, which are
+included in impairment of intangible assets and goodwill on the Company's Consolidated
+Statements of Operations. In the fourth quarter of fiscal 2009, as a result of its
+annual review of indefinite lived intangible assets for impairment, the Company
+determined that certain trademarks associated primarily with the Constellation Wines
+segment's U.K. reporting unit were impaired. As a result of this review, the Company
+recorded impairment losses of $25.9 million, which are included in impairment of
+intangible assets and goodwill on the Company's Consolidated Statements of Operations.
+The Company had previously recorded impairment losses of $21.8 million during its second
+quarter of fiscal 2009 in connection with the Company's Australian Initiative. In the
+fourth quarter of fiscal 2008, as a result of its annual review of indefinite lived
+intangible assets for impairment, the Company determined that certain intangible assets
+associated with the Constellation Wines segment's Australian and U.K. reporting units,
+primarily trademarks, were impaired. As a result of this review, the Company recorded
+impairment losses of $204.9 million, which are included in impairment of intangible
+assets and goodwill on the Company's Consolidated Statements of Operations. Intangible
+assets with indefinite lives were $855.7 million and $924.9 million as of February 28,
+2010, and February 28, 2009, respectively.
+
+53
+
+Table of Contents
+
+-
+
+Accounting for Stock-Based Compensation. The Company adopted the fair value recognition
+provisions using the modified prospective transition method on March 1, 2006 in
+accordance with the FASB guidance for compensation - stock compensation. Under the fair
+value recognition provisions of this guidance, stock-based compensation cost is
+calculated at the grant date based on the fair value of the award and is recognized as
+expense, net of estimated pre-vesting forfeitures, ratably over the vesting period of
+the award. In addition, this guidance requires additional accounting related to the
+income tax effects and disclosure regarding the cash flow effects resulting from
+stock-based payment arrangements. The Company selected the Black-Scholes option-pricing
+model as the most appropriate fair value method for its awards granted after March 1,
+2006. The calculation of fair value of stock-based awards requires the input of
+assumptions, including the expected term of the stock-based awards and the associated
+stock price volatility. The assumptions used in calculating the fair value of
+stock-based awards represent the Company's best estimates, but these estimates involve
+inherent uncertainties and the application of management judgment. As a result, if
+factors change and the Company uses different assumptions, then stock-based compensation
+expense could be materially different in the future. If the Company used an expected
+term for its stock-based awards that was one year longer, the fair value of stock-based
+awards granted during Fiscal 2010, Fiscal 2009, Fiscal 2008 and for the year ended
+February 28, 2007, ("Fiscal 2007") would have increased by $25.5 million, resulting in
+an increase of $6.4 million of stock-based compensation expense for Fiscal 2010. If the
+Company used an expected term of the stock-based awards that was one year shorter, the
+fair value of the stock-based awards granted during Fiscal 2010, Fiscal 2009, Fiscal
+2008 and Fiscal 2007 would have decreased by $25.4 million, resulting in a decrease of
+$5.5 million of stock-based compensation expense for Fiscal 2010. The total amount of
+stock-based compensation recognized for Fiscal 2010 was $56.8 million, of which $51.7
+million was expensed for Fiscal 2010 and $5.1 million was capitalized in inventory as of
+February 28, 2010. The total amount of stock-based compensation recognized for Fiscal
+2009 was $47.5 million, of which $42.9 million was expensed for Fiscal 2009 and $4.6
+million was capitalized in inventory as of February 28, 2009. The total amount of
+stock-based compensation recognized for Fiscal 2008 was $33.6 million, of which $30.4
+million was expensed for Fiscal 2008 and $3.2 million was capitalized in inventory as of
+February 29, 2008.
+
+-
+
+Accounting for business combinations. The acquisition of businesses is an important
+element of the Company's strategy. Under the acquisition method, the Company is
+required to record the net assets acquired at the estimated fair value at the date of
+acquisition. The determination of the fair value of the assets acquired and
+liabilities assumed requires the Company to make estimates and assumptions that affect
+the Company's financial statements. For example, the Company's acquisitions typically
+result in the recognition of goodwill and other intangible assets; the value and
+estimated life of those assets may affect the amount of future period amortization
+expense for intangible assets with finite lives as well as possible impairment charges
+that may be incurred. Amortization expense for amortizable intangible assets was $5.8
+million, $6.8 million and $4.8 million for Fiscal 2010, Fiscal 2009 and Fiscal 2008,
+respectively. Amortizable intangible assets were $69.3 million and $75.7 million as of
+February 28, 2010, and February 28, 2009, respectively.
+
+54
+
+Table of Contents
+
+-
+
+Accounting for promotional activities. Sales reflect reductions attributable to
+consideration given to customers in various customer incentive programs, including
+pricing discounts on single transactions, volume discounts, promotional and advertising
+allowances, coupons, and rebates. Certain customer incentive programs require
+management to estimate the cost of those programs. The accrued liability for these
+programs is determined through analysis of programs offered, historical trends,
+expectations regarding customer and consumer participation, sales and payment trends,
+and experience with payment patterns associated with similar programs
+that have been offered previously. If assumptions included in the Company's estimates were to change
+or market conditions were to change, then material incremental reductions to revenue
+could be required, which could have a material adverse impact on the Company's financial
+statements. Promotional costs were $749.8 million, $712.1 million and $733.7 million
+for Fiscal 2010, Fiscal 2009 and Fiscal 2008, respectively. Accrued promotion costs
+were $111.4 million and $100.3 million as of February 28, 2010, and February 28, 2009,
+respectively.
+
+Accounting Guidance Not Yet Adopted
+
+Consolidation of Variable Interest Entities -
+
+In June 2009, the FASB issued amended guidance for consolidation, which, among other things,
+(i) requires an entity to perform an analysis to determine whether an entity's variable interest
+or interests give it a controlling financial interest in a variable interest entity; (ii) requires
+ongoing reassessments of whether an entity is the primary beneficiary of a variable interest entity
+and eliminates the quantitative approach previously required for determining the primary beneficiary
+of a variable interest entity; (iii) amends previously issued guidance for determining whether an
+entity is a variable interest entity; and (iv) requires enhanced disclosure that will provide
+users of financial statements with more transparent information about an entity's involvement in a
+variable interest entity. In December 2009, the FASB issued additional guidance on assessing
+whether a variable interest entity should be consolidated. This guidance identifies the
+determination of whether a reporting entity should consolidate another entity is to be based upon,
+among other things, (i) the other entity's purpose and design and (ii) the reporting entity's
+ability to direct the activities of the other entity that most significantly impact the other
+entity's economic performance. This guidance also requires additional disclosures about an
+entity's involvement with a variable interest entity, including significant changes in risk
+exposure due to an entity's involvement with a variable interest entity and how the involvement
+with the variable interest entity affects the financial statements of the reporting entity. The
+Company is required to adopt the combined guidance for its annual and interim periods beginning
+March 1, 2010. The adoption of the combined guidance on March 1, 2010, did not have a material
+impact on the Company's consolidated financial statements.
+
+55
+
+Table of Contents
+
+Fair
+value measurements and disclosures -
+
+In January 2010, the FASB issued amended guidance for fair value measurements and disclosures.
+This guidance requires an entity to (i) disclose separately the amounts of significant transfers
+in and out of Level 1 and Level 2 fair value measurements and the reasons for the transfers and
+(ii) present separately information about purchases, sales, issuances, and settlements on a gross
+basis in the reconciliation for fair value measurements using significant unobservable inputs
+(Level 3). This guidance also clarifies existing disclosures requiring an entity to provide fair
+value measurement disclosures for each class of assets and liabilities and, for Level 2 or Level 3
+fair value measurements, disclosures about the valuation techniques and inputs used to measure fair
+value for both recurring and nonrecurring fair value measurements. The Company is required to
+adopt the additional disclosure requirements and clarifications of existing disclosures of this
+guidance for its annual and interim periods beginning March 1, 2010, except for the disclosures
+about purchases, sales, issuances, and settlements in the reconciliation for fair value
+measurements using significant unobservable inputs (Level 3). The Company is required to adopt
+those disclosures for its annual and interim periods beginning March 1, 2011. The adoption of the
+applicable provisions of this guidance on March 1, 2010, did not have a material impact on the
+Company's consolidated financial statements. The Company does not expect the adoption of the
+remaining provision of this guidance to have a material impact on its consolidated financial
+statements.

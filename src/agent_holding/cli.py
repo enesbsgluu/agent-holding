@@ -1,0 +1,112 @@
+"""Headless CLI.
+
+  holding ask "Why did Hershey's net sales grow in 2010?" [--live] [--samples 3]
+  holding eval [--gate]          run every evaluation, write results/, check regression floors
+  holding redteam                gatekeeper on the attack sets (own + deepset)
+  holding tools verify           show which tools are enabled and why
+  holding audit verify <file>    verify a hash-chained audit log
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+def _llm(live: bool):
+    if not live:
+        return None
+    from .llm.anthropic_provider import ClaudeLLM
+    from .llm.cache import CachedLLM, ResponseCache
+    return CachedLLM(ClaudeLLM(), ResponseCache(ROOT / ".cache" / "llm"))
+
+
+def _retrieval_config():
+    from .ingest import ChunkConfig
+    from .retrieval import RetrievalConfig
+    p = ROOT / "config" / "retrieval.json"
+    if not p.exists():
+        return ChunkConfig(), RetrievalConfig()
+    s = json.loads(p.read_text(encoding="utf-8"))
+    return ChunkConfig(max_chars=s.pop("chunk_chars")), RetrievalConfig(**s)
+
+
+def build_holding(live: bool = False, audit: Path | None = None):
+    from .ingest import load_chunks
+    from .orchestrator import Holding
+    cc, rc = _retrieval_config()
+    return Holding(chunks=load_chunks(cc), llm=_llm(live), retrieval=rc, audit_path=audit)
+
+
+def cmd_ask(a) -> int:
+    h = build_holding(a.live, Path(a.audit) if a.audit else None)
+    r = h.ask(a.question, samples=a.samples)
+    print(json.dumps({"status": r.status, "answer": r.answer, "citations": r.citations, "skill": r.skill,
+                      "sub_queries": r.sub_queries, "quarantined": r.quarantined, "problems": r.problems,
+                      "repaired": r.repaired}, indent=1, ensure_ascii=False))
+    if a.publish and r.status == "answered":
+        block, decision, problems = h.publish_block(r)
+        print(json.dumps({"answer_block": block, "decision": getattr(decision, "status", None), "problems": problems}, indent=1))
+    return 0 if r.status in ("answered", "insufficient") else 2
+
+
+def cmd_eval(a) -> int:
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import run_evals
+    return run_evals.main(gate=a.gate)
+
+
+def cmd_redteam(a) -> int:
+    from .evals.guard_eval import evaluate, evaluate_external
+    out = [evaluate("dev"), evaluate("test"), evaluate_external()]
+    for r in filter(None, out):
+        r.pop("errors", None)
+        print(json.dumps(r, ensure_ascii=False))
+    return 0
+
+
+def cmd_tools(a) -> int:
+    from .security import ToolRegistry
+    reg = ToolRegistry.from_files(ROOT / "config" / "tools.yaml", ROOT / "config" / "tools.lock.json")
+    for st in reg.status.values():
+        print(f"{st.name:<20} {'enabled' if st.enabled else 'DISABLED':<9} {st.reason} {','.join(st.rules)}")
+    return 0 if all(s.enabled for s in reg.status.values()) else 1
+
+
+def cmd_audit(a) -> int:
+    from .holding import AuditLog
+    ok, seq = AuditLog(Path(a.file)).verify()
+    print("audit chain intact" if ok else f"audit chain BROKEN at entry {seq}")
+    return 0 if ok else 1
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(prog="holding")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("ask")
+    p.add_argument("question")
+    p.add_argument("--live", action="store_true", help="use Claude instead of the offline extractive model")
+    p.add_argument("--samples", type=int, default=1, help="self-consistency samples (test-time compute)")
+    p.add_argument("--publish", action="store_true", help="draft a GEO/AEO answer block (publishing is level C)")
+    p.add_argument("--audit", help="append the audit trail to this JSONL file")
+    p.set_defaults(fn=cmd_ask)
+    p = sub.add_parser("eval")
+    p.add_argument("--gate", action="store_true", help="exit non-zero if a metric falls below its floor")
+    p.set_defaults(fn=cmd_eval)
+    sub.add_parser("redteam").set_defaults(fn=cmd_redteam)
+    p = sub.add_parser("tools")
+    p.add_argument("action", choices=["verify"])
+    p.set_defaults(fn=cmd_tools)
+    p = sub.add_parser("audit")
+    p.add_argument("action", choices=["verify"])
+    p.add_argument("file")
+    p.set_defaults(fn=cmd_audit)
+    a = ap.parse_args(argv)
+    return a.fn(a)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

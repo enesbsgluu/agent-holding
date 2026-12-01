@@ -1,0 +1,2330 @@
+# Dr Pepper Snapple - Form 10-K FY2010 - Item 7 MD&A
+# source: https://www.sec.gov/Archives/edgar/data/1418135/000144530511000302/dps2010123110k.htm
+
+ITEM 7. MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS
+
+You should read the following discussion in conjunction with our audited financial statements and the related notes thereto included elsewhere in this Annual Report on Form 10-K. This discussion contains forward-looking statements that are based on management's current expectations, estimates and projections about our business and operations. Our actual results may differ materially from those currently anticipated and expressed in such forward-looking statements as a result of various factors including the factors we describe under "Special Note Regarding Forward-Looking Statements", "Risk Factors," and elsewhere in this Annual Report on Form 10-K.
+
+References in this Annual Report on Form 10-K to "we", "our", "us", "DPS" or "the Company" refer to Dr Pepper Snapple Group, Inc. and all entities included in our Audited Consolidated Financial Statements. Cadbury plc and Cadbury Schweppes plc are hereafter collectively referred to as "Cadbury" unless otherwise indicated. Kraft Foods Inc., which acquired Cadbury on February 2, 2010, is hereafter referred to as "Kraft".
+
+The periods presented in this section are the years ended December 31, 2010, 2009 and 2008, which we refer to as "2010," "2009" and "2008", respectively.
+
+Business Overview
+
+We are a leading integrated brand owner, manufacturer and distributor of non-alcoholic beverages in the United States ("U.S."), Canada and Mexico with a diverse portfolio of flavored carbonated soft drinks ("CSDs") and non-carbonated beverages ("NCBs"), including ready-to-drink teas, juices, juice drinks and mixers. Our brand portfolio includes popular CSD brands such as Dr Pepper, Sunkist soda, 7UP, A&W, Canada Dry, Crush, Squirt, Peñafiel, Schweppes and Venom Energy, and NCB brands such as Snapple, Mott's, Hawaiian Punch, Clamato, Rose's and Mr & Mrs T mixers. Our largest brand, Dr Pepper, is a leading flavored CSD in the United States according to The Nielsen Company. We have some of the most recognized beverage brands in North America, with significant consumer awareness levels and long histories that evoke strong emotional connections with consumers.
+
+We operate primarily in the U.S., Mexico and Canada and we also distribute our products in the Caribbean. In 2010, 89% of our net sales were generated in the United States, 4% in Canada and 7% in Mexico and the Caribbean.
+
+Our Business Model
+
+Our Brand Ownership Businesses. As a brand owner, we build our brands by promoting brand awareness through marketing, advertising and promotion and by developing new and innovative products and product line extensions that address consumer preferences and needs. As the owner of the formulas and proprietary know-how required for the preparation of beverages, we manufacture, sell and distribute beverage concentrates and syrups used primarily to produce CSDs and we manufacture, sell and distribute primarily finished NCBs. Most of our sales of beverage concentrates are to bottlers who manufacture, bottle, sell and distribute our branded products into retail channels. We also manufacture, sell and distribute syrups for use in beverage fountain dispensers to restaurants and retailers, as well as to fountain wholesalers, who resell it to restaurants and retailers. In addition, we distribute finished NCBs through company-owned and third party distributors.
+
+Our beverage concentrates and brand ownership businesses are characterized by relatively low capital investment, raw materials and employee costs. Although the cost of building or acquiring an established brand can be significant, established brands typically do not require significant ongoing expenditures, other than marketing, and therefore generate relatively high margins. Our packaged beverages brand ownership businesses have characteristics of both of our brand ownership businesses as well as our manufacturing and distribution businesses discussed below.
+
+Our Manufacturing and Distribution Businesses. We manufacture, sell and distribute finished CSDs from concentrates and finished NCBs and products mostly from ingredients other than concentrates. We sell and distribute packaged beverages and other products primarily into retail channels either directly to retail shelves or to warehouses through our large fleet of delivery trucks or through third party logistics providers.
+
+Our manufacturing and distribution businesses are characterized by relatively high capital investment, raw material, selling and distribution costs, in each case compared to our beverage concentrates and brand ownership businesses. Our capital costs include investing in, and maintaining, our company-owned fleet and manufacturing and warehouse equipment and facilities. Our raw material costs include purchasing beverage concentrates, ingredients and packaging materials from a variety of suppliers. Our selling and distribution costs include significant costs related to operating our large fleet of delivery trucks and employing a significant number of employees to sell and deliver finished beverages and other products to retailers. As a result of the high fixed costs associated with these types of businesses, we are focused on maintaining an adequate level of volumes
+
+22
+
+Table of Contents
+
+as well as controlling capital expenditures, raw material, selling and distribution costs. In addition, geographic proximity to our customers is a critical component of managing the high cost of transporting finished beverages relative to their retail price. The profitability of the manufacturing and distribution businesses is also dependent upon our ability to sell our products into higher margin channels. As a result of these factors, the margins of our manufacturing and distribution businesses are significantly lower than those of our brand ownership businesses. In light of the largely fixed cost nature of the manufacturing and distribution businesses, increases in costs, for example raw materials tied to commodity prices, could have a significant negative impact on the margins of our businesses.
+
+Approximately 87% of our 2010 Packaged Beverages net sales of branded products come from our own brands, with the remaining from the distribution of third party brands such as FIJI mineral water and AriZona tea. In addition, a small portion of our Packaged Beverages sales come from bottling beverages and other products for private label owners or others for a fee.
+
+Integrated Business Model. We believe our integrated business model:
+
+-
+
+Strengthens our route-to-market by creating a third consolidated bottling system. By owning a significant portion of our manufacturing and distribution network we are able to improve focus on our owned and licensed brands, especially brands such as 7UP, Sunkist soda, A&W and Snapple, which do not have a large presence in The Coca-Cola Company ("Coca-Cola") and PepsiCo, Inc. ("PepsiCo") affiliated bottler systems.
+
+-
+
+Provides opportunities for net sales and profit growth through the alignment of the economic interests of our brand ownership and our manufacturing and distribution businesses. For example, we can focus on maximizing profitability for our company as a whole rather than focusing on profitability generated from either the sale of concentrates or the manufacturing and distribution of our products.
+
+-
+
+Enables us to be more flexible and responsive to the changing needs of our large retail customers, including by coordinating sales, service, distribution, promotions and product launches.
+
+-
+
+Allows us to more fully leverage our scale and reduce costs by creating greater geographic manufacturing and distribution coverage.
+
+Trends Affecting our Business
+
+We believe the key trends influencing the North American liquid refreshment beverage market include:
+
+-
+
+Changes in economic factors. We believe changes in economic factors could impact consumers' purchasing power which may result in a decrease in purchases of our premium beverages and single-serve packages.
+
+-
+
+Increased health consciousness. We believe the main beneficiaries of this trend include diet drinks, ready-to-drink teas and bottled waters.
+
+-
+
+Changes in lifestyle. We believe changes in lifestyle will continue to drive increased sales of single-serve beverages, which typically have higher margins.
+
+-
+
+Growing demographic segments in the U.S. We believe marketing and product innovations that target fast growing population segments, such as the Hispanic community in the U.S., will drive further market growth.
+
+-
+
+Product and packaging innovation. We believe brand owners and bottling companies will continue to create new products and packages such as beverages with new ingredients and new premium flavors, as well as innovative convenient packaging that address changes in consumer tastes and preferences.
+
+-
+
+Changing retailer landscape. As retailers continue to consolidate, we believe retailers will support consumer product companies that can provide an attractive portfolio of products, a strong value proposition and efficient delivery.
+
+-
+
+Volatility in raw material costs. The costs of a substantial portion of the raw materials used in the beverage industry are dependent on commodity prices for aluminum, natural gas, resins, corn, pulp and other commodities. Commodity price volatility has exerted pressure on industry margins.
+
+Seasonality
+
+The beverage market is subject to some seasonal variations. Our beverage sales are generally higher during the warmer months and also can be influenced by the timing of holidays as well as weather fluctuations.
+
+23
+
+Table of Contents
+
+Segments
+
+We report our business in three operating segments: Beverage Concentrates, Packaged Beverages and Latin America Beverages.
+
+The key financial measures management uses to assess the performance of our segments are net sales and segment operating profit (loss) ("SOP").
+
+Beverage Concentrates
+
+Our Beverage Concentrates segment is principally a brand ownership business. In this segment we manufacture and sell beverage concentrates in the U.S. and Canada. Most of the brands in this segment are CSD brands. In 2010, our Beverage Concentrates segment had net sales of approximately $1.2 billion. Key brands include Dr Pepper, Crush, Canada Dry, Sunkist soda, Schweppes, 7UP, A&W, RC Cola, Squirt, Sun Drop, Diet Rite, Welch's, Country Time, Vernors and the concentrate form of Hawaiian Punch.
+
+We are the industry leader in flavored CSDs with a 40.4% market share in the United States for 2010, as measured by retail sales according to The Nielsen Company. We are also the third largest CSD brand owner as measured by 2010 retail sales in the U.S. and Canada and we own a leading brand in most of the CSD categories in which we compete.
+
+Almost all of our beverage concentrates are manufactured at our plant in St. Louis, Missouri.
+
+The beverage concentrates are shipped to third party bottlers, as well as to our own manufacturing systems, who combine them with carbonation, water, sweeteners and other ingredients, package it in PET containers, glass bottles and aluminum cans, and sell it as a finished beverage to retailers. Beverage concentrates are also manufactured into syrup, which is shipped to fountain customers, such as fast food restaurants, who mix the syrup with water and carbonation to create a finished beverage at the point of sale to consumers. Dr Pepper represents most of our fountain channel volume. Concentrate prices historically have been reviewed and adjusted at least on an annual basis.
+
+Our Beverage Concentrates brands are sold by bottlers, including our own Packaged Beverages segment, through all major retail channels including supermarkets, fountains, mass merchandisers, club stores, vending machines, convenience stores, gas stations, small groceries, drug chains and dollar stores. Unlike the majority of our other CSD brands, 71% of Dr Pepper volumes are distributed through the Coca-Cola affiliated and PepsiCo affiliated bottler systems.
+
+PepsiCo and Coca-Cola are the two largest customers of the Beverage Concentrates segment, and constituted approximately 30% and 21%, respectively, of the segment's net sales during 2010. In 2010, PepsiCo acquired The Pepsi Bottling Group, Inc. ("PBG") and PepsiAmericas, Inc. ("PAS") and Coca-Cola acquired Coca-Cola Enterprises' ("CCE") North American Bottling Business. The percentages above reflect the net sales of the combined entities during 2010.
+
+Packaged Beverages
+
+Our Packaged Beverages segment is principally a brand ownership, manufacturing and distribution business. In this segment, we primarily manufacture and distribute packaged beverages and other products, including our brands, third party owned brands and certain private label beverages, in the United States and Canada. In 2010, our Packaged Beverages segment had net sales of approximately $4.1 billion. Key NCB brands in this segment include Hawiian Punch, Snapple, Mott's, Yoo-Hoo, Clamato, Deja Blue, AriZona, FIJI, Mistic, Nantucket Nectars, ReaLemon, Mr and Mrs T, Rose's and Country Time. Key CSD brands in this segment include 7UP, Dr Pepper, A&W, Sunkist soda, Canada Dry, RC Cola, Big Red, Squirt, Vernors, Welch's, IBC, and Schweppes.
+
+Approximately 87% of our 2010 Packaged Beverages net sales of branded products come from our own brands, with the remaining from the distribution of third party brands such as FIJI mineral water and AriZona tea. A portion of our sales also comes from bottling beverages and other products for private label owners or others for a fee. Although the majority of our Packaged Beverages' net sales relate to our brands, we also provide a route-to-market for third party brand owners seeking effective distribution for their new and emerging brands. These brands give us exposure in certain markets to fast growing segments of the beverage industry with minimal capital investment.
+
+Our Packaged Beverages' products are manufactured in multiple facilities across the U.S. and are sold or distributed to retailers and their warehouses by our own distribution network or by third party distributors. The raw materials used to manufacture our products include aluminum cans and ends, glass bottles, PET bottles and caps, paper products, sweeteners, juices, water and other ingredients.
+
+24
+
+Table of Contents
+
+We sell our Packaged Beverages' products both through our Direct Store Delivery system ("DSD"), supported by a fleet of more than 5,000 trucks and approximately 12,000 employees, including sales representatives, merchandisers, drivers and warehouse workers, as well as through our Warehouse Direct delivery system ("WD"), both of which include the sales to all major retail channels, including supermarkets, fountain channel, mass merchandisers, club stores, vending machines, convenience stores, gas stations, small groceries, drug chains and dollar stores.
+
+In 2010, Wal-Mart Stores, Inc., the largest customer of our Packaged Beverages segment, accounted for approximately 18% of our net sales in this segment.
+
+Latin America Beverages
+
+Our Latin America Beverages segment is a brand ownership, manufacturing and distribution business. This segment participates mainly in the carbonated mineral water, flavored CSD, bottled water and vegetable juice categories, with particular strength in carbonated mineral water and grapefruit flavored CSDs. In 2010, our Latin America Beverages segment had net sales of $382 million with our operations in Mexico representing approximately 81% of the net sales of this segment. Key brands include Peñafiel, Squirt, Clamato and Aguafiel.
+
+In Mexico, we manufacture and distribute our products through our bottling operations and third party bottlers and distributors. In the Caribbean, we distribute our products through third party bottlers and distributors. In Mexico, we also participate in a joint venture to manufacture Aguafiel brand water with Acqua Minerale San Benedetto. We provide expertise in the Mexican beverage market and Acqua Minerale San Benedetto provides expertise in water production and new packaging technologies.
+
+We sell our finished beverages through all major Mexican retail channels, including the "mom and pop" stores, supermarkets, hypermarkets, and on premise channels.
+
+Volume
+
+In evaluating our performance, we consider different volume measures depending on whether we sell beverage concentrates or finished beverages.
+
+Beverage Concentrates Sales Volume
+
+In our Beverage Concentrates segment, we measure our sales volume in two ways: (1) "concentrates case sales" and (2) "bottler case sales." The unit of measurement for both concentrates case sales and bottler case sales equals 288 fluid ounces of finished beverage, or 24 twelve ounce servings.
+
+Concentrates case sales represent units of measurement for concentrates sold by us to our bottlers and distributors. A concentrates case is the amount of concentrate needed to make one case of 288 fluid ounces of finished beverage. It does not include any other component of the finished beverage other than concentrate. Our net sales in our concentrates businesses are based on concentrates cases sold.
+
+Although our net sales in our concentrates businesses are based on concentrates case sales, we believe that bottler case sales, as defined below, are also a significant measure of our performance because they measure sales, both by us and our bottlers, of our finished beverages into retail channels.
+
+Packaged Beverages Sales Volume
+
+In our Packaged Beverages segment, we measure volume as case sales to customers. A case sale represents a unit of measurement equal to 288 fluid ounces of packaged beverage sold by us. Case sales include both our owned-brands and certain brands licensed to and/or distributed by us.
+
+Volume in Bottler Case Sales
+
+In addition to sales volume, we also measure volume in bottler case sales ("volume (BCS)") as sales of packaged beverages, in equivalent 288 fluid ounce cases, sold by us and our bottlers to retailers and independent distributors.
+
+Bottler case sales and concentrates and packaged beverage sales volumes are not equal during any given period due to changes in bottler concentrates inventory levels, which can be affected by seasonality, bottler inventory and manufacturing practices, and the timing of price increases and new product introductions.
+
+25
+
+Table of Contents
+
+Results of Operations
+
+Executive Summary - 2010 Financial Overview and Recent Developments
+
+-
+
+Net sales totaled $5.64 billion for the year ended December 31, 2010, an increase of $105 million, or 2%, from the year ended December 31, 2009.
+
+-
+
+Net income for the year ended December 31, 2010, was $528 million, compared to $555 million for the year ended December 31, 2009, a decrease of $27 million, or 5%.
+
+-
+
+Diluted earnings per share was $2.17 for both the year ended December 31, 2010 and 2009.
+
+-
+
+During 2010, the Company's Board of Directors (the "Board") declared dividends of $0.90 per share on outstanding common stock, as compared to $0.15 per share on outstanding common stock during 2009.
+
+-
+
+During the three and twelve months ended December 31, 2010, respectively, we repurchased 5.6 million and 30.8 million shares of our common stock valued at approximately $203 million and $1.1 billion.
+
+-
+
+DPS agreed to license certain brands to PepsiCo in conjunction with PepsiCo's acquisitions of PBG and PAS in February 2010. As part of the transaction, DPS received a one-time cash payment of $900 million, which was recorded as deferred revenue in 2010 and is being recognized as net sales ratably over the estimated 25-year life of the customer relationship.
+
+-
+
+We also agreed to license certain brands to Coca-Cola associated with Coca-Cola's acquisition of CCE's North American Bottling Business in October 2010. As part of the transaction, DPS received a one-time cash payment of $715 million in October 2010, which was recorded as deferred revenue and is being recognized as net sales ratably over the estimated 25-year life of the customer relationship.
+
+-
+
+During the first quarter of 2010, we repaid $405 million of our senior unsecured credit facility, which was the facility's principal balance as of December 31, 2009.
+
+-
+
+In December 2010, we completed a tender offer on a portion of the $1.2 billion of 6.82% senior notes due May 1, 2018 ("2018 Notes") and retired, at a premium, an aggregate principal amount of approximately $476 million. The loss on early extinguishment of the 2018 Notes was $100 million.
+
+-
+
+Interest expense decreased $115 million compared with the year ago period, reflecting the repayment of our senior unsecured Term Loan A facility (the "Term Loan A") during December 2009 and our revolving credit facility (the "Revolver") in February 2010 combined with lower interest rates on our outstanding debt obligations during 2010.
+
+-
+
+In January 2011, the Company completed the issuance of $500 million aggregate principal amount of 2.90% senior notes due January 15, 2016 ("2016 Notes").
+
+References in the financial tables to percentage changes that are not meaningful are denoted by "NM."
+
+26
+
+Table of Contents
+
+Year Ended December 31, 2010 Compared to Year Ended December 31, 2009
+
+Consolidated Operations
+
+The following table sets forth our consolidated results of operation for the years ended December 31, 2010 and 2009 (dollars in millions).
+
+For the Year Ended December 31,
+
+2010
+
+2009
+
+Percentage
+
+Dollars
+
+Percent
+
+Dollars
+
+Percent
+
+Change
+
+Net sales
+
+$
+
+5,636
+
+100.0
+
+%
+
+$
+
+5,531
+
+100.0
+
+%
+
+1.9
+
+%
+
+Cost of sales
+
+2,243
+
+39.8
+
+2,234
+
+40.4
+
+0.4
+
+Gross profit
+
+3,393
+
+60.2
+
+3,297
+
+59.6
+
+2.9
+
+Selling, general and administrative expenses
+
+2,233
+
+39.6
+
+2,135
+
+38.6
+
+4.6
+
+Depreciation and amortization
+
+127
+
+2.3
+
+117
+
+2.1
+
+8.5
+
+Other operating expense (income), net
+
+8
+
+0.1
+
+(40
+
+)
+
+(0.7
+
+)
+
+120.0
+
+Income from operations
+
+1,025
+
+18.2
+
+1,085
+
+19.6
+
+(5.5
+
+)
+
+Interest expense
+
+128
+
+2.3
+
+243
+
+4.4
+
+(47.3
+
+)
+
+Interest income
+
+(3
+
+)
+
+(0.1
+
+)
+
+(4
+
+)
+
+(0.1
+
+)
+
+(25.0
+
+)
+
+Loss on early extinguishment of debt
+
+100
+
+1.8
+
+-
+
+-
+
+NM
+
+Other income, net
+
+(21
+
+)
+
+(0.4
+
+)
+
+(22
+
+)
+
+(0.4
+
+)
+
+(4.5
+
+)
+
+Income before provision for income taxes and equity in earnings of unconsolidated subsidiaries
+
+821
+
+14.6
+
+868
+
+15.7
+
+(5.4
+
+)
+
+Provision for income taxes
+
+294
+
+5.2
+
+315
+
+5.7
+
+(6.7
+
+)
+
+Income before equity in earnings of unconsolidated subsidiaries
+
+527
+
+9.4
+
+553
+
+10.0
+
+(4.7
+
+)
+
+Equity in earnings of unconsolidated subsidiaries, net of tax
+
+1
+
+-
+
+2
+
+-
+
+(50.0
+
+)
+
+Net income
+
+$
+
+528
+
+9.4
+
+%
+
+$
+
+555
+
+10.0
+
+%
+
+(4.9
+
+)%
+
+Volume (BCS)
+
+Volume (BCS) increased approximately 2% for the year ended December 31, 2010 compared with the year ended December 31, 2009. CSDs increased 2% and NCBs increased 3%. In CSDs, Crush increased 18% compared with the year ago period due to expanded distribution, the launch of Cherry Crush during the first quarter of 2010 and the limited time offering of the Lime extension. Dr Pepper volume increased 3% compared with the year ago period, which resulted from increases in our regular and diet extensions partially offset by decreases in Dr Pepper Cherry and Cherry Vanilla. Our Core 4 brands were down 1% compared to the year ago period as a high single-digit decline in Sunkist soda, a mid single-digit decline in 7UP and a low single-digit decline in A&W were partially offset by a double-digit increase in Canada Dry. Peñafiel volume decreased 8% due to decreased sales to third party distributors. Squirt volume increased 5%. In NCBs, 10% growth in Snapple was due to the successful restage of the brand, the growth of value offerings and increased marketing. A 3% increase in Mott's was the result of new distribution and strong brand support. Additionally, a 6% increase in Hawaiian Punch was partially offset by declines in third party NCB brands, such as AriZona.
+
+Although volume (BCS) increased 2% for the year ended December 31, 2010, compared with the year ended December 31, 2009, sales volume was flat for the same period. The sales volume decreased as a result of a decline in contract manufacturing, which is not included in volume (BCS) and lower concentrate sales as third-party bottlers purchased higher levels of concentrate during the fourth quarter of 2009.
+
+In both the U.S. and Canada and in Mexico and the Caribbean, volume increased 2% compared with the year ago period.
+
+27
+
+Table of Contents
+
+Net Sales
+
+Net sales increased $105 million, or 2%, for the year ended December 31, 2010 compared with the year ended December 31, 2009. The increase was primarily attributable to volume increases in NCBs, the favorable impact of foreign currency, concentrate price increases, and $37 million in revenue recognized under the PepsiCo and Coca-Cola licenses. These increases were partially offset by a $53 million decline in contract manufacturing, decreases in price/mix primarily attributable to CSDs, and an unfavorable product mix.
+
+Gross Profit
+
+Gross profit increased $96 million, or 3%, for the year ended December 31, 2010 compared with the year ended December 31, 2009. Gross margin of approximately 60% for the year ended December 31, 2010, was higher than the approximately 59% gross margin for the year ended December 31, 2009, primarily due to the favorable product mix as a result of the decline in contract manufacturing and ongoing supply chain efficiencies, partially offset by $19 million of higher expenses associated with labor, co-packing, unfavorable yield, and an underabsorption of manufacturing overhead as a result of the strike at our Williamson, New York manufacturing facility as we continued to produce product and service customers during this work stoppage, which ended on September 13, 2010 and higher commodity costs.
+
+Income from Operations
+
+Income from operations decreased $60 million for the year ended December 31, 2010 compared with the year ended December 31, 2009. The year ended December 31, 2009 included one-time gains of $62 million primarily related to the termination of certain distribution agreements.
+
+Our annual impairment analysis, performed as of December 31, 2010 and 2009, did not result in an impairment charge for 2010 and 2009.
+
+There were no restructuring costs for the years ended December 31, 2010 and 2009.
+
+Selling, general and administrative ("SG&A") expenses increased $98 million for the year ended December 31, 2010 compared with the year ended December 31, 2009. Significant drivers of the increase were primarily due to higher marketing spend related to targeted marketing, changes in foreign currency, unfavorable comparison of the changes in fair value of commodity derivatives used in the distribution process, higher benefit costs, the one-time transaction costs associated with PepsiCo and Coca-Cola agreements, increased stock-based compensation costs, an unfavorable comparison of the actuarial adjustments for certain insurance plans and higher productivity office investments. These increases were partially offset by lower compensation costs and a one-time curtailment gain on certain U.S. postretirement medical plans.
+
+Loss on Early Extinguishment of Debt
+
+In December 2010, the Company completed a tender offer on a portion of the 2018 Notes and retired, at a premium, an aggregate principal amount of approximately $476 million. The loss on early extinguishment of debt included the $96 million premium for the tender offer, a $3 million write-off of a portion of the debt issuance costs and unamortized discount associated with the 2018 Notes and $1 million of associated reacquisition costs.
+
+Interest Expense and Other Income
+
+Interest expense decreased $115 million compared with the year ago period, reflecting the repayment of our Term Loan A during December 2009 and our Revolver in February 2010 combined with lower interest rates on our outstanding debt obligations during 2010.
+
+Other income of $21 million and $22 million in 2010 and 2009, respectively, is primarily comprised of indemnity income associated with the Tax Sharing and Indemnification Agreement ("Tax Indemnity Agreement") with Kraft. For the year ended December 31, 2010, indemnity income of $19 million included $10 million of benefits not expect to recur driven by our separation related tax losses and the impact of a Canadian audit in 2010. For the year ended December 31, 2009, other income included $6 million related to indemnity income associated with the Tax Indemnity Agreement and an additional $16 million of one-time separation related items resulting from an audit settlement during the third quarter of 2009.
+
+28
+
+Table of Contents
+
+Provision for Income Taxes
+
+The effective tax rates for 2010 and 2009 were 35.8% and 36.3%, respectively. The most significant factor affecting this comparison of the effective tax rate between the periods was a favorable change of Mexican law, which allowed DPS to release in 2010 $14 million of tax accrued in 2009 when the law was enacted. The decrease associated with the change of Mexican law was partially offset by increased state tax rates, which increased our deferred tax liabilities. Adjustments made to deferred tax, including the adjustment to deferred tax related to a Canadian change of law recognized and disclosed in the quarter ended March 31, 2010, were not a significant driver for the reduction in the effective tax rate from 2009.
+
+Results of Operations by Segment
+
+We report our business in three segments: Beverage Concentrates, Packaged Beverages and Latin America Beverages. The key financial measures management uses to assess the performance of our segments are net sales and SOP. The following tables set forth net sales and SOP for our segments for 2010 and 2009, as well as the adjustments necessary to reconcile our total segment results to our consolidated results presented in accordance with U.S. GAAP (dollars in millions).
+
+For the Year Ended
+
+December 31,
+
+2010
+
+2009
+
+Net sales
+
+Beverage Concentrates
+
+$
+
+1,156
+
+$
+
+1,063
+
+Packaged Beverages
+
+4,098
+
+4,111
+
+Latin America Beverages
+
+382
+
+357
+
+Net sales
+
+$
+
+5,636
+
+$
+
+5,531
+
+For the Year Ended
+
+December 31,
+
+2010
+
+2009
+
+SOP
+
+Beverage Concentrates
+
+$
+
+745
+
+$
+
+683
+
+Packaged Beverages
+
+536
+
+573
+
+Latin America Beverages
+
+40
+
+54
+
+Total SOP
+
+1,321
+
+1,310
+
+Unallocated corporate costs
+
+288
+
+265
+
+Other operating expense (income), net
+
+8
+
+(40
+
+)
+
+Income from operations
+
+1,025
+
+1,085
+
+Interest expense, net
+
+125
+
+239
+
+Loss on early extinguishment of debt
+
+100
+
+-
+
+Other income, net
+
+(21
+
+)
+
+(22
+
+)
+
+Income before provision for income taxes and equity in earnings of unconsolidated subsidiaries
+
+$
+
+821
+
+$
+
+868
+
+29
+
+Table of Contents
+
+Beverage Concentrates
+
+The following table details our Beverage Concentrates segment's net sales and SOP for 2010 and 2009 (dollars in millions):
+
+For the Year Ended
+
+December 31,
+
+Amount
+
+2010
+
+2009
+
+Change
+
+Net sales
+
+$
+
+1,156
+
+$
+
+1,063
+
+$
+
+93
+
+SOP
+
+745
+
+683
+
+62
+
+Net sales increased $93 million, or approximately 9%, for the year ended December 31, 2010, compared with the year ended December 31, 2009. The increase was primarily due to concentrate price increases, $37 million in revenue recognized under the PepsiCo and Coca-Cola licenses, as well as a favorable impact of foreign currency. Concentrate price increases, which were effective in January 2010, added an incremental $41 million to net sales during the year ended December 31, 2010. These increases were partially offset by the loss of concentrate sales which resulted from the repatriation of brands associated with the PepsiCo transaction and transfer of concentrate sales in the Caribbean to our Latin America Beverages segment.
+
+SOP increased $62 million, or approximately 9%, for the year ended December 31, 2010, compared with the year ended December 31, 2009, primarily driven by the increase in net sales and lower compensation costs. The increase in net sales was partially offset by an increase in marketing spend primarily related to targeted marketing programs for Dr Pepper, Sunkist soda and Canada Dry.
+
+Volume (BCS) increased 1% for the year ended December 31, 2010, compared with the year ended December 31, 2009, primarily driven by a 3% increase in Dr Pepper, primarily led by Diet and regular Dr Pepper. Crush increased 18%, primarily driven by expanded distribution, the launch of Cherry Crush in the first quarter of 2010 and the limited time offering of the Lime extension. These increases were partially offset by a double-digit decline in Hawaiian Punch, Squirt, and Vernors, as well as a 4% decrease in our Core 4 brands. The decrease in our Core 4 brands was primarily driven by a double-digit decline in 7UP and Sunkist soda, which was partially offset by a high single-digit increase in Canada Dry. The decreases in 7UP, Sunkist soda, Hawaiian Punch, Squirt, and Vernors were primarily driven by the repatriation of the brands to our Packaged Beverages segment and transfer of concentrate sales in the Caribbean to our Latin America Beverages segment.
+
+Packaged Beverages
+
+The following table details our Packaged Beverages segment's net sales and SOP for 2010 and 2009 (dollars in millions):
+
+For the Year Ended
+
+December 31,
+
+Amount
+
+2010
+
+2009
+
+Change
+
+Net sales
+
+$
+
+4,098
+
+$
+
+4,111
+
+$
+
+(13
+
+)
+
+SOP
+
+536
+
+573
+
+(37
+
+)
+
+Sales volumes decreased 1% for the year ended December 31, 2010, compared with the year ended December 31, 2009. The majority of the decrease was the result of a decline in contract manufacturing, which negatively impacted total volume by approximately 3%. The decline in contract manufacturing was partially offset by volume growth in our NCB category. Repatriation of brands associated with the PepsiCo transaction increased total volume by 1%.
+
+Total CSD volume was flat for the year ended December 31, 2010, compared with the year ended December 31, 2009. Volume from the repatriation of the Vernors and Squirt brands associated with the PepsiCo transaction increased our CSD volume 1%. Volume for our Core 4 brands decreased 1%, due to a mid single-digit decline and low single-digit declines in 7UP, A&W and Sunkist soda, respectively. These decreases were partially offset by a double-digit increase in Canada Dry due to targeted marketing programs. Dr Pepper volumes declined 1%.
+
+Total NCB volume increased 6% as a result of a 12% increase in Snapple due to the successful restage of the brand, growth of value offerings and increased marketing. Hawaiian Punch and Mott's increased 11% and 3%, respectively, as a result of increased promotional activity and distribution gains.
+
+30
+
+Table of Contents
+
+Net sales decreased $13 million for the year ended December 31, 2010, compared with the year ended December 31, 2009, primarily as a result of the $53 million decline in contract manufacturing. Additionally, net sales were favorably impacted by volume increases in NCBs and changes in foreign currency, partially offset by the unfavorable impact of product mix and decreases in price/mix primarily attributable to CSDs.
+
+SOP decreased $37 million for the year ended December 31, 2010, compared with the year ended December 31, 2009. The decrease was driven primarily by $19 million of higher expenses associated with labor, co-packing, unfavorable yield, and an underabsorption of manufacturing overhead as a result of our strike at our Williamson, New York manufacturing facility as we continued to produce product and service customers during this work stoppage, which ended on September 13, 2010. Other factors negatively affecting this comparison include decreases in price/mix primarily attributable to CSDs, costs and depreciation associated with the startup of our manufacturing facility in Victorville, California, higher transportation costs, higher benefit costs, higher commodity costs, an unfavorable comparison of the actuarial adjustments for certain insurance plans, and a $5 million unfavorable non-cash adjustment to rent expense for certain leases. These items were partially offset by volume growth in our NCB category, ongoing supply chain efficiencies and changes in foreign currency.
+
+Latin America Beverages
+
+The following table details our Latin America Beverages segment's net sales and SOP for year ended December 31, 2010 and 2009 (dollars in millions):
+
+For the Year Ended
+
+December 31,
+
+Amount
+
+2010
+
+2009
+
+Change
+
+Net sales
+
+$
+
+382
+
+$
+
+357
+
+$
+
+25
+
+SOP
+
+40
+
+54
+
+(14
+
+)
+
+Sales volumes increased 6% for the year ended December 31, 2010, compared with the year ended December 31, 2009. The increase in volume was driven by a transfer of concentrates sales of certain brands in the Caribbean from our Beverage Concentrates segment, a 10% increase in Squirt due to higher sales to third party bottlers, a 31% increase in Crush with the continued growth from the introduction of new flavors in a 2.3 liter value offering, as well as additional distribution routes added throughout 2009 and 2010. These volume increases were partially offset by an 8% decrease in Peñafiel due to decreased sales to third party distributors driven by increased competition.
+
+Net sales increased $25 million for the year ended December 31, 2010, compared with the year ago period, primarily due to a $21 million favorable impact of changes in foreign currency and an increase in sales volumes, partially offset by an unfavorable impact related to product mix and higher discounts.
+
+SOP decreased $14 million for the year ended December 31, 2010, compared with the year ended December 31, 2009, as a result of higher discounts, higher marketing investments, route expansion costs, investments in information technology infrastructure and increase in commodity costs, partially offset by increases in sales volumes and the favorable impact of changes in foreign currency.
+
+Items Impacting the Consolidated Statements of Operations
+
+The following transactions related to the Company's separation from Cadbury were included in the Consolidated Statements of Operations for the years ended December 31, 2010 and 2009 (in millions):
+
+2010
+
+2009
+
+Incremental tax (benefit) expense related to separation, excluding indemnified taxes
+
+$
+
+4
+
+$
+
+(5
+
+)
+
+Impact of Cadbury tax election
+
+(1
+
+)
+
+-
+
+31
+
+Table of Contents
+
+Items Impacting Income Taxes
+
+The consolidated financial statements present the taxes of our stand alone business and contain certain taxes transferred to us at separation in accordance with the Tax Indemnity Agreement. This agreement provides for the transfer to us of taxes related to an entity that was part of Cadbury's confectionery business and therefore not part of our historical consolidated financial statements. The consolidated financial statements also reflect that the Tax Indemnity Agreement requires Cadbury to indemnify us for these taxes. These taxes and the associated indemnity may change over time as estimates of the amounts change. Changes in estimates will be reflected when facts change and those changes in estimates will be reflected in our Consolidated Statements of Operations at the time of the estimate change. In addition, pursuant to the terms of the Tax Indemnity Agreement, if we breach certain covenants or other obligations or we are involved in certain change-in-control transactions, Cadbury may not be required to indemnify us for any of these unrecognized tax benefits that are subsequently realized.
+
+Kraft acquired Cadbury on February 2, 2010 and, therefore, assumes responsibility for Cadbury's indemnity obligations under the terms of the Tax Indemnity Agreement.
+
+Refer to Note 12 of the Notes to our Audited Consolidated Financial Statements for further information regarding the tax impact of the separation.
+
+Year Ended December 31, 2009 Compared to Year Ended December 31, 2008
+
+For the periods prior to May 7, 2008, our consolidated financial statements have been prepared on a "carve-out" basis from Cadbury's consolidated financial statements using historical results of operations, assets and liabilities attributable to Cadbury's Americas Beverages business and including allocations of expenses from Cadbury. The historical Cadbury's Americas Beverages information is our predecessor financial information. We eliminate from our financial results all intercompany transactions between entities included in the combination and the intercompany transactions with our equity method investees. On May 7, 2008, we became an independent company.
+
+Consolidated Operations
+
+The following table sets forth our consolidated results of operation for the years ended December 31, 2009 and 2008 (dollars in millions).
+
+For the Year Ended December 31,
+
+2009
+
+2008
+
+Percentage
+
+Dollars
+
+Percent
+
+Dollars
+
+Percent
+
+Change
+
+Net sales
+
+$
+
+5,531
+
+100.0
+
+%
+
+$
+
+5,710
+
+100.0
+
+%
+
+(3.1
+
+)%
+
+Cost of sales
+
+2,234
+
+40.4
+
+2,590
+
+45.4
+
+(13.7
+
+)
+
+Gross profit
+
+3,297
+
+59.6
+
+3,120
+
+54.6
+
+5.7
+
+Selling, general and administrative expenses
+
+2,135
+
+38.6
+
+2,075
+
+36.3
+
+2.9
+
+Depreciation and amortization
+
+117
+
+2.1
+
+113
+
+2.0
+
+3.5
+
+Impairment of goodwill and intangible assets
+
+-
+
+-
+
+1,039
+
+18.2
+
+NM
+
+Restructuring costs
+
+-
+
+-
+
+57
+
+1.0
+
+NM
+
+Other operating (income) expense, net
+
+(40
+
+)
+
+(0.7
+
+)
+
+4
+
+0.1
+
+NM
+
+Income (loss) from operations
+
+1,085
+
+19.6
+
+(168
+
+)
+
+(3.0
+
+)
+
+745.8
+
+Interest expense
+
+243
+
+4.4
+
+257
+
+4.5
+
+(5.4
+
+)
+
+Interest income
+
+(4
+
+)
+
+(0.1
+
+)
+
+(32
+
+)
+
+(0.6
+
+)
+
+(87.5
+
+)
+
+Loss on early extinguishment of debt
+
+-
+
+-
+
+-
+
+-
+
+NM
+
+Other income, net
+
+(22
+
+)
+
+(0.4
+
+)
+
+(18
+
+)
+
+(0.3
+
+)
+
+22.2
+
+Income (loss) before provision for income taxes and equity in earnings of unconsolidated subsidiaries
+
+868
+
+15.7
+
+(375
+
+)
+
+(6.6
+
+)
+
+331.5
+
+Provision for income taxes
+
+315
+
+5.7
+
+(61
+
+)
+
+(1.1
+
+)
+
+616.4
+
+Income (loss) before equity in earnings of unconsolidated subsidiaries
+
+553
+
+10.0
+
+(314
+
+)
+
+(5.5
+
+)
+
+276.1
+
+Equity in earnings of unconsolidated subsidiaries, net of tax
+
+2
+
+-
+
+2
+
+-
+
+NM
+
+Net income (loss)
+
+$
+
+555
+
+10.0
+
+%
+
+$
+
+(312
+
+)
+
+(5.5
+
+)%
+
+277.9
+
+%
+
+32
+
+Table of Contents
+
+Volume
+
+Volume (BCS) increased 3% for the year ended December 31, 2009, compared with the year ended December 31, 2008. CSDs increased 4% and NCBs increased 2%. The absence of Hansen sales following the contract termination settlement in the United States and Mexico negatively impacted both total volumes and CSD volumes by 1% for the year ended December 31, 2009. In CSDs, Dr Pepper increased 2% led by the launch of the Cherry line extensions and strength in Diet Dr Pepper. Our Core 4 brands remained flat while Squirt decreased 8%. Driven by expanded distribution, the Crush brand grew 198%, which added an additional 48 million cases in 2009 in Beverage Concentrates and Latin America Beverages. In NCBs, 14% growth in Hawaiian Punch and 8% growth in Mott's were partially offset by declines of 11% in Snapple and 1% in both Aguafiel and Clamato. Aguafiel declined 1% reflecting price increases and a more competitive environment. Snapple volumes declined primarily due to higher net pricing associated with the Snapple premium product restage and the impact of a continued slowdown in consumer spending on premium beverage products. In 2009, we extended and repositioned our Snapple offerings to support the long term health of the brand.
+
+In North America volume increased 3% and in Mexico and the Caribbean volume increased 2%.
+
+Net Sales
+
+Net sales decreased $179 million, or 3%, for the year ended December 31, 2009 compared with the year ended December 31, 2008. The impact of the contract termination settlement with Hansen reduced net sales for the year ended December 31, 2009 by $218 million. Additionally, the impact of foreign currency reduced net sales by approximately $77 million. These decreases were partially offset by price increases and an increase in volumes, primarily driven by the expanded distribution of Crush.
+
+Gross Profit
+
+Gross profit increased $177 million, or 6%, for the year ended December 31, 2009, compared with the year ended December 31, 2008. The increase is a result of several factors including a decrease in commodity costs, the impact of price increases and volume increases and the positive impact of the LIFO adjustment, partially offset by the impact of the Hansen termination and foreign currency. Gross profit for the year ended December 31, 2009, includes a LIFO benefit of $10 million, compared to a LIFO expense of $20 million for the year ended December 31, 2008. LIFO is an inventory costing method that assumes the most recent goods manufactured are sold first, which in periods of rising prices results in an expense that eliminates inflationary profits from net income. Gross margin was 59% and 55% for the years ended December 31, 2009 and 2008, respectively.
+
+Income (Loss) from Operations
+
+The $1,253 million increase in income from operations for the year ended December 31, 2009, compared with the year ended December 31, 2008 was primarily driven by the absence of impairment of goodwill and intangible assets in 2009, an increase in gross profit, a reduction in restructuring costs and one-time gains of $62 million primarily related to the termination of distribution agreements. In October 2008, Hansen notified us that it was terminating our agreements to distribute Monster Energy as well as other Hansen's branded beverages in the U.S. effective November 10, 2008. In December 2008, Hansen notified us that it was terminating the agreement to distribute Monster Energy drinks in Mexico, effective January 26, 2009.
+
+Our annual impairment analysis, performed as of December 31, 2009, resulted in no impairment charges for 2009, compared to non-cash impairment charges of $1,039 million for 2008.
+
+The pre-tax impairment charges in 2008 consisted of $278 million related to the Snapple brand, $581 million of distribution rights and $180 million of goodwill related to the DSD reporting unit. Deteriorating economic market conditions in the fourth quarter of 2008 triggered higher discount rates as well as lower volume and growth projections which drove these impairments. Indicative of the economic and market conditions, our average stock price declined 19% in the fourth quarter as compared to the average stock price from May 7, 2008, the date of our separation from Cadbury, through September 30, 2008. The impairment of the distribution rights was attributed to insufficient net economic returns above working capital, fixed assets and assembled workforce.
+
+There were no restructuring costs for the year ended December 31, 2009. Restructuring costs of $57 million for the year ended December 31, 2008 were primarily due to a plan announced in October 2007 intended to create a more efficient organization that resulted in the reduction of employees in the Company's corporate, sales and supply chain functions and the continued integration of DSD into our Packaged Beverages segment.
+
+33
+
+Table of Contents
+
+Selling, general and administrative ("SG&A") expenses increased for 2009 primarily due to an increase in compensation-related costs and an increase in advertising and marketing of $53 million, partially offset by decreased transportation and warehousing costs of $69 million driven by supply chain network optimization efforts in addition to a decrease in fuel costs and carrier rates. In connection with our separation from Cadbury, we incurred transaction costs and other one time costs of $33 million for the year ended December 31, 2008.
+
+Interest Expense, Interest Income and Other Income
+
+Interest expense decreased $14 million compared with the year ago period. Interest expense for the year ended December 31, 2009, reflects our capital structure as a stand-alone company and principally relates to our Term Loan A facility and senior unsecured notes. As the Term Loan A was fully repaid prior to its maturity in December 2009, the Company recorded a $30 million expense from the write-off of deferred financing fees and $7 million expense from the de-designation of a cash flow hedge associated with the Term Loan A in interest expense. During the year ended December 31, 2008, we incurred $26 million related to our bridge loan facility, including $21 million of financing fees expensed when the bridge loan facility was terminated on April 30, 2008, and additional interest expense on debt balances with subsidiaries of Cadbury prior to our separation.
+
+The $28 million decrease in interest income was primarily due to the loss of interest income earned on note receivable balances with subsidiaries of Cadbury prior to our separation.
+
+Other income of $22 million in 2009 includes $6 million related to indemnity income associated with the Tax Indemnity Agreement with Cadbury and an additional $16 million of one-time separation related items resulting from an audit settlement during the third quarter of 2009.
+
+Provision for Income Taxes
+
+The effective tax rates for 2009 and 2008 were 36.3% and 16.3%, respectively. The 2009 tax rate is higher than 2008 primarily because the 2008 tax rate reflects that the tax benefit provided on the 2008 impairment charge is at an effective rate lower than our statutory rate primarily due to limits on the tax benefit provided against goodwill. However, the 2009 tax rate also includes a reduced level of nonrecurring separation related costs, benefits due to tax planning, and decreased state tax rates which reduced our deferred tax liabilities. These benefits were partly offset by additional tax expense related to a change in Mexican tax law enacted in the fourth quarter.
+
+34
+
+Table of Contents
+
+Results of Operations by Segment
+
+We report our business in three segments: Beverage Concentrates, Packaged Beverages and Latin America Beverages. The key financial measures management uses to assess the performance of our segments are net sales and SOP. The following tables set forth net sales and SOP for our segments for 2009 and 2008, as well as the adjustments necessary to reconcile our total segment results to our consolidated results presented in accordance with U.S. GAAP (in millions).
+
+For the Year Ended
+
+December 31,
+
+2009
+
+2008
+
+Net sales
+
+Beverage Concentrates
+
+$
+
+1,063
+
+$
+
+983
+
+Packaged Beverages
+
+4,111
+
+4,305
+
+Latin America Beverages
+
+357
+
+422
+
+Net sales
+
+$
+
+5,531
+
+$
+
+5,710
+
+For the Year Ended
+
+December 31,
+
+2009
+
+2008
+
+SOP
+
+Beverage Concentrates
+
+$
+
+683
+
+$
+
+622
+
+Packaged Beverages
+
+573
+
+483
+
+Latin America Beverages
+
+54
+
+86
+
+Total SOP
+
+1,310
+
+1,191
+
+Unallocated corporate costs
+
+265
+
+259
+
+Impairment of goodwill and intangible assets
+
+-
+
+1,039
+
+Restructuring costs
+
+-
+
+57
+
+Other operating (income) expense, net
+
+(40
+
+)
+
+4
+
+Income (loss) from operations
+
+1,085
+
+(168
+
+)
+
+Interest expense, net
+
+239
+
+225
+
+Loss on early extinguishment of debt
+
+-
+
+-
+
+Other income, net
+
+(22
+
+)
+
+(18
+
+)
+
+Income (loss) before provision for income taxes and equity in earnings of unconsolidated subsidiaries
+
+$
+
+868
+
+$
+
+(375
+
+)
+
+35
+
+Table of Contents
+
+Beverage Concentrates
+
+The following table details our Beverage Concentrates segment's net sales and SOP for 2009 and 2008 (in millions):
+
+For the Year Ended
+
+December 31,
+
+Amount
+
+2009
+
+2008
+
+Change
+
+Net sales
+
+$
+
+1,063
+
+$
+
+983
+
+$
+
+80
+
+SOP
+
+683
+
+622
+
+61
+
+Net sales for the year ended December 31, 2009, increased $80 million compared with year ended December 31, 2008, due to a 6% increase in volumes as well as concentrate price increases. The expanded distribution of Crush added an incremental $74 million to net sales for the year ended December 31, 2009. The increase in net sales was partially offset by higher fountain food service discounts and coupon spending.
+
+SOP increased $61 million for the year ended December 31, 2009, as compared with the year the ended December 31, 2008, primarily driven by the increase in net sales and favorable manufacturing and distribution costs partially offset by increased marketing investments and higher personnel costs.
+
+Volume (BCS) increased 5% for the year ended December 31, 2009, compared with the year ended December 31, 2008, primarily driven by the expanded distribution of Crush, which added an incremental 44 million cases in 2009. Dr Pepper increased 2% led by the launch of the Cherry line extensions and strength in Diet Dr Pepper. The volume of our Core 4 brands declined 1%.
+
+Packaged Beverages
+
+The following table details our Packaged Beverages segment's net sales and SOP for 2009 and 2008 (in millions):
+
+For the Year Ended
+
+December 31,
+
+Amount
+
+2009
+
+2008
+
+Change
+
+Net sales
+
+$
+
+4,111
+
+$
+
+4,305
+
+$
+
+(194
+
+)
+
+SOP
+
+573
+
+483
+
+90
+
+Sales volumes increased less than 1% for the year ended December 31, 2009, compared with the year ended December 31, 2008. The absence of sales of Hansen's products following the termination of that distribution agreement during the fourth quarter of 2008 negatively impacted total volumes by approximately 1%. Total CSD volumes increased 1% led by increases in Dr Pepper whose volumes increased high single digits led by the launch of the Cherry line extensions. Volumes for our Core 4 brands increased low single digits. Total NCB volumes increased 1% due to a shift to value products such as Hawaiian Punch, which increased low double digits, partially offset by volume declines in the other NCB brands.
+
+Net sales decreased $194 million for the year ended December 31, 2009, compared with the year ended December 31, 2008. Hansen's termination reduced net sales for the year ended December 31, 2009, by $200 million. Additionally, net sales were favorably impacted by volume and price/mix increases, primarily in CSDs, offset by unfavorable impact of product mix.
+
+SOP increased $90 million for the year ended December 31, 2009, compared with the year ended December 31, 2008. The increase was driven primarily due to lower commodity costs, including packaging materials and sweeteners, and lower transportation and warehouse costs driven by supply chain network optimization efforts in addition to a decrease in fuel costs and carrier rates. These increases in SOP were partially offset by increased advertising and marketing costs and costs associated with information technology ("IT") infrastructure upgrades. The Hansen's termination reduced SOP by approximately $40 million.
+
+36
+
+Table of Contents
+
+Latin America Beverages
+
+The following table details our Latin America Beverages segment's net sales and SOP for 2009 and 2008 (in millions):
+
+For the Year Ended
+
+December 31,
+
+Amount
+
+2009
+
+2008
+
+Change
+
+Net sales
+
+$
+
+357
+
+$
+
+422
+
+$
+
+(65
+
+)
+
+SOP
+
+54
+
+86
+
+(32
+
+)
+
+Sales volumes increased 2% for the year ended December 31, 2009 compared with the year ended December 31, 2008. The increase in volumes was driven by additional distribution routes, gains in Crush with the introduction of new flavors in a 2.3 liter value offering which added an incremental 4 million cases in 2009, and gains in Peñafiel, which benefited from a new marketing campaign, partially offset by declines in Squirt.
+
+Net sales decreased $65 million for the year ended December 31, 2009 compared with the year ended December 31, 2008 primarily due to the impact of changes in foreign currency, the termination of Hansen's distribution agreement early in the first quarter of 2009, and an unfavorable impact related to product mix, partially offset by increases in sales volumes. The termination of the Hansen agreement reduced net sales by approximately $18 million.
+
+SOP decreased $32 million for the year ended December 31, 2009 compared with the year ended December 31, 2008 primarily due to the devaluation of the Mexican peso, Hansen's termination which had a net impact of $5 million, a shift to value products and an increase in costs associated with distribution route expansion, partially offset by increased sales volume.
+
+Accounting for the Separation from Cadbury
+
+Upon separation, effective May 7, 2008, we became an independent company, which established a new consolidated reporting structure. For the periods prior to May 7, 2008, our consolidated financial information has been prepared on a "carve-out" basis from Cadbury's consolidated financial statements using the historical results of operations, assets and liabilities, attributable to Cadbury's Americas Beverages business and including allocations of expenses from Cadbury. The results may not be indicative of our future performance and may not reflect our financial performance had we been an independent publicly-traded company during those prior periods.
+
+Items Impacting the Consolidated Statements of Operations
+
+The following transactions related to our separation from Cadbury were included in the Consolidated Statements of Operations for the year ended December 31, 2009 and 2008 (in millions):
+
+2009
+
+2008
+
+Transaction costs and other one time separation costs(1)
+
+$
+
+-
+
+$
+
+33
+
+Costs associated with the bridge loan facility(2)
+
+-
+
+24
+
+Incremental tax (benefit) expense related to separation, excluding indemnified taxes
+
+(5
+
+)
+
+11
+
+Impact of Cadbury tax election
+
+-
+
+5
+
+____________________________
+
+(1) DPS incurred transaction costs and other one time separation costs of $33 million for the year ended December 31, 2008. These costs are included in SG&A expenses in the Consolidated Statements of Operations.
+
+(2) The Company incurred $24 million of costs for the year ended December 31, 2008, associated with the $1.7 billion bridge loan facility which was entered into to reduce financing risks and facilitate Cadbury's separation of the Company. Financing fees of $21 million, which were expensed when the bridge loan facility was terminated on April 30, 2008, and $5 million of interest expense were included as a component of interest expense, partially offset by $2 million in interest income while in escrow.
+
+37
+
+Table of Contents
+
+Items Impacting Income Taxes
+
+The consolidated financial statements present the taxes of our stand alone business and contain certain taxes transferred to us at separation in accordance with the Tax Indemnity Agreement. This agreement provides for the transfer to us of taxes related to an entity that was part of Cadbury's confectionery business and therefore not part of our historical consolidated financial statements. The consolidated financial statements also reflect that the Tax Indemnity Agreement requires Cadbury to indemnify us for these taxes. These taxes and the associated indemnity may change over time as estimates of the amounts change. Changes in estimates will be reflected when facts change and those changes in estimate will be reflected in our Consolidated Statements of Operations at the time of the estimate change. In addition, pursuant to the terms of the Tax Indemnity Agreement, if we breach certain covenants or other obligations or we are involved in certain change-in-control transactions, Cadbury may not be required to indemnify us for any of these unrecognized tax benefits that are subsequently realized.
+
+Kraft acquired Cadbury on February 2, 2010 and, therefore, assumes responsibility for Cadbury's indemnity obligations under the terms of the Tax Indemnity Agreement.
+
+Refer to Note 12 of the Notes to our Audited Consolidated Financial Statements for further information regarding the tax impact of the separation.
+
+Liquidity and Capital Resources
+
+Trends and Uncertainties Affecting Liquidity
+
+Customer and consumer demand for the Company's products may be impacted by recession or other economic downturn in the United States, Canada, Mexico or the Caribbean, which could result in a reduction in our sales volume. Similarly, disruptions in financial and credit markets may impact the Company's ability to manage normal commercial relationships with its customers, suppliers and creditors. These disruptions could have a negative impact on the ability of our customers to timely pay their obligations to us, thus reducing our cash flow, or our vendors to timely supply materials.
+
+The Company could also face increased counterparty risk for our cash investments and our hedge arrangements. Declines in the securities and credit markets could also affect the Company's pension fund, which in turn could increase funding requirements.
+
+We believe that the following recent transactions and trends and uncertainties may impact liquidity:
+
+-
+
+changes in economic factors could impact consumers' purchasing power;
+
+-
+
+continued capital expenditures to upgrade our existing plants and distribution fleet of trucks, replace and expand our cold drink equipment and make investments in IT systems;
+
+-
+
+concentration of debt maturities and higher interest rates associated with older issuances;
+
+◦
+
+on December 30, 2010, we completed a tender offer on a portion of the 2018 Notes and retired, at a premium, an aggregate principal amount of approximately $476 million;
+
+◦
+
+on January 11, 2011, we completed the issuance of $500 million aggregate principal amount of 2016 Notes;
+
+-
+
+ability to issue unsecured commercial paper notes (the "Commercial Paper") on a private placement basis up to a maximum aggregate amount outstanding at any time of $500 million;
+
+-
+
+receipts of one-time cash payments from PepsiCo and Coca-Cola;
+
+◦
+
+on February 26, 2010, we received a one-time cash payment of $900 million for licensing certain brands to PepsiCo, on completion of PepsiCo's acquisition of PBG and PAS;
+
+◦
+
+on October 4, 2010, we received a one-time payment of $715 million for licensing certain brands to Coca-Cola as a result of Coca-Cola's acquisition of CCE's North American Bottling Business;
+
+-
+
+tax payments of approximately $90 million and $500 million in 2011 and 2012, respectively, resulting from the agreements with PepsiCo and Coca-Cola.
+
+Financing Arrangements
+
+The following is a description of our current financing arrangements as of December 31, 2010. The summaries of the senior unsecured notes, the senior unsecured credit facility and commercial paper program are qualified in their entirety by the specific terms and provisions of the indenture governing the senior unsecured notes, the senior unsecured credit agreement and the commercial paper program dealer agreement, respectively, copies of which are included as exhibits to this Annual Report on Form 10-K.
+
+38
+
+Table of Contents
+
+Senior Unsecured Notes
+
+The indentures governing the senior unsecured notes, among other things, limit our ability to incur indebtedness secured by principal properties, to enter into certain sale and lease back transactions and to enter into certain mergers or transfers of substantially all of DPS' assets. The senior unsecured notes are guaranteed by substantially all of our existing and future direct and indirect domestic subsidiaries. As of December 31, 2010 and 2009, we were in compliance with all covenant requirements.
+
+The 2011 and 2012 Notes
+
+In December 2009, we completed the issuance of $850 million aggregate principal amount of senior unsecured notes consisting of the 2011 and 2012 Notes. The weighted average interest rate of the 2011 and 2012 Notes was 2.04% for the year ended December 31, 2010. The net proceeds from the sale of the debentures were used for repayment of existing indebtedness under the Term Loan A. Interest on the 2011 and 2012 Notes is payable semi-annually on June 21 and December 21.
+
+The 2013, 2018 and 2038 Notes
+
+In April 2008, we completed the issuance of $1,700 million aggregate principal amount of senior unsecured notes consisting of the 2013, 2018 and 2038 Notes. The weighted average interest rate of the 2013, 2018 and 2038 Notes was 6.81% for the years ended December 31, 2010 and 2009. The net proceeds from the sale of the debentures were used to settle with Cadbury related party debt and other balances, eliminate Cadbury's net investment in us, purchase certain assets from Cadbury related to our business and pay fees and expenses related to our credit facilities. Interest on the senior unsecured notes is payable semi-annually on May 1 and November 1 and is subject to adjustment.
+
+In December 2010, we completed a tender offer on a portion of the 2018 Notes and retired, at a premium, an aggregate principal amount of approximately $476 million. The loss on early extinguishment of the 2018 Notes was $100 million. The aggregate principal amount of the outstanding 2018 Notes was $724 million as of December 31, 2010.
+
+The 2016 Notes
+
+In January 2011, we completed the issuance of $500 million aggregate principal amount of the 2016 Notes. The net proceeds from the sale of debentures were used to replace a portion of the cash used to purchase the 2018 Notes tendered pursuant to the tender offer, with such proceeds also to be available for general corporate purposes.
+
+Senior Unsecured Credit Facility
+
+Our senior unsecured credit agreement (the "senior unsecured credit facility") provided senior unsecured financing consisting of the Term Loan A with an aggregate principal amount of $2,200 million and a term of five years, which was fully repaid in December 2009 prior to its maturity and terminated. In addition, our senior unsecured credit facility provides for the Revolver in an aggregate principal amount of $500 million with a maturity in 2013. Up to $75 million of the Revolver is available for the issuance of letters of credit.
+
+Borrowings under the senior unsecured credit facility bear interest at a floating rate per annum based upon the London interbank offered rate for dollars ("LIBOR") or the alternate base rate ("ABR"), in each case plus an applicable margin which varies based upon our debt ratings, from 1.00% to 2.50%, in the case of LIBOR loans and 0.00% to 1.50% in the case of ABR loans. The alternate base rate means the greater of (a) JPMorgan Chase Bank's prime rate and (b) the federal funds effective rate plus 0.50%. Interest is payable on the last day of the interest period, but not less than quarterly, in the case of any LIBOR loan and on the last day of March, June, September and December of each year in the case of any ABR loan. The average interest rate for borrowings during the years ended December 31, 2010 and 2009 was 2.25% and 4.90%, respectively.
+
+An unused commitment fee is payable quarterly to the lenders on the unused portion of the commitments in respect of the Revolver equal to 0.15% to 0.50% per annum, depending upon our debt ratings.
+
+Principal amounts outstanding under the Revolver are due and payable in full at maturity.
+
+All obligations under the senior unsecured credit facility are guaranteed by substantially all of our existing and future direct and indirect domestic subsidiaries.
+
+39
+
+Table of Contents
+
+The senior unsecured credit facility contains customary negative covenants that, among other things, restrict our ability to incur debt at subsidiaries that are not guarantors; incur liens; merge or sell, transfer, lease or otherwise dispose of all or substantially all assets; make investments, loans, advances, guarantees and acquisitions; enter into transactions with affiliates; and enter into agreements restricting its ability to incur liens or the ability of subsidiaries to make distributions. These covenants are subject to certain exceptions described in the senior credit agreement. In addition, the senior unsecured credit facility requires us to comply with a maximum total leverage ratio covenant and a minimum interest coverage ratio covenant, as defined in the senior credit agreement. The senior unsecured credit facility also contains certain usual and customary representations and warranties, affirmative covenants and events of default. As of December 31, 2010, we were in compliance with all covenant requirements.
+
+The balance of principal borrowings under the Revolver was $0 and $405 million as of December 31, 2010 and 2009, respectively. Issuance of letters of credits utilized $12 million and $41 million as of December 31, 2010 and 2009, respectively, which left $488 million and $63 million available for additional borrowings and letters of credit as of December 31, 2010.
+
+Commercial Paper Program
+
+On December 10, 2010, we entered into a commercial paper program under which we may issue unsecured commercial paper notes (the "Commercial Paper") on a private placement basis up to a maximum aggregate amount outstanding at any time of $500 million. The maturities of the Commercial Paper will vary, but may not exceed 364 days from the date of issue, and is supported by the Revolver. We may issue Commercial Paper from time to time for general corporate purposes. Outstanding Commercial Paper reduces the amount of borrowing capacity available under the Revolver. We did not issue any Commercial Paper during the year ended December 31, 2010.
+
+Shelf Registration Statement
+
+On November 20, 2009, our Board of Directors (the "Board") authorized us to issue up to $1,500 million of debt securities. Subsequently, we filed a "well-known seasoned issuer" shelf registration statement with the Securities and Exchange Commission, effective December 14, 2009, which registers an indeterminable amount of debt securities for future sales. We issued $850 million in 2009, as described in the section "Senior Unsecured Notes - The 2011 and 2012 Notes" above. At December 31, 2010, $650 million remained authorized to be issued following the issuance described above.
+
+Subsequent to December 31, 2010, we issued senior unsecured notes of $500 million, as described in the section "Senior Unsecured Notes - The 2016 Notes" above, which left $150 million previously authorized by the Board to be issued.
+
+Letters of Credit Facility
+
+Effective June 2010, we entered into a Letter of Credit Facility in addition to the portion of the Revolver reserved for issuance of letters of credit. Under the Letter of Credit Facility, $65 million is available for the issuance of letters of credit, of which $39 million was utilized as of December 31, 2010. The balance available for additional letters of credit was $26 million as of December 31, 2010.
+
+Liquidity
+
+Based on our current and anticipated level of operations, we believe that our proceeds from operating cash flows will be sufficient to meet our anticipated obligations for the next twelve months. To the extent that our operating cash flows are not sufficient to meet our liquidity needs, we may utilize cash on hand or amounts available under our Revolver.
+
+The following table summarizes our cash activity for 2010, 2009 and 2008 (in millions):
+
+For the Year Ended December 31,
+
+2010
+
+2009
+
+2008
+
+Net cash provided by operating activities
+
+$
+
+2,535
+
+$
+
+865
+
+$
+
+709
+
+Net cash (used in) provided by investing activities
+
+(225
+
+)
+
+(251
+
+)
+
+1,074
+
+Net cash used in financing activities
+
+(2,280
+
+)
+
+(554
+
+)
+
+(1,625
+
+)
+
+40
+
+Table of Contents
+
+Net Cash Provided by Operating Activities
+
+Net cash provided by operating activities increased $1,670 million for the year ended December 31, 2010, compared with the year ended December 31, 2009. The $1,665 million increase in net operating assets was primarily due to the receipt of separate one-time nonrefundable cash payments of $900 million from PepsiCo and $715 million from Coca-Cola, both recorded as deferred revenue.
+
+Net cash provided by operating activities increased $156 million for the year ended December 31, 2009, compared with the year ended December 31, 2008. The $867 million increase in net income included a $1,039 million decrease in the non-cash impairment of goodwill and intangible assets, a $62 million increase in the gain on the disposal of intangible assets primarily due to a one-time gain recorded in 2009 upon the termination of the Hansen distribution agreement and an increase of $344 million in deferred income taxes driven by the impairment of intangible assets in 2008. Changes in working capital included an $80 million favorable increase in accounts payable and accrued expenses offset by a decrease of $50 million in other non-current liabilities. Accounts payable and accrued expenses increased primarily due to higher accruals for customer promotion and employee compensation, increased inventory purchases and improved cash management. Other non-current liabilities decreased primarily due to payments associated with the Company's pension and postretirement employee benefit plans.
+
+Net Cash (Used In) Provided by Investing Activities
+
+The decrease of $26 million in cash used in investing activities for the year ended December 31, 2010, compared with the year ended December 31, 2009, was primarily attributable to lower capital expenditures of $71 million and higher proceeds of $13 million from disposal of property, plant and equipment in 2010, partially offset by the absence of the one-time cash receipts in 2009 of $68 million primarily from the termination of certain distribution agreements.
+
+The decrease of $1,325 million in cash provided by investing activities for the year ended December 31, 2009, compared with the year ended December 31, 2008, was primarily attributable to related party notes receivable due to the separation from Cadbury during 2008. For 2008, cash provided by net repayments of related party notes receivable of $1,375 million for 2008. We increased capital expenditures by $13 million in the current year, primarily due to the build out of the new manufacturing and distribution center in Victorville, California. Capital asset investments for both years primarily consisted of expansion of our capabilities in existing facilities, replacement of existing cold drink equipment, IT investments for new systems, and upgrades to the vehicle fleet. Additionally, cash used in investing activities for 2009 included $68 million in proceeds primarily from the termination of Hansen's distributor agreement.
+
+Net Cash Used In Financing Activities
+
+2010
+
+Net cash flow used in financing activities for the year ended December 31, 2010 primarily consisted of common stock repurchases of $1,113 million, the $573 million aggregate principal and premium payment made to holders of the 2018 Notes, the $405 million repayment of the Revolver included in our senior unsecured credit facility, and dividend payments of $194 million.
+
+On December 1, 2010, we announced a tender offer to repurchase up to $600 million of our outstanding 2018 Notes. On December 29, 2010, we completed a tender offer and retired at a premium approximately $476 million of aggregate principal of the 2018 Notes.
+
+2009
+
+Net cash flow used in financing activities for the year ended December 31, 2009 consisted primarily of net debt repayments of $550 million.
+
+On December 21, 2009, we completed the issuance of $850 million aggregate principal amount of senior unsecured notes consisting of the 2011 and 2012 Notes due December 21, 2011 and December 21, 2012, respectively.
+
+On December 30, 2009, we borrowed $405 million from the Revolver.
+
+On December 31, 2009, we fully repaid the principal balance on the Term Loan A prior to its maturity.
+
+41
+
+Table of Contents
+
+2008
+
+Net cash flow used in financing activities for the year ended December 31, 2008 consisted primarily of net debt borrowings of $456 million.
+
+On March 10, 2008, we entered into arrangements with a group of lenders to provide an aggregate of $4.4 billion in senior financing. The arrangements consisted of a term loan A facility, a revolving credit facility and a bridge loan facility.
+
+On April 11, 2008, these arrangements were amended and restated. The amended and restated arrangements consist of a $2.7 billion senior unsecured credit facility, which provided the $2.2 billion Term Loan A, access to the $500 million Revolver, and a 364-day bridge credit agreement that provided a $1.7 billion bridge loan facility.
+
+On May 7, 2008, in connection with our separation from Cadbury, $3,019 million was repaid to Cadbury. Prior to separation from Cadbury, we had a variety of debt agreements with other wholly-owned subsidiaries of Cadbury that were unrelated to our business.
+
+On April 30, 2008, we completed the issuance of $1.7 billion aggregate principal amount of senior unsecured notes consisting of $250 million aggregate principal amount of the 2013 Notes, $1.2 billion aggregate principal amount of the 2018 Notes, and $250 million aggregate principal amount of the 2038 Notes.
+
+During 2008, we repaid the $1.7 billion bridge loan facility and made combined mandatory and optional repayments toward the Term Loan A principal totaling $395 million.
+
+Debt Ratings
+
+As of December 31, 2010, our debt ratings were Baa2 with a positive outlook from Moody's Investor Service ("Moody's") and BBB with a stable outlook from Standard & Poor's ("S&P"). Our commercial paper ratings were A-2/P-2 from Moody's and S&P.
+
+These debt and commercial paper ratings impact the interest we pay on our financing arrangements. A downgrade of one or both of our debt and commercial paper ratings could increase our interest expense and decrease the cash available to fund anticipated obligations.
+
+Cash Management
+
+Prior to separation, our cash was available for use and was regularly swept by Cadbury operations in the United States at its discretion. Cadbury also funded our operating and investing activities as needed. We earned interest income on certain related party balances. Our interest income has been reduced due to the settlement of the related party balances upon separation and, accordingly, we expect interest income for 2011 to be minimal.
+
+Post separation, we fund our liquidity needs from cash flow from operations and amounts available under financing arrangements.
+
+Capital Expenditures
+
+Capital expenditures were $246 million, $317 million and $304 million for 2010, 2009 and 2008, respectively. Capital expenditures for all periods primarily consisted of expansion of our capabilities in existing facilities, cold drink equipment and IT investments for new systems. The decrease in expenditures for 2010 compared with 2009 was primarily related to the absence of costs associated with the Victorville, California facility, partially offset by expansion and replacement of existing cold drink equipment. The increase in 2009 compared with 2008 was primarily related to costs of a new manufacturing and distribution center in Victorville, California. Beginning in 2011, we expect to incur discretionary annual capital expenditures, net of proceeds from disposals, in an amount equal to approximately 4.5% of our net sales which we expect to fund through cash provided by operating activities.
+
+Restructuring
+
+In 2008 and prior, we have implemented restructuring programs from time to time and have incurred costs that are designed to improve operating effectiveness and lower costs. These programs have included closure of manufacturing plants, reductions in force, integration of back office operations and outsourcing of certain transactional activities. We recorded $57 million of restructuring costs for 2008. There were no significant restructuring costs in 2009 or 2010. Refer to Note 13 of the Notes to our Audited Consolidated Financial Statements for further information.
+
+42
+
+Table of Contents
+
+Cash and Cash Equivalents
+
+Cash and cash equivalents were $315 million as of December 31, 2010, an increase of $35 million from $280 million as of December 31, 2009.
+
+Our cash is used to fund working capital requirements, scheduled debt and interest payments, capital expenditures, income tax obligations, dividend payments and repurchases of our common stock. Cash available in our foreign operations may not be immediately available for these purposes. Foreign cash balances constitute approximately 20% of our total cash position as of December 31, 2010.
+
+Dividends
+
+2011
+
+On February 10, 2011, our Board declared a dividend of $0.25 per share on outstanding common stock, which will be paid on April 8, 2011, to shareholders of record on March 21, 2011.
+
+2010
+
+On February 3, 2010, our Board declared a dividend of $0.15 per share on outstanding common stock, which was paid on April 9, 2010 to stockholders of record at the close of business on March 22, 2010.
+
+On May 19, 2010, our Board declared a dividend of $0.25 per share on outstanding common stock, which was paid on
+
+July 9, 2010 to stockholders of record at the close of business on June 21, 2010.
+
+On August 11, 2010, our Board declared a dividend of $0.25 per share on outstanding common stock, which was paid on October 8, 2010, to shareholders of record on September 20, 2010.
+
+On November 15, 2010, our Board declared a dividend of $0.25 per share on outstanding common stock, which was paid on January 7, 2011, to shareholders of record on December 20, 2010.
+
+2009
+
+On November 20, 2009, our Board declared our first dividend of $0.15 per share on outstanding common stock, which was paid on January 8, 2010 to stockholders of record at the close of business on December 21, 2009. Prior to that declaration, we had not paid a cash dividend on our common stock since our demerger on May 7, 2008.
+
+Common Stock Repurchases
+
+On November 20, 2009, the Board authorized the repurchase of up to $200 million of the Company's outstanding common stock over the next three years. On February 24, 2010, the Board approved an increase in the total aggregate share repurchase authorization up to $1 billion. On July 12, 2010, the Board authorized the repurchase of an additional $1 billion of our outstanding common stock over the next three years, which additional authorization may be used to repurchase shares of our common stock after the funds authorized on February 24, 2010 have been utilized. We repurchased approximately 31 million shares of our common stock valued at approximately $1.1 billion in the year ended December 31, 2010.
+
+43
+
+Table of Contents
+
+Contractual Commitments and Obligations
+
+We enter into various contractual obligations that impact, or could impact, our liquidity. Based on our current and anticipated level of operations, we believe that our proceeds from operating cash flows will be sufficient to meet our anticipated obligations. To the extent that our operating cash flows are not sufficient to meet our liquidity needs, we may issue Commercial Paper and/or utilize amounts available under our Revolver. Additionally, we may issue unsecured Senior Notes under our shelf registration statement. Refer to Notes 9, 12, 15 and 20 of the Notes to our Audited Consolidated Financial Statements for additional information regarding the items described in this table. The following table summarizes our contractual obligations and contingencies at December 31, 2010 (in millions):
+
+Payments Due in Year
+
+After
+
+Total
+
+2011
+
+2012
+
+2013
+
+2014
+
+2015
+
+2015
+
+Senior unsecured notes(6)
+
+$
+
+2,074
+
+$
+
+400
+
+$
+
+450
+
+$
+
+250
+
+$
+
+-
+
+$
+
+-
+
+$
+
+974
+
+Capital leases(1)
+
+19
+
+5
+
+5
+
+5
+
+4
+
+-
+
+-
+
+Interest payments(2)(6)
+
+956
+
+94
+
+92
+
+74
+
+67
+
+68
+
+561
+
+Operating leases(3)
+
+348
+
+71
+
+58
+
+51
+
+41
+
+33
+
+94
+
+Purchase obligations(4)
+
+595
+
+369
+
+103
+
+71
+
+26
+
+7
+
+19
+
+Other long-term liabilities(5)
+
+13
+
+1
+
+1
+
+1
+
+1
+
+1
+
+8
+
+Payable to Kraft
+
+119
+
+7
+
+7
+
+7
+
+7
+
+7
+
+84
+
+Total
+
+$
+
+4,124
+
+$
+
+947
+
+$
+
+716
+
+$
+
+459
+
+$
+
+146
+
+$
+
+116
+
+$
+
+1,740
+
+____________________________
+
+(1)
+
+Amounts represent capitalized lease obligations, net of interest, plus anticipated contingent rentals based on current payment levels. Interest in respect of capital leases is included under the caption "Interest payments" on this table.
+
+(2)
+
+Amounts represent our estimated interest payments based on: (a) projected interest rates for floating rate debt, (b) the impact of interest rate swaps which convert variable interest rates to fixed rates, (c) specified interest rates for fixed rate debt, (d) capital lease amortization schedules and (e) debt amortization schedules.
+
+(3)
+
+Amounts represent minimum rental commitment under non-cancelable operating leases.
+
+(4)
+
+Amounts represent payments under agreements to purchase goods or services that are legally binding and that specify all significant terms, including capital obligations and long-term contractual obligations.
+
+(5)
+
+Amounts represent estimated pension and postretirement benefit payments for U.S. and non-U.S. defined benefit plans.
+
+(6)
+
+Subsequent to December 31, 2010, the Company completed the issuance of $500 million aggregate principal amount of the 2016 Notes. The total interest payments associated with these Notes would be $73 million. The issuance of the 2016 Notes and the associated interest payments are not reflected in this table.
+
+In accordance with accounting principles generally accepted in the United States of America ("U.S. GAAP"), we had $561 million of unrecognized tax benefits, related interest and penalties as of December 31, 2010, classified as a long-term liability. The table above does not reflect any payments related to tax reserves if it is not possible to make a reasonable estimate of the amount or timing of the payment.
+
+Off-Balance Sheet Arrangements
+
+There are no off-balance sheet arrangements that have or are reasonably likely to have a current or future material effect on our results of operations, financial condition, liquidity, capital expenditures or capital resources.
+
+44
+
+Table of Contents
+
+Other Matters
+
+Agreement with PepsiCo
+
+On February 26, 2010, the Company completed the licensing of certain brands to PepsiCo following PepsiCo's acquisition of PBG and PAS.
+
+Under the new licensing agreements, PepsiCo began distributing Dr Pepper, Crush and Schweppes in the U.S. territories where these brands were previously being distributed by PBG and PAS. The same applies to Dr Pepper, Crush, Schweppes, Vernors and Sussex in Canada; and Squirt and Canada Dry in Mexico.
+
+Under the agreements, DPS received a one-time nonrefundable cash payment of $900 million. The new agreements have an initial period of 20 years with automatic 20-year renewal periods, and will require PepsiCo to meet certain performance conditions. The payment was recorded as deferred revenue and will be recognized as net sales ratably over the estimated 25-year life of the customer relationship.
+
+Additionally, in U.S. territories where it has a distribution footprint, DPS distributes certain owned and licensed brands, including Sunkist soda, Squirt, Vernors, Canada Dry and Hawaiian Punch, that were previously distributed by PBG and PAS.
+
+Agreement with The Coca-Cola Company
+
+On October 4, 2010, the Company received a one-time nonrefundable cash payment of $715 million, completed the licensing of certain brands to Coca-Cola following Coca-Cola's acquisition of CCE's North American Bottling Business and executed separate agreements pursuant to which Coca-Cola will offer Dr Pepper and Diet Dr Pepper in local fountain accounts and the Freestyle fountain program.
+
+Under the new licensing agreements, Coca-Cola began distributing Dr Pepper in the U.S. and Canada Dry in the Northeast U.S. where these brands were previously being distributed by CCE. The same applies to Canada Dry and C Plus in Canada. As part of the U.S. licensing agreement, Coca-Cola has agreed to offer Dr Pepper and Diet Dr Pepper in its local fountain accounts. The new agreements have an initial period of 20 years with automatic 20-year renewal periods, and will require Coca-Cola to meet certain performance conditions.
+
+Under a separate agreement, Coca-Cola has agreed to include Dr Pepper and Diet Dr Pepper brands in its Freestyle fountain program. The Freestyle fountain program agreement has a period of 20 years. Additionally, in certain U.S. territories where it has a distribution footprint, DPS will begin selling in early 2011 certain owned and licensed brands, including Canada Dry, Schweppes, Squirt and Cactus Cooler, that were previously distributed by CCE.
+
+Under these arrangements, DPS received a one-time nonrefundable cash payment of $715 million, which was recorded net, as no competent or verifiable evidence of fair value could be determined for the significant elements in this arrangement. The total cash consideration was recorded as deferred revenue and will be recognized as net sales ratably over the estimated 25-year life of the customer relationship.
+
+Critical Accounting Estimates
+
+The process of preparing our consolidated financial statements in conformity with U.S. GAAP requires the use of estimates and judgments that affect the reported amounts of assets, liabilities, revenue, and expenses. Critical accounting estimates are both fundamental to the portrayal of a company's financial condition and results and require difficult, subjective or complex estimates and assessments. These estimates and judgments are based on historical experience, future expectations and other factors and assumptions we believe to be reasonable under the circumstances. The most significant estimates and judgments are reviewed on an ongoing basis and revised when necessary. Actual amounts may differ from these estimates and judgments. We have identified the policies described below as our critical accounting estimates. See Note 2 of the Notes to our Audited Consolidated Financial Statements for a discussion of these and other accounting policies.
+
+45
+
+Table of Contents
+
+Revenue Recognition
+
+We recognize sales revenue when all of the following have occurred: (1) delivery; (2) persuasive evidence of an agreement exists; (3) pricing is fixed or determinable; and (4) collection is reasonably assured. Delivery is not considered to have occurred until the title and the risk of loss passes to the customer according to the terms of the contract between the customer and us. The timing of revenue recognition is largely dependent on contract terms. For sales to customers that are designated in the contract as free-on-board destination, revenue is recognized when the product is delivered to and accepted at the customer's delivery site. Net sales are reported net of costs associated with customer marketing programs and incentives, as described below, as well as sales taxes and other similar taxes.
+
+Multiple deliverables were included in the arrangements entered into with PepsiCo and Coca-Cola during 2010. In this case, we first determined whether each deliverable met the separation criteria under U.S. GAAP. The primary requirement for a deliverable to meet the separation criteria is if the deliverable has standalone value to the customer. Each deliverable that meets the separation criteria is considered a separate "unit of accounting". As the sale of the manufacturing and distribution rights and the ongoing sales of concentrate would not have standalone value to the customer, both deliverables represent a single element of accounting for purposes of revenue recognition. The one-time nonrefundable cash receipts from PepsiCo and Coca-Cola were therefore recorded as deferred revenue and will be recognized as net sales ratably over the estimated 25-year life of the customer relationship.
+
+Customer Marketing Programs and Incentives
+
+The Company offers a variety of incentives and discounts to bottlers, customers and consumers through various programs to support the distribution of its products. These incentives and discounts include cash discounts, price allowances, volume based rebates, product placement fees and other financial support for items such as trade promotions, displays, new products, consumer incentives and advertising assistance. These incentives and discounts are reflected as a reduction of gross sales to arrive at net sales. The aggregate deductions from gross sales recorded in relation to these programs were approximately $3,686 million, $3,419 million and $3,057 million for the years ended December 31, 2010, 2009 and 2008, respectively. During 2009, the Company upgraded its SAP platform in DSD. As part of the upgrade, DPS harmonized its gross list price structure across locations. The impact of the change increased gross sales and related discounts by equal amounts on customer invoices. Net sales were not affected. The amounts of trade spend are larger in our Packaged Beverages segment than those related to other parts of our business. Accruals are established for the expected payout based on contractual terms, volume-based metrics and/or historical trends and require management judgment with respect to estimating customer participation and performance levels.
+
+Goodwill and Other Indefinite Lived Intangible Assets
+
+In accordance with U.S. GAAP we classify intangible assets into three categories: (1) intangible assets with definite lives subject to amortization; (2) intangible assets with indefinite lives not subject to amortization; and (3) goodwill. The majority of our intangible asset balance is made up of brands which we have determined to have indefinite useful lives. In arriving at the conclusion that a brand has an indefinite useful life, management reviews factors such as size, diversification and market share of each brand. Management expects to acquire, hold and support brands for an indefinite period through consumer marketing and promotional support. We also consider factors such as our ability to continue to protect the legal rights that arise from these brand names indefinitely or the absence of any regulatory, economic or competitive factors that could truncate the life of the brand name. If the criteria are not met to assign an indefinite life, the brand is amortized over its expected useful life.
+
+We conduct tests for impairment in accordance with U.S. GAAP. For intangible assets with definite lives, we conduct tests for impairment if conditions indicate the carrying value may not be recoverable. For goodwill and intangible assets with indefinite lives, we conduct tests for impairment annually, as of December 31, or more frequently if events or circumstances indicate the carrying amount may not be recoverable. We use present value and other valuation techniques to make this assessment. If the carrying amount of goodwill or an intangible asset exceeds its fair value, an impairment loss is recognized in an amount equal to that excess. For purposes of impairment testing we assign goodwill to the reporting unit that benefits from the synergies arising from each business combination and also assign indefinite lived intangible assets to our reporting units. We define reporting units as Beverage Concentrates, Latin America Beverages, and Packaged Beverages' two reporting units, DSD and WD.
+
+The impairment test for indefinite lived intangible assets encompasses calculating a fair value of an indefinite lived intangible asset and comparing the fair value to its carrying value. If the carrying value exceeds the estimated fair value, impairment is recorded. The impairment tests for goodwill include comparing a fair value of the respective reporting unit with its carrying value, including goodwill and considering any indefinite lived intangible asset impairment charges ("Step 1"). If the carrying value exceeds the estimated fair value, impairment is indicated and a second step ("Step 2") analysis must be performed.
+
+46
+
+Table of Contents
+
+The tests for impairment include significant judgment in estimating the fair value of intangible assets primarily by analyzing forecasts of future revenues and profit performance. Fair value is based on what the intangible asset would be worth to a third party market participant. Discount rates are based on a weighted average cost of equity and cost of debt, adjusted with various risk premiums. These assumptions could be negatively impacted by various of the risks discussed in "Risk Factors" in this Annual Report on Form 10-K.
+
+For our annual impairment analysis performed as of December 31, 2010 and 2009, methodologies used to determine the fair values of the assets included an income based approach, as well as an overall consideration of market capitalization and our enterprise value. Management's estimates of fair value, which fall under Level 3, are based on historical and projected operating performance. Discount rates were based on a weighted average cost of equity and cost of debt and were adjusted with various risk premiums.
+
+As of December 31, 2010 and 2009, the results of the Step 1 analysis indicated that the estimated fair value of our indefinite lived intangible assets and goodwill substantially exceeded their carrying values and, therefore, are not impaired.
+
+The results of the Step 1 analyses performed as of December 31, 2008, indicated there was a potential impairment of goodwill in the DSD reporting unit as the book value exceeded the estimated fair value. As a result, Step 2 of the goodwill impairment test was performed for the reporting unit. The implied fair value of goodwill determined in the Step 2 analysis was determined by allocating the fair value of the reporting unit to all the assets and liabilities of the applicable reporting unit (including any unrecognized intangible assets and related deferred taxes) as if the reporting unit had been acquired in a business combination. As a result of the Step 2 analysis, we impaired the entire DSD reporting unit's goodwill.
+
+The Step 2 analysis in 2008 resulted in non-cash charges of $1,039 million, which are reported in the line item impairment of goodwill and intangible assets in our Consolidated Statements of Operations. A summary of the impairment charges for 2008 is provided below (in millions):
+
+For the Year Ended December 31, 2008
+
+Impairment
+
+Income Tax
+
+Impact on Net
+
+Charge
+
+Benefit
+
+Income
+
+Snapple brand(1)
+
+$
+
+278
+
+$
+
+(112
+
+)
+
+$
+
+166
+
+Distribution rights(2)
+
+581
+
+(220
+
+)
+
+361
+
+Goodwill(3)
+
+180
+
+(11
+
+)
+
+169
+
+Total
+
+$
+
+1,039
+
+$
+
+(343
+
+)
+
+$
+
+696
+
+____________________________
+
+(1)
+
+Included within the WD reporting unit.
+
+(2)
+
+Includes the DSD reporting unit's distribution rights, brand franchise rights, and bottler agreements which convey certain rights to DPS, including the rights to manufacture, distribute and sell products of the licensor within specified territories.
+
+(3)
+
+Includes all goodwill recorded in the DSD reporting unit which related to our bottler acquisitions in 2006 and 2007.
+
+47
+
+Table of Contents
+
+The following table summarizes the critical assumptions that were used in estimating fair value for our annual impairment tests performed as of December 31, 2008:
+
+Estimated average operating income growth (2009 to 2018)
+
+3.2
+
+%
+
+Projected long-term operating income growth(1)
+
+2.5
+
+%
+
+Weighted average discount rate(2)
+
+8.9
+
+%
+
+Capital charge for distribution rights(3)
+
+2.1
+
+%
+
+____________________________
+
+(1)
+
+Represents the operating income growth rate used to determine terminal value.
+
+(2)
+
+Represents our targeted weighted average discount rate of 7.0% plus the impact of a specific reporting unit risk premiums to account for the estimated additional uncertainty associated with our future cash flows. The risk premium primarily reflects the uncertainty related to: (1) the continued impact of the challenging marketplace and difficult macroeconomic conditions; (2) the volatility related to key input costs; and (3) the consumer, customer, competitor, and supplier reaction to our marketplace pricing actions. Factors inherent in determining our weighted average discount rate are: (1) the volatility of our common stock; (2) expected interest costs on debt and debt market conditions; and (3) the amounts and relationships of targeted debt and equity capital.
+
+(3)
+
+Represents a charge as a percent of revenues to the estimated future cash flows attributable to our distribution rights for the estimated required economic returns on investments in property, plant, and equipment, net working capital, customer relationships, and assembled workforce.
+
+For the DSD reporting unit's goodwill, keeping the residual operating income growth rate constant but changing the discount rate downward by 0.50% would indicate less of an impairment charge of approximately $60 million. Keeping the discount rate constant and increasing the residual operating income growth rate by 0.50% would indicate less of an impairment charge of approximately $10 million. An increase of 0.50% in the estimated operating income growth rate would reduce the goodwill impairment charge by approximately $75 million.
+
+For the Snapple brand, keeping the residual operating income growth rate constant but changing the discount rate by 0.50% would result in a $45 million to $50 million change in the impairment charge. Keeping the discount rate constant but changing the residual operating income growth rate by 0.50% would result in a $30 million to $35 million change in the impairment charge of the Snapple brand. A change of 0.25% in the estimated operating income growth rate would change the impairment charge by approximately $25 million.
+
+A change in the critical assumptions detailed above would not result in a change to the impairment charge related to distribution rights.
+
+The results of our annual impairment tests indicated that the fair value of our indefinite lived intangible assets and goodwill not discussed above exceeded their carrying values and, therefore, were not impaired.
+
+Based on triggering events in the second and third quarters of 2008, we performed interim impairment analyses of the Snapple Brand and the DSD reporting unit's goodwill and concluded there was no impairment as of June 30 and September 30, 2008, respectively. However, deteriorating economic and market conditions in the fourth quarter triggered higher discount rates as well as lower volume and growth projections which drove the impairments of the DSD reporting unit's goodwill, Snapple brand and the DSD reporting unit's distribution rights recorded in the fourth quarter. Indicative of the economic and market conditions, our average stock price declined 19% in the fourth quarter as compared to the average stock price from May 7, 2008, the date of our separation from Cadbury, through September 30, 2008. The impairment of the distribution rights was attributed to insufficient net economic returns above working capital, fixed assets and assembled workforce.
+
+Definite Lived Intangible Assets
+
+Definite lived intangible assets are those assets deemed by the management to have determinable finite useful lives. Identifiable intangible assets with finite lives are amortized on a straight-line basis over their estimated useful lives as follows:
+
+Type of Intangible Asset
+
+Useful Life
+
+Brands
+
+10 to 15 years
+
+Bottler agreements
+
+5 to 15 years
+
+Customer relationships and contracts
+
+5 to 10 years
+
+48
+
+Table of Contents
+
+Stock-Based Compensation
+
+We account for our stock-based compensation plans under U.S. GAAP, which requires the recognition of compensation expense in our Consolidated Statements of Operations related to the fair value of employee share-based awards. Determining the amount of expense for stock-based compensation, as well as the associated impact to our balance sheets and statements of cash flows, requires us to develop estimates of the fair value of stock-based compensation expense. The most significant factors of that expense that require estimates or projections include the expected volatility, expected lives and estimated forfeiture rates of stock-based awards. As we lack a meaningful set of historical data upon which to develop valuation assumptions, we have elected to develop certain valuation assumptions based on information disclosed by similarly-situated companies, including multi-national consumer goods companies of similar market capitalization and large food and beverage industry companies which have experienced an initial public offering since June 2001.
+
+In accordance with U.S. GAAP, we recognize the cost of all unvested employee stock options on a straight-line attribution basis over their respective vesting periods, net of estimated forfeitures.
+
+Pension and Postretirement Benefits
+
+We have several pension and postretirement plans covering employees who satisfy age and length of service requirements. There are five stand-alone non-contributory defined benefit pension plans and six stand-alone postretirement plans. Depending on the plan, pension and postretirement benefits are based on a combination of factors, which may include salary, age and years of service.
+
+Pension expense has been determined in accordance with the principles of U.S. GAAP. Our policy is to fund pension plans in accordance with the requirements of the Employee Retirement Income Security Act. Employee benefit plan obligations and expenses included in our Consolidated Financial Statements are determined from actuarial analyses based on plan assumptions, employee demographic data, years of service, compensation, benefits and claims paid and employer contributions.
+
+The expense related to the postretirement plans has been determined in accordance with U.S. GAAP. We accrue the cost of these benefits during the years that employees render service to us in accordance with U.S. GAAP.
+
+The calculation of pension and postretirement plan obligations and related expenses is dependent on several assumptions used to estimate the present value of the benefits earned while the employee is eligible to participate in the plans. The key assumptions we use in determining the plan obligations and related expenses include: (1) the interest rate used to calculate the present value of the plan liabilities; (2) employee turnover, retirement age and mortality; and (3) the expected return on plan assets. Our assumptions reflect our historical experience and our best judgment regarding future performance. Due to the significant judgment required, our assumptions could have a material impact on the measurement of our pension and postretirement obligations and expenses. Refer to Note 15 of the Notes to our Audited Consolidated Financial Statements for further information.
+
+The effect of a 1% increase or decrease in the weighted-average discount rate used to determine the pension benefit obligations for U.S. plans would change the benefit obligation as of December 31, 2010, by approximately $23 million and $26 million, respectively. The effect of a 1% increase or decrease in the weighted-average assumptions used to determine the net periodic pension costs would change the costs for the year ended December 31, 2010, by approximately $1 million each.
+
+Risk Management Programs
+
+We retain selected levels of property, casualty, workers' compensation, health and other business risks. Many of these risks are covered under conventional insurance programs with high deductibles or self-insured retentions. Accrued liabilities related to the retained casualty and health risks are calculated based on loss experience and development factors, which contemplate a number of variables including claim history and expected trends. These loss development factors are established in consultation with external insurance brokers and actuaries. At December 31, 2010 and 2009, we had accrued liabilities related to the retained risks of $80 million and $68 million, respectively, including both current and long-term liabilities.
+
+We believe the use of actuarial methods to estimate our future losses provides a consistent and effective way to measure our self-insured liabilities. However, the estimation of our liability is judgmental and uncertain given the nature of claims involved and length of time until their ultimate cost is known. The final settlement amount of claims can differ materially from our estimate as a result of changes in factors such as the frequency and severity of accidents, medical cost inflation, legislative actions, uncertainty around jury verdicts and awards and other factors outside of our control.
+
+49
+
+Table of Contents
+
+Income Taxes
+
+Income taxes are accounted for using the asset and liability approach under U.S. GAAP. This method involves determining the temporary differences between assets and liabilities recognized for financial reporting and the corresponding amounts recognized for tax purposes and computing the tax-related carryforwards at the enacted tax rates expected to apply to taxable income in the years in which those temporary differences are expected to be recovered or settled. The resulting amounts are deferred tax assets or liabilities and the net changes represent the deferred tax expense or benefit for the year. The total of taxes currently payable per the tax return and the deferred tax expense or benefit represents the income tax expense or benefit for the year for financial reporting purposes.
+
+We periodically assess the likelihood of realizing our deferred tax assets based on the amount of deferred tax assets that we believe is more likely than not to be realized. We base our judgment of the recoverability of our deferred tax asset primarily on historical earnings, our estimate of current and expected future earnings, prudent and feasible tax planning strategies, and current and future ownership changes.
+
+As of December 31, 2010 and 2009, undistributed earnings considered to be permanently reinvested in non-U.S. subsidiaries totaled approximately $203 million and $115 million, respectively. Deferred income taxes have not been provided on this income as the Company believes these earnings to be permanently reinvested. It is not practicable to estimate the amount of additional tax that might be payable on these undistributed foreign earnings.
+
+Our effective income tax rate may fluctuate on a quarterly basis due to various factors, including, but not limited to, total earnings and the mix of earnings by jurisdiction, the timing of changes in tax laws, and the amount of tax provided for uncertain tax positions.
+
+We establish income tax reserves to remove some or all of the income tax benefit of any of our income tax positions at the time we determine that the positions become uncertain based upon one of the following: (1) the tax position is not "more likely than not" to be sustained, (2) the tax position is "more likely than not" to be sustained, but for a lesser amount, or (3) the tax position is "more likely than not" to be sustained, but not in the financial period in which the tax position was originally taken. Our evaluation of whether or not a tax position is uncertain is based on the following: (1) we presume the tax position will be examined by the relevant taxing authority that has full knowledge of all relevant information, (2) the technical merits of a tax position are derived from authorities such as legislation and statutes, legislative intent, regulations, rulings and case law and their applicability to the facts and circumstances of the tax position, and (3) each tax position is evaluated without considerations of the possibility of offset or aggregation with other tax positions taken. We adjust these income tax reserves when our judgment changes as a result of new information. Any change will impact income tax expense in the period in which such determination is made.
+
+Effect of Recent Accounting Pronouncements
+
+Refer to Note 2 of the Notes to our Audited Consolidated Financial Statements in Item 8, "Financial Statements and Supplementary Data" of this Annual Report on Form 10-K for a discussion of recent accounting standards and pronouncements.

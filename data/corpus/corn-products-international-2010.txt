@@ -1,0 +1,1590 @@
+# Corn Products International - Form 10-K FY2010 - Item 7 MD&A
+# source: https://www.sec.gov/Archives/edgar/data/1046257/000110465911010836/a11-2437_110k.htm
+
+ITEM 7.
+
+MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS
+
+OVERVIEW
+
+On October 1, 2010, we completed our acquisition of National Starch, a global provider of specialty starches, from Akzo Nobel N.V., a global coatings and specialty chemicals company, headquartered in The Netherlands. We acquired 100 percent of National Starch through asset purchases in certain countries and stock purchases in certain countries. The purchase price was $1.354 billion in cash, subject to certain post-closing adjustments. The funding of the purchase price was provided principally from borrowings. The results of National Starch are included in our consolidated financial results from October 1, 2010 forward.
+
+The acquisition positions us with a broader portfolio of products, enhanced geographic reach, and the ability to offer customers a broad range of value-added ingredient solutions for a variety of their evolving needs. National Starch had sales of $1.2 billion in 2009 and provides us with, among other things, 11 additional manufacturing facilities in 8 countries, across 5 continents. The acquisition also provides additional sales and technical offices around the world. With the acquisition, we now employ approximately 10,700 people in North America, South America, Asia/Africa and Europe. We operate 37 manufacturing facilities in 15 countries; have sales offices in 29 countries, and have research and ingredient development centers in key global markets.
+
+See Note 3 of the notes to the consolidated financial statements for additional information related to the acquisition.
+
+We are one of the world's largest corn refiners and a major supplier of high-quality food ingredients, industrial products and specialty starches derived from the wet milling and processing of corn and other starch-based materials. The corn refining industry is highly competitive. Many of our products are viewed as commodities that compete with virtually identical products manufactured by other companies in the industry. As noted above, we have 37 manufacturing plants located throughout North America, South America, Asia/Africa and Europe, and we manage and operate our businesses at a local level. We believe this approach provides us with a unique understanding of the cultures and product requirements in each of the geographic markets in which we operate, bringing added value to our customers. Our sweeteners are found in products such as baked goods, candies, chewing gum, dairy products and ice cream, soft drinks and beer. Our starches are a staple of the food, paper, textile and corrugating industries.
+
+Critical success factors in our business include managing our significant manufacturing costs, including corn and utilities. In addition, due to our global operations we are exposed to fluctuations in foreign currency exchange rates. We use derivative financial instruments, when appropriate, for the purpose of minimizing the risks and/or costs associated with fluctuations in commodity prices, foreign exchange rates and interest rates. Also, the capital intensive nature of the corn wet milling industry requires that we generate significant cash flow on a yearly basis in order to selectively reinvest in the business and grow organically, as well as through strategic acquisitions and alliances. We utilize certain key metrics relating to working capital, debt and return on capital employed to monitor our progress toward achieving our strategic business objectives (see section entitled "Key Performance Metrics").
+
+Our business improved in 2010 as net sales, operating income, net income and diluted earnings per common share grew from the year ago period. Organic volume growth, lower corn costs, improved plant utilization rates and the impact of
+
+23
+
+Table of Contents
+
+owning National Starch in the fourth quarter drove the earnings improvement. Additionally, we enhanced our financial flexibility in 2010 by entering into a new $1 billion revolving credit facility. We continue to see economic recovery in many of our international markets and expect our business to grow in 2011.
+
+We currently expect that our future operating cash flows and borrowing availability under our credit facilities will provide us with sufficient liquidity to fund our anticipated capital expenditures, dividends, and other investing and/or financing strategies for the foreseeable future.
+
+RESULTS OF OPERATIONS
+
+We have significant operations in North America, South America, Asia/Africa and Europe. For most of our foreign subsidiaries, the local foreign currency is the functional currency. Accordingly, revenues and expenses denominated in the functional currencies of these subsidiaries are translated into US dollars at the applicable average exchange rates for the period. Fluctuations in foreign currency exchange rates affect the US dollar amounts of our foreign subsidiaries' revenues and expenses. The impact of currency exchange rate changes, where significant, is described below.
+
+As a result of the acquisition of National Starch, there are significant fluctuations in our financial statements as compared to 2009. While we will identify significant fluctuations due to the acquisition, our discussion below will also exclude the impact of the acquisition, where appropriate, to provide a more comparable and meaningful analysis. Additionally, we have added a new region for our acquired operations in Europe. See also Note 14 of the notes to the consolidated financial statements for additional information.
+
+2010 Compared to 2009
+
+Net Income attributable to CPI. Net income attributable to CPI for 2010 more than quadrupled to $169 million, or $2.20 per diluted common share, from 2009 net income of $41 million, or $0.54 per diluted common share. Our results for 2010 include $14 million of after-tax charges for bridge loan and other financing costs ($0.18 per diluted common share), after-tax acquisition-related costs of $26 million ($0.34 per diluted common share), after-tax costs of $18 million ($0.23 per diluted common share) relating to the sale of National Starch inventory that was adjusted to fair value at the acquisition date in accordance with business combination accounting rules, and after-tax restructuring charges of $22 million ($0.29 per diluted common share) for impaired assets and other costs primarily associated with the closing of our plant in Chile. Our 2009 results include an after-tax charge of $110 million ($1.47 per diluted common share) for impaired assets and restructuring costs. See also Note 4 of the notes to the consolidated financial statements for additional information pertaining to the asset impairments and restructurings.
+
+Without the bridge loan and other financing costs, and the impairment, restructuring and acquisition-related charges, net income for 2010 would have grown 65 percent over 2009, while our diluted earnings per common share would have risen 61 percent. This net income growth primarily reflects an increase in operating income across all of our regions principally driven by organic sales volume growth, improved plant utilization rates, lower corn costs, stronger foreign currencies and the earnings from the acquired National Starch operations.
+
+Net Sales. Net sales for 2010 increased to $4.37 billion from $3.67 billion in 2009, as sales grew in each of our regions.
+
+24
+
+Table of Contents
+
+A summary of net sales by geographic region is shown below:
+
+(in millions)
+
+2010
+
+2009
+
+Increase
+
+% Change
+
+North America
+
+$
+
+2,439
+
+$
+
+2,268
+
+$
+
+171
+
+8
+
+%
+
+South America
+
+1,241
+
+1,012
+
+229
+
+23
+
+%
+
+Asia / Africa
+
+617
+
+392
+
+225
+
+58
+
+%
+
+Europe
+
+70
+
+-
+
+70
+
+nm
+
+Total
+
+$
+
+4,367
+
+$
+
+3,672
+
+$
+
+695
+
+19
+
+%
+
+The increase in net sales reflects a 21 percent volume improvement and favorable currency translation of 4 percent due to stronger foreign currencies, which more than offset a price/product mix decline of 6 percent primarily reflecting the normal relationship between lower corn costs and a corresponding decline in selling prices. Net sales from the acquired National Starch operations totaled $351 million, representing approximately 10 percent of our 19 percent sales increase. Additionally, we had strong organic volume growth across all of our regions and particularly in our international businesses. Co-product sales of approximately $781 million for 2010 increased 16 percent from $673 million in 2009, as improved volume and currency translation more than offset lower selling prices. Co-product sales from acquired operations contributed approximately $22 million, or 3 percent, of the increase.
+
+Sales in North America increased 8 percent driven by sales contributed by the acquired National Starch operations. Excluding the acquired operations, net sales in North America were flat as a 10 percent volume improvement and a 2 percent increase attributable to currency translation was offset by a price/product mix decline of 12 percent. Volumes grew across the region, led by strong organic growth in Mexico where demand for sweeteners from the beverage industry was particularly strong. Improved demand in Canada and the US also contributed to the organic volume growth in the region. Sales in South America increased 23 percent, as volume growth of 14 percent driven by strong demand from various industries and favorable currency translation of 10 percent more than offset a price/product mix decline of 1 percent. Sales from acquired operations contributed 2 percent of the sales growth in the region. Sales in Asia/Africa increased 58 percent, driven in part by sales contributed by acquired operations. Excluding the acquired operations, Asia/Africa net sales increased 34 percent, reflecting volume growth of 20 percent, primarily driven by significantly higher demand for sweeteners in South Korea, price/product mix improvement of 9 percent and a 5 percent benefit from currency translation associated with stronger Asian currencies. Europe sales reflect sales from our European operations that were acquired as part of the National Starch acquisition.
+
+Cost of Sales. Cost of sales for 2010 increased 16 percent to $3.64 billion from $3.15 billion in 2009. More than half of this increase reflects costs associated with sales of National Starch products in the fourth quarter of 2010. The remainder of the increase was driven principally by volume growth and currency translation, which more than offset lower corn costs. Currency translation caused cost of sales for 2010 to increase approximately 5 percent from 2009, reflecting the impact of stronger foreign currencies. Gross corn costs per ton for 2010 declined approximately 11 percent from 2009 driven by lower market prices for corn. Energy costs for 2010 increased approximately 14 percent from the prior year principally due to increased volume and stronger foreign currencies. Our gross profit margin for 2010 was 17 percent, compared to 14 percent in 2009, reflecting improved profit margins throughout our business.
+
+Selling, General and Administrative Expenses. Selling, general and administrative ("SG&A") expenses for 2010 were $370 million, up from $247 million in 2009. This increase primarily reflects SG&A expenses of the acquired National Starch operations and $35 million of costs pertaining to the acquisition of National Starch. Higher compensation-related costs, a return to more historical run rates and stronger foreign currencies also contributed to the increase in SG&A expenses. Currency translation caused operating expenses for 2010 to increase approximately 4 percent from a year ago, reflecting the impact of stronger foreign currencies. SG&A expenses for 2010 represented 8 percent of net sales, up from 7 percent in 2009.
+
+25
+
+Table of Contents
+
+Other Income-net. Other income-net of $10 million for 2010 increased from other income-net of $5 million in 2009. This increase primarily reflects higher tax recoveries and a $2 million gain associated with a customer bankruptcy settlement.
+
+Operating Income. A summary of operating income is shown below:
+
+(in millions)
+
+2010
+
+2009
+
+Favorable
+(Unfavorable)
+Variance
+
+Favorable
+(Unfavorable)
+% Change
+
+North America
+
+$
+
+249
+
+$
+
+177
+
+$
+
+72
+
+41
+
+%
+
+South America
+
+163
+
+138
+
+25
+
+18
+
+%
+
+Asia/Africa
+
+62
+
+17
+
+45
+
+268
+
+%
+
+Europe
+
+3
+
+-
+
+3
+
+nm
+
+Corporate expenses
+
+(51
+
+)
+
+(54
+
+)
+
+3
+
+5
+
+%
+
+Acquisition costs
+
+(35
+
+)
+
+-
+
+(35
+
+)
+
+nm
+
+Impairment/restructuring charges
+
+(25
+
+)
+
+(125
+
+)
+
+100
+
+80
+
+%
+
+Charge for fair value mark-up of acquired inventory
+
+(27
+
+)
+
+-
+
+(27
+
+)
+
+nm
+
+Operating income
+
+$
+
+339
+
+$
+
+153
+
+$
+
+186
+
+122
+
+%
+
+Operating income for 2010 increased to $339 million from $153 million in 2009. Operating income for 2010 and 2009 include impairment/restructuring charges of $25 million and $125 million, respectively. We also incurred $35 million of acquisition-related costs in 2010. Additionally, our current year results include the flow through of $27 million of costs associated with acquired National Starch inventory that was marked up to fair value at the acquisition date in accordance with business combination accounting rules. Without the impairment, restructuring, inventory mark-up charge and acquisition-related costs, operating income for 2010 would have grown 53 percent over the year ago period. Approximately 15 percent of this growth was attributable to earnings from the acquired National Starch operations. The remaining increase of 38 percent reflects organic earnings growth in each of our regions principally driven by higher volume, lower corn costs, improved plant utilization rates and favorable currency translation. Currency translation associated with stronger foreign currencies caused operating income to increase by approximately $20 million from 2009. North America operating income increased 41 percent to $249 million from $177 million a year ago. Approximately one-third of this growth was attributable to earnings from acquired operations. The remaining increase was primarily driven by organic volume growth, lower corn costs and improved plant utilization rates. Currency translation associated with the stronger Canadian dollar caused operating income to increase by approximately $8 million in the region. South America operating income increased 18 percent to $163 million from $138 million in 2009. This increase primarily reflects improved earnings in the Southern Cone of South America and Brazil driven by strong volume growth and favorable currency translation. Translation effects associated with stronger South American currencies (particularly the Brazilian Real) caused operating income to increase by approximately $11 million in the region. Asia/ Africa operating income more than tripled to $62 million from $17 million a year ago, due in part, to earnings from acquired operations. Without the earnings from acquired operations, operating income almost tripled reflecting strong organic volume growth, particularly in South Korea and higher product selling prices. Stronger foreign currencies caused operating income to increase by approximately $1 million in the region. Europe operating income represents earnings from our operations that were acquired as part of the National Starch acquisition.
+
+Financing Costs-net. Financing costs-net increased to $64 million in 2010 from $38 million in 2009. This increase primarily reflects a $20 million charge for bridge loan financing costs recorded in the third quarter of 2010. In connection with the acquisition of National Starch we had obtained a bridge loan financing commitment of $1.35 billion. As a result of our September 2010 sale of $900 million aggregate principal amount of senior unsecured notes and the entry into our new $1 billion revolving credit facility (see also Liquidity and Capital Resources section), we terminated the $1.35 billion bridge term loan facility. Fees associated with the bridge loan totaling $20 million were expensed to financing costs in September 2010. Without this charge, financing costs for 2010 would have increased approximately
+
+26
+
+Table of Contents
+
+18 percent from the prior year period, primarily reflecting higher average borrowings due to the National Starch acquisition and higher interest rates, partially offset by a reduction in foreign currency transaction losses and an increase in interest income driven by higher cash positions.
+
+Provision for Income Taxes. Our effective income tax rate was 36.1 percent in 2010, as compared to 59.5 percent in 2009. Our effective income tax rate for 2010 reflects the impacts of the National Starch acquisition costs and the Chilean charges for impaired assets and other related costs and an increase to the valuation allowance for Chile. Our effective income tax rate for 2009 reflects the tax effect of the goodwill write-off and an increase to the valuation allowance in Korea. Without the impact of the impairment and restructuring charges, our effective income tax rate for 2010 and 2009 would have been approximately 33 percent and 35 percent, respectively. See also Note 8 of the notes to the consolidated financial statements.
+
+Net Income Attributable to Non-controlling Interests. Net income attributable to non-controlling interests increased to $7 million in 2010 from $6 million in 2009. The increase from 2009 mainly reflects the effect of improved earnings from our operations in Pakistan.
+
+Comprehensive Income. We recorded comprehensive income of $287 million, as compared with $327 million a year ago. The decrease primarily reflects an unfavorable variance in the currency translation adjustment and reduced gains on cash flow hedges, which more than offset our net income growth. The unfavorable variance in the currency translation adjustment reflects a more moderate strengthening in end of period foreign currencies relative to the US dollar, as compared to a year ago, when end of period foreign currency appreciation was more significant.
+
+2009 Compared to 2008
+
+Net Income attributable to CPI. Net income attributable to CPI for 2009 decreased 85 percent to $41 million, or $0.54 per diluted common share, from 2008 net income of $267 million, or $3.52 per diluted common share. Our results for 2009 include a $125 million charge ($110 million after-tax, or $1.47 per diluted common share) for impaired assets and restructuring costs that was recorded in the second quarter of 2009. The charge consists of a $119 million write-off of goodwill pertaining to our operations in South Korea, a $5 million write-off of impaired assets in North America and a $1 million charge for employee severance and related benefit costs primarily attributable to the termination of employees in our Asia/Africa region. See also Note 4 of the notes to the consolidated financial statements. Our results for 2008 included $16 million of expenses ($11 million net of income taxes, or $0.14 per diluted common share) related to the terminated merger with Bunge Limited.
+
+While the decrease in net income includes the impact of the impairment and restructuring charges, it also reflects a significant decline in operating income across all of our regions principally driven by reduced co-product selling prices, higher North American corn costs, foreign currency devaluations and lower sales volumes. Increased financing costs also contributed to the decline.
+
+Net Sales. Net sales for 2009 decreased to $3.67 billion from $3.94 billion in 2008, as sales declined in each of our regions.
+
+A summary of net sales by geographic region is shown below:
+
+(in millions)
+
+2009
+
+2008
+
+Decrease
+
+% Change
+
+North America
+
+$
+
+2,268
+
+$
+
+2,370
+
+$
+
+(102
+
+)
+
+(4
+
+)%
+
+South America
+
+1,012
+
+1,120
+
+(108
+
+)
+
+(10
+
+)%
+
+Asia / Africa
+
+392
+
+454
+
+(62
+
+)
+
+(14
+
+)%
+
+Total
+
+$
+
+3,672
+
+$
+
+3,944
+
+$
+
+(272
+
+)
+
+(7
+
+)%
+
+27
+
+Table of Contents
+
+The decrease in net sales reflects unfavorable currency translation of 5 percent attributable to weaker foreign currencies and a 2 percent volume decline due to reduced demand attributable to the global economic recession. Price/product mix was relatively flat. Co-product sales of approximately $673 million for 2009 decreased 23 percent from $871 million in 2008, driven primarily by lower pricing, and to a lesser extent, by reduced volume and foreign currency weakness. We expect improved co-product sales in 2010 driven by higher market prices, particularly for corn oil.
+
+Sales in North America decreased 4 percent primarily due to a 4 percent volume reduction principally driven by weak demand in the United States. Price/product mix improvement of 1 percent was offset by a 1 percent decline attributable to currency translation relating to a weaker Canadian dollar. Price/product mix improved despite the unfavorable impact of approximately $114 million from lower co-product selling prices. Sales in South America decreased 10 percent, primarily due to unfavorable currency translation attributable to weaker South American currencies, which reduced sales by approximately 10 percent. Improved volume of 3 percent, driven principally by increased shipments to the brewing industry, was offset by a price/product mix decline of 3 percent that was mainly due to lower co-product values. Sales in Asia/Africa decreased 14 percent, reflecting an 11 percent decline attributable to currency translation associated with weaker Asian/African currencies and a 3 percent volume reduction due to lower demand. Price/product mix was up slightly.
+
+Cost of Sales. Cost of sales for 2009 decreased 3 percent to $3.15 billion from $3.24 billion in 2008. The decrease principally reflects reduced volume and currency translation. Currency translation attributable to the stronger US dollar caused cost of sales for 2009 to decrease approximately 5 percent from 2008. Gross corn costs for 2009 were relatively unchanged from 2008, as higher corn costs in North America were offset by reduced costs in South America and the impact of currency translation associated with weaker foreign currencies. Energy costs for 2009 decreased approximately 1 percent from 2008. Our gross profit margin for 2009 was 14 percent, compared to 18 percent in 2008, principally reflecting reduced profitability and margins throughout our business.
+
+Selling, General and Administrative Expenses. SG&A expenses for 2009 were $247 million, down from $275 million in 2008. This decrease primarily reflects weaker foreign currencies and reduced compensation-related costs. Currency translation caused operating expenses for 2009 to decrease approximately 4 percent from 2008, reflecting the weaker foreign currencies. Additionally, bad debt expense decreased $4 million from 2008. Our bad debt expense was higher than normal in 2008 due to the global economic crisis. We may be required to provide for additional credit losses in the future should the global economy deteriorate in the future. SG&A expenses for 2009 represented 7 percent of net sales, consistent with 2008.
+
+Other Income-net. Other income-net of $5 million for 2009 increased slightly from other income-net of $4 million in 2008. Other income for 2009 includes various insurance and tax recoveries approximating $2 million and a $2 million gain from the sale of land. Other income for 2008 includes $16 million of costs pertaining to the terminated Bunge merger. Other income for 2008 also includes various insurance and tax recoveries approximating $8 million and a $5 million gain from the sale of land. Fee and royalty income of $1 million for 2009 declined $1 million from 2008.
+
+Operating Income. A summary of operating income is shown below:
+
+(in millions)
+
+2009
+
+2008
+
+Favorable
+(Unfavorable)
+Variance
+
+Favorable
+(Unfavorable)
+% Change
+
+North America
+
+$
+
+177
+
+$
+
+313
+
+$
+
+(136
+
+)
+
+(44
+
+)%
+
+South America
+
+138
+
+151
+
+(13
+
+)
+
+(9
+
+)%
+
+Asia / Africa
+
+17
+
+38
+
+(21
+
+)
+
+(56
+
+)%
+
+Corporate expenses
+
+(54
+
+)
+
+(52
+
+)
+
+(2
+
+)
+
+(3
+
+)%
+
+Impairment/restructuring charges
+
+(125
+
+)
+
+-
+
+(125
+
+)
+
+nm
+
+Costs of terminated merger
+
+-
+
+(16
+
+)
+
+16
+
+nm
+
+Operating income
+
+$
+
+153
+
+$
+
+434
+
+$
+
+(281
+
+)
+
+(65
+
+)%
+
+28
+
+Table of Contents
+
+Operating income for 2009 decreased to $153 million from $434 million in 2008. This decrease partially reflects the impact of the $125 million impairment and restructuring charge that we recorded in the second quarter of 2009. The 2008 results include $16 million of expenses related to the terminated merger with Bunge. Without the impairment and restructuring charge for 2009 and the Bunge expenses for 2008, operating income would have declined 38 percent to $278 million in 2009 from $450 million in 2008, as earnings declined across all of our regions. Currency translation caused operating income to decline by approximately $25 million from 2008, reflecting weaker foreign currencies. North America operating income decreased 44 percent to $177 million from $313 million in 2008, as earnings declined throughout the region. The decline primarily reflects lower co-product pricing, higher corn costs and reduced sales volumes attributable to the weak economy. Currency translation attributable to the weaker Canadian dollar caused operating income to decline by approximately $5 million in the region. South America operating income decreased 9 percent to $138 million from $151 million in 2008, as translation effects associated with weaker South American currencies caused operating income to decline by approximately $16 million in the region. Reduced product selling prices, particularly for co-products, also contributed to the earnings decline in the region. Lower corn costs partially offset the unfavorable translation impact of the weaker South American currencies and decreased product selling prices in the region. Asia /Africa operating income decreased 56 percent to $17 million from $38 million in 2008, as earnings declined throughout the region and most significantly in South Korea and Pakistan. These earnings declines primarily reflect reduced sales volume attributable to the difficult economy and a government power rationing program in Pakistan, higher corn costs and weaker foreign currencies. Currency translation attributable to weaker foreign currencies reduced operating income by approximately $4 million in the region.
+
+Financing Costs-net. Financing costs-net increased to $38 million in 2009 from $29 million in 2008. The increase mainly reflects foreign currency transaction losses and a reduction in interest income, which more than offset a decrease in interest expense driven by lower interest rates. Capitalized interest for 2009 was $7 million, as compared to $8 million in 2008.
+
+Provision for Income Taxes. Our effective income tax rate was 59.5 percent in 2009, as compared to 32.0 percent in 2008. The increase primarily reflects the tax effect of our goodwill write-off and an increase to our valuation allowance in Korea in the second quarter of 2009. Without the impact of the impairment and restructuring charges, our effective income tax rate for 2009 would have been approximately 35 percent. See also Note 8 of the notes to the consolidated financial statements.
+
+Net Income Attributable to Non-controlling Interests. Net income attributable to non-controlling interests decreased to $6 million in 2009 from $8 million in 2008. The decrease from 2008 mainly reflects the effect of lower earnings in Pakistan and China.
+
+Comprehensive Income (Loss). We recorded comprehensive income of $327 million, as compared with a comprehensive loss of $212 million in 2008. The increase primarily reflects the effects of our corn and gas hedging contracts and favorable variances in the currency translation adjustment, which more than offset our lower net income. The favorable variances in the currency translation adjustment reflect a strengthening in end of period 2009 foreign currencies relative to the US dollar, as compared to 2008 when end of period foreign currencies had weakened. Stronger end of period currencies in Brazil, Canada, Colombia and South Korea accounted for most of the favorable translation variance.
+
+LIQUIDITY AND CAPITAL RESOURCES
+
+At December 31, 2010, our total assets were $5.07 billion, up from $2.95 billion at December 31, 2009. This increase primarily reflects the National Starch acquisition. Unrealized gains on commodity hedging contracts, higher trade receivables driven by sales growth, increased inventories and translation effects associated with stronger end of period foreign currencies relative to the US dollar also contributed to the increase in total assets. Total equity increased to $2.00 billion at December 31, 2010 from $1.70 billion at December 31, 2009, primarily reflecting our net income for
+
+29
+
+Table of Contents
+
+2010 and a decrease in the accumulated other comprehensive loss due to favorable foreign currency translation and deferred gains on our commodity hedging contracts.
+
+On September 2, 2010, we entered into a new three-year, senior unsecured $1 billion revolving credit agreement (the "Revolving Credit Agreement"). This new credit facility replaced our previously existing $500 million senior unsecured revolving credit facility. We paid fees of approximately $8 million relating to the new credit facility, which are being amortized to interest expense over the three-year term of the facility.
+
+Subject to certain terms and conditions, we may increase the amount of the revolving credit facility under the Revolving Credit Agreement by up to $250 million in the aggregate. All committed pro rata borrowings under the revolving facility will bear interest at a variable annual rate based on the LIBOR or base rate, at our election, subject to the terms and conditions thereof, plus, in each case, an applicable margin based on our leverage ratio (as reported in the financial statements delivered pursuant to the Revolving Credit Agreement).
+
+The Revolving Credit Agreement contains customary representations, warranties, covenants, events of default, terms and conditions, including limitations on liens, incurrence of debt, mergers and significant asset dispositions. We must also comply with a leverage ratio and an interest coverage ratio covenant. The occurrence of an event of default under the Revolving Credit Agreement could result in all loans and other obligations under the agreement being declared due and payable and the revolving credit facility being terminated.
+
+At December 31, 2010, there were $275 million of borrowings outstanding under our revolving credit facility. In addition, we have a number of short-term credit facilities consisting of operating lines of credit. At December 31, 2010, we had total debt outstanding of $1.77 billion, compared to $544 million at December 31, 2009. In addition to the borrowings under the Revolving Credit Agreement, the debt includes $350 million (principal amount) of 3.2 percent notes due 2015, $200 million of 6.0 percent senior notes due 2017, $200 million of 5.62 percent senior notes due 2020, $400 million (principal amount) of 4.625 percent notes due 2020, $250 million (principal amount) of 6.625 percent senior notes due 2037 and $88 million of consolidated subsidiary debt consisting of local country short-term borrowings. Corn Products International, as the parent company, guarantees certain obligations of its consolidated subsidiaries. At December 31, 2010, such guarantees aggregated $57 million. Management believes that such consolidated subsidiaries will meet their financial obligations as they become due.
+
+Historically, the principal source of our liquidity has been our internally generated cash flow, which we supplement as necessary with our ability to borrow on our bank lines and to raise funds in the capital markets. In addition to borrowing availability under our Revolving Credit Agreement, we also have approximately $475 million of unused operating lines of credit in the various foreign countries in which we operate.
+
+The weighted average interest rate on our total indebtedness was approximately 5.5 percent and 5.3 percent for 2010 and 2009, respectively. The weighted average interest rate for 2010 excludes the $20 million of bridge loan fees charged to financing costs in 2010.
+
+30
+
+Table of Contents
+
+Net Cash Flows
+
+A summary of operating cash flows is shown below:
+
+(in millions)
+
+2010
+
+2009
+
+Net income
+
+$
+
+176
+
+$
+
+47
+
+Charge for fair value mark-up of acquired inventory
+
+27
+
+-
+
+Bridge loan financing cost charge
+
+20
+
+-
+
+Write-off of impaired assets
+
+19
+
+124
+
+Depreciation and amortization
+
+155
+
+130
+
+Deferred income taxes
+
+(30
+
+)
+
+-
+
+Stock option expense
+
+6
+
+5
+
+Changes in working capital
+
+45
+
+257
+
+Other
+
+(24
+
+)
+
+23
+
+Cash provided by operations
+
+$
+
+394
+
+$
+
+586
+
+Cash provided by operations was $394 million in 2010, as compared with $586 million in 2009. The decrease in operating cash flow primarily reflects a reduction in cash flow from working capital activities. The decline in cash flow from working capital activities was driven principally by a $224 million year over year change in our margin accounts related to corn futures and option contracts. To manage price risk related to corn purchases in North America, we use derivative instruments (corn futures and options contracts) to lock in our corn costs associated with firm-priced customer sales contracts. We are unable to hedge price risk related to co-product sales. As the market price of corn fluctuates, our derivative instruments change in value and we fund any unrealized losses or receive cash for any unrealized gains related to outstanding corn futures and option contracts. Due to the substantial change in the market price of corn in 2008, we were required to fund significant losses associated with our derivative instruments, particularly during the second half of 2008. As expected, these cash payments were recovered in 2009 when the related corn was used in our manufacturing process and we collected the proceeds from the sales of our products to our customers. In 2010, margin account activity was lower reflecting less volatile commodity prices than in 2009/2008. We plan to continue to use corn futures and option contracts to hedge the price risk associated with firm-priced customer sales contracts in our North American business and accordingly, we will be required to make or be entitled to receive, cash deposits for margin calls depending on the movement in the market price for corn.
+
+Listed below is our primary investing and financing activities for 2010:
+
+Sources (Uses)
+
+of Cash
+
+(in millions)
+
+Acquisition of National Starch
+
+$
+
+(1,354
+
+)
+
+Capital expenditures
+
+(159
+
+)
+
+Proceeds from borrowings
+
+1,289
+
+Payments on debt
+
+(77
+
+)
+
+Dividends paid (including dividends of $3 to non-controlling interests)
+
+(45
+
+)
+
+31
+
+Table of Contents
+
+In connection with the acquisition of National Starch, on September 17, 2010, we issued and sold $900 million aggregate principal amount of senior unsecured notes (the "Notes") as follows:
+
+Premium
+
+Selling
+
+(in millions)
+
+Principal
+
+(Discount)
+
+Price
+
+3.2% notes due November 1, 2015
+
+$
+
+350
+
+$
+
+(1
+
+)
+
+$
+
+349
+
+4.625% notes due November 1, 2020
+
+400
+
+(1
+
+)
+
+399
+
+6.625% notes due April 15, 2037
+
+150
+
+8
+
+158
+
+$
+
+900
+
+$
+
+6
+
+$
+
+906
+
+We paid debt issuance costs of approximately $7 million relating to the Notes, which will be amortized to interest expense over the lives of the respective notes. Additionally, the premium and discounts on the Notes will be amortized to interest expense over the lives of the respective notes.
+
+Interest on the 3.2 percent notes and the 4.625 percent notes is required to be paid semi-annually on May 1st and November 1st, commencing May 1, 2011. Interest on the 6.625 percent notes is required to be paid semi-annually on April 15th and October 15th, commencing October 15, 2010.
+
+The Notes are redeemable, in whole at any time or in part from time to time, at our option. See Note 6 of the notes to the consolidated financial statements for additional information regarding the Notes.
+
+As a result of the sale of the Notes and the completion of the new revolving credit facility, we terminated the $1.35 billion bridge term loan facility that we had previously arranged. Fees associated with the bridge loan totaling $20 million were expensed to financing costs in September 2010.
+
+We had an agreement with certain common stockholders (collectively the "holder"), relating to 500,000 shares of our common stock, that provided the holder with the right to require us to repurchase those common shares for cash at a price equal to the average of the closing per share market price of our common stock for the 20 trading days immediately preceding the date that the holder exercised the put option. This put option was exercisable at any time, until January 2010, when it expired. The shares associated with the put option were classified as redeemable common stock in our consolidated balance sheet prior to the expiration of the put option. The carrying value of the redeemable common stock was $14 million at December 31, 2009. Effective with the expiration of the agreement, we discontinued reporting the shares as redeemable common stock and reclassified the $14 million from redeemable common stock to additional paid-in capital.
+
+On November 17, 2010, our Board of Directors declared a quarterly cash dividend of $0.14 per share of common stock. The cash dividend was paid on January 25, 2011 to stockholders of record at the close of business on December 31, 2010.
+
+We currently anticipate that capital expenditures for 2011 will be in the range of $280 million to $300 million.
+
+We currently expect that our future operating cash flows and borrowing availability under our credit facilities will provide us with sufficient liquidity to fund our anticipated capital expenditures, dividends, and other investing and/or financing strategies for the foreseeable future.
+
+32
+
+Table of Contents
+
+Hedging
+
+We are exposed to market risk stemming from changes in commodity prices, foreign currency exchange rates and interest rates. In the normal course of business, we actively manage our exposure to these market risks by entering into various hedging transactions, authorized under established policies that place clear controls on these activities. These transactions utilize exchange traded derivatives or over-the-counter derivatives with investment grade counterparties. Our hedging transactions may include but are not limited to a variety of derivative financial instruments such as commodity futures, options and swap contracts, forward currency contracts and options, interest rate swap agreements and treasury lock agreements. See Note 5 of the notes to the consolidated financial statements for additional information.
+
+Commodity Price Risk:
+
+We use derivatives to manage price risk related to purchases of corn and natural gas used in the manufacturing process. We periodically enter into futures, options and swap contracts for a portion of our anticipated corn and natural gas usage, generally over the following twelve to eighteen months, in order to hedge price risk associated with fluctuations in market prices. These derivative instruments are recognized at fair value and have effectively reduced our exposure to changes in market prices for these commodities. We are unable to hedge price risk related to co-product sales. Unrealized gains and losses associated with marking our commodities-based derivative instruments to market are recorded as a component of other comprehensive income ("OCI"). At December 31, 2010, our accumulated other comprehensive loss account ("AOCI") included $54 million of gains, net of tax of $32 million, related to these derivative instruments. It is anticipated that approximately $53 million of these gains, net of tax, will be reclassified into earnings during the next twelve months. We expect the gains to be offset by changes in the underlying commodities cost.
+
+Foreign Currency Exchange Risk:
+
+Due to our global operations, we are exposed to fluctuations in foreign currency exchange rates. As a result, we have exposure to translational foreign exchange risk when our foreign operation results are translated to US dollars (USD) and to transactional foreign exchange risk when transactions not denominated in the functional currency of the operating unit are revalued. We primarily use foreign currency forward contracts, swaps and options to selectively hedge our foreign currency transactional exposures. We generally hedge these exposures up to twelve months forward. As of December 31, 2010, we had $41 million of net notional foreign currency forward contracts that hedged net asset transactional exposures.
+
+Interest Rate Risk:
+
+We are exposed to interest rate volatility with regard to future issuances of fixed-rate debt, and existing and future issuances of variable-rate debt. Primary exposures include US Treasury rates, LIBOR, and local short-term borrowing rates. We use interest rate swaps and Treasury Lock agreements from time to time to hedge our exposure to interest rate changes, to reduce the volatility of our financing costs, or to achieve a desired proportion of fixed versus floating rate debt, based on current and projected market conditions. At December 31, 2010, we did not have any interest rate swaps or Treasury Lock agreements outstanding.
+
+In conjunction with a plan to issue the 5.62 percent Senior Series A Notes and in order to manage exposure to variability in the benchmark interest rate on which the fixed interest rate of the Senior Series A Notes would be based, we had previously entered into a Treasury Lock agreement (the "T-Lock") with respect to $50 million of these borrowings. The T-Lock was designated as a hedge of the variability in cash flows associated with future interest payments caused by market fluctuations in the benchmark interest rate between the time the T-Lock was entered and the time the debt was priced. It is accounted for as a cash flow hedge. The T-Lock expired on April 30, 2009 and we paid approximately $6 million, representing the losses on the T-Lock, to settle the agreement. The losses are included in AOCI in the equity section of our balance sheet and are being amortized to financing costs over the ten-year term of the Senior Series A Notes. See also Note 6 of the notes to the consolidated financial statements for additional information.
+
+33
+
+Table of Contents
+
+In conjunction with a plan to issue the 3.2 percent Senior Notes due November 1, 2015 (the "2015 Notes") and the 4.625 percent Senior Notes due November 1, 2020 (the "2020 Notes"), and in order to manage our exposure to variability in the benchmark interest rates on which the fixed interest rates of these notes would be based, we entered into T-Lock agreements with respect to $300 million of the 2015 Notes and $300 million of the 2020 Notes (the "T-Locks"). The T-Locks were designated as hedges of the variability in cash flows associated with future interest payments caused by market fluctuations in the benchmark interest rate between the time the T-Locks were entered and the time the debt was priced. The T-Locks are accounted for as cash flow hedges. The T-Locks were terminated on September 15, 2010 and we paid approximately $15 million, representing the losses on the T-Locks, to settle the agreements. The losses are included in AOCI and are being amortized to financing costs over the terms of the 2015 and 2020 Notes. See also Note 6 of the notes to the consolidated financial statements for additional information.
+
+At December 31, 2010, our accumulated other comprehensive loss account included $14 million of losses (net of tax of $9 million) related to Treasury Lock agreements. It is anticipated that $2 million of these losses (net of tax of $1 million) will be reclassified into earnings during the next twelve months.
+
+Contractual Obligations and Off Balance Sheet Arrangements
+
+The table below summarizes our significant contractual obligations as of December 31, 2010. Information included in the table is cross-referenced to the notes to the consolidated financial statements elsewhere in this report, as applicable.
+
+Payments due by period
+
+(in millions)
+
+Less
+
+More
+
+Contractual
+Obligations
+
+Note
+reference
+
+Total
+
+than 1
+year
+
+2 - 3
+years
+
+4 - 5
+years
+
+than 5
+years
+
+Long-term debt
+
+6
+
+$
+
+1,675
+
+$
+
+-
+
+$
+
+275
+
+$
+
+350
+
+$
+
+1,050
+
+Interest on long-term debt
+
+6
+
+883
+
+76
+
+151
+
+139
+
+517
+
+Operating lease obligations
+
+7
+
+196
+
+38
+
+58
+
+40
+
+60
+
+Pension and other postretirement obligations
+
+9
+
+537
+
+29
+
+59
+
+61
+
+388
+
+Purchase obligations (a)
+
+968
+
+258
+
+190
+
+102
+
+418
+
+Total
+
+$
+
+4,259
+
+$
+
+401
+
+$
+
+733
+
+$
+
+692
+
+$
+
+2,433
+
+(a) The purchase obligations relate principally to power supply agreements, including take or pay energy supply contracts, which help to provide us with an adequate power supply at certain of our facilities.
+
+(b) The above table does not reflect unrecognized income tax benefits of $29 million, the timing of which is uncertain. See Note 8 of the notes to the consolidated financial statements for additional information with respect to unrecognized income tax benefits.
+
+On January 20, 2006, Corn Products Brazil ("CPO Brazil") entered into a Natural Gas Purchase and Sale Agreement (the "Agreement") with Companhia de Gas de Sao Paulo - Comgas ("Comgas"). Pursuant to the terms of the Agreement, Comgas supplies natural gas to the cogeneration facility at CPO Brazil's Mogi Guacu plant. This Agreement will expire on March 31, 2023, unless extended or terminated under certain conditions specified in the Agreement. During the term of the Agreement, CPO Brazil is obligated to purchase from Comgas, and Comgas is obligated to provide to CPO Brazil, certain minimum quantities of natural gas that are specified in the Agreement. The price for such quantities of natural gas is determined pursuant to a formula set forth in the Agreement. The price may vary based upon gas commodity cost and transportation costs, which are adjusted annually; the distribution margin which is set by the Brazilian Commission of Public Energy Services; and the fluctuation of exchange rates between the US dollar and the Brazilian real. We
+
+34
+
+Table of Contents
+
+estimate that the total minimum expenditures by CPO Brazil through the remaining term of the Agreement will be approximately $228 million based on current exchange rates as of December 31, 2010 and estimates regarding the application of the formula set forth in the Agreement, spread evenly over the remaining term of the Agreement. These amounts are included in the purchase obligations disclosed in the table above. See also Note 10 of the notes to the consolidated financial statements for additional information.
+
+We currently anticipate that in 2011 we will make cash contributions of $8 million and $11 million to our US and non-US pension plans, respectively. See Note 9 of the notes to the consolidated financial statements for further information with respect to our pension and postretirement benefit plans.
+
+Key Performance Metrics
+
+We use certain key metrics to monitor our progress towards achieving our long-term strategic business objectives. These metrics relate to our return on capital employed, our financial leverage, and our management of working capital, each of which is tracked on an ongoing basis. We assess whether we are achieving an adequate return on invested capital by measuring our "Return on Capital Employed" ("ROCE") against our cost of capital. We monitor our financial leverage by regularly reviewing our ratio of debt to earnings before interest, taxes, depreciation and amortization ("Debt to Adjusted EBITDA") and our "Debt to Capitalization" percentage to assure that we are properly financed. We assess our level of working capital investment by evaluating our "Operating Working Capital as a percentage of Net Sales." We believe the use of these metrics enables us to better run our business and is useful to investors.
+
+As previously mentioned, we acquired National Starch on October 1, 2010 for $1.354 billion in cash, most of which was provided by long-term financing. Since our year-end 2010 consolidated income statement includes the operating results of National Starch for only three months, yet our consolidated balance sheet reflects the full amount of the new debt, certain of our metric calculations for 2010 are adversely impacted.
+
+The metrics below include certain information (including Capital Employed, Adjusted Operating Income, Adjusted EBITDA, Adjusted Current Assets, Adjusted Current Liabilities and Operating Working Capital) that is not calculated in accordance with Generally Accepted Accounting Principles ("GAAP"). Management uses non-GAAP financial measures internally for strategic decision making, forecasting future results and evaluating current performance. By disclosing non-GAAP financial measures, management intends to provide a more meaningful, consistent comparison of our operating results and trends for the periods presented. These non-GAAP financial measures are used in addition to and in conjunction with results presented in accordance with GAAP and reflect an additional way of viewing aspects of our operations that, when viewed with our GAAP results, provide a more complete understanding of factors and trends affecting our business. These non-GAAP measures should be considered as a supplement to, and not as a substitute for, or superior to, the corresponding measures calculated in accordance with generally accepted accounting principles.
+
+Non-GAAP financial measures are not prepared in accordance with GAAP; therefore, the information is not necessarily comparable to other companies. A reconciliation of non-GAAP historical financial measures to the most comparable GAAP measure is provided in the tables below.
+
+35
+
+Table of Contents
+
+Our calculations of these key metrics for 2010 with comparisons to the prior year are as follows:
+
+Return on Capital Employed (dollars in millions)
+
+2010
+
+2009
+
+Total equity *
+
+$
+
+1,704
+
+$
+
+1,406
+
+Add:
+
+Cumulative translation adjustment *
+
+228
+
+363
+
+Redeemable common stock *
+
+14
+
+14
+
+Share-based payments subject to redemption*
+
+8
+
+11
+
+Total debt *
+
+544
+
+866
+
+Less:
+
+Cash and cash equivalents *
+
+(175
+
+)
+
+(107
+
+)
+
+Capital employed * (a)
+
+$
+
+2,323
+
+$
+
+2,553
+
+Operating income
+
+$
+
+339
+
+$
+
+153
+
+Adjusted for:
+
+Acquisition costs
+
+35
+
+-
+
+Impairment and restructuring charges
+
+25
+
+125
+
+Charge for fair value mark-up of acquired inventory
+
+27
+
+-
+
+Adjusted operating income
+
+$
+
+426
+
+$
+
+278
+
+Income taxes (at effective tax rates of 33.1% in 2010 and 34.6% in 2009)**
+
+(141
+
+)
+
+(96
+
+)
+
+Adjusted operating income, net of tax (b)
+
+$
+
+285
+
+$
+
+182
+
+Return on Capital Employed (b¸a)
+
+12.3
+
+%
+
+7.1
+
+%
+
+* Balance sheet amounts used in computing capital employed represent beginning of period balances.
+
+** The effective income tax rate for 2010 and 2009 exclude the impacts of acquisition costs and impairment and restructuring charges. Including these charges, the Company's effective income tax rate for 2010 and 2009 were 36.1 percent and 59.5 percent, respectively. Listed below is a schedule that reconciles our effective income tax rates under US GAAP to the adjusted income tax rates.
+
+Income before
+Income Taxes (a)
+
+Provision for
+Income Taxes (b)
+
+Effective Income
+Tax Rate (b÷a)
+
+2010
+
+2009
+
+2010
+
+2009
+
+2010
+
+2009
+
+As reported
+
+$
+
+275
+
+$
+
+115
+
+$
+
+99
+
+$
+
+68
+
+36.1
+
+%
+
+59.5
+
+%
+
+Add back:
+
+Acquisition costs
+
+35
+
+-
+
+9
+
+-
+
+Impairment/restructuring charges
+
+25
+
+125
+
+3
+
+15
+
+Adjusted-non-GAAP
+
+$
+
+335
+
+$
+
+240
+
+$
+
+111
+
+$
+
+83
+
+33.1
+
+%
+
+34.6
+
+%
+
+36
+
+Table of Contents
+
+Debt to Adjusted EBITDA ratio (dollars in millions)
+
+2010
+
+2009
+
+Short-term debt
+
+$
+
+88
+
+$
+
+136
+
+Long-term debt
+
+1,681
+
+408
+
+Total debt (a)
+
+$
+
+1,769
+
+$
+
+544
+
+Net income attributable to CPI
+
+$
+
+169
+
+$
+
+41
+
+Add back:
+
+Acquisition costs
+
+35
+
+-
+
+Impairment and restructuring charges
+
+25
+
+125
+
+Charge for fair value mark-up of acquired inventory
+
+27
+
+-
+
+Net income attributable to non-controlling interest
+
+7
+
+6
+
+Provision for income taxes
+
+99
+
+68
+
+Interest expense, net of interest income of $6 and $1, respectively
+
+62
+
+32
+
+Depreciation and amortization
+
+155
+
+130
+
+Adjusted EBITDA (b)
+
+$
+
+579
+
+$
+
+402
+
+Debt to Adjusted EBITDA ratio (a ÷ b)
+
+3.1
+
+1.3
+
+Debt to Capitalization percentage (dollars in millions)
+
+2010
+
+2009
+
+Short-term debt
+
+$
+
+88
+
+$
+
+136
+
+Long-term debt
+
+1,681
+
+408
+
+Total debt (a)
+
+$
+
+1,769
+
+$
+
+544
+
+Deferred income tax liabilities
+
+$
+
+249
+
+$
+
+111
+
+Redeemable common stock
+
+-
+
+14
+
+Share-based payments subject to redemption
+
+8
+
+8
+
+Total equity
+
+2,002
+
+1,704
+
+Total capital
+
+$
+
+2,259
+
+$
+
+1,837
+
+Total debt and capital (b)
+
+$
+
+4,028
+
+$
+
+2,381
+
+Debt to Capitalization percentage (a¸b)
+
+43.9
+
+%
+
+22.8
+
+%
+
+37
+
+Table of Contents
+
+Operating Working Capital
+as a percentage of Net Sales (dollars in millions)
+
+2010
+
+2009
+
+Current assets
+
+$
+
+1,753
+
+$
+
+1,045
+
+Less: Cash and cash equivalents
+
+(302
+
+)
+
+(175
+
+)
+
+Deferred income tax assets
+
+(18
+
+)
+
+(23
+
+)
+
+Adjusted current assets
+
+$
+
+1,433
+
+$
+
+847
+
+Current liabilities
+
+$
+
+891
+
+$
+
+565
+
+Less: Short-term debt
+
+(88
+
+)
+
+(136
+
+)
+
+Deferred income tax liabilities
+
+(12
+
+)
+
+(9
+
+)
+
+Adjusted current liabilities
+
+$
+
+791
+
+$
+
+420
+
+Operating working capital (a)
+
+$
+
+642
+
+$
+
+427
+
+Net sales (b)
+
+$
+
+4,367
+
+$
+
+3,672
+
+Operating Working Capital as a percentage of Net Sales (a ¸ b)
+
+14.7
+
+%
+
+11.6
+
+%
+
+Commentary on Key Performance Metrics:
+
+In accordance with our long-term objectives, we set certain goals relating to these key performance metrics that we strive to meet. As previously mentioned, the timing of the National Starch acquisition adversely impacted certain of our metric calculations for 2010 as described below. Looking forward, as we benefit from a full year of results from the acquired operations, grow our business and reduce indebtedness, we believe that we can achieve our metric targets in the foreseeable future. However, no assurance can be given that these goals will be attained and various factors could affect our ability to achieve not only these goals, but to also continue to meet our other performance metric targets. See Item 1A "Risk Factors" and Item 7A "Quantitative and Qualitative Disclosures About Market Risk." The objectives set out below reflect our current aspirations in light of our present plans and existing circumstances. We may change these objectives from time to time in the future to address new opportunities or changing circumstances as appropriate to meet our long-term needs and those of our shareholders.
+
+Return on Capital Employed - Our long-term goal is to achieve a Return on Capital Employed in excess of 8.5 percent. In determining this performance metric, the negative cumulative translation adjustment is added back to total equity to calculate returns based on the Company's original investment costs. Our ROCE for 2010 increased to 12.3 percent from 7.1 percent in 2009, principally driven by our operating income growth. Additionally, a reduced capital employed base and a slightly lower effective income tax rate for 2010 contributed to the ROCE improvement. The capital employed base used in our 2010 ROCE computation decreased $230 million from the prior year. Our effective income tax rate for 2010, excluding the impact of acquisition costs and impairment and restructuring charges, was 33.1 percent, up from 34.6 percent in 2009. Including acquisition-related costs, impairment and restructuring charges and our actual effective income tax rate, our ROCE for 2010 was 9.3 percent, as compared with 2.4 percent in 2009.
+
+Debt to Adjusted EBITDA ratio - Our long-term objective is to maintain a ratio of debt to adjusted EBITDA of less than 2.25. As a result of the debt we incurred to finance the acquisition of National Starch, this ratio rose to 3.1 at December 31, 2010, from 1.3 at December 31, 2009. We expect to lower this ratio to a level consistent with our long-term objective as our earnings grow in 2011 and we reduce our indebtedness.
+
+38
+
+Table of Contents
+
+Debt to Capitalization percentage - Our long-term goal is to maintain a Debt to Capitalization percentage in the range of 32 to 35 percent. At December 31, 2010, our Debt to Capitalization percentage was 43.9 percent, up from a very low 22.8 percent a year ago, primarily reflecting the debt we incurred to finance the acquisition of National Starch. We are focused on lowering this ratio to our targeted range by growing our earnings and reducing indebtedness over time.
+
+Operating Working Capital as a percentage of Net Sales - Our long-term goal is to maintain operating working capital in a range of 8 to 10 percent of our net sales. At December 31, 2010, the metric was 14.7 percent, up from the 11.6 percent of a year ago, primarily reflecting the impact of the National Starch acquisition. Because our net sales include only three months of sales from the acquired operations (as opposed to a full year), this metric is higher than it would have otherwise been. The increase in the metric also reflects higher working capital at our historical operations that more than offset the impact of our organic sales growth. We will continue to focus on managing our working capital in 2011.
+
+Critical Accounting Policies and Estimates
+
+Our consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America. The preparation of these financial statements requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and the disclosure of contingent assets and liabilities at the date of the financial statements, as well as the reported amounts of revenues and expenses during the reporting period. Actual results may differ from these estimates under different assumptions and conditions.
+
+We have identified below the most critical accounting policies upon which the financial statements are based and that involve our most complex and subjective decisions and assessments. Our senior management has discussed the development, selection and disclosure of these policies with members of the Audit Committee of our Board of Directors. These accounting policies are provided in the notes to the consolidated financial statements. The discussion that follows should be read in conjunction with the consolidated financial statements and related notes included elsewhere in this Annual Report on Form 10-K.
+
+Long-lived Assets
+
+We have substantial investments in property, plant and equipment and goodwill. For property, plant and equipment, we recognize the cost of depreciable assets in operations over the estimated useful life of the assets, and we evaluate the recoverability of these assets whenever events or changes in circumstances indicate that the carrying value of the assets may not be recoverable. For goodwill we perform an annual impairment assessment (or more frequently if impairment indicators arise). We have chosen to perform this annual impairment assessment in September of each year. An impairment loss could be recognized in operating earnings if the fair value of goodwill or property, plant and equipment is less than its carrying amount. For long-lived assets, we test for recoverability whenever events or circumstances indicate that the carrying amount may not be recoverable.
+
+In analyzing the fair value of goodwill and assessing the recoverability of the carrying value of property, plant and equipment, we have to make projections regarding future cash flows. In developing these projections, we make a variety of important assumptions and estimates that have a significant impact on our assessments of whether the carrying values of goodwill and property, plant and equipment should be adjusted to reflect impairment. Among these are assumptions and estimates about the future growth and profitability of the related business unit, anticipated future economic, regulatory and political conditions in the business unit's market, the appropriate discount rates relative to the risk profile of the unit or assets being evaluated and estimates of terminal or disposal values.
+
+Due to a devastating earthquake, in February 2010, our plant in Llay-Llay, Chile suffered significant damage. In the second quarter of 2010, we determined that the carrying amount of a significant portion of the plant and equipment exceeded its fair value and therefore these assets were impaired. As a result, we recorded a $24 million charge for impaired assets and other related costs. We also wrote off $119 million of goodwill related to our South Korean operations in the second quarter of 2009.
+
+39
+
+Table of Contents
+
+As we integrate National Starch, we will address whether there is a need to consolidate manufacturing facilities or redeploy assets to areas where we can expect to achieve a higher return on our investment. This review may result in the closing or selling of certain of our 37 manufacturing facilities. The closing or selling of any of the facilities could have a significant negative impact on the results of operations in the year that the closing or selling of a facility occurs.
+
+Even though it was determined that there was no additional long-lived asset impairment as of December 31, 2010, the future occurrence of a potential indicator of impairment, such as a significant adverse change in the business climate that would require a change in our assumptions or strategic decisions made in response to economic or competitive conditions, could require us to perform an assessment prior to the next required assessment date of December 31, 2011.
+
+Income Taxes:
+
+We use the asset and liability method of accounting for income taxes. This method recognizes the expected future tax consequences of temporary differences between book and tax bases of assets and liabilities and provides a valuation allowance when deferred tax assets are not more likely than not to be realized. We have considered forecasted earnings, future taxable income, the mix of earnings in the jurisdictions in which we operate and prudent and feasible tax planning strategies in determining the need for a valuation allowance. In the event we were to determine that we would not be able to realize all or part of our net deferred tax assets in the future, we would increase the valuation allowance and make a corresponding charge to earnings in the period in which we make such determination. Likewise, if we later determine that we are more likely than not to realize the net deferred tax assets, we would reverse the applicable portion of the previously provided valuation allowance. At December 31, 2010, the Company maintained a valuation allowance of $29 million against certain foreign tax credits and foreign net operating losses that management has determined will more likely than not expire prior to realization. The valuation allowance at December 31, 2010, with respect to foreign tax credit carry-forwards, decreased to $4 million from $15 million at December 31, 2009. The valuation allowance with respect to foreign net operating losses increased to $25 million at December 31, 2010 from $20 million at December 31, 2009.
+
+We are regularly audited by various taxing authorities, and sometimes these audits result in proposed assessments where the ultimate resolution may result in us owing additional taxes. We establish reserves when, despite our belief that our tax return positions are appropriate and supportable under local tax law, we believe there is uncertainty with respect to certain positions and we may not succeed in realizing the tax benefit. We evaluate these unrecognized tax benefits and related reserves each quarter and adjust the reserves and the related interest and penalties in light of changing facts and circumstances regarding the probability of realizing tax benefits, such as the settlement of a tax audit or the expiration of a statute of limitations. We believe the estimates and assumptions used to support our evaluation of tax benefit realization are reasonable. However, final determinations of prior-year tax liabilities, either by settlement with tax authorities or expiration of statutes of limitations, could be materially different than estimates reflected in assets and liabilities and historical income tax provisions. The outcome of these final determinations could have a material effect on our income tax provision, net income, or cash flows in the period in which that determination is made. We believe our tax positions comply with applicable tax law and that we have adequately provided for any known tax contingencies.
+
+No taxes have been provided on undistributed foreign earnings that are planned to be indefinitely reinvested. If future events, including changes in tax law, material changes in estimates of cash, working capital and long-term investment requirements, necessitate that these earnings be distributed, an additional provision for withholding taxes may apply, which could materially affect our future effective tax rate.
+
+Retirement Benefits:
+
+We sponsor non-contributory defined benefit plans covering substantially all employees in the United States and Canada, and certain employees in other foreign countries. We also provide healthcare and life insurance benefits for retired employees in the United States and Canada. The net periodic pension and postretirement benefit cost was $18 million in
+
+40
+
+Table of Contents
+
+2010 and $16 million in 2009. The Company estimates that net periodic pension and postretirement benefit expense for 2011 will include approximately $6 million relating to the amortization of its accumulated actuarial loss and prior service cost included in accumulated other comprehensive loss at December 31, 2010. In order to measure the expense and obligations associated with these retirement benefits, our management must make a variety of estimates and assumptions, including discount rates used to value certain liabilities, expected return on plan assets set aside to fund these obligations, rate of compensation increase, employee turnover rates, retirement rates, mortality rates, and other factors. These estimates and assumptions are based on our historical experience, along with our knowledge and understanding of current facts, trends and circumstances. We use third-party specialists to assist management in evaluating our assumptions and estimates, as well as to appropriately measure the costs and obligations associated with our retirement benefit plans. Had we used different estimates and assumptions with respect to these plans, our retirement benefit obligations and related expense could vary from the actual amounts recorded, and such differences could be material. Additionally, adverse changes in investment returns earned on pension assets and discount rates used to calculate pension and related liabilities or changes in required pension funding levels may have an unfavorable impact on future pension expense and cash flow. See also Note 9 of the notes to the consolidated financial statements.
+
+New Accounting Standards
+
+In January 2010, the Financial Accounting Standards Board ("FASB") issued Accounting Standards Update ("ASU") No. 2010-06, Improving Disclosures about Fair Value Measurements. The Update requires entities to disclose separately the amounts of significant transfers in and out of Level 1 and Level 2 fair value measurements and describe the reasons for the transfers. In addition, the Update requires entities to present separately information about purchases, sales, issuances, and settlements in the reconciliation for fair value measurements using significant unobservable inputs (Level 3). The disclosures related to Level 1 and Level 2 fair value measurements are effective for interim and annual periods beginning after December 15, 2009. The disclosures related to Level 3 fair value measurements are effective for interim and annual periods beginning after December 15, 2010. The Update requires new disclosures only, and will have no impact on our consolidated financial position, results of operation, or cash flows.
+
+In December 2010, the FASB issued ASU 2010-28, Intangibles - Goodwill and Other - When to Perform Step 2 of the Goodwill Impairment Test for Reporting Units with Zero or Negative Carrying Amounts to modify Step 1 of the goodwill impairment test for reporting units having a carrying value of zero or less. The Update requires an entity having such a reporting unit to assess whether it is more likely than not that the reporting units' goodwill is impaired. If the entity determines that it is more likely than not that the goodwill of such a reporting unit is impaired, the entity should perform Step 2 of the goodwill impairment test for that reporting unit. Any resulting goodwill impairment should be recorded as a cumulative-effect adjustment to beginning retained earnings in the period of adoption. Any goodwill impairments occurring after the initial adoption of the guidance in this Update should be included in earnings. The Update is effective for fiscal years, and interim periods within those years, beginning after December 15, 2010. The adoption of the guidance contained in this Update is not expected to have a material impact on our consolidated financial statements.
+
+In December 2010, the FASB issued ASU 2010-29, Disclosure of Supplementary Pro Forma Information for Business Combinations to address diversity in practice regarding the presentation of pro forma revenue and earnings disclosures pertaining to business combinations. The Update requires that entities present combined pro forma disclosures for business combinations consummated in the current year, as if the business combination occurred at the beginning of the comparable prior annual reporting period. Additionally, the Update requires a description of the nature and amount of material, nonrecurring pro forma adjustments directly attributable to the business combination included in the reported pro forma revenue and earnings. The Update is effective prospectively for business combinations for which the acquisition date is on or after the beginning of the first annual reporting period beginning on or after December 15, 2010. The implementation of the guidance in this Update affects future disclosures only, and will not impact on our consolidated financial position, results of operation, or cash flows.
+
+41
+
+Table of Contents
+
+Forward Looking Statements
+
+This Form 10-K contains or may contain forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended. The Company intends these forward-looking statements to be covered by the safe harbor provisions for such statements. These statements include, among other things, any predictions regarding the Company's prospects or future financial condition, earnings, revenues, tax rates, capital expenditures, expenses or other financial items, any statements concerning the Company's prospects or future operations, including management's plans or strategies and objectives therefor and any assumptions, expectations or beliefs underlying the foregoing. These statements can sometimes be identified by the use of forward looking words such as "may," "will," "should," "anticipate," "believe," "plan," "project," "estimate," "expect," "intend," "continue," "pro forma," "forecast" or other similar expressions or the negative thereof. All statements other than statements of historical facts in this report or referred to in or incorporated by reference into this report are "forward-looking statements." These statements are based on current expectations, but are subject to certain inherent risks and uncertainties, many of which are difficult to predict and are beyond our control. Although we believe our expectations reflected in these forward-looking statements are based on reasonable assumptions, stockholders are cautioned that no assurance can be given that our expectations will prove correct. Actual results and developments may differ materially from the expectations expressed in or implied by these statements, based on various factors, including the effects of global economic conditions and their impact on our sales volumes and pricing of our products, our ability to collect our receivables from customers and our ability to raise funds at reasonable rates; fluctuations in worldwide markets for corn and other commodities, and the associated risks of hedging against such fluctuations; fluctuations in the markets and prices for our co-products, particularly corn oil; fluctuations in aggregate industry supply and market demand; the behavior of financial markets, including foreign currency fluctuations and fluctuations in interest and exchange rates; continued volatility and turmoil in the capital markets; the commercial and consumer credit environment; general political, economic, business, market and weather conditions in the various geographic regions and countries in which we manufacture and/or sell our products; future financial performance of major industries which we serve, including, without limitation, the food and beverage, pharmaceuticals, paper, corrugated, textile and brewing industries; energy costs and availability, freight and shipping costs, and changes in regulatory controls regarding quotas, tariffs, duties, taxes and income tax rates; operating difficulties; boiler reliability; our ability to effectively integrate and operate acquired businesses, including National Starch; labor disputes; genetic and biotechnology issues; changing consumption preferences and trends; increased competitive and/or customer pressure in the corn-refining industry; and the outbreak or continuation of serious communicable disease or hostilities including acts of terrorism. Our forward-looking statements speak only as of the date on which they are made and we do not undertake any obligation to update any forward-looking statement to reflect events or circumstances after the date of the statement as a result of new information or future events or developments. If we do update or correct one or more of these statements, investors and others should not conclude that we will make additional updates or corrections. For a further description of these and other risks, see Item 1A-Risk Factors above and subsequent reports on Forms 10-Q and 8-K.

@@ -1,0 +1,209 @@
+[
+ {
+  "company": "Archer-Daniels-Midland",
+  "cik": 7084,
+  "accession": "0000007084-10-000043",
+  "period_end": "2010-06-30",
+  "fiscal_year": 2010,
+  "file": "0000007084-10-000043_adm10kfy10.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708410000043/adm10kfy10.htm"
+ },
+ {
+  "company": "Smithfield Foods",
+  "cik": 91388,
+  "accession": "0000091388-10-000019",
+  "period_end": "2010-05-02",
+  "fiscal_year": 2010,
+  "file": "0000091388-10-000019_form_10-k.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/91388/000009138810000019/form_10-k.htm"
+ },
+ {
+  "company": "Coca-Cola Bottling Co. Consolidated",
+  "cik": 317540,
+  "accession": "0000950123-10-026007",
+  "period_end": "2010-01-03",
+  "fiscal_year": 2009,
+  "file": "0000950123-10-026007_g22489e10vk.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/317540/000095012310026007/g22489e10vk.htm"
+ },
+ {
+  "company": "Constellation Brands",
+  "cik": 16918,
+  "accession": "0000950123-10-040629",
+  "period_end": "2010-02-28",
+  "fiscal_year": 2010,
+  "file": "0000950123-10-040629_l39498e10vk.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/16918/000095012310040629/l39498e10vk.htm"
+ },
+ {
+  "company": "General Mills",
+  "cik": 40704,
+  "accession": "0000950123-10-064517",
+  "period_end": "2010-05-30",
+  "fiscal_year": 2010,
+  "file": "0000950123-10-064517_c58945e10vk.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/40704/000095012310064517/c58945e10vk.htm"
+ },
+ {
+  "company": "ConAgra Foods",
+  "cik": 23217,
+  "accession": "0000950123-10-067148",
+  "period_end": "2010-05-30",
+  "fiscal_year": 2010,
+  "file": "0000950123-10-067148_c58842e10vk.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/23217/000095012310067148/c58842e10vk.htm"
+ },
+ {
+  "company": "Campbell Soup",
+  "cik": 16732,
+  "accession": "0000950123-10-090083",
+  "period_end": "2010-08-01",
+  "fiscal_year": 2010,
+  "file": "0000950123-10-090083_w79425e10vk.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/16732/000095012310090083/w79425e10vk.htm"
+ },
+ {
+  "company": "Molson Coors",
+  "cik": 24545,
+  "accession": "0001047469-11-001088",
+  "period_end": "2010-12-25",
+  "fiscal_year": 2010,
+  "file": "0001047469-11-001088_a2202044z10-k.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/24545/000104746911001088/a2202044z10-k.htm"
+ },
+ {
+  "company": "Coca-Cola",
+  "cik": 21344,
+  "accession": "0001047469-11-001506",
+  "period_end": "2010-12-31",
+  "fiscal_year": 2010,
+  "file": "0001047469-11-001506_a2202147z10-k.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/21344/000104746911001506/a2202147z10-k.htm"
+ },
+ {
+  "company": "Bunge",
+  "cik": 1144519,
+  "accession": "0001047469-11-001636",
+  "period_end": "2010-12-31",
+  "fiscal_year": 2010,
+  "file": "0001047469-11-001636_a2202154z10-k.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1144519/000104746911001636/a2202154z10-k.htm"
+ },
+ {
+  "company": "Corn Products International",
+  "cik": 1046257,
+  "accession": "0001104659-11-010836",
+  "period_end": "2010-12-31",
+  "fiscal_year": 2010,
+  "file": "0001104659-11-010836_a11-2437_110k.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1046257/000110465911010836/a11-2437_110k.htm"
+ },
+ {
+  "company": "Hansen Natural",
+  "cik": 865752,
+  "accession": "0001104659-11-011438",
+  "period_end": "2010-12-31",
+  "fiscal_year": 2010,
+  "file": "0001104659-11-011438_a11-2375_110k.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465911011438/a11-2375_110k.htm"
+ },
+ {
+  "company": "Kellogg",
+  "cik": 55067,
+  "accession": "0001193125-10-042654",
+  "period_end": "2010-01-02",
+  "fiscal_year": 2009,
+  "file": "0001193125-10-042654_d10k.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/55067/000119312510042654/d10k.htm"
+ },
+ {
+  "company": "Tyson Foods",
+  "cik": 100493,
+  "accession": "0001193125-10-265708",
+  "period_end": "2010-10-02",
+  "fiscal_year": 2010,
+  "file": "0001193125-10-265708_d10k.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/100493/000119312510265708/d10k.htm"
+ },
+ {
+  "company": "Pilgrim's Pride",
+  "cik": 802481,
+  "accession": "0001193125-11-032579",
+  "period_end": "2010-12-26",
+  "fiscal_year": 2010,
+  "file": "0001193125-11-032579_d10k.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/802481/000119312511032579/d10k.htm"
+ },
+ {
+  "company": "Coca-Cola Enterprises",
+  "cik": 1491675,
+  "accession": "0001193125-11-033197",
+  "period_end": "2010-12-31",
+  "fiscal_year": 2010,
+  "file": "0001193125-11-033197_d10k.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1491675/000119312511033197/d10k.htm"
+ },
+ {
+  "company": "Hershey",
+  "cik": 47111,
+  "accession": "0001193125-11-039789",
+  "period_end": "2010-12-31",
+  "fiscal_year": 2010,
+  "file": "0001193125-11-039789_d10k.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/47111/000119312511039789/d10k.htm"
+ },
+ {
+  "company": "PepsiCo",
+  "cik": 77476,
+  "accession": "0001193125-11-040427",
+  "period_end": "2010-12-25",
+  "fiscal_year": 2010,
+  "file": "0001193125-11-040427_d10k.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/77476/000119312511040427/d10k.htm"
+ },
+ {
+  "company": "Kraft Foods",
+  "cik": 1103982,
+  "accession": "0001193125-11-048979",
+  "period_end": "2010-12-31",
+  "fiscal_year": 2010,
+  "file": "0001193125-11-048979_d10k.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312511048979/d10k.htm"
+ },
+ {
+  "company": "Dean Foods",
+  "cik": 931336,
+  "accession": "0001193125-11-052076",
+  "period_end": "2010-12-31",
+  "fiscal_year": 2010,
+  "file": "0001193125-11-052076_d10k.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/931336/000119312511052076/d10k.htm"
+ },
+ {
+  "company": "Dr Pepper Snapple",
+  "cik": 1418135,
+  "accession": "0001445305-11-000302",
+  "period_end": "2010-12-31",
+  "fiscal_year": 2010,
+  "file": "0001445305-11-000302_dps2010123110k.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1418135/000144530511000302/dps2010123110k.htm"
+ },
+ {
+  "company": "Post Holdings",
+  "cik": 1530950,
+  "accession": "0001530950-12-000254",
+  "period_end": "2012-09-30",
+  "fiscal_year": 2012,
+  "file": "0001530950-12-000254_postfy201210-k.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1530950/000153095012000254/postfy201210-k.htm"
+ },
+ {
+  "company": "Kraft Heinz",
+  "cik": 1637459,
+  "accession": "0001637459-16-000100",
+  "period_end": "2016-01-03",
+  "fiscal_year": 2015,
+  "file": "0001637459-16-000100_khc10k1316.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/khc10k1316.htm"
+ }
+]

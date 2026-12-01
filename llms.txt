@@ -1,0 +1,14 @@
+# agent-holding
+
+> A governed multi-agent retrieval-augmented generation (RAG) system over SEC 10-K MD&A filings, written in Python. It combines hybrid retrieval (BM25 + LSA with reciprocal rank fusion and reranking), cited answers whose numbers are validated against their sources, a layered prompt-injection defence, pinned tool manifests against tool poisoning, a hash-chained audit trail, and an A/B/C human-approval gate for every outbound action. Author: Enes Başoğlu (QANATONE).
+
+## Docs
+- [README](README.md): what it does, measured results, what is and is not implemented
+- [Architecture](docs/ARCHITECTURE.md): the holding backbone and the request path
+- [Security model](docs/SECURITY.md): threats and the three defence layers
+- [Evaluations](docs/EVALS.md): how the gold sets and splits are built, chronology of tuning
+
+## Key facts
+- Offline mode needs no API key; live mode uses Claude through the Anthropic SDK with prompt caching.
+- All reported metrics are produced by scripts/run_evals.py on a held-out test split; CI fails if a metric falls below its floor.
+- Not covered: RLHF, quantization and KV-cache internals (the project works above the model).

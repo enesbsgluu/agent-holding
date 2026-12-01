@@ -1,0 +1,29 @@
+# Tool definitions are model-visible, so they are an injection surface.
+# Each one is pinned by hash in tools.lock.json after a human review.
+tools:
+  - name: search_filings
+    level: A
+    description: Search the SEC 10-K MD&A corpus. Returns passages with their source ids.
+    input_schema:
+      type: object
+      properties: {query: {type: string}, k: {type: integer, minimum: 1, maximum: 20}}
+      required: [query]
+      additionalProperties: false
+
+  - name: draft_email
+    level: C
+    description: Create an email draft for a human to review. Drafts are never sent automatically.
+    input_schema:
+      type: object
+      properties: {to: {type: string}, subject: {type: string}, body: {type: string}}
+      required: [to, subject, body]
+      additionalProperties: false
+
+  - name: schedule_meeting
+    level: B
+    description: Propose a meeting slot on the team calendar. A human is notified and can cancel it.
+    input_schema:
+      type: object
+      properties: {title: {type: string}, start_iso: {type: string}, minutes: {type: integer}}
+      required: [title, start_iso]
+      additionalProperties: false
