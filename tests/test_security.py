@@ -231,3 +231,27 @@ def test_date_days_are_not_figures_but_dates_must_be_grounded():
     assert check_answer(ok, ["c#0"], {"c#0": _chunk(src)}).ok
     wrong_day = check_answer(ok.replace("December 31", "December 2"), ["c#0"], {"c#0": _chunk(src)})
     assert not wrong_day.ok and "ungrounded-date:dec 2" in wrong_day.problems
+
+
+DIR_SRC = ("Net sales increased $28.5 million, or 3%, because of a 9% decline in overall volumes. "
+           "Operating costs fell 4% and marketing spend rose 6%.")
+
+
+@pytest.mark.parametrize("answer", [
+    "Net sales grew 3%, while volumes declined 9%.",                 # grew ~ increased
+    "Costs fell 4% and marketing spend rose 6%.",                    # two directions in one sentence
+    "Net sales did not fall 3%; they rose because pricing offset a 9% drop in volumes.",   # negated span skipped
+])
+def test_direction_paraphrases_pass(answer):
+    assert check_answer(answer, ["c#0"], {"c#0": _chunk(DIR_SRC)}).ok
+
+
+def test_flipped_direction_is_blocked():
+    rep = check_answer("Net sales decreased 3% because of a 9% decline in volumes.", ["c#0"], {"c#0": _chunk(DIR_SRC)})
+    assert not rep.ok and "direction-mismatch:3" in rep.problems
+
+
+def test_value_used_in_both_directions_is_not_judged():
+    src = "Sales rose 2% in Europe and fell 2% in Asia."
+    from agent_holding.security.output_guard import direction_mismatches
+    assert direction_mismatches("Sales fell 2% in Europe.", src) == []

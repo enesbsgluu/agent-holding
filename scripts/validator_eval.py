@@ -9,7 +9,8 @@ False blocks (lower is better):
 Catch rate (higher is better), from the mutation test in evals/answer_eval.py:
   * offline answers, seed 7 (used while designing slot binding) and seed 11 (reported in the README);
   * live Gemini answers, which paraphrase, seed 7 for dev answers;
-  * held out for the paraphrase change: seed 13 on offline answers and on live test answers.
+  * held out for the paraphrase change: seed 13 on offline answers and on live test answers;
+  * direction flips (rose -> fell) on released answers, dev and test.
 """
 from __future__ import annotations
 
@@ -27,7 +28,7 @@ sys.path.insert(0, os.environ.get("VALIDATOR_SRC") or str(ROOT / "src"))
 from agent_holding.cli import build_holding  # noqa: E402
 from agent_holding.evals.answer_eval import _numbers_hit, evaluate, mutation_test  # noqa: E402
 from agent_holding.evals.data import qa  # noqa: E402
-from agent_holding.security.output_guard import _NUM, check_answer  # noqa: E402
+from agent_holding.security.output_guard import _NUM, _TOK, _direction, _slot_info, check_answer  # noqa: E402
 
 _PCT = re.compile(r"%|percent|pp|percentage")
 _YEARLIKE = re.compile(r"^(19|20)\d{2}$")
@@ -63,6 +64,56 @@ def swap_test(holding, rows: list[dict]) -> dict:
     return {"swaps": trials, "caught": caught, "catch_rate": round(caught / max(trials, 1), 4), "escaped": escaped}
 
 
+_OPPOSITE = {
+    "increase": "decrease", "increased": "decreased", "increases": "decreases", "increasing": "decreasing",
+    "decrease": "increase", "decreased": "increased", "decreases": "increases", "decreasing": "increasing",
+    "rose": "fell", "fell": "rose", "rise": "fall", "fall": "rise", "rises": "falls", "falls": "rises",
+    "rising": "falling", "falling": "rising", "risen": "fallen", "fallen": "risen",
+    "grew": "declined", "grow": "decline", "grows": "declines", "grown": "declined", "growing": "declining",
+    "growth": "decline", "decline": "increase", "declined": "increased", "declines": "increases",
+    "declining": "increasing", "higher": "lower", "lower": "higher", "lowered": "increased", "up": "down",
+    "down": "up", "drop": "rise", "drops": "rises", "dropped": "rose", "dropping": "rising",
+    "reduce": "increase", "reduced": "increased", "reduces": "increases", "reducing": "increasing",
+    "reduction": "increase",
+}
+
+
+def flip_test(holding, rows: list[dict]) -> dict:
+    """Flip one direction word (rose -> fell, higher -> lower) in a released answer; every figure stays.
+
+    The generator and the checker share the direction lexicon, so the catch rate is partly true by
+    construction. 'outside' counts flips that change no figure's direction (the word is outside every
+    figure's window, or a tie or negator makes it unknown): the validator cannot see those by design."""
+    answers_with = flips = outside = caught_in = caught_out = 0
+    escaped = []
+    for r in rows:
+        if not r["released"]:
+            continue
+        text = r["answer"]
+        toks = [m for m in _TOK.finditer(text) if _direction(m.group(0)) and m.group(0).lower() in _OPPOSITE]
+        answers_with += bool(toks)
+        before = [d for _, _, d in _slot_info(text)]
+        for m in toks:
+            w = m.group(0)
+            new = _OPPOSITE[w.lower()]
+            new = new.capitalize() if w[0].isupper() else new
+            bad = text[:m.start()] + new + text[m.end():]
+            flips += 1
+            seen = [d for _, _, d in _slot_info(bad)] != before
+            hit = not check_answer(bad, r["citations"], holding.by_id).ok
+            if seen:
+                caught_in += hit
+            else:
+                outside += 1
+                caught_out += hit
+            if not hit and seen:
+                escaped.append({"id": r["id"], "flipped": f"{w} -> {new}"})
+    inside = flips - outside
+    return {"answers_with_direction_word": answers_with, "flips": flips, "outside_every_figure": outside,
+            "caught_inside": caught_in, "catch_rate_inside": round(caught_in / max(inside, 1), 4),
+            "caught_outside": caught_out, "escaped_inside": escaped}
+
+
 def live(split: str) -> dict:
     return json.loads((ROOT / "results" / f"answers_live_gemini_{split}.json").read_text(encoding="utf-8"))
 
@@ -83,6 +134,8 @@ def main() -> int:
     dev_ids = {q["id"] for q in qa("dev")}
     out["offline_swaps_dev"] = swap_test(h, [r for r in offline if r["id"] in dev_ids])
     out["offline_swaps_test"] = swap_test(h, [r for r in offline if r["id"] not in dev_ids])
+    out["offline_flips_dev"] = flip_test(h, [r for r in offline if r["id"] in dev_ids])
+    out["offline_flips_test"] = flip_test(h, [r for r in offline if r["id"] not in dev_ids])
 
     for split in ("dev", "test"):
         rows = live(split)["rows"]
@@ -99,6 +152,7 @@ def main() -> int:
         m = mutation_test(h, rows, seed=seed)
         out[f"live_{split}_mutation_seed{seed}"] = {k: m[k] for k in ("mutations", "caught", "catch_rate", "originals_passing", "released_answers")}
         out[f"live_{split}_swaps"] = swap_test(h, rows)
+        out[f"live_{split}_flips"] = flip_test(h, rows)
 
     Path(a.out).write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
     print(json.dumps(out, indent=1))

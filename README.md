@@ -148,6 +148,8 @@ On dev, all three blocked drafts were correct. Slot binding was designed against
 
 A follow-up rule treats the day of a date ("December 31") as part of the date, which must itself appear in a cited source. It removed one of q35's two blocks at a cost of 2 offline and 2 live dev swaps, all from one answer ([EVALS](docs/EVALS.md#date-days-follow-up)).
 
+A direction check blocks a figure whose direction word (rose / fell, higher / lower) is the opposite of the source's. Frozen on dev, run once on test: 0 released answers rejected; a flipped direction word next to a figure is caught 90.9% of the time on offline test answers and 92.3% on live ones (4/55 and 1/26 before). About half of all flips sit away from any figure and pass ([EVALS](docs/EVALS.md#direction-words-follow-up)).
+
 ### Number grounding (mutation test)
 
 <!-- RESULTS:GROUNDING -->
@@ -203,7 +205,7 @@ docs/          ARCHITECTURE.md · SECURITY.md · EVALS.md · DESIGN-NOTES.md
 - The number validator still blocks some correct paraphrases. Version 3 passes the three dev drafts but not the correct test draft (q35: the paraphrase moved the subject "total operating expenses" next to the increase, while the source puts it next to the totals; a local word window cannot tell a change from a level). On offline test answers it catches only 54.6% of figure swaps.
 - LSA is a classical stand-in for neural embeddings, used so that CI needs no download. A neural embedder plugs into the same interface.
 - The classifier layer lifts external deepset recall from 0.283 to 0.450 at the zero-false-positive constraint; the remaining gap is mostly multilingual role-play. A larger, multilingual training set or an LLM-judge detector behind the same `inspect` interface would push it further, measured the same way.
-- Slot binding compares nearby words, not meaning; a paraphrase that shares no words with any slot falls back to the presence check, and direction words (rose / fell) are not yet compared.
+- Slot binding compares nearby words, not meaning; a paraphrase that shares no words with any slot falls back to the presence check. Direction words are compared only inside a figure's window; a flipped claim with no nearby figure passes.
 - The gold set is 60 questions from one sector. Its size is enough to catch regressions, not to rank close configurations.
 
 ## Author

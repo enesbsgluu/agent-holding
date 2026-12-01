@@ -159,7 +159,7 @@ The margin is how many more shared words the other figure's slot needs before a 
 
 **Findings.**
 
-- Slot binding catches only about half of the swaps on offline test answers (54.6%, against 74.8% on dev). Not yet broken down by cause; direction words (rose / fell) and word order are not compared.
+- Slot binding catches only about half of the swaps on offline test answers (54.6%, against 74.8% on dev). Not yet broken down by cause; the direction check below did not change it, and word order is not compared.
 - q35 shows two limits. The day in a date ("December 31") is treated as a figure and bound to a slot (fixed below). The paraphrase "total operating expenses grew by $57.4 million" moves the subject next to the increase, while in the source "Total operating expenses" sits in the windows of the $332.4 million and $275.0 million totals. A local word window cannot tell those apart.
 
 ### Date days (follow-up)
@@ -178,3 +178,26 @@ This rule came from reading the q35 test draft, so the test split is not held ou
 | q35 withheld draft | blocked: 31, 57.4 | blocked: 57.4 |
 
 The 4 lost swaps are one case, counted twice in each set: q37's $3.3 million (offline) or $61.5 million (live) written as the day of "December 31". q35 stays blocked. A rule that tells a change ("grew by $57.4 million") from a level ("were $332.4 million") would be designed on this test item. If it is tried, it is measured on new questions.
+
+### Direction words (follow-up)
+
+A separate check, `direction-mismatch:<value>`; slot evidence is unchanged. A figure's direction is the nearest direction word among the tokens its window visits, including a shared list span ("increased $28.5 million, or 3%": 3% is up). It is unknown when the nearest words disagree or a negator (not, no, never, without, -n't) is in the span. The answer is blocked when a figure has a direction and every directed use of that value in the cited source has the opposite one. Source uses with no direction neither block nor clear, and figures already flagged as ungrounded or misplaced are skipped.
+
+The lexicon holds pure direction words only: increase/decrease, rise/fall, grow/decline, higher/lower, up/down, drop, reduce. Evaluative or level words are left out: "costs improved 5%" means they went down, and "a gain on sale of $X" is a level.
+
+**Protocol.** The rule, the lexicon and a new **flip test** were frozen on dev (no false block on dev, so no revision); then test was run once. The flip test changes one direction word in a released answer (rose → fell, higher → lower) and keeps every figure. The generator and the checker share the lexicon, so the catch rate is partly true by construction; the false-block counts do not depend on it. A flip "outside every figure" changes no figure's direction (the word is outside every window, or a tie or negator hides it); the check cannot see those by design.
+
+| Measure | Before | + direction |
+|---|---|---|
+| Released answers rejected, all sets | 0 | 0 |
+| Dev drafts passing / test drafts passing | 3/3, 1/4 | 3/3, 1/4 (same reasons) |
+| Mutation, offline, seeds 7 / 11 / 13 | 166 / 163 / 167 of 168 | unchanged |
+| Swaps, offline dev / test | 315/424, 142/260 | **322/424**, 142/260 |
+| Swaps, live dev / test | 58/84, 30/38 | 58/84, 30/38 |
+| Flips inside a figure's window, offline dev | 2/59 | **56/59 (94.9%)** |
+| Flips inside a figure's window, live dev | 2/29 | **28/29 (96.6%)** |
+| Flips inside a figure's window, offline **test** | 4/55 | **50/55 (90.9%)** |
+| Flips inside a figure's window, live **test** | 1/26 | **24/26 (92.3%)** |
+| Flips outside every figure (offline dev / test, live dev / test) | 63/122, 53/108, 37/66, 35/61, none caught | same, none caught |
+
+Every released answer holds at least one direction word, but about half of all flips land outside every figure's window, so a flipped claim without a nearby figure ("the decline was driven by volume") passes. The escaped flips inside a window are values that the source uses in both directions (q15 and q39 on dev: 2 and 1 both rise and fall), which the rule leaves undecided on purpose. The swap test gained 7 on offline dev and nothing on test: the weak offline test rate (54.6%) is not a direction problem.
