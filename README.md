@@ -2,6 +2,8 @@
 
 **A governed multi-agent RAG system over SEC 10-K filings.** Hybrid lexical and neural retrieval (with a Qdrant vector-database backend), cited answers whose every number is checked against its source, a layered prompt-injection defence, an authority model in which no agent can send, publish or commit anything without the approval level its card allows, and an OpenTelemetry trace for every request.
 
+**Live demo: [agent-holding-demo.onrender.com](https://agent-holding-demo.onrender.com).** Ask a question and see the cited sources, the guard's decisions, the trace of the request and its audit events. It runs on a free plan, so the first request after a quiet spell takes about a minute while the server wakes. Live answers use Gemini's free tier with a daily cap; after the cap, or when the provider refuses, the demo answers with the offline model and says so. Nothing a visitor types is stored. Deployment: `deploy/render/` (`deploy.py` creates or redeploys the service through the Render API).
+
 The agents are organised like a holding company. Each one has a named job and an authority card written in configuration. A shared backbone sits under all of them: identity, an event bus, three-tier memory, a tool registry, an approval gate, a tamper-evident audit trail, a budget meter and a gatekeeper. Every metric in the results tables is written by `scripts/run_evals.py`; none is typed by hand.
 
 ```
