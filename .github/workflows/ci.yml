@@ -70,9 +70,7 @@ jobs:
           docker compose up -d qdrant jaeger
           for i in $(seq 1 30); do curl -sf http://localhost:16686/ >/dev/null && break; sleep 1; done
           docker compose run --rm holding ask "Compare Hershey and Campbell net sales in 2010"
-          sleep 5
-          curl -s "http://localhost:16686/api/traces?service=agent-holding&limit=5" > traces.json
-          python3 -c "import json; d=json.load(open('traces.json'))['data']; n={s['operationName'] for t in d for s in t['spans']}; print(sorted(n)); assert {'holding.ask','retrieval','retrieval.subagent','analyst.generate'} <= n"
+          python3 scripts/check_jaeger.py http://localhost:16686 agent-holding
       - if: always()
         run: docker compose down -v
 
