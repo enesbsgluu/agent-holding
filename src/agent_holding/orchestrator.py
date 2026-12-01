@@ -195,6 +195,11 @@ class Holding:
             self.audit.append("compliance", "release.rejected", {"problems": report.problems})
             ans, report = generate(self.llm, question, hits, skill, feedback="; ".join(report.problems))
             repaired = True
+            try:                                                     # the repair spends tokens like any draft
+                self.budget.charge("analyst", ans.usage.get("input", 0) + ans.usage.get("output", 0))
+            except BudgetExceeded as e:
+                self.audit.append("governance", "budget.exceeded", {"agent": "analyst", "detail": str(e)})
+                return Result("budget-exceeded", question, problems=[str(e)])
         res = Result("answered", question, ans.text, ans.citations, report.problems, ctx["quarantined"], subs,
                      card.name if card else None, repaired, ctx.get("hooks_ran", []))
         if ans.refused:

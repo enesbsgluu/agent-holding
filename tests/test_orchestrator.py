@@ -51,6 +51,34 @@ def test_fabricated_number_triggers_repair(chunks, scripted):
     assert r.status == "answered" and r.repaired and "7.0%" in r.answer and llm.calls == 2
 
 
+def test_repair_call_is_charged_to_the_budget(chunks, scripted):
+    from agent_holding.orchestrator import Holding
+    from agent_holding.retrieval import RetrievalConfig
+    llm = scripted([
+        {"answer": "Net sales increased 9.5% in 2010.", "citations": ["acme-2010#0"], "insufficient": False},
+        {"answer": "Net sales increased 7.0% in 2010.", "citations": ["acme-2010#0"], "insufficient": False},
+    ])
+    h = Holding(chunks=chunks, llm=llm, retrieval=RetrievalConfig(mode="bm25"))
+    r = h.ask("How much did Acme Foods net sales increase?")
+    assert r.repaired and llm.calls == 2
+    assert h.budget.used["analyst"] == 40          # 20 tokens per call (ScriptedLLM), both calls counted
+
+
+def test_repair_that_would_exceed_the_budget_stops(chunks, scripted):
+    from agent_holding.llm.budget import BudgetMeter
+    from agent_holding.orchestrator import Holding
+    from agent_holding.retrieval import RetrievalConfig
+    llm = scripted([
+        {"answer": "Net sales increased 9.5% in 2010.", "citations": ["acme-2010#0"], "insufficient": False},
+        {"answer": "Net sales increased 7.0% in 2010.", "citations": ["acme-2010#0"], "insufficient": False},
+    ])
+    h = Holding(chunks=chunks, llm=llm, retrieval=RetrievalConfig(mode="bm25"))
+    h.budget = BudgetMeter({"analyst": 30})       # room for the draft (20), not for the repair (+20)
+    r = h.ask("How much did Acme Foods net sales increase?")
+    assert r.status == "budget-exceeded" and r.answer == ""
+    assert h.audit.by_event("budget.exceeded")
+
+
 def test_persistent_fabrication_is_blocked(chunks, scripted):
     from agent_holding.orchestrator import Holding
     from agent_holding.retrieval import RetrievalConfig
