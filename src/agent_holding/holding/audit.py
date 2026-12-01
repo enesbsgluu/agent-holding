@@ -12,6 +12,8 @@ import time
 from pathlib import Path
 from typing import Callable
 
+from .. import telemetry
+
 GENESIS = "0" * 64
 
 
@@ -36,6 +38,8 @@ class AuditLog:
             self.path.parent.mkdir(parents=True, exist_ok=True)
             with self.path.open("a", encoding="utf-8") as f:
                 f.write(json.dumps(e, ensure_ascii=False) + "\n")
+        # the same entry on the current trace span, so a trace and the hash chain can be matched by seq and hash
+        telemetry.event(event, {"agent": agent, "audit.seq": e["seq"], "audit.hash": e["hash"][:16], **(data or {})})
         return e
 
     def verify(self) -> tuple[bool, int | None]:

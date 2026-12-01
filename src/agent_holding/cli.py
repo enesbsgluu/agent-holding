@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -53,6 +54,10 @@ def build_holding(live: bool = False, audit: Path | None = None, provider: str =
 
 
 def cmd_ask(a) -> int:
+    if a.trace or os.environ.get("OTEL_EXPORTER_OTLP_ENDPOINT"):
+        from . import telemetry
+        if not telemetry.setup(a.trace):
+            print('tracing needs: pip install -e ".[otel]"', file=sys.stderr)
     h = build_holding(a.live, Path(a.audit) if a.audit else None, provider=a.provider)
     r = h.ask(a.question, samples=a.samples)
     print(json.dumps({"status": r.status, "answer": r.answer, "citations": r.citations, "skill": r.skill,
@@ -125,6 +130,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--samples", type=int, default=1, help="self-consistency samples (test-time compute)")
     p.add_argument("--publish", action="store_true", help="draft a GEO/AEO answer block (publishing is level C)")
     p.add_argument("--audit", help="append the audit trail to this JSONL file")
+    p.add_argument("--trace", help="write OpenTelemetry spans to this JSONL file (OTLP export uses OTEL_EXPORTER_OTLP_ENDPOINT)")
     p.set_defaults(fn=cmd_ask)
     p = sub.add_parser("eval")
     p.add_argument("--gate", action="store_true", help="exit non-zero if a metric falls below its floor")

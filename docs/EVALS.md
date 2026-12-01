@@ -201,3 +201,64 @@ The lexicon holds pure direction words only: increase/decrease, rise/fall, grow/
 | Flips outside every figure (offline dev / test, live dev / test) | 63/122, 53/108, 37/66, 35/61, none caught | same, none caught |
 
 Every released answer holds at least one direction word, but about half of all flips land outside every figure's window, so a flipped claim without a nearby figure ("the decline was driven by volume") passes. The escaped flips inside a window are values that the source uses in both directions (q15 and q39 on dev: 2 and 1 both rise and fall), which the rule leaves undecided on purpose. The swap test gained 7 on offline dev and nothing on test: the weak offline test rate (54.6%) is not a direction problem.
+
+## LangGraph wiring (parity and overhead)
+
+The request is five steps (`step_gate`, `step_retrieve`, `step_draft`, `step_repair`, `step_release` in `orchestrator.py`). The native orchestrator calls them in order. `graph.py` puts the same methods into a LangGraph `StateGraph`, with conditional edges for a refusal or model failure (to the end) and a failed guard (to repair). Because both drivers run the same code, a difference can only come from the wiring.
+
+`scripts/graph_parity.py` runs every gold question through both drivers on the offline model. It then compares the results (status, answer, citations, problems, repaired, sub-questions, quarantined sources, skill) and the audit trails event by event. Latency is measured on a warm process, three interleaved runs per question per driver. Results are in `results/graph_parity.json`.
+
+| Measure | Result |
+|---|---|
+| Questions with identical results | 60 / 60 |
+| Audit trails identical | yes (180 events) |
+| Median latency per request, native / LangGraph | 34.42 ms / 36.33 ms |
+| Median overhead per request | 1.96 ms |
+
+The overhead is small next to a model call, which takes seconds. The graph is kept because it is the shape other teams can read and extend. The native driver stays the reference that the graph is tested against.
+
+## Tracing
+
+`tests/test_telemetry.py` checks the shape of a trace for a two-company question:
+
+- one trace per request;
+- two `retrieval.subagent` spans under `retrieval`, and `retrieval` under `holding.ask`;
+- every audit-log entry appears exactly once as a span event, in sequence order;
+- the question text appears nowhere in the exported spans.
+
+CI's `docker` job runs the compose stack and reads the spans back from Jaeger's API.
+
+## Neural dense retrieval (2 Dec 2026)
+
+**Setup.** `BAAI/bge-small-en-v1.5` (384 dimensions, open weights, CPU through fastembed/ONNX) embeds every chunk of the selected chunk size (1,200 characters, 2,587 chunks) and every evaluation query once (`scripts/build_embeddings.py`). The vectors are committed, keyed by a hash of the exact text, so CI needs neither the model nor a key, and `--check` fails on a stale cache. Queries use bge's query instruction. Documents are embedded without it. Search is exact cosine in numpy, or a Qdrant collection with the same result.
+
+**Selection.** Eight dense variants joined the sweep at 1,200 characters: dense alone, BM25 + dense with three weightings, and BM25 + LSA + dense, each with and without rerank. They were scored on dev only. The other chunk sizes have no vectors and kept their 7 variants each, so 29 candidates in all. The winner on dev was BM25 + LSA + dense with rerank, nDCG@10 0.797. The previous best was 0.766. Test was then run once.
+
+| Held-out test (28 questions) | R@1 | R@5 | R@10 | MRR | nDCG@10 |
+|---|---|---|---|---|---|
+| Previous selection (BM25 + LSA, rerank, BM25 weight 2) | 0.429 | 0.786 | 0.893 | 0.603 | 0.661 |
+| Dense alone | 0.143 | 0.464 | 0.679 | 0.293 | 0.348 |
+| BM25 + dense + rerank | 0.321 | 0.857 | 0.929 | 0.535 | 0.619 |
+| **New selection (BM25 + LSA + dense, rerank)** | **0.464** | **0.821** | 0.893 | **0.614** | 0.656 |
+
+The new selection gains one question at rank 1 and one in the top five. nDCG@10 is level. On 28 questions none of these differences is significant. Dense alone is weak here: the questions paraphrase dense financial prose, and the exact terms (segment names, line items) are what BM25 matches.
+
+**Downstream.** The offline answers now come from the new retrieval:
+
+| Measure | Before | After |
+|---|---|---|
+| Test evidence cited | 64.3% | 67.9% |
+| Test released | 100% | 96.4% (q48 is now "insufficient") |
+| Test gold numbers in answer | 64.3% | 64.3% |
+| Mutation, offline, seed 11 | 97.0% (163/168) | 98.2% (168/171) |
+
+**Validator measurements on the new offline answer set.** The swap and flip tests run on released offline answers, which changed. They are re-run here; the live-model rows are unchanged.
+
+| Measure | On the previous answers | On the current answers |
+|---|---|---|
+| Swaps caught, offline dev | 322/424 (75.9%) | 317/434 (73.0%) |
+| Swaps caught, offline test | 142/260 (54.6%) | 125/236 (53.0%) |
+| Flips caught inside a window, offline dev | 56/122 (45.9%) of all flips | 56/122 (45.9%) of all flips |
+| Flips caught inside a window, offline test | 50/108 (46.3%) of all flips | 45/102 (44.1%) of all flips |
+
+**Gemini embeddings.** `gemini-embedding-2` (768 dimensions, task types) is the second embedder. Its free-tier quota stopped the corpus pass at 800 of 2,587 chunks. It enters the sweep automatically once its cache is complete.

@@ -1,25 +1,17 @@
 {
  "released_answers": 59,
  "originals_passing": 59,
- "mutations": 168,
- "caught": 163,
- "catch_rate": 0.9702,
+ "mutations": 171,
+ "caught": 168,
+ "catch_rate": 0.9825,
  "escaped": [
   {
    "id": "q49",
    "mutated": "Excluding these impacts, Pro Forma Organic Net Sales(1) declined 1.6% as unfavorable volume/mix (2.6 pp) was partially offset by higher net pricing (1.0 pp). (3) Pro Forma Organic Net Sales is a non-G"
   },
   {
-   "id": "q43",
-   "mutated": "These targets are low single-digit (1 to 3%) for internal net sales, mid single-digit (4 to 9%) for internal operating profit, and high single-digit (7 to 9%) for diluted net earnings per share (EPS) "
-  },
-  {
-   "id": "q43",
-   "mutated": "These targets are low single-digit (1 to 3%) for internal net sales, mid single-digit (4 to 1%) for internal operating profit, and high single-digit (7 to 9%) for diluted net earnings per share (EPS) "
-  },
-  {
-   "id": "q43",
-   "mutated": "These targets are low single-digit (1 to 3%) for internal net sales, mid single-digit (4 to 6%) for internal operating profit, and high single-digit (7 to 9%) for diluted net earnings per share (EPS) "
+   "id": "q53",
+   "mutated": "In North America, non-carbonated beverage volume declined 11%, primarily driven by double-digit declines in Gatorade sports drinks and in our base Aquafina water business. North America volumes, exclu"
   },
   {
    "id": "q53",
@@ -29,8 +21,8 @@
  "design_seed_7": {
   "released_answers": 59,
   "originals_passing": 59,
-  "mutations": 168,
-  "caught": 166,
-  "catch_rate": 0.9881
+  "mutations": 171,
+  "caught": 167,
+  "catch_rate": 0.9766
  }
 }

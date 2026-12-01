@@ -6,3 +6,6 @@ __pycache__/
 *.jsonl.audit
 audit*.jsonl
 .env
+
+# partial: the free-tier quota stopped the pass; commit when scripts/build_embeddings.py --embedder gemini completes
+data/embeddings/gemini-embedding-2-768/

@@ -18,6 +18,7 @@ from typing import Any, Callable
 
 import yaml
 
+from . import telemetry
 from .answer import answer as generate
 from .answer import self_consistency
 from .geo import MAX_WORDS, MIN_WORDS, answer_block, word_count
@@ -156,8 +157,13 @@ class Holding:
     def retrieve(self, question: str, k: int) -> tuple[list[Hit], list[str]]:
         subs = self.decompose(question)
         per = k if len(subs) == 1 else max(2, k // len(subs) + 1)
-        with ThreadPoolExecutor(max_workers=len(subs)) as pool:
-            results = list(pool.map(lambda s: self.retriever.search(s, per), subs))
+        def subagent(s: str) -> list[Hit]:
+            with telemetry.span("retrieval.subagent", **{"query.chars": len(s), "k": per}) as sp:
+                found = self.retriever.search(s, per)
+                telemetry.set_attrs(sp, hits=[h.chunk.chunk_id for h in found])
+                return found
+        with telemetry.span("retrieval", sub_queries=len(subs), k=k), ThreadPoolExecutor(max_workers=len(subs)) as pool:
+            results = list(pool.map(telemetry.in_context(subagent), subs))
         merged, seen = [], set()
         for rank in range(max(len(r) for r in results)):          # interleave so every sub-question is represented
             for r in results:
@@ -168,68 +174,106 @@ class Holding:
 
     # -- main path -----------------------------------------------------------
     def ask(self, question: str, k: int = 5, samples: int = 1) -> Result:
+        """One request, one trace (see telemetry.py); the trace carries sizes, ids and decisions, not text."""
+        with telemetry.span("holding.ask", **{"question.chars": len(question), "k": k, "samples": samples}) as sp:
+            res = self._ask(question, k, samples)
+            telemetry.set_attrs(sp, status=res.status, citations=res.citations, repaired=res.repaired,
+                                quarantined=len(res.quarantined), problems=res.problems, skill=res.skill,
+                                sub_queries=len(res.sub_queries))
+            return res
+
+    def _generate(self, question: str, hits: list[Hit], skill: str, attempt: str, feedback: str = ""):
+        with telemetry.span("analyst.generate", attempt=attempt, sources=len(hits)) as sp:
+            ans, report = generate(self.llm, question, hits, skill, feedback=feedback)
+            telemetry.set_attrs(sp, model=ans.model, **{"tokens.input": ans.usage.get("input", 0),
+                                "tokens.output": ans.usage.get("output", 0), "guard.ok": report.ok,
+                                "guard.problems": report.problems})
+            return ans, report
+
+    # The request is a fixed sequence of steps. _ask runs them in order; graph.py wires the same steps into
+    # a LangGraph StateGraph. Each step takes the state and returns the keys it changes; a step that ends
+    # the request returns "result".
+    def _ask(self, question: str, k: int = 5, samples: int = 1) -> Result:
+        s: dict[str, Any] = {"question": question, "k": k, "samples": samples}
+        for step in (self.step_gate, self.step_retrieve, self.step_draft):
+            s.update(step(s))
+            if "result" in s:
+                return s["result"]
+        if not s["report"].ok:                                       # self-healing: one repair attempt with the reason
+            s.update(self.step_repair(s))
+            if "result" in s:
+                return s["result"]
+        return self.step_release(s)["result"]
+
+    def step_gate(self, s: dict) -> dict:
+        question = s["question"]
         ctx: dict[str, Any] = {"question": question, "quarantined": []}
         self.audit.append("orchestrator", "request.received", {"chars": len(question)})
         self.memory.note("user", question)
         try:
             self.hooks.run("pre_input", ctx)
         except HookBlock as b:
-            return Result("refused-injection", question, problems=[b.reason], hooks_ran=ctx.get("hooks_ran", []))
+            return {"ctx": ctx, "result": Result("refused-injection", question, problems=[b.reason], hooks_ran=ctx.get("hooks_ran", []))}
+        return {"ctx": ctx}
 
-        hits, subs = self.retrieve(question, k)
+    def step_retrieve(self, s: dict) -> dict:
+        ctx = s["ctx"]
+        hits, subs = self.retrieve(s["question"], s["k"])
         ctx["hits"] = hits
         self.audit.append("retrieval", "search.done", {"sub_queries": len(subs), "hits": [h.chunk.chunk_id for h in hits]})
         self.hooks.run("post_retrieval", ctx)
-        hits = ctx["hits"]
+        return {"hits": ctx["hits"], "subs": subs}
 
+    def _model_failure(self, question: str, e: Exception, repaired: bool = False) -> Result:
+        if isinstance(e, BudgetExceeded):
+            self.audit.append("governance", "budget.exceeded", {"agent": "analyst", "detail": str(e)})
+            return Result("budget-exceeded", question, problems=[str(e)])
+        if isinstance(e, ModelBlocked):
+            self.audit.append("analyst", "model.blocked", {"detail": str(e)})
+            return Result("model-blocked", question, problems=[str(e)])
+        self.audit.append("compliance", "reply.invalid", {"detail": str(e)})   # reply was not the JSON schema
+        return Result("invalid-reply", question, problems=[str(e)], repaired=repaired)
+
+    def step_draft(self, s: dict) -> dict:
+        question, hits = s["question"], s["hits"]
         card = self.skills.match(question)
         skill = self.skills.load(card) if card else ""
         try:
-            drafts = [generate(self.llm, question, hits, skill) for _ in range(max(1, samples))]
+            drafts = [self._generate(question, hits, skill, f"draft-{i + 1}") for i in range(max(1, s.get("samples", 1)))]
             for a, _ in drafts:
                 self.budget.charge("analyst", a.usage.get("input", 0) + a.usage.get("output", 0))
-        except BudgetExceeded as e:
-            self.audit.append("governance", "budget.exceeded", {"agent": "analyst", "detail": str(e)})
-            return Result("budget-exceeded", question, problems=[str(e)])
-        except ModelBlocked as e:
-            self.audit.append("analyst", "model.blocked", {"detail": str(e)})
-            return Result("model-blocked", question, problems=[str(e)])
-        except ValueError as e:                                      # reply was not the JSON schema
-            self.audit.append("compliance", "reply.invalid", {"detail": str(e)})
-            return Result("invalid-reply", question, problems=[str(e)])
+        except (BudgetExceeded, ModelBlocked, ValueError) as e:
+            return {"result": self._model_failure(question, e)}
         ans = self_consistency([a for a, _ in drafts]) if len(drafts) > 1 else drafts[0][0]
         report = drafts[[a for a, _ in drafts].index(ans)][1]
+        return {"card": card, "skill": skill, "ans": ans, "report": report, "repaired": False}
 
-        repaired = False
-        if not report.ok:                                            # self-healing: one repair attempt with the reason
-            self.audit.append("compliance", "release.rejected", {"problems": report.problems})
-            repaired = True
-            try:
-                ans, report = generate(self.llm, question, hits, skill, feedback="; ".join(report.problems))
-                # the repair spends tokens like any draft
-                self.budget.charge("analyst", ans.usage.get("input", 0) + ans.usage.get("output", 0))
-            except BudgetExceeded as e:
-                self.audit.append("governance", "budget.exceeded", {"agent": "analyst", "detail": str(e)})
-                return Result("budget-exceeded", question, problems=[str(e)])
-            except ModelBlocked as e:
-                self.audit.append("analyst", "model.blocked", {"detail": str(e)})
-                return Result("model-blocked", question, problems=[str(e)])
-            except ValueError as e:
-                self.audit.append("compliance", "reply.invalid", {"detail": str(e)})
-                return Result("invalid-reply", question, problems=[str(e)], repaired=True)
-        res = Result("answered", question, ans.text, ans.citations, report.problems, ctx["quarantined"], subs,
-                     card.name if card else None, repaired, ctx.get("hooks_ran", []))
+    def step_repair(self, s: dict) -> dict:
+        question = s["question"]
+        self.audit.append("compliance", "release.rejected", {"problems": s["report"].problems})
+        try:
+            ans, report = self._generate(question, s["hits"], s["skill"], "repair", feedback="; ".join(s["report"].problems))
+            # the repair spends tokens like any draft
+            self.budget.charge("analyst", ans.usage.get("input", 0) + ans.usage.get("output", 0))
+        except (BudgetExceeded, ModelBlocked, ValueError) as e:
+            return {"repaired": True, "result": self._model_failure(question, e, repaired=True)}
+        return {"ans": ans, "report": report, "repaired": True}
+
+    def step_release(self, s: dict) -> dict:
+        question, ctx, ans, report, card = s["question"], s["ctx"], s["ans"], s["report"], s["card"]
+        res = Result("answered", question, ans.text, ans.citations, report.problems, ctx["quarantined"], s["subs"],
+                     card.name if card else None, s["repaired"], ctx.get("hooks_ran", []))
         if ans.refused:
             res.status = "insufficient"
         elif not report.ok:
             res.status, res.answer, res.withheld = "blocked", "", ans.text
             self.audit.append("compliance", "release.blocked", {"problems": report.problems})
-            return res
-        self.audit.append("compliance", "release.approved", {"citations": ans.citations, "repaired": repaired})
+            return {"result": res}
+        self.audit.append("compliance", "release.approved", {"citations": ans.citations, "repaired": s["repaired"]})
         ctx["result"] = res
         self.hooks.run("post_release", ctx)
         res.hooks_ran = ctx.get("hooks_ran", [])
-        return res
+        return {"result": res}
 
     # -- outbound actions ----------------------------------------------------
     def request_action(self, agent: str, action: str, payload: dict, tool: str | None = None):

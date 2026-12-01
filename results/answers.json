@@ -4,7 +4,7 @@
   {
    "split": "dev",
    "n": 32,
-   "released": 0.9688,
+   "released": 1.0,
    "evidence_cited": 0.8438,
    "answer_hit": 0.9062,
    "rows": [
@@ -15,10 +15,9 @@
      "evidence_cited": false,
      "answer_hit": false,
      "repaired": false,
-     "answer": "Recent acquisitions and solid execution drove higher fluid milk sales volumes of approximately 2.7%, which were more than offset by lower sales volumes in other products for an overall volume decline of 0.6%. In 2010 and 2009, these charges were recorded within cost of sales and selling, general and administrative expenses The 2008 restructuring and implementation costs were included in the total Restructuring Program charges, and the other non-recurring costs were recorded as selling, general and administrative expenses.",
+     "answer": "Recent acquisitions and solid execution drove higher fluid milk sales volumes of approximately 2.7%, which were more than offset by lower sales volumes in other products for an overall volume decline of 0.6%.",
      "citations": [
-      "dean-foods-2010#144",
-      "kraft-foods-2010#72"
+      "dean-foods-2010#144"
      ]
     },
     {
@@ -110,13 +109,15 @@
     },
     {
      "id": "q14",
-     "status": "insufficient",
-     "released": false,
+     "status": "answered",
+     "released": true,
      "evidence_cited": false,
      "answer_hit": false,
      "repaired": false,
-     "answer": "The provided filings do not contain enough information to answer.",
-     "citations": []
+     "answer": "Product category sales volume in 2008 and 2007 as a percentage of total bottle/can sales volume and the percentage change by product category were as follows: Bottle/Can Sales Volume Bottle/Can Sales Volume Product Category 2008 2007 % Increase (Decrease) Sparkling beverages (including energy products) 84.6 % 85.1 % (1.3 ) Still beverages 15.4 % 14.9 % 2.3",
+     "citations": [
+      "coca-cola-bottling-co-consolidated-2009#76"
+     ]
     },
     {
      "id": "q15",
@@ -125,10 +126,10 @@
      "evidence_cited": true,
      "answer_hit": true,
      "repaired": false,
-     "answer": "Excluding the impact of the additional week, volume was essentially unchanged in fiscal 2010, as compared to fiscal 2009. Excluding the impact of the additional week, volume increased 2% in fiscal 2010, reflecting successful innovation and marketing.",
+     "answer": "Excluding the impact of the additional week, volume increased 2% in fiscal 2010, reflecting successful innovation and marketing. Excluding the impact of the additional week, volume was essentially unchanged in fiscal 2010, as compared to fiscal 2009.",
      "citations": [
-      "conagra-foods-2010#20",
-      "conagra-foods-2010#18"
+      "conagra-foods-2010#18",
+      "conagra-foods-2010#19"
      ]
     },
     {
@@ -151,10 +152,9 @@
      "evidence_cited": true,
      "answer_hit": true,
      "repaired": false,
-     "answer": "Cash generated from operating activities of continuing operations totaled $1.44 billion for fiscal 2010 as compared to $987 million generated in fiscal 2009, reflecting increased income from continuing operations in fiscal 2010 and successful execution of our working capital management initiatives. Our operating cash flow to debt ratio increased 8.1 points to 33.9 percent in fiscal 2010, driven by an increase in cash flows from operations and a decrease in our year-end debt balance.",
+     "answer": "Cash generated from operating activities of continuing operations totaled $1.44 billion for fiscal 2010 as compared to $987 million generated in fiscal 2009, reflecting increased income from continuing operations in fiscal 2010 and successful execution of our working capital management initiatives. The year-over-year improvement in operating cash flows also reflects lower incentive payments made in fiscal 2010 (earned in fiscal 2009), than those made in fiscal 2009.",
      "citations": [
-      "conagra-foods-2010#49",
-      "general-mills-2010#79"
+      "conagra-foods-2010#49"
      ]
     },
     {
@@ -266,10 +266,9 @@
      "evidence_cited": true,
      "answer_hit": true,
      "repaired": false,
-     "answer": "Sales increases in local currency for our international businesses, particularly in Mexico, Canada, and Brazil, were more than offset by the unfavorable impact of foreign currency exchange rates which reduced total net sales by approximately 1.0%. The favorable impact of foreign currency exchange rates increased net sales by about 1%. 2009 compared with 2008",
+     "answer": "Sales increases in local currency for our international businesses, particularly in Mexico, Canada, and Brazil, were more than offset by the unfavorable impact of foreign currency exchange rates which reduced total net sales by approximately 1.0%. 2009 compared with 2008 The increase in net sales resulted from list price increases and reduced rates of promotional allowances that resulted in favorable price realization of approximately 10%.",
      "citations": [
-      "hershey-2010#15",
-      "hershey-2010#14"
+      "hershey-2010#15"
      ]
     },
     {
@@ -279,10 +278,10 @@
      "evidence_cited": true,
      "answer_hit": true,
      "repaired": false,
-     "answer": "As a result of these changes, operating income margin decreased from 13.4% in 2009 to 11.5% in 2010. Segment operating income 14.8% 2010 compared with 2009:",
+     "answer": "As a result of these changes, operating income margin decreased from 13.4% in 2009 to 11.5% in 2010. As a result of these changes, operating income margin also increased from 8.8% in 2008 to 13.4% in 2009.",
      "citations": [
       "kraft-foods-2010#36",
-      "kraft-foods-2010#72"
+      "kraft-foods-2010#44"
      ]
     },
     {
@@ -381,10 +380,10 @@
      "evidence_cited": true,
      "answer_hit": true,
      "repaired": false,
-     "answer": "Fiscal 2011 compared to 2010 Net sales decreased $28.5 million or 3% in fiscal 2011, as the impact of a 9% decline in overall volumes was partially offset by higher average net selling prices which was driven primarily by an 18% reduction in trade spending. Fiscal 2012 compared to 2011 Net sales for the year ended September 30, 2012 decreased $9.3 million or 1% compared to prior year primarily driven by a 3% decline in overall volumes which was only partially offset by higher average gross and net selling prices.",
+     "answer": "Fiscal 2011 compared to 2010 Net sales decreased $28.5 million or 3% in fiscal 2011, as the impact of a 9% decline in overall volumes was partially offset by higher average net selling prices which was driven primarily by an 18% reduction in trade spending. SG&A as a percentage of net sales were negatively impacted by $6.4 million of transition and integration costs in 2010 and by $2.8 million of Post separation costs in 2011.",
      "citations": [
       "post-holdings-2012#7",
-      "post-holdings-2012#6"
+      "post-holdings-2012#12"
      ]
     },
     {
@@ -418,8 +417,8 @@
   {
    "split": "test",
    "n": 28,
-   "released": 1.0,
-   "evidence_cited": 0.6429,
+   "released": 0.9643,
+   "evidence_cited": 0.6786,
    "answer_hit": 0.6429,
    "rows": [
     {
@@ -442,10 +441,10 @@
      "evidence_cited": true,
      "answer_hit": true,
      "repaired": false,
-     "answer": "Unallocated interest expense - net increased $91 million reflecting a reduction in corporate interest income caused by lower short-term interest rates and lower working capital requirements of the operating segments. Interest Expense, Net Interest expense, net of interest income of $3.8 million and $5.7 million, for Fiscal 2009 and Fiscal 2008, respectively, decreased to $323.0 million for Fiscal 2009 from $348.3 million for Fiscal 2008, a decrease of $25.3 million, or (7%).",
+     "answer": "Unallocated interest expense - net increased $91 million reflecting a reduction in corporate interest income caused by lower short-term interest rates and lower working capital requirements of the operating segments. Included in net interest expense for 2014 is $45 million of amortization of 2013 Merger-related debt costs.",
      "citations": [
       "archer-daniels-midland-2010#20",
-      "constellation-brands-2010#61"
+      "kraft-heinz-2015#32"
      ]
     },
     {
@@ -464,12 +463,13 @@
      "id": "q10",
      "status": "answered",
      "released": true,
-     "evidence_cited": false,
+     "evidence_cited": true,
      "answer_hit": false,
      "repaired": false,
-     "answer": "Operating Earnings Segment operating earnings increased 14% in 2010 from 2009 and increased 5% in 2009 from 2008. An analysis of operating earnings by reportable segment follows: % Change 2010(1) 2009(2) 2008(3) 2010/2009 2009/2008",
+     "answer": "Soup, Sauces and Beverages segment, beverage sales increased 4% in 2010 primarily due to higher sales of V8 V-Fusion vegetable and fruit juice and gains in V8 Splash juice drinks, partly offset by lower sales of V8 vegetable juice. Operating earnings by segment included the effect of a 2008 restructuring charge and related costs of $182 million as follows: Baking and Snacking - $144 million;",
      "citations": [
-      "campbell-soup-2010#32"
+      "campbell-soup-2010#22",
+      "campbell-soup-2010#34"
      ]
     },
     {
@@ -504,21 +504,23 @@
      "evidence_cited": true,
      "answer_hit": true,
      "repaired": false,
-     "answer": "Improved volume of 3 percent, driven principally by increased shipments to the brewing industry, was offset by a price/product mix decline of 3 percent that was mainly due to lower co-product values. Sales in Asia/Africa decreased 14 percent, reflecting an 11 percent decline attributable to currency translation associated with weaker Asian/African currencies and a 3 percent volume reduction due to lower demand.",
+     "answer": "Improved volume of 3 percent, driven principally by increased shipments to the brewing industry, was offset by a price/product mix decline of 3 percent that was mainly due to lower co-product values. % The increase in net sales reflects a 21 percent volume improvement and favorable currency translation of 4 percent due to stronger foreign currencies, which more than offset a price/product mix decline of 6 percent primarily reflecting the normal relationship between lower corn costs and a corresponding decline in selling prices.",
      "citations": [
-      "corn-products-international-2010#24"
+      "corn-products-international-2010#24",
+      "corn-products-international-2010#8"
      ]
     },
     {
      "id": "q25",
      "status": "answered",
      "released": true,
-     "evidence_cited": false,
-     "answer_hit": false,
+     "evidence_cited": true,
+     "answer_hit": true,
      "repaired": false,
-     "answer": "Cost of Sales - WhiteWave-Alpro's cost of sales increased $184.5 million, or 17.4%, in 2010 compared to the prior year. This increase was primarily driven by a $92.9 million increase due to our Alpro acquisition higher sales volumes and higher input costs.",
+     "answer": "Cost of sales increased $1.1 billion, or 13.8%, in 2010 as compared to the prior year, primarily due to higher commodity prices, particularly raw milk and Class II butterfat costs, offset by lower overall volumes in Fresh Dairy Direct-Morningstar. Net Sales - Fresh Dairy Direct-Morningstar's net sales increased $704.1 million, or 7.4%, during 2010 compared to the prior year, primarily due to the pass-through of higher commodity costs and the impact of acquisitions.",
      "citations": [
-      "dean-foods-2010#136"
+      "dean-foods-2010#124",
+      "dean-foods-2010#129"
      ]
     },
     {
@@ -630,10 +632,10 @@
      "evidence_cited": false,
      "answer_hit": false,
      "repaired": false,
-     "answer": "The components of net sales growth are shown in the following table: Components of Net Sales Growth Fiscal 2009 vs. 2008 Contributions from volume growth (a) 2 pts Net price realization and mix 8 pts Foreign currency exchange -2 pts Net sales growth 8 pts (a) The components of net sales growth are shown in the following table: Components of Net Sales Growth Fiscal 2010 vs. 2009 Contributions from volume growth (a) Flat",
+     "answer": "Net sales for this segment totaled $10.1 billion in fiscal 2009 and $9.1 billion in fiscal 2008. Net sales totaled $2,591 million in fiscal 2009, up 1 percent from $2,559 million in fiscal 2008.",
      "citations": [
-      "general-mills-2010#27",
-      "general-mills-2010#10"
+      "general-mills-2010#40",
+      "general-mills-2010#45"
      ]
     },
     {
@@ -653,13 +655,13 @@
      "id": "q40",
      "status": "answered",
      "released": true,
-     "evidence_cited": true,
+     "evidence_cited": false,
      "answer_hit": true,
      "repaired": false,
-     "answer": "The use of a different discount rate assumption can significantly affect net periodic other post-retirement benefit cost: - A one-percentage point decrease in the discount rate assumption would have decreased 2010 net periodic other post-retirement benefit cost by $1.1 million. - A one-percentage point increase in the discount rate assumption would not have impacted 2010 net periodic other post-retirement benefit cost. We reduced our 2010 discount rate assumption due to the declining interest rate environment consistent with the duration of our pension plan liabilities.",
+     "answer": "The use of a different discount rate assumption can significantly affect net periodic other post-retirement benefit cost: - A one-percentage point decrease in the discount rate assumption would have decreased 2010 net periodic other post-retirement benefit cost by $1.1 million. - A one-percentage point increase in the discount rate assumption would not have impacted 2010 net periodic other post-retirement benefit cost. The use of a different discount rate assumption can significantly affect net periodic benefit cost (income): - A one-percentage point decrease in the discount rate assumption would have increased 2010 net periodic pension benefit expense by $5.6 million. - A one-percentage point increase in the discount rate assumption would have decreased 2010 net periodic pension benefit expense by $5.2 million.",
      "citations": [
       "hershey-2010#105",
-      "hershey-2010#101"
+      "hershey-2010#100"
      ]
     },
     {
@@ -703,26 +705,24 @@
      "id": "q47",
      "status": "answered",
      "released": true,
-     "evidence_cited": true,
-     "answer_hit": true,
+     "evidence_cited": false,
+     "answer_hit": false,
      "repaired": false,
-     "answer": "Excluding the impacts of foreign currency and the 53rd week of shipments, Organic Net Sales increased 3.2% driven by higher net pricing (6.5 pp), partially offset by unfavorable volume/mix (3.3 pp). Pro Forma Organic Net Sales decreased 3.8% as unfavorable volume/mix (4.5 pp) was partially offset by higher net pricing (0.7 pp).",
+     "answer": "Excluding the impact of the 53rd week of shipments, Organic Net Sales decreased 3.9%, due primarily to unfavorable volume/mix (5.8 pp), partially offset by higher net pricing (1.9 pp). Pro Forma Organic Net Sales decreased 3.8% as unfavorable volume/mix (4.5 pp) was partially offset by higher net pricing (0.7 pp).",
      "citations": [
-      "kraft-heinz-2015#44",
+      "kraft-heinz-2015#38",
       "kraft-heinz-2015#23"
      ]
     },
     {
      "id": "q48",
-     "status": "answered",
-     "released": true,
+     "status": "insufficient",
+     "released": false,
      "evidence_cited": false,
      "answer_hit": false,
      "repaired": false,
-     "answer": "See the following schedules for supplemental financial data, which include the unaudited pro forma condensed combined financial information, and corresponding reconciliations of Pro Forma Organic Net Sales, Adjusted Pro Forma EBITDA and Adjusted Pro Forma EPS for the relevant periods.",
-     "citations": [
-      "kraft-heinz-2015#112"
-     ]
+     "answer": "The provided filings do not contain enough information to answer.",
+     "citations": []
     },
     {
      "id": "q53",
@@ -767,13 +767,13 @@
      "id": "q60",
      "status": "answered",
      "released": true,
-     "evidence_cited": false,
+     "evidence_cited": true,
      "answer_hit": false,
      "repaired": false,
-     "answer": "decrease in sales price per unit for sales to other Coca-Cola bottlers primarily due to a decrease in energy drink volume as a percentage of total volume (energy drinks have a higher sales price per unit) 1.9 Other $ 27.6 Total increase in net sales In 2008, the Company's bottle/can sales to retail customers accounted for 85% of the Company's total net sales. decrease in sales price per unit for sales to other Coca-Cola bottlers primarily due to a decrease in energy drink volume as a percentage of total volume (energy drinks have a higher sales price per unit) (2.6 )",
+     "answer": "The sales volume decreased as a result of a decline in contract manufacturing, which is not included in volume (BCS) and lower concentrate sales as third-party bottlers purchased higher levels of concentrate during the fourth quarter of 2009. - Sales Volume - Sales were negatively impacted by a decrease in sales volume, which accounted for a decrease of approximately $150 million.",
      "citations": [
-      "coca-cola-bottling-co-consolidated-2009#76",
-      "coca-cola-bottling-co-consolidated-2009#80"
+      "dr-pepper-snapple-2010#27",
+      "tyson-foods-2010#8"
      ]
     }
    ]

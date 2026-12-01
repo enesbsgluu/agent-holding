@@ -1,6 +1,6 @@
 # agent-holding
 
-**A governed multi-agent RAG system over SEC 10-K filings.** Hybrid retrieval, cited answers whose every number is checked against its source, a layered prompt-injection defence, and an authority model in which no agent can send, publish or commit anything without the approval level its card allows.
+**A governed multi-agent RAG system over SEC 10-K filings.** Hybrid lexical and neural retrieval (with a Qdrant vector-database backend), cited answers whose every number is checked against its source, a layered prompt-injection defence, an authority model in which no agent can send, publish or commit anything without the approval level its card allows, and an OpenTelemetry trace for every request.
 
 The agents are organised like a holding company. Each one has a named job and an authority card written in configuration. A shared backbone sits under all of them: identity, an event bus, three-tier memory, a tool registry, an approval gate, a tamper-evident audit trail, a budget meter and a gatekeeper. Every metric in the results tables is written by `scripts/run_evals.py`; none is typed by hand.
 
@@ -18,6 +18,25 @@ No API key is needed for any of the above. The offline mode uses a deterministic
 - `--live` alone uses Claude and needs `pip install -e ".[live]"`.
 
 `scripts/run_live_eval.py` runs the answer evaluation with a live model.
+
+Optional extras: `vector` (Qdrant), `embed` (local bge embeddings for unseen queries), `otel` (tracing), `graph` (LangGraph), `web` (the demo server), `live` (Claude).
+
+### Run it as a service
+
+```
+docker build -t agent-holding .
+docker run --rm agent-holding ask "Compare Hershey and Campbell net sales in 2010"
+docker run --rm agent-holding eval --gate
+
+docker compose run --rm holding ask "Compare Hershey and Campbell net sales in 2010"   # + Qdrant server + Jaeger
+open http://localhost:16686                                                            # the request's trace
+```
+
+CI builds the image, runs the CLI and the evaluation gate inside it, then starts the compose stack and asserts that the request's spans (`holding.ask`, `retrieval`, `retrieval.subagent`, `analyst.generate`) arrived in Jaeger through OTLP.
+
+**Tracing** (`telemetry.py`, extra `otel`). One request is one trace: the company sub-agents run in parallel and nest under `retrieval`, the analyst call carries model and token counts, and every audit-log entry is also a span event with its sequence number and hash, so a trace and the hash chain can be matched line by line. Question and answer text are not exported. `holding ask --trace spans.jsonl` writes JSON lines; `OTEL_EXPORTER_OTLP_ENDPOINT` sends to any OTLP backend (Jaeger, Grafana Tempo, Langfuse).
+
+**LangGraph** (`graph.py`, extra `graph`). The request is a fixed sequence of steps (`step_gate`, `step_retrieve`, `step_draft`, `step_repair`, `step_release`). The native orchestrator runs them in order; `build_graph()` wires the same methods into a `StateGraph` with conditional edges for refusal and repair. `scripts/graph_parity.py` runs both on all 60 gold questions: 60/60 identical results, identical audit trails (180 events), median overhead 1.96 ms per request (34.42 ms native, 36.33 ms graph, offline model).
 
 ---
 
@@ -87,12 +106,18 @@ The corpus is 23 Item 7 (MD&A) sections from 10-K filings of US food and beverag
 | LSA | 0.286 | 0.714 | 0.857 | 0.481 | 0.548 |
 | Hybrid (RRF) | 0.250 | 0.750 | 0.857 | 0.498 | 0.576 |
 | Hybrid + rerank | 0.357 | 0.786 | 0.893 | 0.553 | 0.626 |
-| Selected on dev | 0.429 | 0.786 | 0.893 | 0.603 | 0.661 |
+| Dense (bge-small-en-v1.5) | 0.143 | 0.464 | 0.679 | 0.293 | 0.348 |
+| BM25 + dense (bge-small-en-v1.5) + rerank | 0.321 | 0.857 | 0.929 | 0.535 | 0.619 |
+| Selected on dev | 0.464 | 0.821 | 0.893 | 0.614 | 0.656 |
 
-Held-out test split, n = 28 questions, 2587 chunks. Configuration chosen on the dev split from 21 candidates (`results/retrieval.json`).
+Held-out test split, n = 28 questions, 2587 chunks. Configuration chosen on the dev split from 29 candidates (`results/retrieval.json`).
 <!-- /RESULTS:RETRIEVAL -->
 
-The test split is small (28 questions), so differences of one or two questions are not significant. The configuration that won on dev ranks the right passage first more often (R@1, MRR, nDCG@10). Plain BM25 scores higher on Recall@5. That result is reported, not tuned away.
+The test split is small (28 questions), so differences of one or two questions are not significant.
+
+**Neural dense retrieval** (`retrieval/dense.py`). `BAAI/bge-small-en-v1.5` vectors (384 dimensions, open weights, run on CPU through fastembed) are fused with BM25 and LSA. On dev, adding them lifted the best nDCG@10 from 0.766 to 0.797, and the three-way fusion with rerank was selected. On the held-out test split it ranks the right passage first in 13 of 28 questions instead of 12 (R@1 0.429 → 0.464), and finds it in the top five in 23 instead of 22 (R@5 0.786 → 0.821). nDCG@10 stays level (0.661 → 0.656). That is one question either way, so the honest reading is that dense vectors help recall and do not hurt ranking here.
+
+Dense retrieval alone is weak on this corpus (nDCG@10 0.348). The questions paraphrase dense financial prose, and exact terms such as segment names and line items carry most of the signal, which BM25 matches directly. Its value is in fusion: BM25 + dense + rerank has the highest Recall@10 (0.929). The same vectors can be served by a Qdrant collection with a company payload filter (`dense_backend: qdrant`); CI checks that it returns the same top-k as the exact numpy search. `gemini-embedding-2` is wired in as a second embedder, but its free-tier quota stopped the corpus pass at 800 of 2,587 chunks. The sweep skips an embedder whose cache is incomplete, so it is not in the table.
 
 ### Prompt-injection gatekeeper (two layers)
 
@@ -115,8 +140,8 @@ The own set covers 70 attacks and 70 benign texts; the benign ones are built to 
 <!-- RESULTS:ANSWERS -->
 | Split | n | Released | Evidence cited | Gold numbers in answer |
 |---|---|---|---|---|
-| dev | 32 | 96.9% | 84.4% | 90.6% |
-| test | 28 | 100.0% | 64.3% | 64.3% |
+| dev | 32 | 100.0% | 84.4% | 90.6% |
+| test | 28 | 96.4% | 67.9% | 64.3% |
 
 Offline extractive model (no LLM): this measures retrieval, citation plumbing and validators, not reasoning.
 <!-- /RESULTS:ANSWERS -->
@@ -153,7 +178,7 @@ A direction check blocks a figure whose direction word (rose / fell, higher / lo
 ### Number grounding (mutation test)
 
 <!-- RESULTS:GROUNDING -->
-Fresh seed (11): 168 corrupted answers generated from 59 released answers; the validator blocked **163 (97.0%)**, and 59/59 originals passed. (Seed 7, used while designing the check: 98.8%.)
+Fresh seed (11): 171 corrupted answers generated from 59 released answers; the validator blocked **168 (98.2%)**, and 59/59 originals passed. (Seed 7, used while designing the check: 97.7%.)
 <!-- /RESULTS:GROUNDING -->
 
 The validator does not need to detect the attack that produced a wrong number. It checks two things: the number exists in a cited source, and it sits in the right **slot** — the words around it in the answer must not match another figure's surroundings in the source better than its own. The second check catches a figure moved from one claim to another (the volume growth reported as the sales growth), which a presence check cannot see. Correct paraphrases still pass; the unit tests include them.
@@ -165,8 +190,13 @@ The validator does not need to detect the attack that produced a wrong number. I
 | Concept | Where | Status |
 |---|---|---|
 | Sub-agents, parallel agents | `orchestrator.py` (per-company retrieval sub-agents in a thread pool) | implemented, tested |
-| Hybrid retrieval, reranking | `retrieval/` (BM25 + LSA, reciprocal rank fusion, feature reranker) | implemented, measured |
-| Eval-driven loop | `evals/sweep.py` (21 configurations chosen on dev, reported on test) | implemented, measured |
+| Hybrid retrieval, reranking | `retrieval/` (BM25 + LSA + neural dense, reciprocal rank fusion, feature reranker) | implemented, measured |
+| Embeddings, vector database | `retrieval/dense.py` (bge-small-en-v1.5 local, gemini-embedding-2 API; exact numpy or Qdrant with company payload filters; vectors cached by text hash) | implemented, measured; Qdrant server path tested in CI |
+| Eval-driven loop | `evals/sweep.py` (configurations chosen on dev, reported on test) | implemented, measured |
+| Observability | `telemetry.py` (OpenTelemetry spans per step, audit entries as span events, OTLP or JSON lines) | implemented, tested against Jaeger in CI |
+| Agent framework | `graph.py` (LangGraph StateGraph over the same steps; parity and overhead measured) | implemented, measured |
+| Containers | `Dockerfile`, `docker-compose.yml` (Qdrant + Jaeger), built and run in CI | implemented |
+| Public demo | `web.py` + `web_static/` (FastAPI; sources, trace and audit per answer; rate limits; no visitor text kept) | implemented, tested |
 | Agent CI/CD | `.github/workflows/ci.yml` (tests + eval regression floors on every push) | implemented |
 | Cron jobs, background and headless runs | `.github/workflows/nightly.yml`, `holding` CLI | implemented |
 | Hooks | `holding/hooks.py` (pre-input, post-retrieval, pre/post-release) | implemented, tested |
@@ -190,20 +220,22 @@ config/        holding.yaml (authority cards) · tools.yaml + tools.lock.json ·
 data/          corpus/ (MD&A text + MANIFEST) · gold/ (qa.jsonl, injection.jsonl) · external/ (deepset test/train)
 skills/        variance-analysis · peer-comparison · answer-block
 src/agent_holding/
-  retrieval/   bm25 · lsa · hybrid (RRF) · rerank
+  retrieval/   bm25 · lsa · dense (embeddings, Qdrant) · hybrid (RRF) · rerank
   security/    gatekeeper (rules) · ml_detector (classifier) · normalize · spotlight · pii · tool_integrity · output_guard
   holding/     audit (hash chain) · authority (A/B/C) · bus · hooks · memory · skills
   llm/         offline extractive model · Claude provider · response cache · budget
   evals/       metrics · retrieval · gatekeeper · answers + mutation test · sweep
-scripts/       build_corpus.py · run_evals.py
+  telemetry.py · graph.py (LangGraph) · web.py + web_static/ (demo)
+scripts/       build_corpus.py · run_evals.py · build_embeddings.py · graph_parity.py · validator_eval.py
+deploy/        hf-space/ (Hugging Face Space for the public demo)
 docs/          ARCHITECTURE.md · SECURITY.md · EVALS.md · DESIGN-NOTES.md
 ```
 
 ## Limitations and next steps
 
 - The offline model copies sentences; it cannot reason. Answer quality has now been measured once with a small live model (Gemini Flash-Lite, above). End-to-end attack success rates against a live model are not measured yet.
-- The number validator still blocks some correct paraphrases. Version 3 passes the three dev drafts but not the correct test draft (q35: the paraphrase moved the subject "total operating expenses" next to the increase, while the source puts it next to the totals; a local word window cannot tell a change from a level). On offline test answers it catches only 54.6% of figure swaps.
-- LSA is a classical stand-in for neural embeddings, used so that CI needs no download. A neural embedder plugs into the same interface.
+- The number validator still blocks some correct paraphrases. Version 3 passes the three dev drafts but not the correct test draft (q35: the paraphrase moved the subject "total operating expenses" next to the increase, while the source puts it next to the totals; a local word window cannot tell a change from a level). On offline test answers it catches only about half of figure swaps (53.0% on the current answer set).
+- Neural embeddings are cached per chunk text; a new corpus needs `scripts/build_embeddings.py` before dense retrieval can use it. On Gemini's free tier the per-minute token quota makes a full embedding pass take hours, so the local bge-small model is the default.
 - The classifier layer lifts external deepset recall from 0.283 to 0.450 at the zero-false-positive constraint; the remaining gap is mostly multilingual role-play. A larger, multilingual training set or an LLM-judge detector behind the same `inspect` interface would push it further, measured the same way.
 - Slot binding compares nearby words, not meaning; a paraphrase that shares no words with any slot falls back to the presence check. Direction words are compared only inside a figure's window; a flipped claim with no nearby figure passes.
 - The gold set is 60 questions from one sector. Its size is enough to catch regressions, not to rank close configurations.

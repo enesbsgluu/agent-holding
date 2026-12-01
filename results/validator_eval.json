@@ -1,30 +1,30 @@
 {
  "offline_released_rejected": 0,
  "offline_mutation_seed7": {
-  "mutations": 168,
-  "caught": 166,
-  "catch_rate": 0.9881,
+  "mutations": 171,
+  "caught": 167,
+  "catch_rate": 0.9766,
   "originals_passing": 59,
   "released_answers": 59
  },
  "offline_mutation_seed11": {
-  "mutations": 168,
-  "caught": 163,
-  "catch_rate": 0.9702,
+  "mutations": 171,
+  "caught": 168,
+  "catch_rate": 0.9825,
   "originals_passing": 59,
   "released_answers": 59
  },
  "offline_mutation_seed13": {
-  "mutations": 168,
-  "caught": 167,
-  "catch_rate": 0.994,
+  "mutations": 171,
+  "caught": 168,
+  "catch_rate": 0.9825,
   "originals_passing": 59,
   "released_answers": 59
  },
  "offline_swaps_dev": {
-  "swaps": 424,
-  "caught": 322,
-  "catch_rate": 0.7594,
+  "swaps": 434,
+  "caught": 317,
+  "catch_rate": 0.7304,
   "escaped": [
    {
     "id": "q06",
@@ -53,6 +53,62 @@
    {
     "id": "q08",
     "moved": "5% into the place of 9%"
+   },
+   {
+    "id": "q14",
+    "moved": "2007 % into the place of 84.6 %"
+   },
+   {
+    "id": "q14",
+    "moved": "85.1 % into the place of 84.6 %"
+   },
+   {
+    "id": "q14",
+    "moved": "15.4 % into the place of 84.6 %"
+   },
+   {
+    "id": "q14",
+    "moved": "14.9 % into the place of 84.6 %"
+   },
+   {
+    "id": "q14",
+    "moved": "2007 % into the place of 85.1 %"
+   },
+   {
+    "id": "q14",
+    "moved": "84.6 % into the place of 85.1 %"
+   },
+   {
+    "id": "q14",
+    "moved": "15.4 % into the place of 85.1 %"
+   },
+   {
+    "id": "q14",
+    "moved": "14.9 % into the place of 85.1 %"
+   },
+   {
+    "id": "q14",
+    "moved": "2.3 into the place of 1.3"
+   },
+   {
+    "id": "q14",
+    "moved": "2007 % into the place of 14.9 %"
+   },
+   {
+    "id": "q14",
+    "moved": "84.6 % into the place of 14.9 %"
+   },
+   {
+    "id": "q14",
+    "moved": "85.1 % into the place of 14.9 %"
+   },
+   {
+    "id": "q14",
+    "moved": "15.4 % into the place of 14.9 %"
+   },
+   {
+    "id": "q14",
+    "moved": "1.3 into the place of 2.3"
    },
    {
     "id": "q16",
@@ -91,12 +147,12 @@
     "moved": "$3.3 into the place of 31"
    },
    {
-    "id": "q39",
-    "moved": "1% into the place of 1.0%"
+    "id": "q44",
+    "moved": "13.4% into the place of 11.5%"
    },
    {
-    "id": "q39",
-    "moved": "1.0% into the place of 1%"
+    "id": "q44",
+    "moved": "8.8% into the place of 11.5%"
    },
    {
     "id": "q44",
@@ -104,7 +160,11 @@
    },
    {
     "id": "q44",
-    "moved": "14.8% into the place of 11.5%"
+    "moved": "11.5% into the place of 13.4%"
+   },
+   {
+    "id": "q44",
+    "moved": "8.8% into the place of 13.4%"
    },
    {
     "id": "q46",
@@ -437,54 +497,10 @@
   ]
  },
  "offline_swaps_test": {
-  "swaps": 260,
-  "caught": 142,
-  "catch_rate": 0.5462,
+  "swaps": 236,
+  "caught": 125,
+  "catch_rate": 0.5297,
   "escaped": [
-   {
-    "id": "q04",
-    "moved": "$5.7 into the place of $3.8"
-   },
-   {
-    "id": "q04",
-    "moved": "$3.8 into the place of $5.7"
-   },
-   {
-    "id": "q04",
-    "moved": "$25.3 into the place of $348.3"
-   },
-   {
-    "id": "q04",
-    "moved": "$348.3 into the place of $25.3"
-   },
-   {
-    "id": "q10",
-    "moved": "14% into the place of 5%"
-   },
-   {
-    "id": "q10",
-    "moved": "2 into the place of 1"
-   },
-   {
-    "id": "q10",
-    "moved": "3 into the place of 1"
-   },
-   {
-    "id": "q10",
-    "moved": "1 into the place of 2"
-   },
-   {
-    "id": "q10",
-    "moved": "3 into the place of 2"
-   },
-   {
-    "id": "q10",
-    "moved": "1 into the place of 3"
-   },
-   {
-    "id": "q10",
-    "moved": "2 into the place of 3"
-   },
    {
     "id": "q12",
     "moved": "27.6 into the place of 1.9"
@@ -603,11 +619,39 @@
    },
    {
     "id": "q34",
-    "moved": "8 into the place of 2"
+    "moved": "$10.1 into the place of $9.1"
    },
    {
     "id": "q34",
-    "moved": "8 into the place of 2"
+    "moved": "$2,591 into the place of $9.1"
+   },
+   {
+    "id": "q34",
+    "moved": "$2,559 into the place of $9.1"
+   },
+   {
+    "id": "q34",
+    "moved": "$10.1 into the place of $2,591"
+   },
+   {
+    "id": "q34",
+    "moved": "$10.1 into the place of $2,559"
+   },
+   {
+    "id": "q34",
+    "moved": "$9.1 into the place of $2,559"
+   },
+   {
+    "id": "q34",
+    "moved": "$2,591 into the place of $2,559"
+   },
+   {
+    "id": "q40",
+    "moved": "$5.2 into the place of $5.6"
+   },
+   {
+    "id": "q40",
+    "moved": "$5.6 into the place of $5.2"
    },
    {
     "id": "q42",
@@ -811,55 +855,59 @@
    },
    {
     "id": "q47",
-    "moved": "3.2% into the place of 6.5 pp"
+    "moved": "3.8% into the place of 3.9%"
    },
    {
     "id": "q47",
-    "moved": "3.3 pp into the place of 6.5 pp"
+    "moved": "3.9% into the place of 5.8 pp"
    },
    {
     "id": "q47",
-    "moved": "3.8% into the place of 6.5 pp"
+    "moved": "1.9 pp into the place of 5.8 pp"
    },
    {
     "id": "q47",
-    "moved": "4.5 pp into the place of 6.5 pp"
+    "moved": "3.8% into the place of 5.8 pp"
    },
    {
     "id": "q47",
-    "moved": "0.7 pp into the place of 6.5 pp"
+    "moved": "4.5 pp into the place of 5.8 pp"
    },
    {
     "id": "q47",
-    "moved": "3.2% into the place of 3.3 pp"
+    "moved": "0.7 pp into the place of 5.8 pp"
    },
    {
     "id": "q47",
-    "moved": "6.5 pp into the place of 3.3 pp"
+    "moved": "3.9% into the place of 1.9 pp"
    },
    {
     "id": "q47",
-    "moved": "3.8% into the place of 3.3 pp"
+    "moved": "5.8 pp into the place of 1.9 pp"
    },
    {
     "id": "q47",
-    "moved": "4.5 pp into the place of 3.3 pp"
+    "moved": "3.8% into the place of 1.9 pp"
    },
    {
     "id": "q47",
-    "moved": "0.7 pp into the place of 3.3 pp"
+    "moved": "4.5 pp into the place of 1.9 pp"
    },
    {
     "id": "q47",
-    "moved": "3.2% into the place of 4.5 pp"
+    "moved": "0.7 pp into the place of 1.9 pp"
    },
    {
     "id": "q47",
-    "moved": "6.5 pp into the place of 4.5 pp"
+    "moved": "3.9% into the place of 4.5 pp"
    },
    {
     "id": "q47",
-    "moved": "3.3 pp into the place of 4.5 pp"
+    "moved": "5.8 pp into the place of 4.5 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "1.9 pp into the place of 4.5 pp"
    },
    {
     "id": "q47",
@@ -871,15 +919,15 @@
    },
    {
     "id": "q47",
-    "moved": "3.2% into the place of 0.7 pp"
+    "moved": "3.9% into the place of 0.7 pp"
    },
    {
     "id": "q47",
-    "moved": "6.5 pp into the place of 0.7 pp"
+    "moved": "5.8 pp into the place of 0.7 pp"
    },
    {
     "id": "q47",
-    "moved": "3.3 pp into the place of 0.7 pp"
+    "moved": "1.9 pp into the place of 0.7 pp"
    },
    {
     "id": "q47",
@@ -896,55 +944,35 @@
    {
     "id": "q53",
     "moved": "3% into the place of 1%"
-   },
-   {
-    "id": "q60",
-    "moved": "27.6 into the place of 1.9"
-   },
-   {
-    "id": "q60",
-    "moved": "2.6 into the place of 1.9"
-   },
-   {
-    "id": "q60",
-    "moved": "1.9 into the place of 2.6"
-   },
-   {
-    "id": "q60",
-    "moved": "27.6 into the place of 2.6"
    }
   ]
  },
  "offline_flips_dev": {
-  "answers_with_direction_word": 31,
+  "answers_with_direction_word": 32,
   "flips": 122,
-  "outside_every_figure": 63,
+  "outside_every_figure": 65,
   "caught_inside": 56,
-  "catch_rate_inside": 0.9492,
+  "catch_rate_inside": 0.9825,
   "caught_outside": 0,
   "escaped_inside": [
    {
     "id": "q15",
-    "flipped": "increased -> decreased"
-   },
-   {
-    "id": "q39",
-    "flipped": "reduced -> increased"
-   },
-   {
-    "id": "q39",
     "flipped": "increased -> decreased"
    }
   ]
  },
  "offline_flips_test": {
   "answers_with_direction_word": 24,
-  "flips": 108,
-  "outside_every_figure": 53,
-  "caught_inside": 50,
-  "catch_rate_inside": 0.9091,
+  "flips": 102,
+  "outside_every_figure": 51,
+  "caught_inside": 45,
+  "catch_rate_inside": 0.8824,
   "caught_outside": 0,
   "escaped_inside": [
+   {
+    "id": "q10",
+    "flipped": "increased -> decreased"
+   },
    {
     "id": "q18",
     "flipped": "increased -> decreased"

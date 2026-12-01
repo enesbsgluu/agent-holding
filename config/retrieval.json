@@ -1,10 +1,13 @@
 {
  "chunk_chars": 1200,
- "mode": "hybrid",
+ "mode": "all",
  "rrf_k": 60,
- "w_bm25": 2.0,
+ "w_bm25": 1.0,
  "w_lsa": 1.0,
  "candidates": 50,
  "rerank": true,
- "lsa_dims": 256
+ "lsa_dims": 256,
+ "w_dense": 1.0,
+ "dense_backend": "numpy",
+ "embedder": "bge-small"
 }
