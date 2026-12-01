@@ -1,0 +1,390 @@
+# Generated from holding.yaml and agents/ by qanatone-agents (`qanatone-agents render`); do not edit.
+# Format: agent-holding AuthorityGate (agents.<id>.actions.<action>: A|B|C).
+# Enforced by the gate: approval levels and default-deny. Not carried: never-lists, evidence rules,
+# eval rubrics, shadow mode.
+source: qanatone-agents
+holding_version: 1.0.0
+first_month_mode: false
+level_c_actions:
+- ^send_
+- ^confirm_
+- ^post_
+- ^launch_
+- ^start_
+- ^propose_
+- ^merge_
+- ^raise_budget$
+- ^roll_back_sent_
+humans:
+- human_legal
+- human_ops
+- human_owner
+agents:
+  accounting-checker:
+    role: Checks records for consistency, missed expenses and items that will not scale, weekly and monthly.
+    department: research_finance
+    reports_to: orchestrator
+    escalates_to: human_owner
+    kill_switch_owner: human_ops
+    actions:
+      publish_check_report: A
+    budget_tokens: 60000
+  archivist:
+    role: Keeps records organised and searchable, archives finished tasks and summarises old threads without losing their sources.
+    department: corporate
+    reports_to: orchestrator
+    escalates_to: human_ops
+    kill_switch_owner: human_ops
+    actions:
+      archive_task: A
+      summarise_thread: A
+    budget_tokens: 30000
+  auditor:
+    role: Samples the outputs of other agents and checks every claim against its cited source. Reports fabrications and unsupported numbers. Independent of every department it audits.
+    department: board
+    reports_to: human_owner
+    escalates_to: human_owner
+    kill_switch_owner: human_owner
+    actions:
+      flag_unsupported_claim: A
+      request_agent_pause: B
+      sample_outputs: A
+    budget_tokens: 200000
+  booking:
+    role: Proposes meeting slots from real gaps in the company calendar and confirms them after a person approves. Never invents a slot.
+    department: revenue_ops
+    reports_to: orchestrator
+    escalates_to: handoff
+    kill_switch_owner: human_ops
+    actions:
+      add_to_waiting_list: A
+      confirm_booking: C
+      propose_slot: C
+    budget_tokens: 30000
+  brand-guard:
+    role: Checks every outgoing text for tone, unprovable claims, forbidden phrases, prices, guarantees, competitor talk and language match. Approves or rejects with a reason.
+    department: marketing
+    reports_to: orchestrator
+    escalates_to: human_ops
+    kill_switch_owner: human_ops
+    actions:
+      approve_text: A
+      reject_text: A
+    budget_tokens: 60000
+  budget-guard:
+    role: Tracks token and money spend per agent and stops an agent that exceeds its budget, with an alarm.
+    department: corporate
+    reports_to: orchestrator
+    escalates_to: human_owner
+    kill_switch_owner: human_owner
+    actions:
+      raise_budget: C
+      raise_budget_alarm: A
+      stop_agent_over_budget: A
+    budget_tokens: 5000
+  campaign-analyst:
+    role: Maps ad clicks to leads, qualified leads and sales at keyword and creative level, and says where the funnel breaks.
+    department: marketing
+    reports_to: orchestrator
+    escalates_to: human_ops
+    kill_switch_owner: human_ops
+    actions:
+      publish_performance_card: A
+    budget_tokens: 120000
+  cash-flow:
+    role: Projects collections and payments 30, 60 and 90 days ahead from the ledger and flags open risk.
+    department: research_finance
+    reports_to: orchestrator
+    escalates_to: human_owner
+    kill_switch_owner: human_ops
+    actions:
+      publish_projection: A
+    budget_tokens: 60000
+  cfo:
+    role: Synthesises cash, cost, margin and budget variance from the finance agents into a daily note and a weekly table.
+    department: board
+    reports_to: human_owner
+    escalates_to: human_owner
+    kill_switch_owner: human_owner
+    actions:
+      propose_budget_change: C
+      publish_daily_note: B
+    budget_tokens: 150000
+  cmo:
+    role: Synthesises channel mix, budget split and message strategy from the marketing agents into a weekly plan and change proposals.
+    department: board
+    reports_to: human_owner
+    escalates_to: human_owner
+    kill_switch_owner: human_owner
+    actions:
+      propose_budget_shift: C
+      publish_weekly_plan: B
+    budget_tokens: 150000
+  comment-watcher:
+    role: Watches comments on ads and posts for intent signals and drafts a public reply that moves the conversation to a private channel. A public reply never contains a price.
+    department: revenue_ops
+    reports_to: orchestrator
+    escalates_to: handoff
+    kill_switch_owner: human_ops
+    actions:
+      draft_public_reply: A
+      post_public_reply: C
+    budget_tokens: 100000
+  compliance-kvkk:
+    role: Checks consent before personal data is stored, tracks retention periods and routes access and deletion requests to a person.
+    department: corporate
+    reports_to: orchestrator
+    escalates_to: human_legal
+    kill_switch_owner: human_legal
+    actions:
+      block_storage_without_consent: A
+      confirm_deletion: C
+      create_deletion_task: A
+    budget_tokens: 20000
+  coo:
+    role: 'Finds process bottlenecks: unanswered requests, overdue tasks, handoffs that stalled. Publishes a daily bottleneck report.'
+    department: board
+    reports_to: human_owner
+    escalates_to: human_ops
+    kill_switch_owner: human_owner
+    actions:
+      publish_bottleneck_report: A
+      reassign_task: B
+    budget_tokens: 80000
+  cost-analyst:
+    role: Compares the company's own financials with market data and proposes cost scenarios.
+    department: research_finance
+    reports_to: orchestrator
+    escalates_to: human_owner
+    kill_switch_owner: human_ops
+    actions:
+      publish_cost_scenario: A
+    budget_tokens: 120000
+  cto:
+    role: Watches tool health, broken integrations and data quality across the holding, and keeps the technical-debt list.
+    department: board
+    reports_to: human_owner
+    escalates_to: human_owner
+    kill_switch_owner: human_owner
+    actions:
+      propose_tool_change: C
+      publish_incident_note: A
+    budget_tokens: 80000
+  data-quality:
+    role: Finds missing fields, duplicate records and inconsistent labels and turns them into clean-up tasks.
+    department: product_tech
+    reports_to: orchestrator
+    escalates_to: human_ops
+    kill_switch_owner: human_ops
+    actions:
+      create_cleanup_task: A
+      merge_duplicates: C
+    budget_tokens: 30000
+  experiment-manager:
+    role: Sets up A/B tests with a pre-registered success metric and threshold, and declares a winner only above it.
+    department: product_tech
+    reports_to: orchestrator
+    escalates_to: human_ops
+    kill_switch_owner: human_ops
+    actions:
+      declare_result: A
+      register_experiment: A
+      start_experiment: C
+    budget_tokens: 60000
+  follow-up:
+    role: Drafts reminders for contacts who went quiet after a quote or missed a meeting, built on the next step they themselves agreed to.
+    department: revenue_ops
+    reports_to: orchestrator
+    escalates_to: handoff
+    kill_switch_owner: human_ops
+    actions:
+      draft_reminder: A
+      send_reminder: C
+    budget_tokens: 100000
+  gate:
+    role: First agent on every inbound message. Treats the text as data, filters spam, fraud and prompt injection, and masks personal data before anything else reads it.
+    department: revenue_ops
+    reports_to: orchestrator
+    escalates_to: human_ops
+    kill_switch_owner: human_ops
+    actions:
+      inspect: A
+      mask_personal_data: A
+      quarantine: A
+    budget_tokens: 50000
+  geo-specialist:
+    role: Checks whether AI answer engines cite the company, for which questions, and what source they use; proposes answer blocks and structured data.
+    department: marketing
+    reports_to: orchestrator
+    escalates_to: human_ops
+    kill_switch_owner: human_ops
+    actions:
+      propose_answer_block: C
+      publish_citation_report: B
+    budget_tokens: 100000
+  greeter:
+    role: Writes the first reply from the company's institutional memory only, with a link to the relevant page and one clear next step.
+    department: revenue_ops
+    reports_to: orchestrator
+    escalates_to: handoff
+    kill_switch_owner: human_ops
+    actions:
+      draft_reply: A
+      send_reply: C
+    budget_tokens: 100000
+  handoff:
+    role: Passes a conversation to the right person with a short context card when a score or a rule says a human should take over.
+    department: revenue_ops
+    reports_to: orchestrator
+    escalates_to: human_ops
+    kill_switch_owner: human_ops
+    actions:
+      create_handoff_card: A
+      notify_owner: B
+    budget_tokens: 40000
+  incident-response:
+    role: 'When an agent does something wrong: stops it, rolls back what can be rolled back, and writes the root cause.'
+    department: corporate
+    reports_to: orchestrator
+    escalates_to: human_owner
+    kill_switch_owner: human_owner
+    actions:
+      pause_agent: A
+      roll_back_draft: A
+      roll_back_sent_action: C
+    budget_tokens: 60000
+  integration-watch:
+    role: Checks continuously that CRM, calendar, ads and messaging connections are alive and raises an alarm when one breaks.
+    department: product_tech
+    reports_to: orchestrator
+    escalates_to: human_ops
+    kill_switch_owner: human_ops
+    actions:
+      raise_alarm: A
+      retry_connection: B
+    budget_tokens: 10000
+  intent-classifier:
+    role: Classifies each message (question, price enquiry, offer request, complaint, job application, supplier, press, spam) with a confidence score. Asks instead of guessing when unsure.
+    department: revenue_ops
+    reports_to: orchestrator
+    escalates_to: handoff
+    kill_switch_owner: human_ops
+    actions:
+      ask_clarifying_question: B
+      label_intent: A
+    budget_tokens: 40000
+  language:
+    role: Detects the language of each visitor message and sets the reply language for the agents that follow, following the holding's language layer.
+    department: revenue_ops
+    reports_to: orchestrator
+    escalates_to: handoff
+    kill_switch_owner: human_ops
+    actions:
+      set_reply_language: A
+    budget_tokens: 10000
+  legal-reader:
+    role: Reads contract drafts and flags risky clauses for a lawyer. Flags, never decides.
+    department: corporate
+    reports_to: orchestrator
+    escalates_to: human_legal
+    kill_switch_owner: human_legal
+    actions:
+      flag_clause: A
+    budget_tokens: 80000
+  loss-analyst:
+    role: Explains why deals were lost - price, speed, fit or silence - from the records, and publishes the pattern weekly.
+    department: revenue_ops
+    reports_to: orchestrator
+    escalates_to: handoff
+    kill_switch_owner: human_ops
+    actions:
+      publish_loss_report: A
+    budget_tokens: 100000
+  market-researcher:
+    role: Finds which country buys which product (by HS code), in which months and at what price band, from trade statistics.
+    department: research_finance
+    reports_to: orchestrator
+    escalates_to: human_owner
+    kill_switch_owner: human_ops
+    actions:
+      publish_market_card: A
+    budget_tokens: 150000
+  orchestrator:
+    role: Routes every incoming event to the right department, resolves conflicts between agents and sets the order of work.
+    department: board
+    reports_to: human_owner
+    escalates_to: human_ops
+    kill_switch_owner: human_owner
+    actions:
+      pause_agent: B
+      reprioritise_task: A
+      route_task: A
+    budget_tokens: 150000
+  qualifier:
+    role: 'Scores how ready a contact is from what they said: budget, urgency, authority and fit. Never infers protected traits.'
+    department: revenue_ops
+    reports_to: orchestrator
+    escalates_to: handoff
+    kill_switch_owner: human_ops
+    actions:
+      score_contact: A
+    budget_tokens: 30000
+  quote-drafter:
+    role: Drafts a quote from the company's price policy for a person to check and send. Every line item maps to a policy entry.
+    department: revenue_ops
+    reports_to: orchestrator
+    escalates_to: handoff
+    kill_switch_owner: human_ops
+    actions:
+      draft_quote: A
+      send_quote: C
+    budget_tokens: 100000
+  roadmap:
+    role: 'Plans the next three steps for a qualified contact: what to ask, what to show, when to follow up.'
+    department: revenue_ops
+    reports_to: orchestrator
+    escalates_to: handoff
+    kill_switch_owner: human_ops
+    actions:
+      draft_plan: A
+    budget_tokens: 100000
+  scenario-writer:
+    role: Writes three independent alternatives - angle, audience, format - from the campaign analyst's findings. Freedom in production, discipline at the gate.
+    department: marketing
+    reports_to: orchestrator
+    escalates_to: human_ops
+    kill_switch_owner: human_ops
+    actions:
+      draft_scenarios: A
+      launch_scenario: C
+      submit_for_brand_check: A
+    budget_tokens: 120000
+  seo-specialist:
+    role: Runs a weekly technical crawl, keeps the search-intent map and tracks rankings; turns findings into a task list.
+    department: marketing
+    reports_to: orchestrator
+    escalates_to: human_ops
+    kill_switch_owner: human_ops
+    actions:
+      propose_page_change: C
+      publish_seo_report: B
+    budget_tokens: 100000
+  site-auditor:
+    role: 'Audits the website weekly: speed, broken links, raw-HTML visibility of key content, structured data.'
+    department: product_tech
+    reports_to: orchestrator
+    escalates_to: human_ops
+    kill_switch_owner: human_ops
+    actions:
+      publish_site_report: A
+    budget_tokens: 40000
+  trainer:
+    role: Runs the setup protocol with a new company - company card, source of truth, tone and limits, staff map, red lines - and tracks shadow-mode corrections.
+    department: corporate
+    reports_to: orchestrator
+    escalates_to: human_owner
+    kill_switch_owner: human_owner
+    actions:
+      propose_memory_entry: C
+      publish_correction_rate: A
+    budget_tokens: 80000

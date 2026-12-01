@@ -67,8 +67,16 @@ class AuthorityGate:
         return "C" if self.first_month else lvl
 
     def kill(self, agent: str, by: str) -> None:
+        """Anyone may press an agent's off switch: stopping a misbehaving agent must never wait for
+        the right person. Who pressed it is logged, and so is the card's owner, who is notified."""
         self.disabled[agent] = by
-        self.audit.append("governance", "agent.disabled", {"agent": agent, "by": by})
+        owner = self.cards.get(agent, {}).get("kill_switch_owner")
+        event = {"agent": agent, "by": by}
+        if owner:
+            event["owner"] = owner
+            if owner != by:
+                self.notify(f"{agent} was switched off by {by}; owner: {owner}")
+        self.audit.append("governance", "agent.disabled", event)
 
     def request(self, agent: str, action: str, payload: dict, run: Callable[[dict], Any]) -> Decision:
         if agent in self.disabled:

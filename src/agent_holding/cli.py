@@ -99,6 +99,15 @@ def cmd_tools(a) -> int:
     return 0 if all(s.enabled for s in reg.status.values()) else 1
 
 
+def cmd_gate(a) -> int:
+    """Ask an authority file what would happen to one action. Nothing real runs: the action is a no-op."""
+    from .holding import AuditLog, AuthorityGate
+    g = AuthorityGate.from_yaml(Path(a.cards), AuditLog(), first_month_mode=a.first_month)
+    d = g.request(a.agent, a.action, {}, lambda p: "no-op")
+    print(json.dumps({"agent": a.agent, "action": a.action, "status": d.status, "level": d.level, "reason": d.reason}))
+    return 0
+
+
 def cmd_audit(a) -> int:
     from .holding import AuditLog
     ok, seq = AuditLog(Path(a.file)).verify()
@@ -122,6 +131,13 @@ def main(argv: list[str] | None = None) -> int:
     p.set_defaults(fn=cmd_eval)
     sub.add_parser("redteam").set_defaults(fn=cmd_redteam)
     sub.add_parser("verify-config").set_defaults(fn=cmd_verify_config)
+    p = sub.add_parser("gate", help="what the approval gate does with one action on an authority file")
+    p.add_argument("agent")
+    p.add_argument("action")
+    p.add_argument("--cards", default=str(ROOT / "config" / "holding.yaml"),
+                   help="authority file, e.g. tests/data/qanatone_authority.yaml from qanatone-agents")
+    p.add_argument("--first-month", action="store_true", help="first-month mode: every action needs a person")
+    p.set_defaults(fn=cmd_gate)
     p = sub.add_parser("tools")
     p.add_argument("action", choices=["verify"])
     p.set_defaults(fn=cmd_tools)

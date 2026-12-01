@@ -52,7 +52,25 @@ flowchart LR
 | Governance | Hash-chained audit trail, budget meter, memory consolidation | consolidate | write institutional memory |
 | Content | GEO/AEO answer blocks and FAQ structured data | draft block | publish |
 
-Authority lives in [`config/holding.yaml`](config/holding.yaml). Reading that file is enough to know what any agent can do. In `first_month_mode` every action becomes level C until trust is earned agent by agent.
+Authority lives in [`config/holding.yaml`](config/holding.yaml). Reading that file is enough to know what any agent can do. In `first_month_mode` every action becomes level C until trust is earned agent by agent. Anyone may press an agent's off switch, so stopping an agent never waits for the right person. Who pressed it is logged, and the card's owner, when the card names one, is logged and notified.
+
+### The qanatone-agents cards on this gate
+
+[qanatone-agents](https://github.com/enesbsgluu/qanatone-agents) defines 37 agents as authority cards and renders them into a file this gate loads. A copy taken at a recorded commit, with its SHA-256, is in [`tests/data/`](tests/data). `tests/test_qanatone_bridge.py` loads it into the gate and checks all 72 actions (44 A, 10 B, 18 C) by behaviour:
+
+- a level-C action does not run when requested, runs only after a person approves it, and never runs after a rejection;
+- B runs and notifies;
+- A runs without a notification;
+- an action that is not on a card is denied;
+- first-month mode queues everything;
+- every action whose name commits the company (`send_`, `confirm_`, `propose_`…) is C.
+
+```
+holding gate booking propose_slot --cards tests/data/qanatone_authority.yaml
+{"agent": "booking", "action": "propose_slot", "status": "queued", "level": "C", "reason": ""}
+```
+
+The gate enforces approval levels and default-deny. It does not enforce what the cards state in prose: the `never` lists, evidence rules, eval rubrics and shadow mode. Their authority is loaded here; the 37 agents themselves are not implemented in this repository.
 
 ---
 
