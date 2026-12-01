@@ -2,13 +2,9 @@
  "released_answers": 59,
  "originals_passing": 59,
  "mutations": 168,
- "caught": 162,
- "catch_rate": 0.9643,
+ "caught": 163,
+ "catch_rate": 0.9702,
  "escaped": [
-  {
-   "id": "q13",
-   "mutated": "Interest Expense Interest expense, net decreased 5.6%, or $2.4 million in 2009 compared to 2008. The decrease in interest expense, net in 2009 was primarily due to lower levels of borrowing."
-  },
   {
    "id": "q49",
    "mutated": "Excluding these impacts, Pro Forma Organic Net Sales(1) declined 1.6% as unfavorable volume/mix (2.6 pp) was partially offset by higher net pricing (1.0 pp). (3) Pro Forma Organic Net Sales is a non-G"

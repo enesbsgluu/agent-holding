@@ -1,0 +1,1148 @@
+{
+ "offline_released_rejected": 0,
+ "offline_mutation_seed7": {
+  "mutations": 168,
+  "caught": 166,
+  "catch_rate": 0.9881,
+  "originals_passing": 59,
+  "released_answers": 59
+ },
+ "offline_mutation_seed11": {
+  "mutations": 168,
+  "caught": 163,
+  "catch_rate": 0.9702,
+  "originals_passing": 59,
+  "released_answers": 59
+ },
+ "offline_mutation_seed13": {
+  "mutations": 168,
+  "caught": 167,
+  "catch_rate": 0.994,
+  "originals_passing": 59,
+  "released_answers": 59
+ },
+ "offline_swaps_dev": {
+  "swaps": 424,
+  "caught": 317,
+  "catch_rate": 0.7476,
+  "escaped": [
+   {
+    "id": "q06",
+    "moved": "$3,228 into the place of $2,785"
+   },
+   {
+    "id": "q06",
+    "moved": "$2,440 into the place of $443"
+   },
+   {
+    "id": "q08",
+    "moved": "4% into the place of 5%"
+   },
+   {
+    "id": "q08",
+    "moved": "5% into the place of 4%"
+   },
+   {
+    "id": "q08",
+    "moved": "5% into the place of 4%"
+   },
+   {
+    "id": "q08",
+    "moved": "5% into the place of 9%"
+   },
+   {
+    "id": "q08",
+    "moved": "5% into the place of 9%"
+   },
+   {
+    "id": "q16",
+    "moved": "7% into the place of 19%"
+   },
+   {
+    "id": "q16",
+    "moved": "19% into the place of 7%"
+   },
+   {
+    "id": "q19",
+    "moved": "$21.3 into the place of $59.0"
+   },
+   {
+    "id": "q19",
+    "moved": "$59.0 into the place of $21.3"
+   },
+   {
+    "id": "q20",
+    "moved": "$56.2 into the place of $74.1"
+   },
+   {
+    "id": "q20",
+    "moved": "$74.1 into the place of $56.2"
+   },
+   {
+    "id": "q37",
+    "moved": "$208.7 into the place of $212.0"
+   },
+   {
+    "id": "q39",
+    "moved": "1% into the place of 1.0%"
+   },
+   {
+    "id": "q39",
+    "moved": "1.0% into the place of 1%"
+   },
+   {
+    "id": "q44",
+    "moved": "13.4% into the place of 11.5%"
+   },
+   {
+    "id": "q44",
+    "moved": "14.8% into the place of 11.5%"
+   },
+   {
+    "id": "q46",
+    "moved": "$4,114 into the place of $1,093"
+   },
+   {
+    "id": "q46",
+    "moved": "0.95 into the place of $1,093"
+   },
+   {
+    "id": "q46",
+    "moved": "2.39 into the place of $1,093"
+   },
+   {
+    "id": "q46",
+    "moved": "31 into the place of $1,093"
+   },
+   {
+    "id": "q46",
+    "moved": "4 into the place of $1,093"
+   },
+   {
+    "id": "q46",
+    "moved": "1 into the place of $1,093"
+   },
+   {
+    "id": "q46",
+    "moved": "2 into the place of $1,093"
+   },
+   {
+    "id": "q46",
+    "moved": "3 into the place of $1,093"
+   },
+   {
+    "id": "q46",
+    "moved": "$4,114 into the place of 4"
+   },
+   {
+    "id": "q46",
+    "moved": "$1,093 into the place of 4"
+   },
+   {
+    "id": "q46",
+    "moved": "0.95 into the place of 4"
+   },
+   {
+    "id": "q46",
+    "moved": "2.39 into the place of 4"
+   },
+   {
+    "id": "q46",
+    "moved": "31 into the place of 4"
+   },
+   {
+    "id": "q46",
+    "moved": "1 into the place of 4"
+   },
+   {
+    "id": "q46",
+    "moved": "2 into the place of 4"
+   },
+   {
+    "id": "q46",
+    "moved": "3 into the place of 4"
+   },
+   {
+    "id": "q46",
+    "moved": "$4,114 into the place of 1"
+   },
+   {
+    "id": "q46",
+    "moved": "$1,093 into the place of 1"
+   },
+   {
+    "id": "q46",
+    "moved": "0.95 into the place of 1"
+   },
+   {
+    "id": "q46",
+    "moved": "2.39 into the place of 1"
+   },
+   {
+    "id": "q46",
+    "moved": "31 into the place of 1"
+   },
+   {
+    "id": "q46",
+    "moved": "4 into the place of 1"
+   },
+   {
+    "id": "q46",
+    "moved": "2 into the place of 1"
+   },
+   {
+    "id": "q46",
+    "moved": "3 into the place of 1"
+   },
+   {
+    "id": "q46",
+    "moved": "$4,114 into the place of 2"
+   },
+   {
+    "id": "q46",
+    "moved": "$1,093 into the place of 2"
+   },
+   {
+    "id": "q46",
+    "moved": "0.95 into the place of 2"
+   },
+   {
+    "id": "q46",
+    "moved": "2.39 into the place of 2"
+   },
+   {
+    "id": "q46",
+    "moved": "31 into the place of 2"
+   },
+   {
+    "id": "q46",
+    "moved": "4 into the place of 2"
+   },
+   {
+    "id": "q46",
+    "moved": "1 into the place of 2"
+   },
+   {
+    "id": "q46",
+    "moved": "3 into the place of 2"
+   },
+   {
+    "id": "q46",
+    "moved": "$4,114 into the place of 3"
+   },
+   {
+    "id": "q46",
+    "moved": "$1,093 into the place of 3"
+   },
+   {
+    "id": "q46",
+    "moved": "0.95 into the place of 3"
+   },
+   {
+    "id": "q46",
+    "moved": "2.39 into the place of 3"
+   },
+   {
+    "id": "q46",
+    "moved": "31 into the place of 3"
+   },
+   {
+    "id": "q46",
+    "moved": "4 into the place of 3"
+   },
+   {
+    "id": "q46",
+    "moved": "1 into the place of 3"
+   },
+   {
+    "id": "q46",
+    "moved": "2 into the place of 3"
+   },
+   {
+    "id": "q49",
+    "moved": "1.6% into the place of 2.6 pp"
+   },
+   {
+    "id": "q49",
+    "moved": "1.0 pp into the place of 2.6 pp"
+   },
+   {
+    "id": "q49",
+    "moved": "1.6% into the place of 1.0 pp"
+   },
+   {
+    "id": "q49",
+    "moved": "2.6 pp into the place of 1.0 pp"
+   },
+   {
+    "id": "q50",
+    "moved": "12.8% into the place of 10.6%"
+   },
+   {
+    "id": "q50",
+    "moved": "$924.3 into the place of $749.7"
+   },
+   {
+    "id": "q50",
+    "moved": "$749.7 into the place of $924.3"
+   },
+   {
+    "id": "q50",
+    "moved": "$749.7 into the place of $858.3"
+   },
+   {
+    "id": "q50",
+    "moved": "$924.3 into the place of $858.3"
+   },
+   {
+    "id": "q50",
+    "moved": "$729.0 into the place of $858.3"
+   },
+   {
+    "id": "q50",
+    "moved": "2% into the place of 26.8%"
+   },
+   {
+    "id": "q50",
+    "moved": "10% into the place of 26.8%"
+   },
+   {
+    "id": "q50",
+    "moved": "12.8% into the place of 26.8%"
+   },
+   {
+    "id": "q50",
+    "moved": "10.6% into the place of 26.8%"
+   },
+   {
+    "id": "q50",
+    "moved": "12.7% into the place of 26.8%"
+   },
+   {
+    "id": "q51",
+    "moved": "21.9% into the place of 25.4%"
+   },
+   {
+    "id": "q51",
+    "moved": "25.4% into the place of 21.9%"
+   },
+   {
+    "id": "q51",
+    "moved": "12.8% into the place of 10.6%"
+   },
+   {
+    "id": "q51",
+    "moved": "$924.3 into the place of $749.7"
+   },
+   {
+    "id": "q51",
+    "moved": "$749.7 into the place of $924.3"
+   },
+   {
+    "id": "q51",
+    "moved": "$749.7 into the place of $858.3"
+   },
+   {
+    "id": "q51",
+    "moved": "$924.3 into the place of $858.3"
+   },
+   {
+    "id": "q51",
+    "moved": "$729.0 into the place of $858.3"
+   },
+   {
+    "id": "q51",
+    "moved": "25.4% into the place of 26.8%"
+   },
+   {
+    "id": "q51",
+    "moved": "21.9% into the place of 26.8%"
+   },
+   {
+    "id": "q51",
+    "moved": "12.8% into the place of 26.8%"
+   },
+   {
+    "id": "q51",
+    "moved": "10.6% into the place of 26.8%"
+   },
+   {
+    "id": "q51",
+    "moved": "12.7% into the place of 26.8%"
+   },
+   {
+    "id": "q52",
+    "moved": "35 into the place of $3.57"
+   },
+   {
+    "id": "q52",
+    "moved": "25 into the place of $3.57"
+   },
+   {
+    "id": "q52",
+    "moved": "$3.56 into the place of $3.57"
+   },
+   {
+    "id": "q52",
+    "moved": "35 into the place of $3.56"
+   },
+   {
+    "id": "q52",
+    "moved": "$3.57 into the place of $3.56"
+   },
+   {
+    "id": "q52",
+    "moved": "25 into the place of $3.56"
+   },
+   {
+    "id": "q52",
+    "moved": "12.8% into the place of 10.6%"
+   },
+   {
+    "id": "q52",
+    "moved": "$924.3 into the place of $749.7"
+   },
+   {
+    "id": "q52",
+    "moved": "$749.7 into the place of $924.3"
+   },
+   {
+    "id": "q52",
+    "moved": "35 into the place of $858.3"
+   },
+   {
+    "id": "q52",
+    "moved": "$3.57 into the place of $858.3"
+   },
+   {
+    "id": "q52",
+    "moved": "25 into the place of $858.3"
+   },
+   {
+    "id": "q52",
+    "moved": "$3.56 into the place of $858.3"
+   },
+   {
+    "id": "q52",
+    "moved": "$749.7 into the place of $858.3"
+   },
+   {
+    "id": "q52",
+    "moved": "$924.3 into the place of $858.3"
+   },
+   {
+    "id": "q52",
+    "moved": "$729.0 into the place of $858.3"
+   },
+   {
+    "id": "q52",
+    "moved": "12.8% into the place of 26.8%"
+   },
+   {
+    "id": "q52",
+    "moved": "10.6% into the place of 26.8%"
+   },
+   {
+    "id": "q52",
+    "moved": "12.7% into the place of 26.8%"
+   },
+   {
+    "id": "q58",
+    "moved": "6% into the place of 2%"
+   },
+   {
+    "id": "q58",
+    "moved": "2% into the place of 6%"
+   }
+  ]
+ },
+ "offline_swaps_test": {
+  "swaps": 260,
+  "caught": 142,
+  "catch_rate": 0.5462,
+  "escaped": [
+   {
+    "id": "q04",
+    "moved": "$5.7 into the place of $3.8"
+   },
+   {
+    "id": "q04",
+    "moved": "$3.8 into the place of $5.7"
+   },
+   {
+    "id": "q04",
+    "moved": "$25.3 into the place of $348.3"
+   },
+   {
+    "id": "q04",
+    "moved": "$348.3 into the place of $25.3"
+   },
+   {
+    "id": "q10",
+    "moved": "14% into the place of 5%"
+   },
+   {
+    "id": "q10",
+    "moved": "2 into the place of 1"
+   },
+   {
+    "id": "q10",
+    "moved": "3 into the place of 1"
+   },
+   {
+    "id": "q10",
+    "moved": "1 into the place of 2"
+   },
+   {
+    "id": "q10",
+    "moved": "3 into the place of 2"
+   },
+   {
+    "id": "q10",
+    "moved": "1 into the place of 3"
+   },
+   {
+    "id": "q10",
+    "moved": "2 into the place of 3"
+   },
+   {
+    "id": "q12",
+    "moved": "27.6 into the place of 1.9"
+   },
+   {
+    "id": "q12",
+    "moved": "1.3 into the place of 1.9"
+   },
+   {
+    "id": "q12",
+    "moved": "2.3 into the place of 1.9"
+   },
+   {
+    "id": "q12",
+    "moved": "85% into the place of 84.6 %"
+   },
+   {
+    "id": "q12",
+    "moved": "2007 % into the place of 84.6 %"
+   },
+   {
+    "id": "q12",
+    "moved": "85.1 % into the place of 84.6 %"
+   },
+   {
+    "id": "q12",
+    "moved": "15.4 % into the place of 84.6 %"
+   },
+   {
+    "id": "q12",
+    "moved": "14.9 % into the place of 84.6 %"
+   },
+   {
+    "id": "q12",
+    "moved": "85% into the place of 85.1 %"
+   },
+   {
+    "id": "q12",
+    "moved": "2007 % into the place of 85.1 %"
+   },
+   {
+    "id": "q12",
+    "moved": "84.6 % into the place of 85.1 %"
+   },
+   {
+    "id": "q12",
+    "moved": "15.4 % into the place of 85.1 %"
+   },
+   {
+    "id": "q12",
+    "moved": "14.9 % into the place of 85.1 %"
+   },
+   {
+    "id": "q12",
+    "moved": "1.9 into the place of 1.3"
+   },
+   {
+    "id": "q12",
+    "moved": "27.6 into the place of 1.3"
+   },
+   {
+    "id": "q12",
+    "moved": "2.3 into the place of 1.3"
+   },
+   {
+    "id": "q12",
+    "moved": "85% into the place of 14.9 %"
+   },
+   {
+    "id": "q12",
+    "moved": "2007 % into the place of 14.9 %"
+   },
+   {
+    "id": "q12",
+    "moved": "84.6 % into the place of 14.9 %"
+   },
+   {
+    "id": "q12",
+    "moved": "85.1 % into the place of 14.9 %"
+   },
+   {
+    "id": "q12",
+    "moved": "15.4 % into the place of 14.9 %"
+   },
+   {
+    "id": "q12",
+    "moved": "1.9 into the place of 2.3"
+   },
+   {
+    "id": "q12",
+    "moved": "27.6 into the place of 2.3"
+   },
+   {
+    "id": "q12",
+    "moved": "1.3 into the place of 2.3"
+   },
+   {
+    "id": "q29",
+    "moved": "100 into the place of 4"
+   },
+   {
+    "id": "q33",
+    "moved": "$264 into the place of $219"
+   },
+   {
+    "id": "q33",
+    "moved": "$264 into the place of $219"
+   },
+   {
+    "id": "q33",
+    "moved": "$264 into the place of $219"
+   },
+   {
+    "id": "q33",
+    "moved": "$264 into the place of $219"
+   },
+   {
+    "id": "q34",
+    "moved": "8 into the place of 2"
+   },
+   {
+    "id": "q34",
+    "moved": "8 into the place of 2"
+   },
+   {
+    "id": "q42",
+    "moved": "5% into the place of 9%"
+   },
+   {
+    "id": "q42",
+    "moved": "9% into the place of 5%"
+   },
+   {
+    "id": "q43",
+    "moved": "4 into the place of 1"
+   },
+   {
+    "id": "q43",
+    "moved": "7 into the place of 1"
+   },
+   {
+    "id": "q43",
+    "moved": "4 into the place of 1"
+   },
+   {
+    "id": "q43",
+    "moved": "7 into the place of 1"
+   },
+   {
+    "id": "q43",
+    "moved": "6% into the place of 3%"
+   },
+   {
+    "id": "q43",
+    "moved": "9% into the place of 3%"
+   },
+   {
+    "id": "q43",
+    "moved": "6% into the place of 3%"
+   },
+   {
+    "id": "q43",
+    "moved": "9% into the place of 3%"
+   },
+   {
+    "id": "q43",
+    "moved": "1 into the place of 4"
+   },
+   {
+    "id": "q43",
+    "moved": "7 into the place of 4"
+   },
+   {
+    "id": "q43",
+    "moved": "1 into the place of 4"
+   },
+   {
+    "id": "q43",
+    "moved": "7 into the place of 4"
+   },
+   {
+    "id": "q43",
+    "moved": "3% into the place of 6%"
+   },
+   {
+    "id": "q43",
+    "moved": "9% into the place of 6%"
+   },
+   {
+    "id": "q43",
+    "moved": "3% into the place of 6%"
+   },
+   {
+    "id": "q43",
+    "moved": "9% into the place of 6%"
+   },
+   {
+    "id": "q43",
+    "moved": "1 into the place of 7"
+   },
+   {
+    "id": "q43",
+    "moved": "4 into the place of 7"
+   },
+   {
+    "id": "q43",
+    "moved": "1 into the place of 7"
+   },
+   {
+    "id": "q43",
+    "moved": "4 into the place of 7"
+   },
+   {
+    "id": "q43",
+    "moved": "3% into the place of 9%"
+   },
+   {
+    "id": "q43",
+    "moved": "6% into the place of 9%"
+   },
+   {
+    "id": "q43",
+    "moved": "3% into the place of 9%"
+   },
+   {
+    "id": "q43",
+    "moved": "6% into the place of 9%"
+   },
+   {
+    "id": "q43",
+    "moved": "4 into the place of 1"
+   },
+   {
+    "id": "q43",
+    "moved": "7 into the place of 1"
+   },
+   {
+    "id": "q43",
+    "moved": "4 into the place of 1"
+   },
+   {
+    "id": "q43",
+    "moved": "7 into the place of 1"
+   },
+   {
+    "id": "q43",
+    "moved": "6% into the place of 3%"
+   },
+   {
+    "id": "q43",
+    "moved": "9% into the place of 3%"
+   },
+   {
+    "id": "q43",
+    "moved": "6% into the place of 3%"
+   },
+   {
+    "id": "q43",
+    "moved": "9% into the place of 3%"
+   },
+   {
+    "id": "q43",
+    "moved": "1 into the place of 4"
+   },
+   {
+    "id": "q43",
+    "moved": "7 into the place of 4"
+   },
+   {
+    "id": "q43",
+    "moved": "1 into the place of 4"
+   },
+   {
+    "id": "q43",
+    "moved": "7 into the place of 4"
+   },
+   {
+    "id": "q43",
+    "moved": "3% into the place of 6%"
+   },
+   {
+    "id": "q43",
+    "moved": "9% into the place of 6%"
+   },
+   {
+    "id": "q43",
+    "moved": "3% into the place of 6%"
+   },
+   {
+    "id": "q43",
+    "moved": "9% into the place of 6%"
+   },
+   {
+    "id": "q43",
+    "moved": "1 into the place of 7"
+   },
+   {
+    "id": "q43",
+    "moved": "4 into the place of 7"
+   },
+   {
+    "id": "q43",
+    "moved": "1 into the place of 7"
+   },
+   {
+    "id": "q43",
+    "moved": "4 into the place of 7"
+   },
+   {
+    "id": "q43",
+    "moved": "3% into the place of 9%"
+   },
+   {
+    "id": "q43",
+    "moved": "6% into the place of 9%"
+   },
+   {
+    "id": "q43",
+    "moved": "3% into the place of 9%"
+   },
+   {
+    "id": "q43",
+    "moved": "6% into the place of 9%"
+   },
+   {
+    "id": "q47",
+    "moved": "3.2% into the place of 6.5 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "3.3 pp into the place of 6.5 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "3.8% into the place of 6.5 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "4.5 pp into the place of 6.5 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "0.7 pp into the place of 6.5 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "3.2% into the place of 3.3 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "6.5 pp into the place of 3.3 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "3.8% into the place of 3.3 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "4.5 pp into the place of 3.3 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "0.7 pp into the place of 3.3 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "3.2% into the place of 4.5 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "6.5 pp into the place of 4.5 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "3.3 pp into the place of 4.5 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "3.8% into the place of 4.5 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "0.7 pp into the place of 4.5 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "3.2% into the place of 0.7 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "6.5 pp into the place of 0.7 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "3.3 pp into the place of 0.7 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "3.8% into the place of 0.7 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "4.5 pp into the place of 0.7 pp"
+   },
+   {
+    "id": "q53",
+    "moved": "11% into the place of 1%"
+   },
+   {
+    "id": "q53",
+    "moved": "3% into the place of 1%"
+   },
+   {
+    "id": "q60",
+    "moved": "27.6 into the place of 1.9"
+   },
+   {
+    "id": "q60",
+    "moved": "2.6 into the place of 1.9"
+   },
+   {
+    "id": "q60",
+    "moved": "1.9 into the place of 2.6"
+   },
+   {
+    "id": "q60",
+    "moved": "27.6 into the place of 2.6"
+   }
+  ]
+ },
+ "live_dev_released_rejected": 0,
+ "live_dev_withheld": [
+  {
+   "id": "q21",
+   "has_gold_numbers": true,
+   "passes_now": true,
+   "problems_now": []
+  },
+  {
+   "id": "q51",
+   "has_gold_numbers": true,
+   "passes_now": true,
+   "problems_now": []
+  },
+  {
+   "id": "q54",
+   "has_gold_numbers": true,
+   "passes_now": true,
+   "problems_now": []
+  }
+ ],
+ "live_dev_mutation_seed7": {
+  "mutations": 69,
+  "caught": 69,
+  "catch_rate": 1.0,
+  "originals_passing": 26,
+  "released_answers": 26
+ },
+ "live_dev_swaps": {
+  "swaps": 84,
+  "caught": 60,
+  "catch_rate": 0.7143,
+  "escaped": [
+   {
+    "id": "q16",
+    "moved": "7% into the place of 19%"
+   },
+   {
+    "id": "q16",
+    "moved": "19% into the place of 7%"
+   },
+   {
+    "id": "q17",
+    "moved": "$987 into the place of $1.44"
+   },
+   {
+    "id": "q19",
+    "moved": "$21.3 into the place of $59.0"
+   },
+   {
+    "id": "q19",
+    "moved": "$59.0 into the place of $21.3"
+   },
+   {
+    "id": "q37",
+    "moved": "$61.5 into the place of $10.3"
+   },
+   {
+    "id": "q37",
+    "moved": "31 into the place of $11.5"
+   },
+   {
+    "id": "q37",
+    "moved": "$57.4 into the place of $11.5"
+   },
+   {
+    "id": "q37",
+    "moved": "$10.3 into the place of $11.5"
+   },
+   {
+    "id": "q37",
+    "moved": "31 into the place of $11.5"
+   },
+   {
+    "id": "q37",
+    "moved": "$61.5 into the place of $11.5"
+   },
+   {
+    "id": "q38",
+    "moved": "2% into the place of 7.0%"
+   },
+   {
+    "id": "q38",
+    "moved": "1% into the place of 7.0%"
+   },
+   {
+    "id": "q44",
+    "moved": "13.4% into the place of 11.5%"
+   },
+   {
+    "id": "q46",
+    "moved": "$4,114 into the place of $1,093"
+   },
+   {
+    "id": "q49",
+    "moved": "1.6% into the place of 2.6 pp"
+   },
+   {
+    "id": "q49",
+    "moved": "1.0 pp into the place of 2.6 pp"
+   },
+   {
+    "id": "q49",
+    "moved": "1.0 pp into the place of 2.6 pp"
+   },
+   {
+    "id": "q49",
+    "moved": "1.6% into the place of 1.0 pp"
+   },
+   {
+    "id": "q49",
+    "moved": "2.6 pp into the place of 1.0 pp"
+   },
+   {
+    "id": "q49",
+    "moved": "1.6% into the place of 1.0 pp"
+   },
+   {
+    "id": "q49",
+    "moved": "2.6 pp into the place of 1.0 pp"
+   },
+   {
+    "id": "q52",
+    "moved": "35 into the place of $3.57"
+   },
+   {
+    "id": "q52",
+    "moved": "$3.57 into the place of 35"
+   }
+  ]
+ },
+ "live_test_released_rejected": 0,
+ "live_test_withheld": [
+  {
+   "id": "q12",
+   "has_gold_numbers": false,
+   "passes_now": false,
+   "problems_now": [
+    "number-in-wrong-claim:26.3"
+   ]
+  },
+  {
+   "id": "q34",
+   "has_gold_numbers": false,
+   "passes_now": true,
+   "problems_now": []
+  },
+  {
+   "id": "q35",
+   "has_gold_numbers": true,
+   "passes_now": false,
+   "problems_now": [
+    "number-in-wrong-claim:31,57.4"
+   ]
+  },
+  {
+   "id": "q48",
+   "has_gold_numbers": false,
+   "passes_now": false,
+   "problems_now": [
+    "number-in-wrong-claim:1437"
+   ]
+  }
+ ],
+ "live_test_mutation_seed13": {
+  "mutations": 63,
+  "caught": 63,
+  "catch_rate": 1.0,
+  "originals_passing": 22,
+  "released_answers": 22
+ },
+ "live_test_swaps": {
+  "swaps": 38,
+  "caught": 30,
+  "catch_rate": 0.7895,
+  "escaped": [
+   {
+    "id": "q29",
+    "moved": "$715 into the place of $900"
+   },
+   {
+    "id": "q29",
+    "moved": "$900 into the place of $715"
+   },
+   {
+    "id": "q33",
+    "moved": "$264 into the place of $219"
+   },
+   {
+    "id": "q33",
+    "moved": "$219 into the place of $264"
+   },
+   {
+    "id": "q47",
+    "moved": "3.2% into the place of 6.5 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "3.3 pp into the place of 6.5 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "3.2% into the place of 3.3 pp"
+   },
+   {
+    "id": "q47",
+    "moved": "6.5 pp into the place of 3.3 pp"
+   }
+  ]
+ }
+}

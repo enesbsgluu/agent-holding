@@ -187,3 +187,35 @@ def test_figure_moved_to_another_claim_is_blocked():
 ])
 def test_correct_paraphrases_still_pass(answer):
     assert check_answer(answer, ["c#0"], {"c#0": _chunk(SRC)}).ok
+
+
+def test_years_are_not_figures_but_year_like_figures_are():
+    from agent_holding.security.output_guard import bare_years
+    assert bare_years("For fiscal 2010, sales rose; in 2009 they fell.") == {"2010", "2009"}
+    assert bare_years("Spirits sales fell $1948 million and 1948% is not a year.") == set()
+    src = "Spirits net sales decreased $194.8 million in 2010."
+    assert check_answer("In 2010, spirits net sales decreased $194.8 million.", ["c#0"], {"c#0": _chunk(src)}).ok
+    shifted = check_answer("In 2010, spirits net sales decreased $1948 million.", ["c#0"], {"c#0": _chunk(src)})
+    assert not shifted.ok and "ungrounded-number:1948" in shifted.problems
+
+
+@pytest.mark.parametrize("src,answer", [
+    # a year between the noun and its figure is part of the sentence
+    ("Gross corn costs per ton for 2010 declined approximately 11 percent from 2009.",
+     "Gross corn cost per ton declined approximately 11 percent in 2010."),
+    # figures listed together share the list's context ("respectively")
+    ("The team grew net income attributable to the company and underlying net income 25.4% and 21.9%, respectively, in 2010.",
+     "In 2010 the team grew net income by 25.4% and underlying net income by 21.9%."),
+    # unit words are not evidence for another figure's slot
+    ("Shares were repurchased under a $15 billion PepsiCo authorization. Dividends and repurchases returned $8.0 billion of operating cash flow.",
+     "PepsiCo returned $8.0 billion of operating cash flow to shareholders."),
+])
+def test_paraphrases_from_the_live_run_pass(src, answer):
+    assert check_answer(answer, ["c#0"], {"c#0": _chunk(src)}).ok
+
+
+def test_figure_attached_to_another_figure_keeps_its_claim():
+    src = "Net sales decreased $28.5 million, or 3%, in fiscal 2011 because of a 9% decline in overall volumes."
+    assert check_answer("Net sales decreased $28.5 million or 3% because of a 9% volume decline.", ["c#0"], {"c#0": _chunk(src)}).ok
+    swapped = check_answer("Net sales decreased $28.5 million or 9% because of a 3% volume decline.", ["c#0"], {"c#0": _chunk(src)})
+    assert not swapped.ok and any(p.startswith("number-in-wrong-claim") for p in swapped.problems)

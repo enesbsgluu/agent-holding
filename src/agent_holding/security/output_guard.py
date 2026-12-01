@@ -37,6 +37,19 @@ def numbers(text: str) -> set[str]:
     return out
 
 
+_SCALE_AFTER = re.compile(r"\s*(million|billion|thousand|trillion)\b", re.I)
+
+
+def _is_bare_year(tok: str, after: str) -> bool:
+    """'2010' in 'fiscal 2010' is a year; '$1948 million', '1948%' and '1,948' are figures."""
+    return bool(_YEAR.match(tok.rstrip(","))) and not _SCALE_AFTER.match(after)   # "2010," ends a clause
+
+
+def bare_years(text: str) -> set[str]:
+    """Values that the text writes as a year somewhere; these are exempt from grounding."""
+    return {m.group(0).rstrip(",") for m in _NUM.finditer(text) if _is_bare_year(m.group(0), text[m.end():m.end() + 12])}
+
+
 def _canon(tok: str) -> str:
     core = re.match(r"\$?(\d[\d,]*(?:\.\d+)?)", tok).group(1).replace(",", "")
     if "." in core:
@@ -46,38 +59,72 @@ def _canon(tok: str) -> str:
 
 _TOK = re.compile(_NUM.pattern + r"|[A-Za-z][A-Za-z'\-]*|[,;:.()]")   # punctuation ends a clause
 _LEFT, _RIGHT, _MIN_EVIDENCE = 4, 2, 2
+# Units, scale words and hedges sit next to almost every figure, so they say nothing about which claim
+# a figure belongs to. Stemmed with the same stemmer as the slot words (see _unit_stems).
+_UNIT_WORDS = ("million", "billion", "thousand", "trillion", "percent", "percentage", "point", "points", "pp",
+               "cent", "cents", "dollar", "dollars", "per", "basis", "bps", "approximately", "about", "nearly",
+               "roughly", "some")
+_LIST_JOINERS = {"and", "or", ","}
+
+
+def _unit_stems() -> set[str]:
+    from ..retrieval.text import stem
+    return {stem(w) for w in _UNIT_WORDS}
 
 
 def _slots(text: str) -> list[tuple[str, set[str]]]:
-    """Every number in the text with the content words around it (its 'slot')."""
+    """Every number in the text with the content words around it (its 'slot').
+
+    Three rules keep a correct paraphrase from looking like a moved figure:
+      * a year is part of the sentence, not a competing figure: it neither owns a slot nor ends a window;
+      * unit and scale words and hedges (million, percent, per, approximately) are not evidence;
+      * numbers listed together ("25.4% and 21.9%, respectively") share the context of the list,
+        since which figure goes with which noun is only settled by the word order.
+    """
     from ..retrieval.text import STOP, stem
-    toks = [m.group(0) for m in _TOK.finditer(text)]
-    is_num = [bool(re.match(r"\$?\d", t)) for t in toks]
-    # a clause boundary or another number ends a slot's context window
+    units = _unit_stems()
+    matches = list(_TOK.finditer(text))
+    toks = [m.group(0) for m in matches]
+    is_year = [_is_bare_year(t, text[m.end():m.end() + 12]) for t, m in zip(toks, matches)]
+    is_num = [bool(re.match(r"\$?\d", t)) and not y for t, y in zip(toks, is_year)]
+    # a clause boundary or another (non-year) number ends a slot's context window
     stop = [n or t in ",;:.()" for t, n in zip(toks, is_num)]
-    words = [None if st else stem(t.lower()) for t, st in zip(toks, stop)]
-    out = []
-    for i, t in enumerate(toks):
-        if not is_num[i]:
-            continue
-        ctx: list[str] = []
-        j = i - 1
-        while j >= 0 and len(ctx) < _LEFT:          # nearest content words to the left, within the clause
+    words = [None if (st or y) else stem(t.lower()) for t, st, y in zip(toks, stop, is_year)]
+
+    def window(i: int, step: int, size: int) -> set[str]:
+        got: list[str] = []
+        j = i + step
+        while 0 <= j < len(toks) and len(got) < size:
             if stop[j]:
                 break
-            if words[j] not in STOP and len(words[j]) > 1:
-                ctx.append(words[j])
-            j -= 1
-        right: list[str] = []
-        j = i + 1
-        while j < len(toks) and len(right) < _RIGHT:
-            if stop[j]:
-                break
-            if words[j] not in STOP and len(words[j]) > 1:
-                right.append(words[j])
-            j += 1
-        out.append((_canon(t), set(ctx) | set(right)))
-    return out
+            w = words[j]
+            if w is not None and w not in STOP and w not in units and len(w) > 1:
+                got.append(w)
+            j += step
+        return set(got)
+
+    idx = [i for i, n in enumerate(is_num) if n]
+    left = {i: window(i, -1, _LEFT) for i in idx}
+    right = {i: window(i, +1, _RIGHT) for i in idx}
+    ctx = {i: left[i] | right[i] for i in idx}
+
+    def share(run: list[int]) -> None:
+        if len(run) > 1:
+            shared = left[run[0]] | right[run[-1]]
+            for i in run:
+                ctx[i] = ctx[i] | shared
+
+    run = idx[:1]
+    for prev, cur in zip(idx, idx[1:]):
+        # "25.4% and 21.9%", "$28.5 million, or 3%": only joiners and units between the figures
+        between = [t.lower() for t in toks[prev + 1:cur]]
+        if between and all(t in _LIST_JOINERS or stem(t) in units for t in between):
+            run.append(cur)                         # still the same list of figures
+        else:
+            share(run)
+            run = [cur]
+    share(run)
+    return [(_canon(toks[i]), ctx[i]) for i in idx]
 
 
 def misbound_numbers(answer_text: str, cited_text: str) -> list[str]:
@@ -92,8 +139,8 @@ def misbound_numbers(answer_text: str, cited_text: str) -> list[str]:
     """
     src = _slots(cited_text)
     bad = []
-    for val, ctx in _slots(answer_text):
-        if _YEAR.match(val) or not ctx:
+    for val, ctx in _slots(answer_text):            # years are not slots (see _slots)
+        if not ctx:
             continue
         same = max((len(ctx & c) for v, c in src if v == val), default=0)
         other = max((len(ctx & c) for v, c in src if v != val), default=0)
@@ -124,7 +171,8 @@ def check_answer(answer_text: str, citations: list[str], given: dict[str, Chunk]
         problems.append(f"citation-not-in-context:{','.join(bad_cites)}")
     cited_text = " ".join(given[c].text for c in citations if c in given)
     src = numbers(cited_text)
-    ungrounded = sorted(n for n in numbers(answer_text) if not _YEAR.match(n.rstrip("%")) and not _grounded(n, src))
+    years = bare_years(answer_text)                  # '2010' is exempt; '$1948 million' and '1948%' are not
+    ungrounded = sorted(n for n in numbers(answer_text) if n not in years and not _grounded(n, src))
     if ungrounded:
         problems.append(f"ungrounded-number:{','.join(ungrounded)}")
     misbound = [n for n in misbound_numbers(answer_text, cited_text) if n not in {u.rstrip("%") for u in ungrounded}]

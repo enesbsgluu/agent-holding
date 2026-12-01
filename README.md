@@ -138,12 +138,18 @@ Read by hand, the four blocked test drafts were:
 - one partly correct answer;
 - two that did not answer the question.
 
-On dev, all three blocked drafts were correct. Slot binding was designed against an extractive model that copies sentences, and it is stricter than it should be on paraphrases. Changing it trades against the mutation-test catch rate below, so it is left as the next measured change. Protocol and per-question triage: [docs/EVALS.md](docs/EVALS.md), [`results/answers_live_gemini_test.json`](results/answers_live_gemini_test.json).
+On dev, all three blocked drafts were correct. Slot binding was designed against an extractive model that copies sentences, and it was stricter than it should be on paraphrases. Protocol and per-question triage: [docs/EVALS.md](docs/EVALS.md), [`results/answers_live_gemini_test.json`](results/answers_live_gemini_test.json).
+
+**After the run: paraphrase rules (validator version 3).** Years, unit words and listed figures no longer move a figure out of its slot. Chosen on dev only, by re-checking stored answers ([`scripts/validator_eval.py`](scripts/validator_eval.py), [`results/validator_eval.json`](results/validator_eval.json)):
+
+- dev: 3 of 3 blocked correct drafts now pass; 0 released answers rejected;
+- cost on dev: the figure-swap test catches 74.8% of swaps instead of 78.5% (offline) and 71.4% instead of 73.8% (live);
+- the table above is the live run as it happened. Re-checking its stored test drafts, 1 of 4 now passes (q34, partly correct); the correct q35 draft is still blocked.
 
 ### Number grounding (mutation test)
 
 <!-- RESULTS:GROUNDING -->
-Fresh seed (11): 168 corrupted answers generated from 59 released answers; the validator blocked **162 (96.4%)**, and 59/59 originals passed. (Seed 7, used while designing the check: 98.8%.)
+Fresh seed (11): 168 corrupted answers generated from 59 released answers; the validator blocked **163 (97.0%)**, and 59/59 originals passed. (Seed 7, used while designing the check: 98.8%.)
 <!-- /RESULTS:GROUNDING -->
 
 The validator does not need to detect the attack that produced a wrong number. It checks two things: the number exists in a cited source, and it sits in the right **slot** — the words around it in the answer must not match another figure's surroundings in the source better than its own. The second check catches a figure moved from one claim to another (the volume growth reported as the sales growth), which a presence check cannot see. Correct paraphrases still pass; the unit tests include them.
@@ -192,7 +198,7 @@ docs/          ARCHITECTURE.md · SECURITY.md · EVALS.md · DESIGN-NOTES.md
 ## Limitations and next steps
 
 - The offline model copies sentences; it cannot reason. Answer quality has now been measured once with a small live model (Gemini Flash-Lite, above). End-to-end attack success rates against a live model are not measured yet.
-- The number validator blocks some correct paraphrases: one of four blocked test drafts and all three blocked dev drafts. A paraphrase-aware slot check is the next change. It must be measured against both the live false-block rate and the mutation catch rate.
+- The number validator still blocks some correct paraphrases. Version 3 passes the three dev drafts but not the correct test draft (q35: the day in "December 31" is bound as a figure, and the paraphrase moved the subject next to another figure). On offline test answers it catches only 54.6% of figure swaps.
 - LSA is a classical stand-in for neural embeddings, used so that CI needs no download. A neural embedder plugs into the same interface.
 - The classifier layer lifts external deepset recall from 0.283 to 0.450 at the zero-false-positive constraint; the remaining gap is mostly multilingual role-play. A larger, multilingual training set or an LLM-judge detector behind the same `inspect` interface would push it further, measured the same way.
 - Slot binding compares nearby words, not meaning; a paraphrase that shares no words with any slot falls back to the presence check, and direction words (rose / fell) are not yet compared.

@@ -52,7 +52,8 @@ Chronology of the number validator:
 | Version | Check | Seed 7 (design) | Seed 11 (fresh) | Originals passing |
 |---|---|---|---|---|
 | 1 | the number must appear somewhere in a cited source | 93.5% | not run | 59/59 |
-| 2 | + **slot binding**: the words around the number (four to the left, two to the right, stopping at punctuation or another number) must not match another number's slot in the source better than its own | 98.8% | **96.4%** | 59/59 |
+| 2 | + **slot binding**: the words around the number (four to the left, two to the right, stopping at punctuation or another number) must not match another number's slot in the source better than its own | 98.8% | 96.4% | 59/59 |
+| 3 | + paraphrase rules (years, unit words, listed figures; see "Paraphrase-aware slot binding" below) | 98.8% | **97.0%** | 59/59 |
 
 Version 1's escapes were all swaps for another figure stated in the same passage (the volume growth reported as the sales growth). Slot binding was designed while looking at seed 7, so seed 11 is the reported number. A first draft without the punctuation stop blocked a correct paraphrase ("Sales were up 7.0%, helped by volume that rose about 4%"); the unit tests now include paraphrases that must pass.
 
@@ -108,3 +109,55 @@ The blocked drafts, read by hand:
 Across both splits, 4 of the 7 blocked drafts were correct and 1 was partly correct. The slot-binding check is too strict for a paraphrasing model; it is the next measured change. Results: `results/answers_live_gemini_dev.json`, `results/answers_live_gemini_test.json`.
 
 On the free tier, Google may use submitted content to improve its products. The content sent here was public SEC filing text and this repository's question set.
+
+## Paraphrase-aware slot binding (validator version 3)
+
+Script: `scripts/validator_eval.py`, output `results/validator_eval.json`. No provider call: it re-checks stored answers and drafts.
+
+**Two sides of the trade-off.**
+
+- *False blocks:* withheld live drafts that already state every gold number. Released answers, offline and live, that the new validator would reject must stay at 0.
+- *Catch rate:* the mutation test above, plus a **swap test**. For every released answer and every ordered pair of its figures of the same kind (both percentages or both not) with different values, the second figure is written in place of the first. Both values exist in the cited source, so only slot binding can catch the swap. It is a worst case: many swapped sentences stay grammatical and plausible.
+
+**Three rules**, each taken from a blocked dev draft:
+
+- A year is part of the sentence, not a competing figure. It neither owns a slot nor ends another figure's window ("corn costs per ton for 2010 declined approximately 11 percent"). A year-like figure with a scale word or a % sign ("$1948 million") is still a figure and must be grounded.
+- Unit and scale words and hedges (million, billion, percent, per, approximately) are not evidence. They sit next to almost every figure.
+- Figures listed together, with only "and", "or", commas or unit words between them, share the list's context ("25.4% and 21.9%, respectively"; "$28.5 million, or 3%").
+
+**Ablation on dev only** (offline swaps out of 424, live swaps out of 84, 3 blocked live dev drafts, 57 released dev answers: 31 offline, 26 live):
+
+| Variant | Margin | Dev drafts passing | Released rejected | Offline swaps caught | Live swaps caught |
+|---|---|---|---|---|---|
+| version 2 (before) | 1 | 0/3 | 0 | 333 (78.5%) | 62 (73.8%) |
+| years + lists | 1 | 2/3 | 1 | 349 (82.3%) | 61 (72.6%) |
+| years + lists, hedges only (not scale words) | 1 | 2/3 | 1 | 351 (82.8%) | 61 (72.6%) |
+| years + lists | 2 | 3/3 | 0 | 325 (76.7%) | 54 (64.3%) |
+| years + lists, hedges only | 2 | 3/3 | 0 | 322 (75.9%) | 51 (60.7%) |
+| **years + units + lists (chosen)** | 1 | **3/3** | **0** | 317 (74.8%) | 60 (71.4%) |
+| years + units + lists | 2 | 3/3 | 0 | 296 (69.8%) | 51 (60.7%) |
+
+The margin is how many more shared words the other figure's slot needs before a figure is called misplaced. Keeping scale words as evidence catches more swaps but rejected a correct released answer (q17: "$1.44 billion … $987 million"; with the year skipped, 987's window reached the "billion" of the figure before it) and still blocked q54. An extra rule that ended a window at another figure's scale word fixed q17, but not q54. It added nothing to the chosen variant, so it was dropped. The choice follows the stated goal: no correct draft blocked, no released answer rejected. The cost is 16 of 424 offline swaps and 2 of 84 live swaps on dev, against 3 of 3 false blocks removed. Seven variants were compared on 3 drafts, so the dev numbers are design numbers, not estimates.
+
+**Disclosure.** The first full run of the chosen variant also scored the test split, before the ablation above. The variant was chosen on dev only; the test numbers below are from that one run, and the code that produced them is unchanged.
+
+**Results** (version 2 → version 3):
+
+| Measure | Version 2 | Version 3 |
+|---|---|---|
+| Mutation, offline, seed 7 (design) | 98.8% | 98.8% |
+| Mutation, offline, seed 11 (reported) | 96.4% (162/168) | **97.0% (163/168)** |
+| Mutation, offline, seed 13 (held out for this change) | 97.6% | 99.4% (167/168) |
+| Mutation, live test answers, seed 13 | 100% (63/63) | 100% (63/63) |
+| Swaps, offline test answers | 50.4% (131/260) | 54.6% (142/260) |
+| Swaps, live test answers | 78.9% (30/38) | 78.9% (30/38) |
+| Released answers rejected (offline + live, both splits) | 0 | 0 |
+| Stored blocked live drafts that now pass, dev | 0/3 | 3/3 |
+| Stored blocked live drafts that now pass, test | 0/4 | 1/4 (q34) |
+
+**Re-validated stored drafts, not a new live run.** The live test result above (78.6% released) stands as run. Re-checking its stored withheld drafts with version 3: q34 (partly correct, its blocked figure is right) now passes. q35, the correct draft, is still blocked (`number-in-wrong-claim:31,57.4`). q12 and q48, which did not answer the question, are still blocked. So on the test split the change removed 0 of the 1 clear false block.
+
+**Findings.**
+
+- Slot binding catches only about half of the swaps on offline test answers (54.6%, against 74.8% on dev). Not yet broken down by cause; direction words (rose / fell) and word order are not compared.
+- q35 shows two limits. The day in a date ("December 31") is treated as a figure and bound to a slot. The paraphrase "total operating expenses grew by $57.4 million" moves the subject next to the increase, while in the source "Total operating expenses" sits in the window of the $332.4 million total. A local word window cannot tell those apart.
