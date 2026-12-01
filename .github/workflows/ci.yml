@@ -25,3 +25,22 @@ jobs:
         run: holding verify-config
       - name: Evaluations with regression floors
         run: holding eval --gate
+
+  kalkan:
+    # static audit of the agent-facing files; findings go to the Security tab
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: enesbsgluu/kalkan@d468dff08c47363ad4915f7aab7edf76841db007 # main, 1 Dec 2026
+        with:
+          fail-on: high
+      - uses: github/codeql-action/upload-sarif@74c1aea9df7c0f02e9b7bfe4a8935abf2e5e3aa6 # v3
+        if: always()
+        with:
+          sarif_file: kalkan.sarif
+          category: kalkan
