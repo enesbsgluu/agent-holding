@@ -16,12 +16,23 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def _llm(live: bool):
-    if not live:
-        return None
-    from .llm.anthropic_provider import ClaudeLLM
+def make_llm(provider: str, model: str | None = None):
+    """A live provider behind the response cache. Claude needs the `live` extra; Gemini uses only the
+    standard library and reads GEMINI_API_KEY from the environment."""
     from .llm.cache import CachedLLM, ResponseCache
-    return CachedLLM(ClaudeLLM(), ResponseCache(ROOT / ".cache" / "llm"))
+    if provider == "gemini":
+        from .llm.gemini_provider import GeminiLLM
+        inner = GeminiLLM(model) if model else GeminiLLM()
+    elif provider == "claude":
+        from .llm.anthropic_provider import ClaudeLLM
+        inner = ClaudeLLM(model) if model else ClaudeLLM()
+    else:
+        raise ValueError(f"unknown provider {provider!r}")
+    return CachedLLM(inner, ResponseCache(ROOT / ".cache" / "llm"))
+
+
+def _llm(live: bool, provider: str = "claude"):
+    return make_llm(provider) if live else None
 
 
 def _retrieval_config():
@@ -34,15 +45,15 @@ def _retrieval_config():
     return ChunkConfig(max_chars=s.pop("chunk_chars")), RetrievalConfig(**s)
 
 
-def build_holding(live: bool = False, audit: Path | None = None):
+def build_holding(live: bool = False, audit: Path | None = None, provider: str = "claude", llm=None):
     from .ingest import load_chunks
     from .orchestrator import Holding
     cc, rc = _retrieval_config()
-    return Holding(chunks=load_chunks(cc), llm=_llm(live), retrieval=rc, audit_path=audit)
+    return Holding(chunks=load_chunks(cc), llm=llm or _llm(live, provider), retrieval=rc, audit_path=audit)
 
 
 def cmd_ask(a) -> int:
-    h = build_holding(a.live, Path(a.audit) if a.audit else None)
+    h = build_holding(a.live, Path(a.audit) if a.audit else None, provider=a.provider)
     r = h.ask(a.question, samples=a.samples)
     print(json.dumps({"status": r.status, "answer": r.answer, "citations": r.citations, "skill": r.skill,
                       "sub_queries": r.sub_queries, "quarantined": r.quarantined, "problems": r.problems,
@@ -100,7 +111,8 @@ def main(argv: list[str] | None = None) -> int:
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("ask")
     p.add_argument("question")
-    p.add_argument("--live", action="store_true", help="use Claude instead of the offline extractive model")
+    p.add_argument("--live", action="store_true", help="use a live model instead of the offline extractive model")
+    p.add_argument("--provider", choices=["claude", "gemini"], default="claude", help="live provider (default: claude)")
     p.add_argument("--samples", type=int, default=1, help="self-consistency samples (test-time compute)")
     p.add_argument("--publish", action="store_true", help="draft a GEO/AEO answer block (publishing is level C)")
     p.add_argument("--audit", help="append the audit trail to this JSONL file")

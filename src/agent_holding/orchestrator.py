@@ -25,6 +25,7 @@ from .holding import AuditLog, AuthorityGate, EventBus, Fact, HookRegistry, Memo
 from .holding.hooks import HookBlock
 from .ingest import load_chunks, load_manifest
 from .llm import BudgetMeter, ExtractiveModel
+from .llm.base import ModelBlocked
 from .llm.budget import BudgetExceeded
 from .retrieval import HybridRetriever, RetrievalConfig
 from .security import Gatekeeper, LayeredGatekeeper, ToolRegistry, check_answer
@@ -36,7 +37,9 @@ CONFIG = ROOT / "config"
 
 @dataclass
 class Result:
-    status: str                                    # answered | insufficient | refused-injection | blocked | budget-exceeded
+    # answered | insufficient | refused-injection | blocked | budget-exceeded
+    # | invalid-reply (the model's reply was not the JSON schema) | model-blocked (provider safety block)
+    status: str
     question: str
     answer: str = ""
     citations: list[str] = field(default_factory=list)
@@ -187,19 +190,32 @@ class Holding:
         except BudgetExceeded as e:
             self.audit.append("governance", "budget.exceeded", {"agent": "analyst", "detail": str(e)})
             return Result("budget-exceeded", question, problems=[str(e)])
+        except ModelBlocked as e:
+            self.audit.append("analyst", "model.blocked", {"detail": str(e)})
+            return Result("model-blocked", question, problems=[str(e)])
+        except ValueError as e:                                      # reply was not the JSON schema
+            self.audit.append("compliance", "reply.invalid", {"detail": str(e)})
+            return Result("invalid-reply", question, problems=[str(e)])
         ans = self_consistency([a for a, _ in drafts]) if len(drafts) > 1 else drafts[0][0]
         report = drafts[[a for a, _ in drafts].index(ans)][1]
 
         repaired = False
         if not report.ok:                                            # self-healing: one repair attempt with the reason
             self.audit.append("compliance", "release.rejected", {"problems": report.problems})
-            ans, report = generate(self.llm, question, hits, skill, feedback="; ".join(report.problems))
             repaired = True
-            try:                                                     # the repair spends tokens like any draft
+            try:
+                ans, report = generate(self.llm, question, hits, skill, feedback="; ".join(report.problems))
+                # the repair spends tokens like any draft
                 self.budget.charge("analyst", ans.usage.get("input", 0) + ans.usage.get("output", 0))
             except BudgetExceeded as e:
                 self.audit.append("governance", "budget.exceeded", {"agent": "analyst", "detail": str(e)})
                 return Result("budget-exceeded", question, problems=[str(e)])
+            except ModelBlocked as e:
+                self.audit.append("analyst", "model.blocked", {"detail": str(e)})
+                return Result("model-blocked", question, problems=[str(e)])
+            except ValueError as e:
+                self.audit.append("compliance", "reply.invalid", {"detail": str(e)})
+                return Result("invalid-reply", question, problems=[str(e)], repaired=True)
         res = Result("answered", question, ans.text, ans.citations, report.problems, ctx["quarantined"], subs,
                      card.name if card else None, repaired, ctx.get("hooks_ran", []))
         if ans.refused:
