@@ -71,8 +71,15 @@ jobs:
           for i in $(seq 1 30); do curl -sf http://localhost:16686/ >/dev/null && break; sleep 1; done
           docker compose run --rm holding ask "Compare Hershey and Campbell net sales in 2010"
           python3 scripts/check_jaeger.py http://localhost:16686 agent-holding
+      - name: Demo image (Render) serves a question
+        run: |
+          docker build -f deploy/render/Dockerfile -t agent-holding-demo .
+          docker run -d --name demo -e PORT=10000 -p 10000:10000 --memory=512m agent-holding-demo
+          for i in $(seq 1 60); do curl -sf http://localhost:10000/healthz && break; sleep 2; done
+          curl -sf -X POST http://localhost:10000/api/ask -H "Content-Type: application/json"             -d '{"question":"Why did Hershey net sales grow in 2010?","live":false}' | python3 -c "import json,sys; d=json.load(sys.stdin); print(d['status'], d['ms'], [s['name'] for s in d['spans']]); assert d['status']=='answered' and d['citations']"
+          docker stats --no-stream demo
       - if: always()
-        run: docker compose down -v
+        run: docker compose down -v; docker rm -f demo || true
 
   kalkan:
     # static audit of the agent-facing files; findings go to the Security tab

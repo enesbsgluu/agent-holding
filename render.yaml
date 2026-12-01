@@ -1,0 +1,15 @@
+# Render Blueprint for the public demo (free plan: sleeps after 15 minutes idle, wakes on the next request).
+services:
+  - type: web
+    name: agent-holding-demo
+    runtime: docker
+    plan: free
+    dockerfilePath: ./deploy/render/Dockerfile
+    dockerContext: .
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: GEMINI_API_KEY       # set in the dashboard or through the API; without it the demo answers offline
+        sync: false
+      - key: DEMO_LIVE_DAILY_CAP
+        value: "300"
