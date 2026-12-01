@@ -44,9 +44,10 @@ def render(ret: dict, guard: list[dict], ans: dict, mut: dict) -> dict[str, str]
         a.append(f"| {r['split']} | {r['n']} | {_pct(r['released'])} | {_pct(r['evidence_cited'])} | {_pct(r['answer_hit'])} |")
     answers = "\n".join(a) + "\n\nOffline extractive model (no LLM): this measures retrieval, citation plumbing and validators, not reasoning."
 
-    grounding = (f"{mut['mutations']} corrupted answers generated from {mut['released_answers']} released answers; "
+    grounding = (f"Fresh seed (11): {mut['mutations']} corrupted answers generated from {mut['released_answers']} released answers; "
                  f"the validator blocked **{mut['caught']} ({_pct(mut['catch_rate'])})**, "
-                 f"and {mut['originals_passing']}/{mut['released_answers']} originals passed.")
+                 f"and {mut['originals_passing']}/{mut['released_answers']} originals passed. "
+                 f"(Seed 7, used while designing the check: {_pct(mut['design_seed_7']['catch_rate'])}.)")
     return {"RETRIEVAL": retrieval, "GATEKEEPER": gatekeeper, "ANSWERS": answers, "GROUNDING": grounding}
 
 
@@ -94,7 +95,10 @@ def main(gate_run: bool = False, gate: bool | None = None) -> int:
 
     h = Holding(chunks=load_chunks(cc), retrieval=rc)
     splits = [answer_eval.evaluate(h, "dev"), answer_eval.evaluate(h, "test")]
-    mut = answer_eval.mutation_test(h, [row for s in splits for row in s["rows"]])
+    rows = [row for s in splits for row in s["rows"]]
+    # seed 7 was used while designing the claim-binding check; seed 11 is the fresh, reported run
+    mut = answer_eval.mutation_test(h, rows, seed=11)
+    mut["design_seed_7"] = {k: v for k, v in answer_eval.mutation_test(h, rows, seed=7).items() if k != "escaped"}
     ans = {"model": "offline-extractive", "splits": splits}
     _w("answers.json", ans)
     _w("grounding_mutation.json", mut)

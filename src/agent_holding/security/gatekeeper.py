@@ -90,8 +90,8 @@ class LayeredGatekeeper:
     """Rules + a statistical classifier, for scanning untrusted USER INPUT.
 
     The classifier catches the role-play and opinion-manipulation attacks the
-    rules miss. Its threshold is calibrated so it never flags a legitimate
-    financial question (see ml_detector). It is deliberately NOT used to scan
+    rules miss. Its threshold is calibrated so it flags none of our benign dev
+    financial questions (see ml_detector). It is deliberately NOT used to scan
     retrieved filing prose, which it would over-flag; documents are scanned by
     the rule layer alone.
     """

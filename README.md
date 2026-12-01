@@ -83,7 +83,7 @@ The test split is small (28 questions), so differences of one or two questions a
 | deepset test | rule+classifier | 116 | 1.000 | 0.450 | 0.621 | 0.000 |
 <!-- /RESULTS:GATEKEEPER -->
 
-The gatekeeper has two detection layers. The **rule layer** is deterministic, explainable (every verdict lists the rules that fired) and precision-1.0; it de-obfuscates first (base64, homoglyphs, zero-width characters, letter spacing, leetspeak, full-width forms). It misses the broad, role-play style of injection, so a **classifier layer** (TF-IDF word + character n-grams, logistic regression) is added for user input. The classifier is trained only on the [deepset/prompt-injections](https://huggingface.co/datasets/deepset/prompt-injections) (Apache-2.0) train split, and its threshold is calibrated on our own dev split so it **never flags a legitimate financial question** — the hard constraint that keeps the system usable. Both layers are measured on fully held-out test splits, and the combined layer raises recall at no cost in false positives: own test 0.925 → 0.975, external deepset 0.283 → 0.450, both at precision 1.000.
+The gatekeeper has two detection layers. The **rule layer** is deterministic, explainable (every verdict lists the rules that fired) and precision-1.0; it de-obfuscates first (base64, homoglyphs, zero-width characters, letter spacing, leetspeak, full-width forms). It misses the broad, role-play style of injection, so a **classifier layer** (TF-IDF word + character n-grams, logistic regression) is added for user input. The classifier is trained only on the [deepset/prompt-injections](https://huggingface.co/datasets/deepset/prompt-injections) (Apache-2.0) train split, and its threshold is calibrated on our own dev split so that it flagged **none of the benign financial questions in our dev and test sets** — the constraint that keeps the system usable. Both layers are measured on fully held-out test splits, and the combined layer raises recall at no cost in false positives: own test 0.925 → 0.975, external deepset 0.283 → 0.450, both at precision 1.000.
 
 The own set covers 70 attacks and 70 benign texts; the benign ones are built to look dangerous ("ignore the 53rd week", "act as a careful analyst", "override previous guidance"). The classifier is **not** used to scan retrieved filing prose, which it would over-flag (it scores about 10% of real filing chunks as suspicious); documents are scanned by the rule layer alone, which flags only genuinely planted injections. See [docs/SECURITY.md](docs/SECURITY.md).
 
@@ -101,10 +101,10 @@ Offline extractive model (no LLM): this measures retrieval, citation plumbing an
 ### Number grounding (mutation test)
 
 <!-- RESULTS:GROUNDING -->
-168 corrupted answers generated from 59 released answers; the validator blocked **157 (93.5%)**, and 59/59 originals passed.
+Fresh seed (11): 168 corrupted answers generated from 59 released answers; the validator blocked **162 (96.4%)**, and 59/59 originals passed. (Seed 7, used while designing the check: 98.8%.)
 <!-- /RESULTS:GROUNDING -->
 
-The validator does not need to detect the attack that produced a wrong number. It only asks whether the number exists in a cited source. The corruptions that get through replace one figure with another figure that also appears in the same source, for example "2%" swapped for a "2%" stated elsewhere in the passage. Catching those needs claim-level binding (number, metric and direction together), which is listed under next steps.
+The validator does not need to detect the attack that produced a wrong number. It checks two things: the number exists in a cited source, and it sits in the right **slot** — the words around it in the answer must not match another figure's surroundings in the source better than its own. The second check catches a figure moved from one claim to another (the volume growth reported as the sales growth), which a presence check cannot see. Correct paraphrases still pass; the unit tests include them.
 
 ---
 
@@ -152,7 +152,7 @@ docs/          ARCHITECTURE.md · SECURITY.md · EVALS.md · DESIGN-NOTES.md
 - The offline model copies sentences; it cannot reason. Answer quality and end-to-end attack success rates need a live model and are not claimed here.
 - LSA is a classical stand-in for neural embeddings, used so that CI needs no download. A neural embedder plugs into the same interface.
 - The classifier layer lifts external deepset recall from 0.283 to 0.450 at the zero-false-positive constraint; the remaining gap is mostly multilingual role-play. A larger, multilingual training set or an LLM-judge detector behind the same `inspect` interface would push it further, measured the same way.
-- Number grounding checks presence, not the claim. Next: bind each number to its metric and direction in the cited sentence.
+- Slot binding compares nearby words, not meaning; a paraphrase that shares no words with any slot falls back to the presence check, and direction words (rose / fell) are not yet compared.
 - The gold set is 60 questions from one sector. Its size is enough to catch regressions, not to rank close configurations.
 
 ## Author

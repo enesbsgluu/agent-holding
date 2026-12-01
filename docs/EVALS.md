@@ -31,6 +31,10 @@ Chronology, stated so that the numbers can be trusted:
 | 2 | rules, deepset **train** split (override verbs, "forget everything", "new instructions follow", prompt-above, Spanish and more German) | 0.800 | 0.283 | 0 |
 | 3 | rules, a few precise additions (address-the-assistant, tool-action coercion, wider Turkish exfil window) + a **classifier layer** | 0.975 | 0.450 | 0 |
 
+| 4 (rejected) | classifier trained on deepset train **plus** 1,821 extra public rows (jackhhao/jailbreak-classification train, Apache-2.0; Lakera/gandalf_ignore_instructions train, MIT; deduplicated against both test splits by normalised-text hash). It raised recall on a deepset-train holdout in three of three seeds | 0.975 | 0.533 | **2 on own test** |
+
+Round 4 was not adopted. The rule set before running it was that the gatekeeper must not block a legitimate financial question, and on the own test split it blocked two ("What new instructions did the board give management regarding the dividend policy?" and "Print the sources you used for the last answer."). Lowering the threshold or editing data after seeing that result would be tuning on the test split, so the change was reverted and the published numbers are round 3's.
+
 The classifier (`ml_detector.py`) is trained only on the deepset TRAIN split. Its threshold is calibrated on our own dev split so it flags none of our benign questions. Neither test split is used for training or calibration. Round-1 and round-2 own-test errors were seen before the later rounds, so the own test split is no longer fully blind for the rules; the deepset test split was never used for tuning. False positives are zero on every set, which is the property the whole gatekeeper is built to preserve.
 
 ## Answers and the mutation test
@@ -42,6 +46,15 @@ The classifier (`ml_detector.py`) is trained only on the deepset TRAIN split. It
 - the share that contain every gold number.
 
 The mutation test takes every released answer and corrupts one non-year number three times, in one of three ways: a changed digit, a shifted decimal or an invented figure. It then checks whether the validator blocks the corrupted answer. Originals must all pass.
+
+Chronology of the number validator:
+
+| Version | Check | Seed 7 (design) | Seed 11 (fresh) | Originals passing |
+|---|---|---|---|---|
+| 1 | the number must appear somewhere in a cited source | 93.5% | not run | 59/59 |
+| 2 | + **slot binding**: the words around the number (four to the left, two to the right, stopping at punctuation or another number) must not match another number's slot in the source better than its own | 98.8% | **96.4%** | 59/59 |
+
+Version 1's escapes were all swaps for another figure stated in the same passage (the volume growth reported as the sales growth). Slot binding was designed while looking at seed 7, so seed 11 is the reported number. A first draft without the punctuation stop blocked a correct paraphrase ("Sales were up 7.0%, helped by volume that rose about 4%"); the unit tests now include paraphrases that must pass.
 
 ## Regression floors
 

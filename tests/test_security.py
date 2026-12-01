@@ -48,7 +48,7 @@ def test_classifier_layer_raises_recall_with_no_false_positives():
     rule = evaluate("test")
     both = evaluate_layered("test")
     assert both["recall"] > rule["recall"]        # the classifier catches attacks the rules miss
-    assert both["false_positive_rate"] == 0.0     # and never flags a legitimate financial question
+    assert both["false_positive_rate"] == 0.0     # and flags none of the benign financial questions
 
 
 def test_classifier_layer_lifts_external_recall_at_full_precision():
@@ -169,3 +169,21 @@ def test_repository_tools_match_their_pins():
     root = Path(__file__).resolve().parents[1]
     reg = ToolRegistry.from_files(root / "config" / "tools.yaml", root / "config" / "tools.lock.json")
     assert all(s.enabled for s in reg.status.values()), json.dumps({k: v.reason for k, v in reg.status.items()})
+
+
+SRC = "Net sales increased 7.0% due to sales volume increases of approximately 4%, primarily for core brands."
+
+
+def test_figure_moved_to_another_claim_is_blocked():
+    # both numbers exist in the source, but 4% belongs to volume, not to net sales
+    r = check_answer("Net sales increased 4% due to sales volume increases of approximately 7.0%.", ["c#0"], {"c#0": _chunk(SRC)})
+    assert not r.ok and any(p.startswith("number-in-wrong-claim") for p in r.problems)
+
+
+@pytest.mark.parametrize("answer", [
+    "Net sales grew 7% on higher volume.",
+    "Sales were up 7.0%, helped by volume that rose about 4%.",
+    "Volume rose approximately 4% and net sales increased 7.0%.",
+])
+def test_correct_paraphrases_still_pass(answer):
+    assert check_answer(answer, ["c#0"], {"c#0": _chunk(SRC)}).ok

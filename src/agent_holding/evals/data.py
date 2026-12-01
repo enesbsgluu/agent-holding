@@ -20,7 +20,8 @@ def split_of(item_id: str) -> str:
 
 
 def load_jsonl(path: Path) -> list[dict]:
-    return [json.loads(ln) for ln in path.read_text(encoding="utf-8").splitlines() if ln.strip()]
+    # split on "\n" only: str.splitlines() would also break on U+2028 inside a JSON string
+    return [json.loads(ln) for ln in path.read_text(encoding="utf-8").split("\n") if ln.strip()]
 
 
 def qa(split: str | None = None) -> list[dict]:

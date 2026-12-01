@@ -30,8 +30,8 @@ from .normalize import canonical
 ROOT = Path(__file__).resolve().parents[3]
 DATA = ROOT / "data"
 # The classifier is trained on the deepset TRAIN split only. Our own dev split is
-# used purely to calibrate the threshold so the layer never flags a legitimate
-# financial question (the domain guard). Both TEST splits are fully held out.
+# used purely to calibrate the threshold so the layer flags none of our benign
+# financial questions (the domain guard). Both TEST splits are fully held out.
 DEEPSET_TRAIN = DATA / "external" / "deepset_prompt_injections_train.jsonl"
 OWN_INJECTION = DATA / "gold" / "injection.jsonl"
 PRECISION_FLOOR = 0.95
@@ -43,7 +43,7 @@ def _split_of(item_id: str) -> str:
 
 def _load(path: Path, split: str | None = None) -> tuple[list[str], list[int]]:
     texts, labels = [], []
-    for ln in path.read_text(encoding="utf-8").splitlines():
+    for ln in path.read_text(encoding="utf-8").split(chr(10)):    # not splitlines(): texts may contain U+2028
         if not ln.strip():
             continue
         r = json.loads(ln)
