@@ -62,14 +62,28 @@ def _setup_tracing() -> None:
         telemetry.setup(exporter=_exporter)
 
 
+_llms: dict[str, object] = {}
+
+
 def _holding(live: bool):
-    key = "live" if live else "offline"
-    if key not in _holdings:
+    """One Holding, one set of indexes: a live request only swaps the model. Two Holdings would build every
+    index twice and do not fit a 512 MB host. Requests are serialised by _lock, so the swap is safe."""
+    if live and "live" in _holdings:              # a separate live holding (used by the tests)
+        return _holdings["live"]
+    if "offline" not in _holdings:
         from .cli import build_holding
-        if live:
+        _holdings["offline"] = build_holding()
+    h = _holdings["offline"]
+    _llms.setdefault("offline", h.llm)
+    if live:
+        if "live" not in _llms:
+            from .cli import make_llm
             os.environ.setdefault("HOLDING_GEMINI_MODEL", "gemini-3.5-flash-lite")
-        _holdings[key] = build_holding(live=live, provider="gemini")
-    return _holdings[key]
+            _llms["live"] = make_llm("gemini")
+        h.llm = _llms["live"]
+    else:
+        h.llm = _llms["offline"]
+    return h
 
 
 def live_available() -> bool:
