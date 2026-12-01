@@ -146,6 +146,8 @@ On dev, all three blocked drafts were correct. Slot binding was designed against
 - cost on dev: the figure-swap test catches 74.8% of swaps instead of 78.5% (offline) and 71.4% instead of 73.8% (live);
 - the table above is the live run as it happened. Re-checking its stored test drafts, 1 of 4 now passes (q34, partly correct); the correct q35 draft is still blocked.
 
+A follow-up rule treats the day of a date ("December 31") as part of the date, which must itself appear in a cited source. It removed one of q35's two blocks at a cost of 2 offline and 2 live dev swaps, all from one answer ([EVALS](docs/EVALS.md#date-days-follow-up)).
+
 ### Number grounding (mutation test)
 
 <!-- RESULTS:GROUNDING -->
@@ -198,7 +200,7 @@ docs/          ARCHITECTURE.md · SECURITY.md · EVALS.md · DESIGN-NOTES.md
 ## Limitations and next steps
 
 - The offline model copies sentences; it cannot reason. Answer quality has now been measured once with a small live model (Gemini Flash-Lite, above). End-to-end attack success rates against a live model are not measured yet.
-- The number validator still blocks some correct paraphrases. Version 3 passes the three dev drafts but not the correct test draft (q35: the day in "December 31" is bound as a figure, and the paraphrase moved the subject next to another figure). On offline test answers it catches only 54.6% of figure swaps.
+- The number validator still blocks some correct paraphrases. Version 3 passes the three dev drafts but not the correct test draft (q35: the paraphrase moved the subject "total operating expenses" next to the increase, while the source puts it next to the totals; a local word window cannot tell a change from a level). On offline test answers it catches only 54.6% of figure swaps.
 - LSA is a classical stand-in for neural embeddings, used so that CI needs no download. A neural embedder plugs into the same interface.
 - The classifier layer lifts external deepset recall from 0.283 to 0.450 at the zero-false-positive constraint; the remaining gap is mostly multilingual role-play. A larger, multilingual training set or an LLM-judge detector behind the same `inspect` interface would push it further, measured the same way.
 - Slot binding compares nearby words, not meaning; a paraphrase that shares no words with any slot falls back to the presence check, and direction words (rose / fell) are not yet compared.

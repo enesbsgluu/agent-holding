@@ -23,8 +23,8 @@
  },
  "offline_swaps_dev": {
   "swaps": 424,
-  "caught": 317,
-  "catch_rate": 0.7476,
+  "caught": 315,
+  "catch_rate": 0.7429,
   "escaped": [
    {
     "id": "q06",
@@ -81,6 +81,14 @@
    {
     "id": "q37",
     "moved": "$208.7 into the place of $212.0"
+   },
+   {
+    "id": "q37",
+    "moved": "$3.3 into the place of 31"
+   },
+   {
+    "id": "q37",
+    "moved": "$3.3 into the place of 31"
    },
    {
     "id": "q39",
@@ -965,8 +973,8 @@
  },
  "live_dev_swaps": {
   "swaps": 84,
-  "caught": 60,
-  "catch_rate": 0.7143,
+  "caught": 58,
+  "catch_rate": 0.6905,
   "escaped": [
    {
     "id": "q16",
@@ -990,7 +998,15 @@
    },
    {
     "id": "q37",
+    "moved": "$61.5 into the place of 31"
+   },
+   {
+    "id": "q37",
     "moved": "$61.5 into the place of $10.3"
+   },
+   {
+    "id": "q37",
+    "moved": "$61.5 into the place of 31"
    },
    {
     "id": "q37",
@@ -1087,7 +1103,7 @@
    "has_gold_numbers": true,
    "passes_now": false,
    "problems_now": [
-    "number-in-wrong-claim:31,57.4"
+    "number-in-wrong-claim:57.4"
    ]
   },
   {

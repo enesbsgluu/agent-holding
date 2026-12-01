@@ -219,3 +219,15 @@ def test_figure_attached_to_another_figure_keeps_its_claim():
     assert check_answer("Net sales decreased $28.5 million or 3% because of a 9% volume decline.", ["c#0"], {"c#0": _chunk(src)}).ok
     swapped = check_answer("Net sales decreased $28.5 million or 9% because of a 3% volume decline.", ["c#0"], {"c#0": _chunk(src)})
     assert not swapped.ok and any(p.startswith("number-in-wrong-claim") for p in swapped.problems)
+
+
+def test_date_days_are_not_figures_but_dates_must_be_grounded():
+    from agent_holding.security.output_guard import dates
+    assert dates("for the year ended December 31, 2010 and Sept. 30; May had 5 stores") == {"dec 31", "sep 30"}
+    src = ("We estimate that gross sales for the year ended December 31, 2008 were reduced by approximately 2% "
+           "as a result of purchases made by our customers in advance of such price increases. "
+           "Net sales for the year ended December 31, 2008 increased 15.4%.")
+    ok = "Gross sales for the year ended December 31, 2008 were reduced by approximately 2% due to advance purchases."
+    assert check_answer(ok, ["c#0"], {"c#0": _chunk(src)}).ok
+    wrong_day = check_answer(ok.replace("December 31", "December 2"), ["c#0"], {"c#0": _chunk(src)})
+    assert not wrong_day.ok and "ungrounded-date:dec 2" in wrong_day.problems

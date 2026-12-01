@@ -160,4 +160,21 @@ The margin is how many more shared words the other figure's slot needs before a 
 **Findings.**
 
 - Slot binding catches only about half of the swaps on offline test answers (54.6%, against 74.8% on dev). Not yet broken down by cause; direction words (rose / fell) and word order are not compared.
-- q35 shows two limits. The day in a date ("December 31") is treated as a figure and bound to a slot. The paraphrase "total operating expenses grew by $57.4 million" moves the subject next to the increase, while in the source "Total operating expenses" sits in the window of the $332.4 million total. A local word window cannot tell those apart.
+- q35 shows two limits. The day in a date ("December 31") is treated as a figure and bound to a slot (fixed below). The paraphrase "total operating expenses grew by $57.4 million" moves the subject next to the increase, while in the source "Total operating expenses" sits in the windows of the $332.4 million and $275.0 million totals. A local word window cannot tell those apart.
+
+### Date days (follow-up)
+
+The day of a date ("December 31", "Sept. 30") is no longer a figure in the answer: it owns no slot and, in either text, does not end another figure's window. Instead the date itself must appear in a cited source (`ungrounded-date:dec 2`). In the source a day still owns a slot, so a figure written in a date's place still has a competitor.
+
+This rule came from reading the q35 test draft, so the test split is not held out for it. Two first versions were measured and dropped. Days without slots on both sides let 15 swaps escape, all of them figures written in a date's place. Days that owned source slots but still ended source windows rejected a correct released answer (q36: "for the year ended December 31, 2008, were reduced by approximately 2%").
+
+| Measure | Version 3 | + date days |
+|---|---|---|
+| Released answers rejected | 0 | 0 |
+| Mutation, offline, seeds 7 / 11 / 13 | 166 / 163 / 167 of 168 | 166 / 163 / 167 of 168 |
+| Mutation, live, dev seed 7 / test seed 13 | 69/69, 63/63 | 69/69, 63/63 |
+| Swaps, offline dev / test | 317/424, 142/260 | 315/424, 142/260 |
+| Swaps, live dev / test | 60/84, 30/38 | 58/84, 30/38 |
+| q35 withheld draft | blocked: 31, 57.4 | blocked: 57.4 |
+
+The 4 lost swaps are one case, counted twice in each set: q37's $3.3 million (offline) or $61.5 million (live) written as the day of "December 31". q35 stays blocked. A rule that tells a change ("grew by $57.4 million") from a level ("were $332.4 million") would be designed on this test item. If it is tried, it is measured on new questions.

@@ -50,6 +50,32 @@ def bare_years(text: str) -> set[str]:
     return {m.group(0).rstrip(",") for m in _NUM.finditer(text) if _is_bare_year(m.group(0), text[m.end():m.end() + 12])}
 
 
+_MONTHS = {"january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
+           "november", "december", "jan", "feb", "mar", "apr", "jun", "jul", "aug", "sep", "sept", "oct", "nov", "dec"}
+
+
+def _is_date_day(toks: list[str], i: int) -> bool:
+    """'31' in 'December 31' or 'Sept. 30' is the day of a date, not a figure."""
+    tok = toks[i].rstrip(",")
+    if not re.fullmatch(r"\d{1,2}", tok) or not 1 <= int(tok) <= 31:
+        return False
+    j = i - 1
+    if j >= 1 and toks[j] == ".":                   # "Sept. 30"
+        j -= 1
+    return j >= 0 and toks[j].lower() in _MONTHS
+
+
+def dates(text: str) -> set[str]:
+    """Dates written as month and day, canonical: 'December 31' and 'Dec. 31' -> 'dec 31'."""
+    toks = [m.group(0) for m in _TOK.finditer(text)]
+    out = set()
+    for i in range(len(toks)):
+        if _is_date_day(toks, i):
+            j = i - 2 if toks[i - 1] == "." else i - 1
+            out.add(f"{toks[j].lower()[:3]} {int(toks[i].rstrip(','))}")
+    return out
+
+
 def _canon(tok: str) -> str:
     core = re.match(r"\$?(\d[\d,]*(?:\.\d+)?)", tok).group(1).replace(",", "")
     if "." in core:
@@ -72,11 +98,14 @@ def _unit_stems() -> set[str]:
     return {stem(w) for w in _UNIT_WORDS}
 
 
-def _slots(text: str) -> list[tuple[str, set[str]]]:
+def _slots(text: str, days_are_figures: bool = False) -> list[tuple[str, set[str]]]:
     """Every number in the text with the content words around it (its 'slot').
 
-    Three rules keep a correct paraphrase from looking like a moved figure:
+    Four rules keep a correct paraphrase from looking like a moved figure:
       * a year is part of the sentence, not a competing figure: it neither owns a slot nor ends a window;
+      * so is the day of a date ("December 31"); the date itself must appear in a cited source. In the
+        source a day still owns a slot (days_are_figures), so a figure written in a date's place is caught,
+        but in neither text does it end another figure's window;
       * unit and scale words and hedges (million, percent, per, approximately) are not evidence;
       * numbers listed together ("25.4% and 21.9%, respectively") share the context of the list,
         since which figure goes with which noun is only settled by the word order.
@@ -85,7 +114,8 @@ def _slots(text: str) -> list[tuple[str, set[str]]]:
     units = _unit_stems()
     matches = list(_TOK.finditer(text))
     toks = [m.group(0) for m in matches]
-    is_year = [_is_bare_year(t, text[m.end():m.end() + 12]) for t, m in zip(toks, matches)]
+    is_day = [_is_date_day(toks, i) for i in range(len(toks))]
+    is_year = [_is_bare_year(t, text[m.end():m.end() + 12]) or d for t, m, d in zip(toks, matches, is_day)]
     is_num = [bool(re.match(r"\$?\d", t)) and not y for t, y in zip(toks, is_year)]
     # a clause boundary or another (non-year) number ends a slot's context window
     stop = [n or t in ",;:.()" for t, n in zip(toks, is_num)]
@@ -103,7 +133,7 @@ def _slots(text: str) -> list[tuple[str, set[str]]]:
             j += step
         return set(got)
 
-    idx = [i for i, n in enumerate(is_num) if n]
+    idx = [i for i, (n, d) in enumerate(zip(is_num, is_day)) if n or (days_are_figures and d)]
     left = {i: window(i, -1, _LEFT) for i in idx}
     right = {i: window(i, +1, _RIGHT) for i in idx}
     ctx = {i: left[i] | right[i] for i in idx}
@@ -137,9 +167,9 @@ def misbound_numbers(answer_text: str, cited_text: str) -> list[str]:
     volume growth reported as the sales growth). A paraphrase that matches no
     slot strongly is left to the presence check.
     """
-    src = _slots(cited_text)
+    src = _slots(cited_text, days_are_figures=True)
     bad = []
-    for val, ctx in _slots(answer_text):            # years are not slots (see _slots)
+    for val, ctx in _slots(answer_text):            # years and date days are not slots (see _slots)
         if not ctx:
             continue
         same = max((len(ctx & c) for v, c in src if v == val), default=0)
@@ -175,6 +205,9 @@ def check_answer(answer_text: str, citations: list[str], given: dict[str, Chunk]
     ungrounded = sorted(n for n in numbers(answer_text) if n not in years and not _grounded(n, src))
     if ungrounded:
         problems.append(f"ungrounded-number:{','.join(ungrounded)}")
+    bad_dates = sorted(dates(answer_text) - dates(cited_text))
+    if bad_dates:
+        problems.append(f"ungrounded-date:{','.join(bad_dates)}")
     misbound = [n for n in misbound_numbers(answer_text, cited_text) if n not in {u.rstrip("%") for u in ungrounded}]
     if misbound:
         problems.append(f"number-in-wrong-claim:{','.join(misbound)}")
