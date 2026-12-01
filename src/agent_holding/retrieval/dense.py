@@ -76,6 +76,8 @@ _LOCAL_MODELS: dict[str, object] = {}
 
 
 def _local(model: str):
+    if os.environ.get("HOLDING_LOCAL_EMBED") == "0":       # e.g. a 512 MB host: skip the model, fuse the other engines
+        raise DenseUnavailable("live local embedding is switched off (HOLDING_LOCAL_EMBED=0)")
     if model not in _LOCAL_MODELS:
         try:
             from fastembed import TextEmbedding
