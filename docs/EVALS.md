@@ -12,7 +12,7 @@
 4. A chunk is relevant if it contains the evidence span. Relevance is therefore recomputed for every chunking configuration and never hand-labelled per chunk.
 5. A test (`tests/test_retrieval.py`) checks that every evidence span exists in the corpus.
 
-The questions were written with AI assistance and checked against the corpus. They are paraphrased, but they still share some vocabulary with the source, which favours lexical retrieval. This is one reason BM25 is a strong baseline here.
+Every question was checked against the corpus. The questions are paraphrased, but they still share some vocabulary with the source, which favours lexical retrieval. This is one reason BM25 is a strong baseline here.
 
 ## Splits
 
