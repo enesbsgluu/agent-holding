@@ -59,8 +59,42 @@ def test_rate_limit_is_retried_with_the_returned_delay():
     assert sleeps == [7.0] and len(t.requests) == 2
 
 
+def test_network_timeout_is_retried(monkeypatch):
+    import urllib.request
+
+    from agent_holding.llm import gemini_provider
+    calls = []
+
+    def flaky(req, timeout):
+        calls.append(1)
+        raise TimeoutError("The read operation timed out")
+    monkeypatch.setattr(urllib.request, "urlopen", flaky)
+    status, body = gemini_provider._urllib_transport("https://x", {}, b"{}", 1)
+    assert status == 599 and b"TimeoutError" in body
+    llm, t, sleeps = make([(599, b"network error: TimeoutError"), ok('{"answer": "w"}')])
+    assert llm.complete("s", "p").text == '{"answer": "w"}' and len(sleeps) == 1
+
+
+def test_rate_limit_that_mentions_billing_is_retried_not_treated_as_payment():
+    busy = (429, {"error": {"code": 429, "message": "You exceeded your current quota, please check your plan and billing details.",
+                            "details": [{"violations": [{"quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"}]},
+                                        {"retryDelay": "12s"}]}})
+    llm, t, sleeps = make([busy, ok('{"answer": "v"}')])
+    assert llm.complete("s", "p").text == '{"answer": "v"}' and sleeps == [12.0]
+
+
+def test_daily_quota_stops_cleanly():
+    from agent_holding.llm.gemini_provider import QuotaExhausted
+    day = (429, {"error": {"code": 429, "message": "You exceeded your current quota, please check your plan and billing details.",
+                           "details": [{"violations": [{"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"}]}]}})
+    llm, t, sleeps = make([day, ok("never")])
+    with pytest.raises(QuotaExhausted):
+        llm.complete("s", "p")
+    assert len(t.requests) == 1 and sleeps == []
+
+
 @pytest.mark.parametrize("status,payload", [
-    (402, {"error": {"message": "payment required"}}),
+    (402, {"error": {"message": "Your prepayment credits are depleted."}}),
     (403, {"error": {"message": "permission denied"}}),
     (400, {"error": {"message": "Billing account is not active for this project"}}),
 ])
@@ -114,3 +148,20 @@ def test_invalid_reply_and_model_block_get_their_own_status(chunks):
         h = Holding(chunks=chunks, llm=llm, retrieval=RetrievalConfig(mode="bm25"))
         r = h.ask("How much did Acme Foods net sales increase?")
         assert r.status == status and r.answer == ""
+
+
+def test_insufficient_reply_with_null_answer_is_accepted():
+    from agent_holding.answer import parse_reply
+    d = parse_reply('{"answer": null, "citations": [], "insufficient": true}')
+    assert d["answer"] == "" and d["insufficient"] is True
+    with pytest.raises(ValueError):
+        parse_reply('{"answer": null, "citations": [], "insufficient": false}')
+
+
+def test_blocked_draft_is_withheld_not_released(chunks, scripted):
+    from agent_holding.orchestrator import Holding
+    from agent_holding.retrieval import RetrievalConfig
+    llm = scripted([{"answer": "Net sales increased 9.5%.", "citations": ["acme-2010#0"], "insufficient": False}])
+    h = Holding(chunks=chunks, llm=llm, retrieval=RetrievalConfig(mode="bm25"))
+    r = h.ask("How much did Acme Foods net sales increase?")
+    assert r.status == "blocked" and r.answer == "" and "9.5%" in r.withheld

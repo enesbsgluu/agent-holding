@@ -36,6 +36,13 @@ class SpendingBlocked(RuntimeError):
     """The API asked for payment or refused the project: stop, never retry."""
 
 
+_PAYMENT_WORDS = (b"prepayment", b"credits are depleted", b"billing account", b"payment required", b"enable billing")
+
+
+class QuotaExhausted(RuntimeError):
+    """The free daily quota is used up: stop cleanly; the response cache lets a later run resume."""
+
+
 class SafetyBlocked(ModelBlocked):
     """The model returned no answer because of a safety or policy block."""
 
@@ -51,6 +58,8 @@ def _urllib_transport(url: str, headers: dict, body: bytes, timeout: float) -> t
             return r.status, r.read()
     except urllib.error.HTTPError as e:          # the error object carries the request; keep only status and body
         return e.code, e.read()
+    except (TimeoutError, urllib.error.URLError, ConnectionError) as e:   # network trouble: retried like a 503
+        return 599, f"network error: {type(e).__name__}".encode()
 
 
 def _retry_delay(body: bytes, attempt: int) -> float:
@@ -88,9 +97,12 @@ class GeminiLLM:
             if status == 200:
                 return self._parse(raw)
             low = raw.lower()
-            if status in (402, 403) or b"billing" in low or b"prepay" in low or b"payment" in low:
+            # 429 quota messages say "check your plan and billing details": a rate limit, not a payment request
+            if status in (402, 403) or (status != 429 and any(w in low for w in _PAYMENT_WORDS)):
                 raise SpendingBlocked(f"HTTP {status}: the API refused the project or asked for payment; run stopped")
-            if status in (429, 500, 502, 503, 504) and attempt < self.max_retries:
+            if status == 429 and b"perday" in low.replace(b"_", b""):
+                raise QuotaExhausted("HTTP 429: the free daily quota for this model is used up; resume tomorrow")
+            if status in (429, 500, 502, 503, 504, 599) and attempt < self.max_retries:
                 self.sleep(_retry_delay(raw, attempt))
                 continue
             raise ProviderError(f"HTTP {status}: {raw[:300].decode('utf-8', 'replace')}")

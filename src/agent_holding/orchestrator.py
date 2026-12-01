@@ -49,6 +49,7 @@ class Result:
     skill: str | None = None
     repaired: bool = False
     hooks_ran: list[str] = field(default_factory=list)
+    withheld: str = ""        # a blocked draft, kept for audit and evaluation; never released
 
 
 def company_aliases(manifest: list[dict]) -> list[tuple[str, str]]:
@@ -221,7 +222,7 @@ class Holding:
         if ans.refused:
             res.status = "insufficient"
         elif not report.ok:
-            res.status, res.answer = "blocked", ""
+            res.status, res.answer, res.withheld = "blocked", "", ans.text
             self.audit.append("compliance", "release.blocked", {"problems": report.problems})
             return res
         self.audit.append("compliance", "release.approved", {"citations": ans.citations, "repaired": repaired})

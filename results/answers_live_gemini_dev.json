@@ -1,0 +1,551 @@
+{
+ "provider": "gemini",
+ "model_requested": "gemini-3.5-flash-lite",
+ "model_versions": {
+  "gemini-3.5-flash-lite": 39
+ },
+ "split": "dev",
+ "date": "2026-12-01",
+ "n": 32,
+ "questions_in_split": 32,
+ "complete": true,
+ "stopped": null,
+ "released": 0.8125,
+ "evidence_cited": 0.8438,
+ "answer_hit": 0.75,
+ "statuses": {
+  "insufficient": 3,
+  "answered": 26,
+  "blocked": 3
+ },
+ "repaired": 7,
+ "blocked_with_gold_numbers": 3,
+ "provider_calls": 39,
+ "cache_hits": 0,
+ "analyst_tokens": 75217,
+ "budget_rule": "fresh analyst meter per question; limit from config/holding.yaml",
+ "rows": [
+  {
+   "id": "q02",
+   "status": "insufficient",
+   "released": false,
+   "evidence_cited": false,
+   "answer_hit": false,
+   "repaired": false,
+   "answer": "The provided sources do not contain information about ADM's other sales or what drove the change.",
+   "citations": [],
+   "problems": [],
+   "analyst_tokens": 2139,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q03",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Financial operating profit decreased $263 million due to losses on managed fund investments compared to gains for the year ended June 30, 2008, increased captive insurance loss provisions, and decreased interest income and lower marketable security gains of the Company's brokerage service business.",
+   "citations": [
+    "archer-daniels-midland-2010#29"
+   ],
+   "problems": [],
+   "analyst_tokens": 1619,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q05",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Net sales for Bunge's sugar and bioenergy segment grew by 73% in 2010. This expansion was driven by the acquisition of the Moema mills in Brazil.",
+   "citations": [
+    "bunge-2010#30"
+   ],
+   "problems": [],
+   "analyst_tokens": 1559,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q06",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": false,
+   "answer_hit": false,
+   "repaired": false,
+   "answer": "Fertilizer segment net sales declined 26% during 2010 when compared to 2009 primarily due to the sale of our Brazilian nutrients assets, including our interest in Fosfertil, in the second quarter of 2010.",
+   "citations": [
+    "bunge-2010#39"
+   ],
+   "problems": [],
+   "analyst_tokens": 1980,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q07",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": true,
+   "answer": "Equity in earnings of affiliates increased due to improved results in a Moroccan phosphate joint venture that started operations in 2009, and also due to better results in South American oilseed processing joint ventures.",
+   "citations": [
+    "bunge-2010#29",
+    "bunge-2010#41",
+    "bunge-2010#42"
+   ],
+   "problems": [],
+   "analyst_tokens": 4058,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q08",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "In 2009, U.S. ready-to-serve soup sales increased 4%. This growth was primarily driven by the successful launches of Campbell's Select Harvest soups and Campbell's V8 soups, and was partially offset by declines in Campbell's Chunky soups.",
+   "citations": [
+    "campbell-soup-2010#23"
+   ],
+   "problems": [],
+   "analyst_tokens": 1787,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q11",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Coca-Cola expects its total pension expense to be approximately $240 million in 2011. Most of the expected increase is due to the impact of the acquisition of CCE's North American business.",
+   "citations": [
+    "coca-cola-2010#59"
+   ],
+   "problems": [],
+   "analyst_tokens": 1842,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q13",
+   "status": "insufficient",
+   "released": false,
+   "evidence_cited": false,
+   "answer_hit": false,
+   "repaired": false,
+   "answer": "The provided sources do not contain information explaining why the company's pension expense jumped in 2009, although they mention that employee benefits costs, primarily pension expense, were part of the offset to S,D&A expense decreases from 2007 to 2009.",
+   "citations": [
+    "coca-cola-bottling-co-consolidated-2009#18"
+   ],
+   "problems": [],
+   "analyst_tokens": 2468,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q14",
+   "status": "insufficient",
+   "released": false,
+   "evidence_cited": false,
+   "answer_hit": false,
+   "repaired": false,
+   "answer": "I am sorry, but the provided sources do not contain information about the change in Coca-Cola Bottling Co. Consolidated's total assets at the start of 2010.",
+   "citations": [],
+   "problems": [],
+   "analyst_tokens": 2304,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q15",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Excluding the impact of the additional week, ConAgra's Consumer Foods volume increased 2% in fiscal 2010, which was credited to successful innovation and marketing.",
+   "citations": [
+    "conagra-foods-2010#18"
+   ],
+   "problems": [],
+   "analyst_tokens": 1994,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q16",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Sales of Blue Bonnet and Wesson declined by 19% and 7%, respectively, in fiscal 2010, as compared to fiscal 2009, largely due to the impact of passing through lower vegetable oil costs.",
+   "citations": [
+    "conagra-foods-2010#19"
+   ],
+   "problems": [],
+   "analyst_tokens": 2030,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q17",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "ConAgra generated $1.44 billion of cash from operating activities of continuing operations in fiscal 2010. This compares to $987 million generated in fiscal 2009.",
+   "citations": [
+    "conagra-foods-2010#49"
+   ],
+   "problems": [],
+   "analyst_tokens": 1777,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q19",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "For Fiscal 2010, Crown Imports gross profit decreased by $59.0 million, or (8%), primarily due to lower sales volumes and a contractual price increase in Mexican beer costs. Additionally, for Fiscal 2009, Crown Imports gross profit decreased $21.3 million, as the slight increase in net sales was more than offset by a contractual price increase in Mexican beer costs.",
+   "citations": [
+    "constellation-brands-2010#44",
+    "constellation-brands-2010#60"
+   ],
+   "problems": [],
+   "analyst_tokens": 1680,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q20",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": true,
+   "answer": "Consolidated net sales decreased primarily due to a decrease in spirits net sales of $194.8 million, a decrease in U.S. branded wine net sales of $87.2 million, and an unfavorable year-over-year foreign currency translation impact of $74.1 million.",
+   "citations": [
+    "constellation-brands-2010#27"
+   ],
+   "problems": [],
+   "analyst_tokens": 3724,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q21",
+   "status": "blocked",
+   "released": false,
+   "evidence_cited": true,
+   "answer_hit": false,
+   "repaired": true,
+   "answer": "",
+   "citations": [
+    "corn-products-international-2010#11"
+   ],
+   "problems": [
+    "number-in-wrong-claim:11"
+   ],
+   "analyst_tokens": 3126,
+   "withheld": "Corn Products International's gross corn cost per ton declined approximately 11 percent in 2010 compared to the prior year.",
+   "blocked_draft_has_gold": true
+  },
+  {
+   "id": "q22",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": true,
+   "answer": "Excluding acquired operations, net sales in North America were flat because a 10 percent volume improvement and a 2 percent increase attributable to currency translation were offset by a price/product mix decline of 12 percent.",
+   "citations": [
+    "corn-products-international-2010#9"
+   ],
+   "problems": [],
+   "analyst_tokens": 3382,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q24",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": false,
+   "repaired": false,
+   "answer": "In 2010, the company spent $302.0 million on capital expenditures. These funds were primarily used for capital investments linked to their strategy of optimizing the fluid milk production network to increase profitability and decrease costs.",
+   "citations": [
+    "dean-foods-2010#155"
+   ],
+   "problems": [],
+   "analyst_tokens": 1590,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q36",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Hansen Natural estimates that its gross sales for the year ended December 31, 2008, were reduced by approximately 2% due to advance purchases made by customers prior to price increases.",
+   "citations": [
+    "hansen-natural-2010#44",
+    "hansen-natural-2010#7"
+   ],
+   "problems": [],
+   "analyst_tokens": 1613,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q37",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "For the year ended December 31, 2010, the increase in Hansen Natural's net income was partially offset by an increase in operating expenses of $57.4 million and an increase in the provision for income taxes of $10.3 million. For the year ended December 31, 2009, the increase in net income was partially offset by an increase in the provision for income taxes of $61.5 million and a decrease in other income (expense) of $11.5 million.",
+   "citations": [
+    "hansen-natural-2010#42",
+    "hansen-natural-2010#60"
+   ],
+   "problems": [],
+   "analyst_tokens": 1784,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q38",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": false,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Net sales increased by 7.0% in 2010. This growth was driven by sales volume increases of approximately 4%, primarily for core brands in the U.S. and sales of new products, favorable price realization that increased net sales by over 2%, international business sales volume gains or favorable price realization, and the favorable impact of foreign currency exchange rates which increased net sales by about 1%.",
+   "citations": [
+    "hershey-2010#14"
+   ],
+   "problems": [],
+   "analyst_tokens": 2071,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q39",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "The unfavorable impact of foreign currency exchange rates reduced total net sales by approximately 1.0% in 2009.",
+   "citations": [
+    "hershey-2010#15"
+   ],
+   "problems": [],
+   "analyst_tokens": 1948,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q44",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Kraft Foods' operating income margin decreased from 13.4% in 2009 to 11.5% in 2010.",
+   "citations": [
+    "kraft-foods-2010#36"
+   ],
+   "problems": [],
+   "analyst_tokens": 2388,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q45",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "In 2009 compared with 2008, snack nuts net revenues decreased primarily driven by lower net pricing, due to higher promotional spending, and unfavorable volume/mix reflecting lower volume due primarily to the recall of certain products containing pistachios in March 2009.",
+   "citations": [
+    "kraft-foods-2010#63"
+   ],
+   "problems": [],
+   "analyst_tokens": 2001,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q46",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Net earnings attributable to Kraft Foods of $4,114 million increased by $1,093 million (36.2%) in 2010.",
+   "citations": [
+    "kraft-foods-2010#36"
+   ],
+   "problems": [],
+   "analyst_tokens": 2260,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q49",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Pro Forma Organic Net Sales declined 1.6% because unfavorable volume/mix (2.6 pp) was partially offset by higher net pricing (1.0 pp). Unfavorable volume/mix was primarily driven by lower shipments in refreshment beverages, frozen meals, foodservice and boxed dinners in our United States and Canada segments, partially offset by growth in Rest of World. Higher net pricing in nearly all segments was reduced by the negative impact (approximately 1.0 pp) of lower overall key commodity costs (dairy, meat, coffee and nuts) in the United States and Canada.",
+   "citations": [
+    "kraft-heinz-2015#8"
+   ],
+   "problems": [],
+   "analyst_tokens": 2356,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q50",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "In 2010, Molson Coors' Canada earnings before income taxes decreased approximately 2%, while Canada underlying pretax income grew nearly 10%.",
+   "citations": [
+    "molson-coors-2010#7"
+   ],
+   "problems": [],
+   "analyst_tokens": 1913,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q51",
+   "status": "blocked",
+   "released": false,
+   "evidence_cited": true,
+   "answer_hit": false,
+   "repaired": true,
+   "answer": "",
+   "citations": [
+    "molson-coors-2010#9"
+   ],
+   "problems": [
+    "number-in-wrong-claim:21.9"
+   ],
+   "analyst_tokens": 3985,
+   "withheld": "In 2010, the MillerCoors team grew net income attributable to MillerCoors by 25.4% and underlying net income by 21.9%.",
+   "blocked_draft_has_gold": true
+  },
+  {
+   "id": "q52",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": true,
+   "answer": "Molson Coors reported income from continuing operations per diluted share of $3.57, which decreased by 35 cents compared to the previous period.",
+   "citations": [
+    "molson-coors-2010#5",
+    "molson-coors-2010#12"
+   ],
+   "problems": [],
+   "analyst_tokens": 4512,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q54",
+   "status": "blocked",
+   "released": false,
+   "evidence_cited": true,
+   "answer_hit": false,
+   "repaired": true,
+   "answer": "",
+   "citations": [
+    "pepsico-2010#186",
+    "pepsico-2010#187"
+   ],
+   "problems": [
+    "number-in-wrong-claim:8"
+   ],
+   "analyst_tokens": 3770,
+   "withheld": "During 2010, PepsiCo returned $8.0 billion of operating cash flow to shareholders through share repurchases and dividend payments. In 2009, dividend payments alone amounted to $2.7 billion.",
+   "blocked_draft_has_gold": true
+  },
+  {
+   "id": "q57",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Net sales decreased $28.5 million or 3% in fiscal 2011 because of a 9% decline in overall volumes, which was partially offset by higher average net selling prices driven primarily by an 18% reduction in trade spending.",
+   "citations": [
+    "post-holdings-2012#7"
+   ],
+   "problems": [],
+   "analyst_tokens": 1948,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q58",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "The 12% volume increase for Great Grains was driven by a national advertising campaign to support the brand.",
+   "citations": [
+    "post-holdings-2012#7"
+   ],
+   "problems": [],
+   "analyst_tokens": 1990,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q59",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Widespread media reports concerning the A(H1N1) influenza led to a temporary drop in pork consumption during late fiscal 2009 and early fiscal 2010. Consequently, Smithfield observed a temporary reduction in sales, and pork prices fell steeply during a time when they typically increase.",
+   "citations": [
+    "smithfield-foods-2010#2",
+    "smithfield-foods-2010#4"
+   ],
+   "problems": [],
+   "analyst_tokens": 1619,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  }
+ ]
+}

@@ -32,6 +32,11 @@ from agent_holding.evals.answer_eval import _numbers_hit  # noqa: E402
 from agent_holding.evals.data import qa, relevant_ids  # noqa: E402
 from agent_holding.llm.base import Completion  # noqa: E402
 from agent_holding.llm.budget import BudgetMeter  # noqa: E402
+from agent_holding.llm.gemini_provider import QuotaExhausted, SpendingBlocked  # noqa: E402
+
+
+class CapReached(RuntimeError):
+    pass
 
 
 class CallCap:
@@ -45,7 +50,7 @@ class CallCap:
 
     def complete(self, stable: str, prompt: str, **kw) -> Completion:
         if self.calls >= self.cap:
-            raise RuntimeError(f"call cap reached ({self.cap}); run stopped")
+            raise CapReached(f"call cap reached ({self.cap}); run stopped")
         c = self.inner.complete(stable, prompt, **kw)
         if c.usage.get("cached"):
             self.cached += 1
@@ -68,9 +73,15 @@ def main() -> int:
     h = build_holding(llm=llm)
     limits = dict(h.budget.limits)
     rows, tokens = [], Counter()
+    stopped = None
     for i, q in enumerate(questions, 1):
         h.budget = BudgetMeter(dict(limits))                       # fresh meter per question
-        r = h.ask(q["question"])
+        try:
+            r = h.ask(q["question"])
+        except (SpendingBlocked, QuotaExhausted, CapReached) as e:   # stop cleanly; the cache lets a rerun resume
+            stopped = f"{type(e).__name__}: {e} (at {q['id']}, {i - 1} of {len(questions)} done)"
+            print(stopped, flush=True)
+            break
         used = h.budget.used.get("analyst", 0)
         tokens["analyst"] += used
         rel = relevant_ids(q, h.chunks)
@@ -78,16 +89,21 @@ def main() -> int:
                      "evidence_cited": bool(rel & set(r.citations)),
                      "answer_hit": r.status == "answered" and _numbers_hit(r.answer, q["answer_numbers"]),
                      "repaired": r.repaired, "answer": r.answer, "citations": r.citations,
-                     "problems": r.problems, "analyst_tokens": used})
+                     "problems": r.problems, "analyst_tokens": used,
+                     # a blocked draft that already holds every gold number: likely a validator false block
+                     "withheld": r.withheld,
+                     "blocked_draft_has_gold": r.status == "blocked" and _numbers_hit(r.withheld, q["answer_numbers"])})
         print(f"[{i}/{len(questions)}] {q['id']} {r.status}{' (repaired)' if r.repaired else ''} tokens={used}", flush=True)
 
     n = len(rows)
     out = {
         "provider": a.provider, "model_requested": a.model, "model_versions": dict(llm.models),
-        "split": a.split, "date": dt.date.today().isoformat(), "n": n,
-        **{k: round(sum(x[k] for x in rows) / n, 4) for k in ("released", "evidence_cited", "answer_hit")},
+        "split": a.split, "date": dt.date.today().isoformat(), "n": n, "questions_in_split": len(questions),
+        "complete": stopped is None, "stopped": stopped,
+        **{k: round(sum(x[k] for x in rows) / max(n, 1), 4) for k in ("released", "evidence_cited", "answer_hit")},
         "statuses": dict(Counter(x["status"] for x in rows)),
         "repaired": sum(x["repaired"] for x in rows),
+        "blocked_with_gold_numbers": sum(x["blocked_draft_has_gold"] for x in rows),
         "provider_calls": llm.calls, "cache_hits": llm.cached, "analyst_tokens": tokens["analyst"],
         "budget_rule": "fresh analyst meter per question; limit from config/holding.yaml",
         "rows": rows,
@@ -95,7 +111,7 @@ def main() -> int:
     path = ROOT / "results" / f"answers_live_{a.provider}_{a.split}.json"
     path.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps({k: v for k, v in out.items() if k != "rows"}, indent=1))
-    return 0
+    return 0 if stopped is None else 3
 
 
 if __name__ == "__main__":

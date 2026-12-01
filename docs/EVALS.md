@@ -59,3 +59,27 @@ Version 1's escapes were all swaps for another figure stated in the same passage
 ## Regression floors
 
 `config/eval_thresholds.yaml` holds floors set just below the first measured run. CI runs `holding eval --gate` and fails if any metric drops below its floor.
+
+## Live model run (Gemini, 1 Dec 2026)
+
+The offline numbers measure retrieval, citation plumbing and validators, not reasoning. This run puts a real model in the analyst's seat. It is not part of CI, which has no key.
+
+### Protocol, committed before the test split was run
+
+- **Provider and model:** Gemini API, `gemini-3.5-flash-lite`, a pinned id rather than an alias, on the free tier of an unbilled project. Larger Flash models returned "high demand" (503) on the free tier on this date, and preview models were not considered.
+- **Pipeline:** the same retrieval configuration, validators and metrics as the offline answer evaluation. Temperature 0, one sample, one repair attempt. Script: `scripts/run_live_eval.py`.
+- **Budget:** a fresh analyst budget meter per question, with the limit from `config/holding.yaml`. The tokens used are reported. The call cap is 2.5 × the number of questions.
+- **Extra statuses:** `invalid-reply` (the reply is not the JSON schema) and `model-blocked` (provider safety or recitation block) are counted as not released.
+- **Extra measurement:** for every blocked answer, the withheld draft is kept, and the run records whether it already contains all the gold numbers. Such a draft is a likely false block by the number validator.
+- **Test split:** run once, after this section is committed. Its results are reported as they come out. Nothing in the prompt, the parser, the validators or the metrics changes after it.
+
+### Development on the dev split (32 questions)
+
+**First run:** released 71.9%, evidence cited 71.9%, gold numbers in the answer 65.6%. It found four problems:
+
+- An "insufficient" reply with `"answer": null` was rejected as invalid. The parser now accepts it.
+- Three answers were withheld by the provider for recitation, because they copied source sentences word for word. The system prompt now says "write the answer in your own words; copy numbers exactly, but do not copy whole sentences".
+- Three answers were blocked by the number validator although each draft was correct. Slot binding was designed against the offline model, which copies sentences. On paraphrases it can block a correct figure, as in "grew net income and underlying net income 25.4% and 21.9%, respectively". The validator was **not** changed for this run: loosening it trades away mutation-test catch rate, and that needs its own measurement.
+- The provider treated a 429 rate-limit message that mentions "billing" as a payment request and stopped. A 429 is now retried, and only a daily-quota 429 stops the run.
+
+**Second run:** released 81.3%, evidence cited 84.4%, gold numbers 75.0%; 3 insufficient, 3 blocked, 0 recitation blocks, 0 invalid replies. All 3 blocked drafts contained every gold number. 39 provider calls, 75,217 analyst tokens.
