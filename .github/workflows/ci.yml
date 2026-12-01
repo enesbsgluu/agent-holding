@@ -16,5 +16,7 @@ jobs:
         run: pytest -q
       - name: Tool manifests still match their pins
         run: holding tools verify
+      - name: Config integrity (authority cards, skills, tools, thresholds agree)
+        run: holding verify-config
       - name: Evaluations with regression floors
         run: holding eval --gate

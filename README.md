@@ -8,6 +8,7 @@ The agents are organised like a holding company. Each one has a named job and an
 pip install -e ".[dev]"            # Python 3.10+
 holding ask "Why did Hershey's net sales grow in 2010?"
 holding eval --gate                # all evaluations + regression floors
+holding verify-config              # authority cards, skills, tools, thresholds agree
 pytest -q
 ```
 
@@ -143,7 +144,7 @@ src/agent_holding/
   llm/         offline extractive model · Claude provider · response cache · budget
   evals/       metrics · retrieval · gatekeeper · answers + mutation test · sweep
 scripts/       build_corpus.py · run_evals.py
-docs/          ARCHITECTURE.md · SECURITY.md · EVALS.md
+docs/          ARCHITECTURE.md · SECURITY.md · EVALS.md · DESIGN-NOTES.md
 ```
 
 ## Limitations and next steps

@@ -69,6 +69,17 @@ def cmd_redteam(a) -> int:
     return 0
 
 
+def cmd_verify_config(a) -> int:
+    from .holding.config_check import verify
+    problems = verify()
+    if problems:
+        for p in problems:
+            print("CONFIG PROBLEM:", p)
+        return 1
+    print("config integrity: authority cards, skills, tools and thresholds all agree")
+    return 0
+
+
 def cmd_tools(a) -> int:
     from .security import ToolRegistry
     reg = ToolRegistry.from_files(ROOT / "config" / "tools.yaml", ROOT / "config" / "tools.lock.json")
@@ -98,6 +109,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--gate", action="store_true", help="exit non-zero if a metric falls below its floor")
     p.set_defaults(fn=cmd_eval)
     sub.add_parser("redteam").set_defaults(fn=cmd_redteam)
+    sub.add_parser("verify-config").set_defaults(fn=cmd_verify_config)
     p = sub.add_parser("tools")
     p.add_argument("action", choices=["verify"])
     p.set_defaults(fn=cmd_tools)
