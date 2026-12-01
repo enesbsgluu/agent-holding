@@ -123,7 +123,7 @@ def build(src: Path) -> None:
         doc_id = f"{slug(f['company'])}-{f['fiscal_year']}"
         out = CORPUS / f"{doc_id}.txt"
         header = f"# {f['company']} - Form 10-K FY{f['fiscal_year']} - Item 7 MD&A\n# source: {f['url']}\n\n"
-        out.write_text(header + text + "\n", encoding="utf-8")
+        out.write_bytes((header + text + "\n").encode("utf-8"))   # LF on every OS, so text_sha256 is portable
         manifest.append({
             "doc_id": doc_id, "company": f["company"], "fiscal_year": f["fiscal_year"],
             "source_url": f["url"], "source_sha256": hashlib.sha256(raw).hexdigest(),
@@ -131,7 +131,7 @@ def build(src: Path) -> None:
             "text_chars": len(text),
         })
         print(f"{doc_id}: {len(text):,} chars")
-    (CORPUS / "MANIFEST.json").write_text(json.dumps(manifest, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    (CORPUS / "MANIFEST.json").write_bytes((json.dumps(manifest, indent=1, ensure_ascii=False) + "\n").encode("utf-8"))
 
 
 def download(dest: Path) -> None:
