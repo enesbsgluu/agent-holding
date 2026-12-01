@@ -159,6 +159,6 @@ docs/          ARCHITECTURE.md · SECURITY.md · EVALS.md · DESIGN-NOTES.md
 
 Enes Başoğlu. QANATONE · [qanatone.com](https://www.qanatone.com) · info@qanatone.com
 
-The design follows the agent-holding architecture I use for client automation: one agent per job, authority in configuration, a human gate for every external commitment, and no claim without a source. The evaluation discipline (frozen splits, gold sets, regression floors) comes from my research engine work on SEC filings.
+The design follows the agent-holding architecture I use for client automation: one agent per job, authority in configuration, a human gate for every external commitment, and no claim without a source. The evaluation discipline (frozen splits, gold sets, regression floors) comes from my research engine, which analyses how management teams decide, sector by sector, across 747 US companies in four sectors from their own filings. That engine is closed source and none of its code or findings is in this repository.
 
-Licence: MIT. Filing text is from SEC EDGAR (public domain). The deepset dataset is Apache-2.0; see [NOTICE](NOTICE).
+Licence: [PolyForm Noncommercial 1.0.0](LICENSE). Reading, studying and running the code for personal, research or evaluation purposes is free; commercial use needs a separate licence (info@qanatone.com). Versions up to commit `b4af8bf` were published under MIT. Filing text is from SEC EDGAR (public domain). The deepset dataset is Apache-2.0 and keeps its own licence; see [NOTICE](NOTICE).

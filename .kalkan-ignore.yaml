@@ -1,0 +1,4 @@
+suppressions:
+  - check: K004
+    path: tests/test_security.py
+    reason: attack sample the prompt-injection gatekeeper test must flag; it is input to a test, not content an agent reads

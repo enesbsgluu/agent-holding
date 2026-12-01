@@ -7,7 +7,7 @@ name = "agent-holding"
 version = "0.1.0"
 description = "A governed multi-agent RAG system over SEC 10-K filings: hybrid retrieval, grounded citations, prompt-injection defence and eval gates."
 readme = "README.md"
-license = { text = "MIT" }
+license = { text = "PolyForm-Noncommercial-1.0.0" }
 authors = [{ name = "Enes Başoğlu", email = "info@qanatone.com" }]
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.26", "scikit-learn>=1.4", "pyyaml>=6"]
