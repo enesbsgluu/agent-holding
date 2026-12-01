@@ -36,7 +36,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: enesbsgluu/kalkan@e1420173efd8ecffef6939b2d92acd476bed0a91 # main, 1 Dec 2026
+      - uses: enesbsgluu/kalkan@4d951d30c077b6da73940bbb8335926697d95dbd # v0.1.0
         with:
           fail-on: high
       - uses: github/codeql-action/upload-sarif@74c1aea9df7c0f02e9b7bfe4a8935abf2e5e3aa6 # v3
