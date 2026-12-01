@@ -83,3 +83,28 @@ The offline numbers measure retrieval, citation plumbing and validators, not rea
 - The provider treated a 429 rate-limit message that mentions "billing" as a payment request and stopped. A 429 is now retried, and only a daily-quota 429 stops the run.
 
 **Second run:** released 81.3%, evidence cited 84.4%, gold numbers 75.0%; 3 insufficient, 3 blocked, 0 recitation blocks, 0 invalid replies. All 3 blocked drafts contained every gold number. 39 provider calls, 75,217 analyst tokens.
+
+### Test split (28 questions), run once after `ce0670c`
+
+| Metric | Live (Gemini) | Offline (same split) |
+|---|---|---|
+| Released | 78.6% | 100.0% |
+| Evidence cited | 75.0% | 64.3% |
+| Gold numbers in answer | 71.4% | 64.3% |
+
+- **Statuses:** 22 answered, 2 insufficient, 4 blocked; no recitation block and no invalid reply.
+- **Repairs:** 4 answers went through the repair attempt.
+- **Cost:** 32 provider calls and 62,646 analyst tokens, on the free tier.
+
+The blocked drafts, read by hand:
+
+| Question | Withheld draft | Reading |
+|---|---|---|
+| q35 Hansen Natural, payroll and professional fees | states both gold figures, $15.0 million and $13.4 million | correct; false block |
+| q34 General Mills, net sales growth in fiscal 2009 | "8 percent", one of the two gold numbers | partly correct; the blocked figure is right |
+| q12 Coca-Cola Bottling Co. Consolidated, price per unit and volume | figures for a different year | does not answer the question; the block is defensible |
+| q48 Kraft Heinz Canada, why sales more than doubled | states the sales total, not the reason | does not answer the question; the block is defensible |
+
+Across both splits, 4 of the 7 blocked drafts were correct and 1 was partly correct. The slot-binding check is too strict for a paraphrasing model; it is the next measured change. Results: `results/answers_live_gemini_dev.json`, `results/answers_live_gemini_test.json`.
+
+On the free tier, Google may use submitted content to improve its products. The content sent here was public SEC filing text and this repository's question set.

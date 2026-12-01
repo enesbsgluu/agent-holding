@@ -12,7 +12,12 @@ holding verify-config              # authority cards, skills, tools, thresholds 
 pytest -q
 ```
 
-No API key is needed for any of the above. The offline mode uses a deterministic extractive model. Add `--live` (and `pip install -e ".[live]"`) to answer with Claude.
+No API key is needed for any of the above. The offline mode uses a deterministic extractive model. To answer with a live model, add `--live`:
+
+- `--live --provider gemini` uses Gemini and needs only `GEMINI_API_KEY` and the standard library.
+- `--live` alone uses Claude and needs `pip install -e ".[live]"`.
+
+`scripts/run_live_eval.py` runs the answer evaluation with a live model.
 
 ---
 
@@ -98,6 +103,25 @@ The own set covers 70 attacks and 70 benign texts; the benign ones are built to 
 Offline extractive model (no LLM): this measures retrieval, citation plumbing and validators, not reasoning.
 <!-- /RESULTS:ANSWERS -->
 
+### Answers with a live model (Gemini `gemini-3.5-flash-lite`, 1 Dec 2026)
+
+| Split | n | Released | Evidence cited | Gold numbers in answer | Insufficient | Blocked by the number validator |
+|---|---|---|---|---|---|---|
+| dev (prompt and parser fixed on it) | 32 | 81.3% | 84.4% | 75.0% | 3 | 3 |
+| **test** (run once, after the protocol was committed) | 28 | **78.6%** | **75.0%** | **71.4%** | 2 | 4 |
+
+Same retrieval, validators and metrics as the offline table. Temperature 0, one sample, one repair attempt, free tier, 32 provider calls on the test split. Each file below keeps every answer and every withheld draft.
+
+On the held-out test split, the live model cites the right evidence more often than the offline model (75.0% against 64.3%) and states the gold numbers more often (71.4% against 64.3%). It releases fewer answers (78.6% against 100%), because it says "insufficient" when the retrieved passages do not hold the answer, and because the number validator stops more of its paraphrased drafts.
+
+Read by hand, the four blocked test drafts were:
+
+- one correct answer (a false block);
+- one partly correct answer;
+- two that did not answer the question.
+
+On dev, all three blocked drafts were correct. Slot binding was designed against an extractive model that copies sentences, and it is stricter than it should be on paraphrases. Changing it trades against the mutation-test catch rate below, so it is left as the next measured change. Protocol and per-question triage: [docs/EVALS.md](docs/EVALS.md), [`results/answers_live_gemini_test.json`](results/answers_live_gemini_test.json).
+
 ### Number grounding (mutation test)
 
 <!-- RESULTS:GROUNDING -->
@@ -149,7 +173,8 @@ docs/          ARCHITECTURE.md · SECURITY.md · EVALS.md · DESIGN-NOTES.md
 
 ## Limitations and next steps
 
-- The offline model copies sentences; it cannot reason. Answer quality and end-to-end attack success rates need a live model and are not claimed here.
+- The offline model copies sentences; it cannot reason. Answer quality has now been measured once with a small live model (Gemini Flash-Lite, above). End-to-end attack success rates against a live model are not measured yet.
+- The number validator blocks some correct paraphrases: one of four blocked test drafts and all three blocked dev drafts. A paraphrase-aware slot check is the next change. It must be measured against both the live false-block rate and the mutation catch rate.
 - LSA is a classical stand-in for neural embeddings, used so that CI needs no download. A neural embedder plugs into the same interface.
 - The classifier layer lifts external deepset recall from 0.283 to 0.450 at the zero-false-positive constraint; the remaining gap is mostly multilingual role-play. A larger, multilingual training set or an LLM-judge detector behind the same `inspect` interface would push it further, measured the same way.
 - Slot binding compares nearby words, not meaning; a paraphrase that shares no words with any slot falls back to the presence check, and direction words (rose / fell) are not yet compared.

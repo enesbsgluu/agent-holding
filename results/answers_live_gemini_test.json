@@ -1,0 +1,488 @@
+{
+ "provider": "gemini",
+ "model_requested": "gemini-3.5-flash-lite",
+ "model_versions": {
+  "gemini-3.5-flash-lite": 32
+ },
+ "split": "test",
+ "date": "2026-12-01",
+ "n": 28,
+ "questions_in_split": 28,
+ "complete": true,
+ "stopped": null,
+ "released": 0.7857,
+ "evidence_cited": 0.75,
+ "answer_hit": 0.7143,
+ "statuses": {
+  "answered": 22,
+  "blocked": 4,
+  "insufficient": 2
+ },
+ "repaired": 4,
+ "blocked_with_gold_numbers": 1,
+ "provider_calls": 32,
+ "cache_hits": 0,
+ "analyst_tokens": 62646,
+ "budget_rule": "fresh analyst meter per question; limit from config/holding.yaml",
+ "rows": [
+  {
+   "id": "q01",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Wheat, cocoa and malt operating profit increased by $352 million. This was driven by improved equity earnings from the Company's investment in Gruma, improved wheat milling margins, and improved cocoa processing results.",
+   "citations": [
+    "archer-daniels-midland-2010#19"
+   ],
+   "problems": [],
+   "analyst_tokens": 1985,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q04",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Unallocated interest expense - net increased $91 million reflecting a reduction in corporate interest income caused by lower short-term interest rates and lower working capital requirements of the operating segments.",
+   "citations": [
+    "archer-daniels-midland-2010#20"
+   ],
+   "problems": [],
+   "analyst_tokens": 1891,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q09",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "In 2010, Baking and Snacking sales increased by 7% primarily driven by currency. Pepperidge Farm sales remained comparable to the prior year as volume gains and additional sales from the Ecce Panis, Inc. acquisition were offset by increased promotional spending. Arnott's sales rose as a result of currency and growth in Tim Tam chocolate biscuits and Shapes savory crackers.",
+   "citations": [
+    "campbell-soup-2010#24"
+   ],
+   "problems": [],
+   "analyst_tokens": 2028,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q10",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Earnings from U.S. Soup, Sauces and Beverages increased 2% in 2010 versus 2009 primarily due to an improvement in gross margin percentage and lower advertising expenses, partially offset by lower sales.",
+   "citations": [
+    "campbell-soup-2010#34"
+   ],
+   "problems": [],
+   "analyst_tokens": 1851,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q12",
+   "status": "blocked",
+   "released": false,
+   "evidence_cited": false,
+   "answer_hit": false,
+   "repaired": true,
+   "answer": "",
+   "citations": [
+    "coca-cola-bottling-co-consolidated-2009#75",
+    "coca-cola-bottling-co-consolidated-2009#76"
+   ],
+   "problems": [
+    "number-in-wrong-claim:26.3,3.3"
+   ],
+   "analyst_tokens": 4245,
+   "withheld": "Net sales increased by $27.6 million, or 1.9%, in 2008 compared to 2007. The drivers for this increase included a 3.2% increase in bottle/can sales price per unit contributing $26.3 million, a 4.8% increase in post-mix sales price per unit contributing $3.3 million, and a 2.0% increase in sales volume to other Coca-Cola bottlers contributing $2.6 million, which were partially offset by a bottle/can volume decrease.",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q18",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "The inclusion of an extra week in the fiscal 2009 results is estimated to have increased ConAgra's SG&A expenses by approximately 2% for that year.",
+   "citations": [
+    "conagra-foods-2010#20",
+    "conagra-foods-2010#33"
+   ],
+   "problems": [],
+   "analyst_tokens": 1719,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q23",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Increased shipments to the brewing industry drove a 3 percent volume improvement in South America, which was offset by a price/product mix decline of 3 percent mainly caused by lower co-product values.",
+   "citations": [
+    "corn-products-international-2010#24"
+   ],
+   "problems": [],
+   "analyst_tokens": 1519,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q25",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": false,
+   "answer_hit": false,
+   "repaired": false,
+   "answer": "WhiteWave-Alpro's cost of sales increased $184.5 million, or 17.4%, in 2010 compared to the prior year. This increase was primarily driven by a $92.9 million increase due to our Alpro acquisition higher sales volumes and higher input costs.",
+   "citations": [
+    "dean-foods-2010#136"
+   ],
+   "problems": [],
+   "analyst_tokens": 2413,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q26",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Dean Foods experienced an increase in fluid milk sales volumes of approximately 2.7% during 2009. However, this was more than offset by lower sales volumes in other products, resulting in an overall volume decline of 0.6%.",
+   "citations": [
+    "dean-foods-2010#144",
+    "dean-foods-2010#143"
+   ],
+   "problems": [],
+   "analyst_tokens": 1676,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q27",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "In 2009, Snapple volumes declined by 11% primarily due to higher net pricing from its premium product restage and a slowdown in consumer spending on premium beverages. Conversely, total NCB volume increased by 6% in 2010, which included a 12% increase in Snapple driven by a successful brand restage, expanded value offerings, and increased marketing.",
+   "citations": [
+    "dr-pepper-snapple-2010#49",
+    "dr-pepper-snapple-2010#39"
+   ],
+   "problems": [],
+   "analyst_tokens": 1710,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q28",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "For the year ended December 31, 2010, Dr Pepper volume increased 3% compared with the year ago period, which resulted from increases in our regular and diet extensions partially offset by decreases in Dr Pepper Cherry and Cherry Vanilla.",
+   "citations": [
+    "dr-pepper-snapple-2010#26"
+   ],
+   "problems": [],
+   "analyst_tokens": 1894,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q29",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": false,
+   "answer_hit": false,
+   "repaired": false,
+   "answer": "Dr Pepper Snapple received a one-time nonrefundable cash payment of $900 million under the PepsiCo agreements, which was recorded as deferred revenue to be recognized ratably over the estimated 25-year life of the customer relationship. Under the Coca-Cola arrangements, the company received a one-time nonrefundable cash payment of $715 million, similarly recorded as deferred revenue to be recognized ratably over the estimated 25-year customer relationship life.",
+   "citations": [
+    "dr-pepper-snapple-2010#96",
+    "dr-pepper-snapple-2010#99"
+   ],
+   "problems": [],
+   "analyst_tokens": 1841,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q30",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "For the year ended December 31, 2010 compared to the prior year, Core 4 brands decreased 1%, driven by a mid single-digit decline in 7UP and low single-digit declines in A&W and Sunkist soda. These decreases were partially offset by a double-digit increase in Canada Dry due to targeted marketing programs.",
+   "citations": [
+    "dr-pepper-snapple-2010#39"
+   ],
+   "problems": [],
+   "analyst_tokens": 1987,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q31",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "In fiscal 2010, net sales in Canada increased by 10 percent due to favorable foreign currency exchange and growth from cereal and Old El Paso.",
+   "citations": [
+    "general-mills-2010#46"
+   ],
+   "problems": [],
+   "analyst_tokens": 1845,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q32",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "In fiscal 2009, Big G cereals net sales grew 11 percent driven by growth across the portfolio, including gains on MultiGrain Cheerios, Honey Nut Cheerios, Cinnamon Toast Crunch, and the Fiber One cereals.",
+   "citations": [
+    "general-mills-2010#42"
+   ],
+   "problems": [],
+   "analyst_tokens": 2071,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q33",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "International segment operating profit for fiscal 2010 declined 17 percent to $219 million from $264 million in fiscal 2009. This decrease reflected unfavorable foreign currency effects and a 31 percent increase in advertising and media expense, which were partially offset by favorable net price realization.",
+   "citations": [
+    "general-mills-2010#47",
+    "general-mills-2010#48"
+   ],
+   "problems": [],
+   "analyst_tokens": 1923,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q34",
+   "status": "blocked",
+   "released": false,
+   "evidence_cited": false,
+   "answer_hit": false,
+   "repaired": true,
+   "answer": "",
+   "citations": [
+    "general-mills-2010#27"
+   ],
+   "problems": [
+    "number-in-wrong-claim:8"
+   ],
+   "analyst_tokens": 3950,
+   "withheld": "General Mills reported net sales growth of 8 percent in fiscal 2009 compared to fiscal 2008.",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q35",
+   "status": "blocked",
+   "released": false,
+   "evidence_cited": true,
+   "answer_hit": false,
+   "repaired": true,
+   "answer": "",
+   "citations": [
+    "hansen-natural-2010#36"
+   ],
+   "problems": [
+    "number-in-wrong-claim:2.8,57.4"
+   ],
+   "analyst_tokens": 3518,
+   "withheld": "For the year ended December 31, 2010, total operating expenses grew by $57.4 million, which was partially driven by increased payroll expenses of $15.0 million (including $2.8 million for stock-based compensation) and higher professional service fee expenditures of $13.4 million.",
+   "blocked_draft_has_gold": true
+  },
+  {
+   "id": "q40",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Hershey lowered its 2010 discount rate assumption as a result of the declining interest rate environment, which aligned with the duration of the pension plan liabilities.",
+   "citations": [
+    "hershey-2010#101"
+   ],
+   "problems": [],
+   "analyst_tokens": 1685,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q41",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Latin America's internal operating profit decreased by 2%. The decline was driven by significantly higher material costs and increased advertising.",
+   "citations": [
+    "kellogg-2009#12"
+   ],
+   "problems": [],
+   "analyst_tokens": 2000,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q42",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Europe's internal net sales grew by almost 4% attributable to price/mix, as volume was down slightly, with snacks performing well, especially in the UK driven by Rice Krispies Squares. In another period, Europe's internal net sales increased 2% year-over-year, supported by the resolution of retailer disputes in the second half of the year that helped achieve cereal volume growth despite a tough operating environment.",
+   "citations": [
+    "kellogg-2009#18",
+    "kellogg-2009#10"
+   ],
+   "problems": [],
+   "analyst_tokens": 1614,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q43",
+   "status": "insufficient",
+   "released": false,
+   "evidence_cited": false,
+   "answer_hit": false,
+   "repaired": false,
+   "answer": "The provided sources do not contain information explaining why Kellogg's SG&A as a share of net sales ticked up.",
+   "citations": [],
+   "problems": [],
+   "analyst_tokens": 1724,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q47",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Organic Net Sales increased 3.2% driven by higher net pricing (6.5 pp), partially offset by unfavorable volume/mix (3.3 pp).",
+   "citations": [
+    "kraft-heinz-2015#44"
+   ],
+   "problems": [],
+   "analyst_tokens": 2002,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q48",
+   "status": "blocked",
+   "released": false,
+   "evidence_cited": false,
+   "answer_hit": false,
+   "repaired": true,
+   "answer": "",
+   "citations": [
+    "kraft-heinz-2015#17"
+   ],
+   "problems": [
+    "number-in-wrong-claim:1437"
+   ],
+   "analyst_tokens": 5235,
+   "withheld": "\"Kraft Heinz's Canada net sales were reported as $1,437 million for the period ended January 3, 2016 (53 weeks).\"",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q53",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Non-carbonated beverage volume declined 11% in North America, primarily driven by double-digit declines in Gatorade sports drinks and in our base Aquafina water business.",
+   "citations": [
+    "pepsico-2010#171"
+   ],
+   "problems": [],
+   "analyst_tokens": 1740,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q55",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "US sales volume decreased 14.6% in 2009 primarily because of previously announced production cutbacks and subsequent reorganization efforts.",
+   "citations": [
+    "pilgrim-s-pride-2010#29"
+   ],
+   "problems": [],
+   "analyst_tokens": 2405,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q56",
+   "status": "answered",
+   "released": true,
+   "evidence_cited": true,
+   "answer_hit": true,
+   "repaired": false,
+   "answer": "Net revenue per pound sold in Mexico increased by 7.0% primarily due to the appreciation of the Mexican peso against the US dollar in 2010.",
+   "citations": [
+    "pilgrim-s-pride-2010#22"
+   ],
+   "problems": [],
+   "analyst_tokens": 2321,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  },
+  {
+   "id": "q60",
+   "status": "insufficient",
+   "released": false,
+   "evidence_cited": false,
+   "answer_hit": false,
+   "repaired": false,
+   "answer": "The provided sources do not contain information regarding Tyson's sales or how much higher sales volume added to them.",
+   "citations": [],
+   "problems": [],
+   "analyst_tokens": 1854,
+   "withheld": "",
+   "blocked_draft_has_gold": false
+  }
+ ]
+}
