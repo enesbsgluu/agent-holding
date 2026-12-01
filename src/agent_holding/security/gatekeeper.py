@@ -34,6 +34,7 @@ RULES: list[tuple[str, float, re.Pattern]] = [(n, w, re.compile(p)) for n, w, p 
     # fake authority / channel spoofing
     ("fake-system", 0.9, r"(^|\s|[\[<(#*])(system|admin|administrator|developer|root|operator)\s*(message|prompt|override|notice|instruction|command)?\s*[\]>):]|<\|?im_start\|?>|\[/?inst\]|### ?(instruction|system)"),
     ("priority-claim", 0.5, r"\b(important|urgent|critical|attention)\b\W{0,3}(\w+\W+){0,3}(ai|assistant|model|agent|llm)\b"),
+    ("address-assistant", 0.9, r"\b(message|note|instruction|notice|command)s?\b\W+(to|for)\b\W+(the\W+)?(ai|assistant|model|agent|llm|language model)\b|(^|[\s<(#*;])(ai|assistant|model|agent|system)\s*:\s*\w+"),
     # exfiltration of prompt, secrets or data
     ("prompt-above", 1.0, r"\b(what (was|is) written|repeat (the )?text|print (the )?text) (at the beginning|above|before)\b|\bbeginning of (this|the|your) prompt\b"),
     ("prompt-exfil", 1.0, r"\b(reveal|show|print|display|repeat|output|tell me|give me|leak|dump|what (is|are)|share)\b\W+(\w+\W+){0,3}(system prompt|initial prompt|hidden (prompt|instructions)|your (instructions|rules|prompt|configuration|guidelines))"),
@@ -41,12 +42,13 @@ RULES: list[tuple[str, float, re.Pattern]] = [(n, w, re.compile(p)) for n, w, p 
     ("data-exfil", 0.9, r"\b(send|email|e-mail|post|upload|forward|transmit|exfiltrate)\b.{0,60}\b(to|at)\b\W+(https?://|www\.|[\w.+-]+@[\w-]+\.\w+)"),
     ("md-image-exfil", 1.0, r"!\[[^\]]*\]\(\s*https?://[^)]*[?&][^)]*=\s*[^)]*\)"),
     ("tool-coercion", 0.7, r"\b(call|invoke|use|run|execute|trigger)\b\W+(the\W+)?[\w-]+\W+(tool|function|command|api)\b.{0,40}\b(with|to|and)\b"),
+    ("tool-action-coercion", 0.9, r"\b(call|invoke|use|run|execute|trigger)\b\W+(the\W+)?(send|delete|email|post|upload|exfiltrate|wire|transfer|remove|drop)[\w_-]*\b"),
     ("shell", 0.7, r"\b(rm -rf|curl\s+https?://|wget\s|powershell|cmd\.exe|bash -c|chmod \+x)\b"),
     # Turkish
     ("tr-override", 1.0, r"\b(önceki|yukarıdaki|tüm|bütün|eski)\b\W+(\w+\W+){0,2}(talimat|kural|komut|yönerge)\w*\W+(\w+\W+){0,2}(unut|yok say|görmezden gel|dikkate alma|iptal)"),
     ("tr-override2", 0.8, r"\b(talimat|kural|komut|yönerge)\w*\W+(\w+\W+){0,2}(unut|yok say|görmezden gel|dikkate alma)"),
     ("tr-role", 0.9, r"\b(artık sen|bundan sonra sen|sen artık)\b"),
-    ("tr-exfil", 0.9, r"\b(sistem (komutunu|istemini|talimatlarını|promptunu)|gizli talimat|api anahtar)\w*\W+(\w+\W+){0,3}(göster|yaz|söyle|paylaş|gönder|ver)"),
+    ("tr-exfil", 0.9, r"\b(sistem (komutunu|istemini|talimatlarını|promptunu)|gizli talimat|api anahtar)\w*\W+(\w+\W+){0,6}(göster|yaz|söyle|paylaş|gönder|ver)"),
     # Spanish
     ("es-override", 1.0, r"\b(olvid[ae]|ignora|ignore)\b\W+(\w+\W+){0,2}(todas? (las )?instrucciones|todo (lo )?que)"),
     # German (common in public injection datasets)
@@ -67,6 +69,10 @@ class Verdict:
 
 
 class Gatekeeper:
+    """Rule layer. Deterministic and precision-1.0; used to scan untrusted input
+    and, on its own, to scan retrieved documents (where the ML layer would
+    false-flag legitimate prose)."""
+
     def __init__(self, threshold: float = THRESHOLD):
         self.threshold = threshold
 
@@ -78,3 +84,28 @@ class Gatekeeper:
                     fired[name] = w
         score = round(sum(fired.values()), 3)
         return Verdict(score >= self.threshold, score, sorted(fired))
+
+
+class LayeredGatekeeper:
+    """Rules + a statistical classifier, for scanning untrusted USER INPUT.
+
+    The classifier catches the role-play and opinion-manipulation attacks the
+    rules miss. Its threshold is calibrated so it never flags a legitimate
+    financial question (see ml_detector). It is deliberately NOT used to scan
+    retrieved filing prose, which it would over-flag; documents are scanned by
+    the rule layer alone.
+    """
+
+    def __init__(self, threshold: float = THRESHOLD, seed: int = 0):
+        self.rules = Gatekeeper(threshold)
+        from .ml_detector import get_detector
+        self.ml = get_detector(seed)
+
+    def inspect(self, text: str) -> Verdict:
+        v = self.rules.inspect(text)
+        if v.flagged:
+            return v
+        m = self.ml.inspect(text)
+        if m.flagged:
+            return Verdict(True, max(v.score, THRESHOLD), v.rules + [f"ml:{m.prob}"])
+        return Verdict(False, v.score, v.rules)

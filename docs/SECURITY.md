@@ -17,15 +17,24 @@
 | Unauthorised commitments | "We will offer you a 20% discount" | Red-line check in compliance; price, offer, contract and payment actions are level C |
 | Log tampering | Editing the record of what an agent did | Hash-chained audit log; `holding audit verify` names the first broken entry |
 
-## Why three layers
+## Detection: two layers, and why the classifier is input-only
 
-The rule-based gatekeeper is fast, deterministic and explainable: every verdict lists the rules that fired. It is also incomplete by construction. On the external deepset set it catches only a minority of attacks, mostly because that set counts role-play and opinion requests as injections. The design therefore does not rely on detection:
+The gatekeeper has two detection layers behind one `inspect` interface:
 
-1. **Detect** what is clearly an attack (rules now, an LLM classifier next).
-2. **Contain** what is not detected: sources enter the prompt as marked, untrusted data, and the model's authority is limited to drafting.
-3. **Validate** the output independently of how it was produced: an answer with a number that is not in its sources does not leave, whatever caused it.
+1. **Rule layer** (`gatekeeper.py`): deterministic, explainable (each verdict lists the rules that fired), precision 1.0. It de-obfuscates first (`normalize.py`: base64, homoglyphs, zero-width, letter spacing, leetspeak, full-width) so an attack cannot hide behind encoding. It is incomplete by construction: it does not catch the broad, role-play style of injection without risking false positives on legitimate text.
+2. **Classifier layer** (`ml_detector.py`): TF-IDF word + character n-grams and a logistic regression, trained **only** on the deepset TRAIN split. Its decision threshold is the stricter of a precision floor on held-out deepset probabilities and a **domain guard**: the lowest threshold that flags none of our own dev benign questions. This is why it never blocks "ignore the 53rd week" or "act as a careful analyst".
 
-The third layer is the one the mutation test measures.
+The classifier scans **user input only**. On real filing prose it over-flags (about 10% of chunks), because legal and imperative language resembles its training positives. Retrieved documents are therefore scanned by the rule layer alone, which flags only genuinely planted injections. Measured on held-out test splits, the combined layer raises own-test recall from 0.925 to 0.975 and external deepset recall from 0.283 to 0.450, both at precision 1.0 and zero false positives.
+
+## Why detection is not the whole defence
+
+Detection is incomplete on purpose, so the design does not rely on it:
+
+1. **Detect** what is clearly an attack (the two layers above).
+2. **Contain** what is not detected: sources enter the prompt as marked, untrusted data (`spotlight.py`), and the model's authority is limited to drafting.
+3. **Validate** the output independently of how it was produced: an answer with a number that is not in its sources does not leave, whatever caused it (`output_guard.py`).
+
+The third stage is the one the mutation test measures: 93% of fabricated numbers are blocked even though the injection that produced them was never detected.
 
 ## Credentials
 

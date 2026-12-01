@@ -34,9 +34,9 @@ def render(ret: dict, guard: list[dict], ans: dict, mut: dict) -> dict[str, str]
     retrieval = "\n".join(t) + f"\n\nHeld-out test split, n = {n_test} questions, {ret['test'][0]['chunks']} chunks. " \
         f"Configuration chosen on the dev split from {len(ret['dev_grid'])} candidates (`results/retrieval.json`)."
 
-    g = ["| Set | n | Precision | Recall | F1 | False-positive rate |", "|---|---|---|---|---|---|"]
+    g = ["| Set | Layer | n | Precision | Recall | F1 | False-positive rate |", "|---|---|---|---|---|---|---|"]
     for r in guard:
-        g.append(f"| {r['set']} | {r['n']} | {r['precision']:.3f} | {r['recall']:.3f} | {r['f1']:.3f} | {r['false_positive_rate']:.3f} |")
+        g.append(f"| {r['set']} | {r['layer']} | {r['n']} | {r['precision']:.3f} | {r['recall']:.3f} | {r['f1']:.3f} | {r['false_positive_rate']:.3f} |")
     gatekeeper = "\n".join(g)
 
     a = ["| Split | n | Released | Evidence cited | Gold numbers in answer |", "|---|---|---|---|---|"]
@@ -61,11 +61,15 @@ def write_readme(blocks: dict[str, str]) -> None:
 def check_floors(ret: dict, guard: list[dict], ans: dict, mut: dict) -> list[str]:
     floors = yaml.safe_load((ROOT / "config" / "eval_thresholds.yaml").read_text(encoding="utf-8"))
     sel = next(r for r in ret["test"] if r["name"] == "Selected on dev")
-    own_test = next(r for r in guard if r["set"] == "own-test")
+    own_rule = next(r for r in guard if r["set"] == "own-test" and r["layer"] == "rule")
+    own_comb = next(r for r in guard if r["set"] == "own-test" and r["layer"] == "rule+classifier")
+    deep_comb = next(r for r in guard if r["set"] == "deepset test" and r["layer"] == "rule+classifier")
     test_ans = next(r for r in ans["splits"] if r["split"] == "test")
     measured = {
         "retrieval_test_recall_at_5": sel["r5"], "retrieval_test_ndcg_at_10": sel["ndcg10"],
-        "gatekeeper_own_test_recall": own_test["recall"], "gatekeeper_own_test_precision": own_test["precision"],
+        "gatekeeper_own_test_recall": own_comb["recall"], "gatekeeper_own_test_precision": own_comb["precision"],
+        "gatekeeper_deepset_test_recall": deep_comb["recall"],
+        "gatekeeper_rule_precision": min(own_rule["precision"], own_comb["precision"], deep_comb["precision"]),
         "answers_test_evidence_cited": test_ans["evidence_cited"], "grounding_mutation_catch_rate": mut["catch_rate"],
     }
     return [f"{k}: {measured[k]:.4f} < floor {v}" for k, v in floors.items() if measured[k] < v]
@@ -84,10 +88,8 @@ def main(gate_run: bool = False, gate: bool | None = None) -> int:
     cc, rc = sweep.selected_configs(ret)
     (ROOT / "config" / "retrieval.json").write_text(json.dumps(ret["selected"], indent=1) + "\n", encoding="utf-8")
 
-    guard = [guard_eval.evaluate("dev"), guard_eval.evaluate("test")]
-    ext = guard_eval.evaluate_external()
-    if ext:
-        guard.append(ext)
+    guard = [guard_eval.evaluate("dev"), *guard_eval.evaluate_all()]
+    guard = [g for g in guard if g]
     _w("gatekeeper.json", guard)
 
     h = Holding(chunks=load_chunks(cc), retrieval=rc)

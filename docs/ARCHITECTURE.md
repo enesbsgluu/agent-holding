@@ -13,11 +13,11 @@ A single "do everything" agent is hard to secure, audit or improve. This project
 | Approval gate | `holding/authority.py` | A: act and log · B: act and notify · C: queue for a human |
 | Audit trail | `holding/audit.py` | Hash-chained, append-only, verifiable |
 | Budget meter | `llm/budget.py` | An agent over budget stops and says so |
-| Gatekeeper | `security/gatekeeper.py` | No external text is an instruction |
+| Gatekeeper | `security/gatekeeper.py` (rules) + `security/ml_detector.py` (classifier) | No external text is an instruction |
 
 ## Request path
 
-1. `pre_input` hook: the gatekeeper inspects the request. A flagged request is refused before any retrieval.
+1. `pre_input` hook: the layered gatekeeper (rules + classifier) inspects the request. A flagged request is refused before any retrieval. Retrieved documents are later scanned by the rule layer alone, which does not over-flag legitimate prose.
 2. Decomposition: one sub-question per company named, with the other names removed. Sub-agents retrieve in parallel and results are interleaved, so every company is represented.
 3. Retrieval: BM25 and LSA run in parallel, are fused by weighted reciprocal rank fusion, and are re-ranked by query coverage, ordered bigrams and company match.
 4. `post_retrieval` hook: every retrieved chunk is inspected; flagged chunks are quarantined.

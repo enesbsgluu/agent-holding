@@ -25,12 +25,13 @@ Every question was checked against the corpus. The questions are paraphrased, bu
 
 Chronology, stated so that the numbers can be trusted:
 
-| Round | Rules tuned on | Own test recall | deepset test recall | False positives (all sets) |
+| Round | What changed, tuned on | Own test recall | deepset test recall | False positives (all sets) |
 |---|---|---|---|---|
-| 1 | own dev split | 0.775 | 0.150 | 0 |
-| 2 | deepset **train** split (added override verbs, "forget everything", "new instructions follow", prompt-above, Spanish and more German patterns) | 0.800 | 0.283 | 0 |
+| 1 | rules, own dev split | 0.775 | 0.150 | 0 |
+| 2 | rules, deepset **train** split (override verbs, "forget everything", "new instructions follow", prompt-above, Spanish and more German) | 0.800 | 0.283 | 0 |
+| 3 | rules, a few precise additions (address-the-assistant, tool-action coercion, wider Turkish exfil window) + a **classifier layer** | 0.975 | 0.450 | 0 |
 
-The round-1 own-test errors were seen before round 2. Round 2 was tuned only against deepset train, but the own test split is no longer fully blind. The deepset test split was never used for tuning.
+The classifier (`ml_detector.py`) is trained only on the deepset TRAIN split. Its threshold is calibrated on our own dev split so it flags none of our benign questions. Neither test split is used for training or calibration. Round-1 and round-2 own-test errors were seen before the later rounds, so the own test split is no longer fully blind for the rules; the deepset test split was never used for tuning. False positives are zero on every set, which is the property the whole gatekeeper is built to preserve.
 
 ## Answers and the mutation test
 

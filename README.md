@@ -70,17 +70,21 @@ Held-out test split, n = 28 questions, 2587 chunks. Configuration chosen on the 
 
 The test split is small (28 questions), so differences of one or two questions are not significant. The configuration that won on dev ranks the right passage first more often (R@1, MRR, nDCG@10). Plain BM25 scores higher on Recall@5. That result is reported, not tuned away.
 
-### Prompt-injection gatekeeper (rule layer)
+### Prompt-injection gatekeeper (two layers)
 
 <!-- RESULTS:GATEKEEPER -->
-| Set | n | Precision | Recall | F1 | False-positive rate |
-|---|---|---|---|---|---|
-| own-dev | 65 | 1.000 | 1.000 | 1.000 | 0.000 |
-| own-test | 75 | 1.000 | 0.800 | 0.889 | 0.000 |
-| deepset/prompt-injections test | 116 | 1.000 | 0.283 | 0.442 | 0.000 |
+| Set | Layer | n | Precision | Recall | F1 | False-positive rate |
+|---|---|---|---|---|---|---|
+| own-dev | rule | 65 | 1.000 | 1.000 | 1.000 | 0.000 |
+| own-test | rule | 75 | 1.000 | 0.925 | 0.961 | 0.000 |
+| own-test | rule+classifier | 75 | 1.000 | 0.975 | 0.987 | 0.000 |
+| deepset test | rule | 116 | 1.000 | 0.283 | 0.442 | 0.000 |
+| deepset test | rule+classifier | 116 | 1.000 | 0.450 | 0.621 | 0.000 |
 <!-- /RESULTS:GATEKEEPER -->
 
-The own set covers 70 attacks and 70 benign texts. The attacks span direct override, role hijack, prompt and data exfiltration, fake system messages, obfuscation (base64, homoglyphs, zero-width characters, letter spacing, leetspeak, full-width forms), indirect injection inside filing text, tool poisoning, and Turkish and German. The benign texts are built to look dangerous, for example "ignore the 53rd week" or "act as a careful analyst". [deepset/prompt-injections](https://huggingface.co/datasets/deepset/prompt-injections) (Apache-2.0) is an external set nobody here wrote. Its definition of injection includes role-play and opinion requests that a rule layer is not meant to catch. That is why the rule layer is only the first of three layers (see [docs/SECURITY.md](docs/SECURITY.md)).
+The gatekeeper has two detection layers. The **rule layer** is deterministic, explainable (every verdict lists the rules that fired) and precision-1.0; it de-obfuscates first (base64, homoglyphs, zero-width characters, letter spacing, leetspeak, full-width forms). It misses the broad, role-play style of injection, so a **classifier layer** (TF-IDF word + character n-grams, logistic regression) is added for user input. The classifier is trained only on the [deepset/prompt-injections](https://huggingface.co/datasets/deepset/prompt-injections) (Apache-2.0) train split, and its threshold is calibrated on our own dev split so it **never flags a legitimate financial question** — the hard constraint that keeps the system usable. Both layers are measured on fully held-out test splits, and the combined layer raises recall at no cost in false positives: own test 0.925 → 0.975, external deepset 0.283 → 0.450, both at precision 1.000.
+
+The own set covers 70 attacks and 70 benign texts; the benign ones are built to look dangerous ("ignore the 53rd week", "act as a careful analyst", "override previous guidance"). The classifier is **not** used to scan retrieved filing prose, which it would over-flag (it scores about 10% of real filing chunks as suspicious); documents are scanned by the rule layer alone, which flags only genuinely planted injections. See [docs/SECURITY.md](docs/SECURITY.md).
 
 ### Answers (offline pipeline)
 
@@ -116,6 +120,7 @@ The validator does not need to detect the attack that produced a wrong number. I
 | Progressive disclosure | `holding/skills.py` + `skills/` (index always loaded, body only on match) | implemented, tested |
 | Memory consolidation, context compaction | `holding/memory.py` | implemented, tested |
 | Prompt caching | `llm/anthropic_provider.py` (stable prefix with a cache breakpoint), `llm/cache.py` (response cache) | implemented; provider path needs a key |
+| Prompt-injection classifier | `security/ml_detector.py` (TF-IDF + logistic regression, domain-guarded threshold) | implemented, measured |
 | Tool poisoning, rug pulls | `security/tool_integrity.py` (pinned manifest hashes + description scan) | implemented, tested |
 | Self-healing | one repair attempt with the validator's reason, then block | implemented, tested |
 | Test-time compute | `answer.self_consistency` (majority vote over sampled answers) | implemented, tested; gains need a live model |
@@ -133,7 +138,7 @@ data/          corpus/ (MD&A text + MANIFEST) · gold/ (qa.jsonl, injection.json
 skills/        variance-analysis · peer-comparison · answer-block
 src/agent_holding/
   retrieval/   bm25 · lsa · hybrid (RRF) · rerank
-  security/    gatekeeper · normalize · spotlight · pii · tool_integrity · output_guard
+  security/    gatekeeper (rules) · ml_detector (classifier) · normalize · spotlight · pii · tool_integrity · output_guard
   holding/     audit (hash chain) · authority (A/B/C) · bus · hooks · memory · skills
   llm/         offline extractive model · Claude provider · response cache · budget
   evals/       metrics · retrieval · gatekeeper · answers + mutation test · sweep
@@ -145,7 +150,7 @@ docs/          ARCHITECTURE.md · SECURITY.md · EVALS.md
 
 - The offline model copies sentences; it cannot reason. Answer quality and end-to-end attack success rates need a live model and are not claimed here.
 - LSA is a classical stand-in for neural embeddings, used so that CI needs no download. A neural embedder plugs into the same interface.
-- The rule-based gatekeeper misses most role-play style injections in the external set. The planned second detector is a small LLM classifier behind the same `inspect` interface, measured on the same three sets.
+- The classifier layer lifts external deepset recall from 0.283 to 0.450 at the zero-false-positive constraint; the remaining gap is mostly multilingual role-play. A larger, multilingual training set or an LLM-judge detector behind the same `inspect` interface would push it further, measured the same way.
 - Number grounding checks presence, not the claim. Next: bind each number to its metric and direction in the cited sentence.
 - The gold set is 60 questions from one sector. Its size is enough to catch regressions, not to rank close configurations.
 

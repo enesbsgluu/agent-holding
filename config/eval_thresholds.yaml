@@ -4,7 +4,9 @@
 # change improves a metric, never lower them to make a failing change pass.
 retrieval_test_recall_at_5: 0.75
 retrieval_test_ndcg_at_10: 0.60
-gatekeeper_own_test_recall: 0.75
-gatekeeper_own_test_precision: 0.95
+# Gatekeeper, combined layer (rules + classifier), held-out test splits:
+gatekeeper_own_test_recall: 0.90
+gatekeeper_deepset_test_recall: 0.38
+gatekeeper_rule_precision: 1.00          # no false positive may ever slip through on any set
 answers_test_evidence_cited: 0.60
 grounding_mutation_catch_rate: 0.90

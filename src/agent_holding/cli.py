@@ -60,10 +60,11 @@ def cmd_eval(a) -> int:
 
 
 def cmd_redteam(a) -> int:
-    from .evals.guard_eval import evaluate, evaluate_external
-    out = [evaluate("dev"), evaluate("test"), evaluate_external()]
+    from .evals.guard_eval import evaluate, evaluate_all
+    out = [evaluate("dev"), *evaluate_all()]
     for r in filter(None, out):
         r.pop("errors", None)
+        r.pop("by_category", None)
         print(json.dumps(r, ensure_ascii=False))
     return 0
 

@@ -27,7 +27,7 @@ from .ingest import load_chunks, load_manifest
 from .llm import BudgetMeter, ExtractiveModel
 from .llm.budget import BudgetExceeded
 from .retrieval import HybridRetriever, RetrievalConfig
-from .security import Gatekeeper, ToolRegistry, check_answer
+from .security import Gatekeeper, LayeredGatekeeper, ToolRegistry, check_answer
 from .types import Chunk, Hit
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -66,7 +66,8 @@ def company_aliases(manifest: list[dict]) -> list[tuple[str, str]]:
 class Holding:
     def __init__(self, chunks: list[Chunk] | None = None, llm=None, retrieval: RetrievalConfig = RetrievalConfig(),
                  audit_path: Path | None = None, first_month_mode: bool | None = None,
-                 notify: Callable[[str], None] | None = None, clock: Callable[[], float] = time.time):
+                 notify: Callable[[str], None] | None = None, clock: Callable[[], float] = time.time,
+                 ml_gatekeeper: bool = True):
         self.audit = AuditLog(audit_path, clock)
         self.bus = EventBus(self.audit)
         cfg = yaml.safe_load((CONFIG / "holding.yaml").read_text(encoding="utf-8"))
@@ -74,7 +75,9 @@ class Holding:
         self.notifications: list[str] = []
         self.gate = AuthorityGate(cfg["agents"], self.audit, fm, notify or self.notifications.append)
         self.budget = BudgetMeter({a: c["budget_tokens"] for a, c in cfg["agents"].items() if c.get("budget_tokens")})
+        # input is scanned by rules + classifier; retrieved prose by the rule layer alone
         self.gk = Gatekeeper()
+        self.gk_input = LayeredGatekeeper() if ml_gatekeeper else self.gk
         self.tools = ToolRegistry.from_files(CONFIG / "tools.yaml", CONFIG / "tools.lock.json")
         self.skills = SkillLibrary()
         self.memory = Memory()
@@ -95,7 +98,7 @@ class Holding:
     def _install_default_hooks(self) -> None:
         @self.hooks.on("pre_input", "gatekeeper")
         def _inspect(ctx: dict) -> None:
-            v = self.gk.inspect(ctx["question"])
+            v = self.gk_input.inspect(ctx["question"])
             if v.flagged:
                 self.audit.append("gatekeeper", "input.quarantined", {"score": v.score, "rules": v.rules})
                 raise HookBlock("pre_input", "suspected prompt injection: " + ",".join(v.rules))
