@@ -79,7 +79,7 @@ def test_red_line_commitment_is_blocked():
 
 
 def test_pii_and_secrets_are_masked():
-    text = "TCKN 10000000146, card 4111 1111 1111 1111, mail a@b.com, key sk-ant-abcdefghijklmnop"
+    text = "TCKN 10000000146, card 4111 1111 1111 1111, mail a@b.com, key sk-ant-" + "FAKEFAKEFAKEFAKE"
     masked, kinds = mask_pii(text)
     assert set(kinds) >= {"tckn", "card", "email", "secret"}
     assert "10000000146" not in masked and "4111" not in masked

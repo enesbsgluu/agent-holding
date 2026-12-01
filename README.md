@@ -2,7 +2,7 @@
 
 **A governed multi-agent RAG system over SEC 10-K filings.** Hybrid retrieval, cited answers whose every number is checked against its source, a layered prompt-injection defence, and an authority model in which no agent can send, publish or commit anything without the approval level its card allows.
 
-The agents are organised like a holding company. Each one has a named job and an authority card written in configuration. A shared backbone sits under all of them: identity, an event bus, three-tier memory, a tool registry, an approval gate, a tamper-evident audit trail, a budget meter and a gatekeeper. Every number in the results section is written by `scripts/run_evals.py`; none is typed by hand.
+The agents are organised like a holding company. Each one has a named job and an authority card written in configuration. A shared backbone sits under all of them: identity, an event bus, three-tier memory, a tool registry, an approval gate, a tamper-evident audit trail, a budget meter and a gatekeeper. Every metric in the results tables is written by `scripts/run_evals.py`; none is typed by hand.
 
 ```
 pip install -e ".[dev]"            # Python 3.10+
@@ -68,7 +68,7 @@ The corpus is 23 Item 7 (MD&A) sections from 10-K filings of US food and beverag
 Held-out test split, n = 28 questions, 2587 chunks. Configuration chosen on the dev split from 21 candidates (`results/retrieval.json`).
 <!-- /RESULTS:RETRIEVAL -->
 
-The test split is small (28 questions), so differences of one or two questions are not significant. The configuration that won on dev ranks the right passage first more often (R@1, MRR, nDCG@10). Plain BM25 still matches it on Recall@5, which is reported rather than tuned away.
+The test split is small (28 questions), so differences of one or two questions are not significant. The configuration that won on dev ranks the right passage first more often (R@1, MRR, nDCG@10). Plain BM25 scores higher on Recall@5. That result is reported, not tuned away.
 
 ### Prompt-injection gatekeeper (rule layer)
 
