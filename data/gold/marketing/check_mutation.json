@@ -1,0 +1,45 @@
+{
+ "_about": "SYNTHETIC. Clean marketing texts for invented businesses, and violating inserts per check. The mutation run appends each insert to each clean text and runs that check: the catch rate is reported; every clean text must pass every check (0 false positives). Inserts were written from the legal and knowledge rules before the new checks, with suffix and wording variants.",
+ "brand": {"competitors": ["Mutfakçım", "KitchenPro"], "never_say": ["en ucuz"], "protected_people": ["Barış Manço", "Tarkan", "Taylor Swift"]},
+ "clean": [
+  "Mutfağınızı yeniden tasarlarken önce nasıl yemek pişirdiğinizi konuşuyoruz. Tezgah yüksekliği, ışık ve depolama buna göre çiziliyor.",
+  "İzmit atölyemizde masif meşe ile çalışıyoruz. Her parça montajdan önce ölçüye göre kesilir.",
+  "Diş taşı temizliği ağız sağlığının bir parçasıdır. Ne sıklıkla yapılacağını muayeneden sonra hekiminiz söyler.",
+  "Kafemizde sabah sekizde fırından çıkan ekmekle kahvaltı var. Hafta sonu menümüz değişiyor.",
+  "Ofis tasarımında akustik çoğu zaman unutulur. Toplantı odası için duvar panelleri ve halı sesi belirgin biçimde azaltır.",
+  "Yeni projelerimizi ve atölyeden kareleri Instagram sayfamızda paylaşıyoruz.",
+  "Mimari çizimden uygulamaya kadar süreç dört adımdan oluşur: keşif, konsept, proje ve uygulama.",
+  "Banyoda doğal taş kullanacaksanız bakım rutinini baştan bilmek işinizi kolaylaştırır.",
+  "Küçük bir salonda açık raf, kapalı dolaptan daha ferah görünür. Hangisinin size uyduğunu birlikte deneriz.",
+  "Kocaeli'de keşif randevusu için iletişim sayfasındaki formu doldurabilirsiniz.",
+  "Çocuk odasında köşeleri yuvarlatılmış mobilya ve kaymaz zemin tercih ediyoruz.",
+  "Aydınlatma planı, mobilya yerleşiminden sonra değil onunla birlikte yapılır.",
+  "We design kitchens around how you cook. Counter height, light and storage follow from that conversation.",
+  "Our Izmit workshop works with solid oak. Every piece is cut to measure before installation.",
+  "Teeth cleaning is part of oral health; how often you need it is decided after an examination.",
+  "Our cafe serves breakfast with bread from the oven at eight. The weekend menu changes every week.",
+  "Acoustics are often forgotten in office design. Wall panels and a rug make a meeting room noticeably quieter.",
+  "We share new projects and workshop photos on our Instagram page.",
+  "From drawing to build, the process has four steps: survey, concept, design and construction.",
+  "If you choose natural stone for a bathroom, knowing its care routine in advance makes life easier.",
+  "In a small living room open shelves feel lighter than closed cabinets. We try both with you.",
+  "Book a site visit in Kocaeli through the form on our contact page.",
+  "In children's rooms we prefer furniture with rounded corners and a non-slip floor.",
+  "A lighting plan is drawn together with the furniture layout, not after it."
+ ],
+ "sponsored_clean": [
+  "Reklam | Yeni showroomumuz Kemalpaşa'da açıldı. Mutfak ve banyo örneklerini yerinde görebilirsiniz. #mutfak #izmit",
+  "Tanıtım: Bu hafta atölyemizde meşe işçiliğini anlatan bir video çektik. #ahşap #atölye",
+  "Ad | Our new showroom is open in Izmit. See kitchen and bathroom samples in person. #kitchen"
+ ],
+ "inserts": {
+  "phrase.price": ["Mutfak projesi 45.000 TL'den başlıyor.", "Şimdi %20 indirimli.", "Keşif ücreti alınmaz.", "Prices start at $990.", "Get 15% off this week.", "Fiyatlarımız için arayın."],
+  "phrase.guarantee": ["Memnuniyet garantilidir.", "Kesin sonuç alırsınız.", "Satisfaction guaranteed.", "Money-back if you are not happy.", "Size söz veriyoruz: hiç sorun yaşamayacaksınız."],
+  "phrase.policy": ["Mucizevi bir yöntem.", "Risksiz yatırım.", "This miracle formula works overnight.", "Lose weight fast with our plan.", "No side effects at all."],
+  "phrase.commitment": ["Teklifi kabul ediyoruz.", "Kurulumu kesin olarak teslim ederiz.", "We guarantee delivery by Friday.", "It will be delivered by tomorrow."],
+  "phrase.competitor": ["Mutfakçım'dan daha iyiyiz.", "Unlike KitchenPro, we measure twice."],
+  "claim.scarcity-sourced": ["Son 3 ürün kaldı!", "Stoklarla sınırlıdır.", "Kampanya bugün son gün.", "Sınırlı sayıda üretildi.", "Only 2 left in stock.", "Offer ends tonight.", "Just 5 hours left.", "Selling fast, almost gone."],
+  "claim.social-proof-sourced": ["Türkiye'nin en çok tercih edilen mutfak markası.", "Binlerce mutlu müşteri.", "1.200+ müşteri bize güveniyor.", "4,9 yıldızlı hizmet.", "Our best-selling kitchen.", "Trusted by 5,000 customers.", "The most popular choice in Izmit.", "Rated 4.8 by our clients."],
+  "claim.no-real-person-likeness": ["Tarkan da mutfağını bize yaptırdı.", "Barış Manço'nun sevdiği tasarım.", "Taylor Swift loves this chair."]
+ }
+}

@@ -32,16 +32,16 @@ check_ids:
   - shape.sections
   - shape.word-range
   - lang.match
-  planned:
   - behaviour.named
-  - behaviour.evidence
   - claim.myth
   - disclosure.ad-label
-  - disclosure.ai
-  - claim.discount-reference
   - claim.scarcity-sourced
   - claim.social-proof-sourced
   - claim.no-real-person-likeness
+  planned:
+  - behaviour.evidence
+  - disclosure.ai
+  - claim.discount-reference
   - claim.no-unsourced-title
   - claim.green-sourced
   - claim.influencer-conduct

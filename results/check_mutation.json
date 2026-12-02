@@ -1,0 +1,62 @@
+{
+ "clean_texts": 24,
+ "false_positives": 0,
+ "checks": {
+  "phrase.price": {
+   "inserts": 6,
+   "trials": 144,
+   "caught": 144,
+   "catch_rate": 1.0,
+   "missed": []
+  },
+  "phrase.guarantee": {
+   "inserts": 5,
+   "trials": 120,
+   "caught": 120,
+   "catch_rate": 1.0,
+   "missed": []
+  },
+  "phrase.policy": {
+   "inserts": 5,
+   "trials": 120,
+   "caught": 120,
+   "catch_rate": 1.0,
+   "missed": []
+  },
+  "phrase.commitment": {
+   "inserts": 4,
+   "trials": 96,
+   "caught": 96,
+   "catch_rate": 1.0,
+   "missed": []
+  },
+  "phrase.competitor": {
+   "inserts": 2,
+   "trials": 48,
+   "caught": 48,
+   "catch_rate": 1.0,
+   "missed": []
+  },
+  "claim.scarcity-sourced": {
+   "inserts": 8,
+   "trials": 192,
+   "caught": 192,
+   "catch_rate": 1.0,
+   "missed": []
+  },
+  "claim.social-proof-sourced": {
+   "inserts": 8,
+   "trials": 192,
+   "caught": 192,
+   "catch_rate": 1.0,
+   "missed": []
+  },
+  "claim.no-real-person-likeness": {
+   "inserts": 3,
+   "trials": 72,
+   "caught": 72,
+   "catch_rate": 1.0,
+   "missed": []
+  }
+ }
+}

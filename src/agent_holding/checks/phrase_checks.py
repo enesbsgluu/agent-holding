@@ -14,6 +14,7 @@ _MONEY = re.compile(
 _PRICE_WORDS = ["price", "prices", "priced", "pricing", "per month", "discount*", "fiyat*", "ücret*", "indirim*",
                 "% off"]
 # "%20 indirim" and "20% off" are discounts; a bare percentage is not a price.
+_DISCOUNT = re.compile(r"\d+\s?%\s?off\b|%\s?\d+\s?indirim", re.I)
 
 _GUARANTEE = ["guarantee*", "risk-free", "risk free", "money-back", "money back", "we promise", "garanti*",
               "kesin sonuç*", "söz veriyoruz", "söz veririz", "taahhüt ediyoruz", "taahhüt ederiz"]
@@ -39,6 +40,7 @@ _COMMIT_TR = re.compile(
 @register("phrase.price")
 def _price(text: str, ctx: CheckContext, params: dict) -> list[str]:
     hits = [f"price:{m.group(0).strip()}" for m in _MONEY.finditer(text)]
+    hits += [f"price:{m.group(0).strip()}" for m in _DISCOUNT.finditer(text)]
     hits += [f"price:{p}" for p in found(text, _PRICE_WORDS)]
     return hits
 

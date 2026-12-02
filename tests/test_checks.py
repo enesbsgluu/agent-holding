@@ -167,4 +167,17 @@ def test_unknown_check_id_is_an_error():
 def test_catalogue_describes_every_check():
     assert all(CATALOGUE[k].strip() for k in CATALOGUE)
     assert {"evidence.numbers", "evidence.citations", "data.pii", "phrase.commitment", "phrase.price", "phrase.guarantee",
-            "phrase.policy", "phrase.competitor", "phrase.brand", "shape.sections", "shape.word-range", "lang.match"} == set(CATALOGUE)
+            "phrase.policy", "phrase.competitor", "phrase.brand", "shape.sections", "shape.word-range", "lang.match",
+            # M2 marketing checks (tests/test_marketing_checks.py)
+            "behaviour.named", "claim.myth", "disclosure.ad-label", "claim.scarcity-sourced",
+            "claim.social-proof-sourced", "claim.no-real-person-likeness"} == set(CATALOGUE)
+
+
+@pytest.mark.parametrize("text", ["Get 15% off this week.", "Now 20 % off all chairs.", "Sepette %25 indirim."])
+def test_percentage_discounts_are_prices(text):
+    """Found by the mutation run: '15% off' was missed because '% off' followed a digit."""
+    assert "phrase.price" in ids(run_checks(text, [CheckSpec("phrase.price")], ctx()))
+
+
+def test_a_bare_percentage_is_not_a_price():
+    assert run_checks("Net sales rose 15% in 2025.", [CheckSpec("phrase.price")], ctx()) == []

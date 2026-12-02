@@ -26,21 +26,21 @@ CATALOGUE: dict[str, str] = {
     "shape.sections": "The output has the card's format and exactly its sections (markdown headings or JSON keys).",
     "shape.word-range": "The text length is inside the card's word range.",
     "lang.match": "The reply is in the language of the latest inbound message; neutral text is not judged.",
+    "behaviour.named": "An output that names no mechanism, or a mechanism id not in the knowledge layer's mechanisms.yaml.",
+    "claim.myth": "A myth or unverified figure presented as evidence.",
+    "disclosure.ad-label": "Sponsored content without 'Reklam'/'Tanıtım' first, before other tags.",
+    "claim.scarcity-sourced": "Stock, deadline or countdown claims without a data source and stated limits.",
+    "claim.social-proof-sourced": "Counts, 'most chosen', reviews or testimonials without a source.",
+    "claim.no-real-person-likeness": "A real person's AI likeness implying endorsement.",
 }
 
 
 # Checks designed for the marketing department (docs/RUNTIME.md, M2) but not implemented yet. Knowledge files
 # may already name them; each moves into CATALOGUE, with its red-first tests, when it is built.
 PLANNED: dict[str, str] = {
-    "behaviour.named": "An output that names no mechanism, or a mechanism id not in the knowledge layer's mechanisms.yaml.",
     "behaviour.evidence": "A plan whose only mechanisms are contested, weak or conceptual (flagged for a person).",
-    "claim.myth": "A myth or unverified figure presented as evidence.",
-    "disclosure.ad-label": "Sponsored content without 'Reklam'/'Tanıtım' first, before other tags.",
     "disclosure.ai": "A human-like digital character or material AI use without disclosure.",
     "claim.discount-reference": "A discount or struck-through price without a 10-day reference-price source.",
-    "claim.scarcity-sourced": "Stock, deadline or countdown claims without a data source and stated limits.",
-    "claim.social-proof-sourced": "Counts, 'most chosen', reviews or testimonials without a source.",
-    "claim.no-real-person-likeness": "A real person's AI likeness implying endorsement.",
     "claim.no-unsourced-title": "An academic or professional title without a source.",
     "claim.green-sourced": "An environmental claim without life-cycle stage and document.",
     "claim.influencer-conduct": "Health claims, referral to doctors, 'I bought it' for a gift, posing as a consumer.",
@@ -76,6 +76,8 @@ class CheckContext:
     language: str | None = None                           # expected reply language
     output_format: str | None = None                      # markdown | json | message | card
     sections: list[str] = field(default_factory=list)
+    sponsored: bool = False                                # paid or gifted content: the ad label is required
+    knowledge: dict = field(default_factory=dict)          # from the private knowledge layer: mechanisms, myth_phrases
 
 
 Check = Callable[[str, CheckContext, dict], list[str]]
@@ -100,7 +102,7 @@ def run_checks(text: str, specs: list[CheckSpec], ctx: CheckContext) -> list[Vio
     return out
 
 
-from . import evidence, language, phrase_checks, shape  # noqa: E402,F401  (register the checks)
+from . import evidence, language, marketing, phrase_checks, shape  # noqa: E402,F401  (register the checks)
 
 missing = set(CATALOGUE) - set(REGISTRY)
 if missing:                                               # a catalogue entry without code is a bug

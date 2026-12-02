@@ -58,7 +58,7 @@ def test_evidence_rules_become_checks():
 def test_coverage_is_reported_and_adds_up():
     cov = RT.coverage()
     assert cov["items"] == cov["code"] + cov["code_and_review"] + cov["planned_check"] + cov["review"] == 116
-    assert cov == {"items": 116, "code": 86, "code_and_review": 7, "planned_check": 8, "review": 15}
+    assert cov == {"items": 116, "code": 92, "code_and_review": 7, "planned_check": 2, "review": 15}
 
 
 def test_authority_view_feeds_the_gate():
@@ -71,7 +71,7 @@ def test_coverage_command_prints_the_report(capsys):
     from agent_holding.cli import main
     assert main(["coverage"]) == 0
     out = capsys.readouterr().out
-    assert "116 never items" in out and "86 by code" in out and "15 left to review" in out
+    assert "116 never items" in out and "92 by code" in out and "15 left to review" in out
     assert "brand-guard" in out and RT.commit[:12] in out
 
 

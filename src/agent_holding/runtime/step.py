@@ -39,6 +39,8 @@ class Task:
     subject: str | None = None                   # the text under review, for reviewer cards
     language: str | None = None
     brand: dict = field(default_factory=dict)
+    knowledge: dict = field(default_factory=dict)  # load_knowledge(): mechanism ids, myth phrases (private layer)
+    sponsored: bool = False                        # paid or gifted content: the ad label is required
 
 
 @dataclass
@@ -118,11 +120,13 @@ class AgentStep:
     # -- checks ---------------------------------------------------------------------------------------------
     def _violations(self, card: CardSpec, task: Task, rep: dict) -> list[Violation]:
         ctx = CheckContext(sources=task.sources, citations=rep["citations"], brand=task.brand,
-                           language=task.language, output_format=card.output_format, sections=list(card.sections))
+                           language=task.language, output_format=card.output_format, sections=list(card.sections),
+                           sponsored=task.sponsored, knowledge=task.knowledge)
         out = run_checks(rep["output"], card.checks(), ctx)
         if task.subject is not None and any(a["name"].startswith("approve") for a in rep["actions"]):
             subject_checks = card.subject_checks()
-            sub_ctx = CheckContext(sources=task.sources, brand=task.brand, language=task.language)
+            sub_ctx = CheckContext(sources=task.sources, brand=task.brand, language=task.language,
+                                   sponsored=task.sponsored, knowledge=task.knowledge)
             out += [Violation(f"approve:{v.check}", v.detail) for v in run_checks(task.subject, subject_checks, sub_ctx)]
         return out
 
