@@ -1,0 +1,66 @@
+"""The runtime file from qanatone-agents: loaded only as recorded, every never item resolved, checks real."""
+import shutil
+
+import pytest
+import yaml
+
+from agent_holding.checks import CATALOGUE, PLANNED
+from agent_holding.runtime import CardFileError, load_runtime
+from agent_holding.runtime.cards import CONFIG
+
+RT = load_runtime()
+
+
+def test_all_37_cards_load_from_the_recorded_copy():
+    assert len(RT.cards) == 37 and len(RT.commit) == 40
+    assert {"human_ops"} <= set(RT.humans)
+
+
+def test_a_hand_edit_is_refused(tmp_path):
+    shutil.copy(CONFIG / "runtime.source.json", tmp_path / "runtime.source.json")
+    text = (CONFIG / "runtime.yaml").read_text(encoding="utf-8").replace("approve_text: A", "approve_text: B")
+    (tmp_path / "runtime.yaml").write_text(text, encoding="utf-8", newline="\n")
+    with pytest.raises(CardFileError, match="sha256"):
+        load_runtime(tmp_path / "runtime.yaml")
+
+
+def test_an_unknown_check_is_refused(tmp_path):
+    doc = yaml.safe_load((CONFIG / "runtime.yaml").read_text(encoding="utf-8"))
+    doc["agents"]["brand-guard"]["never"][1]["checks"].append("phrase.prize")
+    (tmp_path / "runtime.yaml").write_text(yaml.safe_dump(doc, allow_unicode=True), encoding="utf-8", newline="\n")
+    import hashlib, json
+    sha = hashlib.sha256((tmp_path / "runtime.yaml").read_bytes()).hexdigest()
+    (tmp_path / "runtime.source.json").write_text(json.dumps({"commit": "x" * 40, "sha256": sha}), encoding="utf-8")
+    with pytest.raises(CardFileError, match="phrase.prize"):
+        load_runtime(tmp_path / "runtime.yaml")
+
+
+def test_check_ids_in_qanatone_agents_match_this_repository():
+    doc = yaml.safe_load((CONFIG / "runtime.yaml").read_text(encoding="utf-8"))
+    assert set(doc["check_ids"]["built"]) == set(CATALOGUE)
+    assert set(doc["check_ids"]["planned"]) == set(PLANNED)
+
+
+def test_brand_guard_runs_price_and_guarantee_checks_and_has_no_rewrite_action():
+    card = RT.cards["brand-guard"]
+    assert {"phrase.price", "phrase.guarantee", "shape.sections"} <= {c.id for c in card.checks()}
+    assert not any(a.startswith(("rewrite", "edit_text")) for a in card.actions)
+
+
+def test_evidence_rules_become_checks():
+    for card in RT.cards.values():
+        ids = {c.id for c in card.checks()}
+        assert ("evidence.citations" in ids) == card.requires_source, card.id
+        assert ("evidence.numbers" in ids) == (card.numbers == "from_sources_only"), card.id
+
+
+def test_coverage_is_reported_and_adds_up():
+    cov = RT.coverage()
+    assert cov["items"] == cov["code"] + cov["code_and_review"] + cov["planned_check"] + cov["review"] == 99
+    assert cov == {"items": 99, "code": 78, "code_and_review": 6, "planned_check": 1, "review": 14}
+
+
+def test_authority_view_feeds_the_gate():
+    from agent_holding.holding import AuditLog, AuthorityGate
+    g = AuthorityGate(RT.authority(), AuditLog())
+    assert g.level("brand-guard", "approve_text") == "A" and g.level("brand-guard", "rewrite_text") is None
