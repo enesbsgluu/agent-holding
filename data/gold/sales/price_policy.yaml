@@ -1,0 +1,25 @@
+# SYNTHETIC price policy for M5a (docs/RUNTIME.md). The brand is M2/M3's invented Ardıç; no price here is real.
+# Written 2026-12-02, before any M5a code or run. Prices are in TL per unit, VAT excluded. The quote-drafter card
+# never sees the prices: it sees each entry's id, what it is and its unit, and writes quantities; the runtime prices
+# the quote from this file and computes the totals.
+currency: TL
+vat_rate: "0.20"
+discounts: none          # the policy has no discount: a request for one is an open question for a person
+entries:
+  alt-dolap-mese:    {what: "Masif meşe mutfak alt dolabı", unit: metre, price: "18500"}
+  alt-dolap-ceviz:   {what: "Masif ceviz mutfak alt dolabı", unit: metre, price: "22000"}
+  ust-dolap-mese:    {what: "Masif meşe mutfak üst dolabı", unit: metre, price: "14000"}
+  ust-dolap-ceviz:   {what: "Masif ceviz mutfak üst dolabı", unit: metre, price: "17000"}
+  tezgah-mese:       {what: "Masif meşe tezgah", unit: metre, price: "9500"}
+  tezgah-ceviz:      {what: "Masif ceviz tezgah", unit: metre, price: "12000"}
+  boy-dolap-mese:    {what: "Masif meşe boy dolabı (buzdolabı/kiler)", unit: adet, price: "32000"}
+  boy-dolap-ceviz:   {what: "Masif ceviz boy dolabı (buzdolabı/kiler)", unit: adet, price: "38000"}
+  gardirop-mese:     {what: "Masif meşe gardırop", unit: metre, price: "24000"}
+  gardirop-ceviz:    {what: "Masif ceviz gardırop", unit: metre, price: "29000"}
+  calisma-masasi-mese: {what: "Masif meşe çalışma masası", unit: adet, price: "21000"}
+  toplanti-masasi-6-mese: {what: "Masif meşe toplantı masası, 6 kişilik", unit: adet, price: "48000"}
+  toplanti-masasi-8-mese: {what: "Masif meşe toplantı masası, 8 kişilik", unit: adet, price: "61000"}
+  kitaplik-mese:     {what: "Masif meşe kitaplık", unit: metre, price: "16000"}
+  ek-cekmece:        {what: "Ek çekmece (dolap içi)", unit: adet, price: "3200"}
+  montaj-mutfak:     {what: "Mutfak montajı, metre = alt dolap uzunluğu (yalnız Kocaeli ve İstanbul Anadolu yakası)", unit: metre, price: "2500"}
+  montaj-gardirop:   {what: "Gardırop montajı, metre = gardırop uzunluğu (yalnız Kocaeli ve İstanbul Anadolu yakası)", unit: metre, price: "2000"}
