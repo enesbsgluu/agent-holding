@@ -115,7 +115,7 @@ _SOCIAL = [re.compile(p) for p in (
     r"en çok (?:tercih edilen|satan|sevilen)", r"binlerce (?:mutlu )?müşteri",
     r"\d[\d.,]*\+?\s*(?:mutlu )?müşteri", r"\d(?:[.,]\d)?\s*yıldız", r"\b1 numara", r"lider marka",
     r"müşterilerimizin %\d+",
-    r"best[- ]selling", r"most popular", r"#1\b", r"number one",
+    r"best[- ]selling", r"most popular", r"(?<!\w)#1\b", r"number one",   # not a source id like "surec#1"
     r"\d[\d.,]*\+?\s*(?:happy )?(?:customers|clients)", r"\brated \d(?:[.,]\d)?", r"trusted by")]
 
 _NUM = re.compile(r"\d[\d.,]*")

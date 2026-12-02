@@ -17,7 +17,7 @@ from dataclasses import dataclass, field
 from ..types import Chunk
 from .pii import mask_pii
 
-_NUM = re.compile(r"(?<![\w.])\$?\d[\d,]*(?:\.\d+)?(?:\s?(?:%|percent|pp|percentage points?))?")
+_NUM = re.compile(r"(?<![\w.#])\$?\d[\d,]*(?:\.\d+)?(?:\s?(?:%|percent|pp|percentage points?))?")
 _YEAR = re.compile(r"^(19|20)\d{2}$")
 _COMMIT = re.compile(
     r"\b(we (will|can|guarantee|promise) (offer|give|deliver|refund|discount|sign)|guaranteed (price|delivery|return)"

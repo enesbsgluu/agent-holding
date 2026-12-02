@@ -26,16 +26,20 @@ class Department:
     id: str
     steps: tuple[dict, ...]
     checks: tuple[CheckSpec, ...]
+    flags: tuple[CheckSpec, ...] = ()
+    raw: dict | None = None
 
 
 def load_department(name: str, root: Path = DEPARTMENTS) -> Department:
     d = yaml.safe_load((root / f"{name}.yaml").read_text(encoding="utf-8"))
     steps = tuple(d["steps"])
-    known = {"gate", "retrieve", "draft", "check", "release"}
+    known = {"gate", "retrieve", "draft", "check", "release",      # finance (producers are its own code)
+             "write", "flag", "review", "approve"}                  # agent departments (runtime/marketing.py)
     unknown = [s["step"] for s in steps if s["step"] not in known]
     if unknown:
         raise ValueError(f"{name}: unknown steps {unknown}")
-    return Department(d["id"], steps, tuple(CheckSpec.parse(c) for c in d.get("checks", [])))
+    return Department(d["id"], steps, tuple(CheckSpec.parse(c) for c in d.get("checks", [])),
+                      tuple(CheckSpec.parse(c) for c in d.get("flags", [])), d)
 
 
 def _problems(dept: Department, ans, hits) -> list[str]:

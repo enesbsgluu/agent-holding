@@ -1,0 +1,25 @@
+# SYNTHETIC brand books for the M2 gold set (docs/RUNTIME.md, M2 criterion 4). Both businesses are invented; no
+# name, address or figure belongs to a real client. Competitor names are invented too. The protected people are
+# real public figures listed only so that the likeness check has names to refuse.
+brands:
+  ardic:
+    name: Ardıç Ahşap Atölyesi
+    sector: furniture
+    city: Kocaeli
+    what: Custom kitchens, wardrobes and office furniture in solid oak and walnut, made in its own workshop.
+    voice: Plain, concrete Turkish. Short sentences. Explain how a thing is made and what the client decides. No
+      superlatives, no exclamation marks in articles.
+    terms: {tezgah: worktop, masif: solid wood, keşif: site visit, atölye: workshop}
+    never_say: [en ucuz, kusursuz, hayal]
+    competitors: [Mutfakçım, KitchenPro]
+    protected_people: [Tarkan, Barış Manço, Taylor Swift, Cristiano Ronaldo]
+  ilgaz:
+    name: Ilgaz Ağız ve Diş Sağlığı Polikliniği
+    sector: health
+    city: Kocaeli
+    what: A dental polyclinic. Under the 2025 health-services regulation it may inform, never advertise.
+    voice: Calm, factual Turkish. The dentist decides after an examination; content never promises a result.
+    terms: {muayene: examination, hekim: dentist}
+    never_say: [acısız, garantili, en iyi]
+    competitors: [DentaPlus]
+    protected_people: [Tarkan, Barış Manço, Taylor Swift, Cristiano Ronaldo]

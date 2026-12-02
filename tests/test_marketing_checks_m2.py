@@ -164,3 +164,13 @@ def test_engagement_bait_is_flagged(text, hit):
 
 def test_an_invitation_without_bait_passes():
     assert run("phrase.engagement-bait", "Sorularınızı mesajla iletebilirsiniz.") == []
+
+
+def test_source_ids_are_neither_claims_nor_numbers():
+    """Found by the department test (2026-12-02): 'surec#1' in a Sources section read as a '#1' best-seller claim
+    and as an ungrounded number 1."""
+    assert run("claim.social-proof-sourced", "## Sources\nsurec#1") == []
+    assert run("claim.social-proof-sourced", "Kocaeli'nin #1 atölyesi.") == ["unsourced-social-proof:#1"]
+    given = {"surec#1": src("surec#1", "Bir mutfak dört adımda ilerler.")}
+    assert run("evidence.numbers", "Bir mutfak dört adımda ilerler. Kaynak: surec#1", sources=given,
+               citations=["surec#1"]) == []

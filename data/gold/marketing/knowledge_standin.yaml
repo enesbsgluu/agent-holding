@@ -1,0 +1,65 @@
+_about: PUBLIC STAND-IN for the private knowledge layer, used only by the M2 gold set so that recordings replay
+  identically in CI (docs/RUNTIME.md, M2 criterion 6). It holds mechanism ids with their evidence tier and a few
+  well-known myth phrases; the layer's evidence notes, playbooks, sources and full myth catalogue stay private.
+  tests/test_knowledge_standin.py checks the ids and tiers against the private layer when it is present.
+mechanisms:
+  default-effect: robust
+  anchoring: robust
+  peak-end: robust
+  door-in-the-face: robust
+  authority: robust
+  conformity: conditional
+  bandwagon: robust
+  narrative-transportation: robust
+  mere-exposure: robust
+  left-digit: robust
+  framing: conditional
+  loss-aversion: conditional
+  foot-in-the-door: conditional
+  lowball: conditional
+  reciprocity: conditional
+  scarcity: conditional
+  price-quality: conditional
+  curiosity-gap: conditional
+  primacy-recency: conditional
+  isolation: conditional
+  barnum: conditional
+  high-arousal-sharing: robust
+  recognition-shock: conditional
+  mental-accounting: conditional
+  processing-fluency: conditional
+  ovsiankina: robust
+  parasocial: conditional
+  unity: conceptual
+  commitment-device: conditional
+  friction-reduction: robust
+  present-bias: conditional
+  ikea-effect: conditional
+  compromise: conditional
+  zero-price: contested
+  partitioned-pricing: conditional
+  reference-price: robust
+  dual-entitlement: conditional
+  money-illusion: conditional
+  relative-thinking: conditional
+  transaction-utility: conditional
+  decoy: contested
+  choice-overload: contested
+  endowment: contested
+  sunk-cost: contested
+  pratfall: weak
+  ben-franklin: weak
+  identifiable-victim: weak
+  fomo: weak
+  halo-horn: conceptual
+  bridge-story: conceptual
+  streisand: conceptual
+myth_phrases:
+- '%95''i bilinçaltında'
+- '%95''inin bilinçaltında'
+- 95% of decisions are subconscious
+- beynimizin %10*
+- 10% of our brain
+- 8 saniyelik dikkat
+- attention span of a goldfish
+- japon balığından kısa

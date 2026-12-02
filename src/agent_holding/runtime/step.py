@@ -42,6 +42,8 @@ class Task:
     knowledge: dict = field(default_factory=dict)  # load_knowledge(): mechanism ids, myth phrases (private layer)
     sponsored: bool = False                        # paid or gifted content: the ad label is required
     ai_material: bool = False                      # AI material or a digital character: disclosure required
+    extra_checks: tuple = ()                       # the department's checks (CheckSpec), run with the card's own
+    defer_actions: bool = False                    # return the requested actions instead of dispatching them
 
 
 @dataclass
@@ -52,6 +54,9 @@ class StepResult:
     violations: list[Violation] = field(default_factory=list)
     decisions: list[tuple[str, Decision]] = field(default_factory=list)
     confidence: float | None = None
+    requested: list[dict] = field(default_factory=list)   # actions the reply asked for (with defer_actions)
+    citations: list[str] = field(default_factory=list)
+    declined: str | None = None                  # the reply's reason for leaving out something the task asked
 
 
 class ReplyError(ValueError):
@@ -79,7 +84,9 @@ def parse_reply(text: str) -> dict:
     conf = d.get("confidence")
     conf = float(conf) if isinstance(conf, (int, float)) else None
     cites = [str(c) for c in (d.get("citations") or [])]
-    return {"output": out, "actions": actions, "citations": cites, "confidence": conf}
+    declined = d.get("declined")
+    declined = str(declined).strip() or None if declined else None
+    return {"output": out, "actions": actions, "citations": cites, "confidence": conf, "declined": declined}
 
 
 def _system(card: CardSpec) -> str:
@@ -88,6 +95,8 @@ def _system(card: CardSpec) -> str:
              " \"citations\": [source ids], \"confidence\": 0..1}. You never execute anything; the runtime decides.",
              f"Actions you may request: {', '.join(sorted(card.actions))}.",
              f"Output format: {card.output_format}; sections exactly: {', '.join(card.sections) or '(none)'}.",
+             *(["For this format 'output' is a JSON object (not a string) whose keys are exactly those sections."]
+               if card.output_format in ("json", "card") else []),
              "Never: " + "; ".join(i.text for i in card.never) + ".",
              f"Evidence: sources required={card.requires_source}; numbers={card.numbers}. "
              f"When unknown: {card.when_unknown}",
@@ -123,7 +132,7 @@ class AgentStep:
         ctx = CheckContext(sources=task.sources, citations=rep["citations"], brand=task.brand,
                            language=task.language, output_format=card.output_format, sections=list(card.sections),
                            sponsored=task.sponsored, knowledge=task.knowledge, ai_material=task.ai_material)
-        out = run_checks(rep["output"], card.checks(), ctx)
+        out = run_checks(rep["output"], list(card.checks()) + list(task.extra_checks), ctx)
         if task.subject is not None and any(a["name"].startswith("approve") for a in rep["actions"]):
             subject_checks = card.subject_checks()
             sub_ctx = CheckContext(sources=task.sources, brand=task.brand, language=task.language,
@@ -175,8 +184,12 @@ class AgentStep:
             if not violations:
                 self.audit.append(card.id, "step.passed", {"attempts": attempt, "confidence": rep["confidence"],
                                                            "actions": [a["name"] for a in rep["actions"]]})
+                if task.defer_actions:
+                    return StepResult("passed", attempt, rep["output"], [], [], rep["confidence"],
+                                      list(rep["actions"]), rep["citations"], rep["declined"])
                 decisions = self.dispatch(card, rep["actions"], rep["confidence"])
-                return StepResult("passed", attempt, rep["output"], [], decisions, rep["confidence"])
+                return StepResult("passed", attempt, rep["output"], [], decisions, rep["confidence"],
+                                  [], rep["citations"], rep["declined"])
             reasons = [f"{x.check}: {x.detail}" for x in violations]
 
         draft = rep["output"] if rep else text

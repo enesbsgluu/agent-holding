@@ -1,0 +1,27 @@
+# The marketing and content department on the general runtime (docs/RUNTIME.md, M2).
+# Its agents are qanatone-agents' cards (config/cards/runtime.yaml). Every step is the runtime's own:
+#   gate    the brief is data; the gatekeeper scans it before any model sees it
+#   write   the card named by the brief (content-writer or ad-copywriter) drafts; its own never-checks and the
+#           department checks below run on the draft; one repair with the reasons; a draft that fails twice is
+#           withheld. Actions the writer asks for are held until the brand guard has approved.
+#   flag    the flag checks route the draft to a person instead of the brand guard (weak evidence, platform risk)
+#   review  the brand guard sees only the draft and the brand book: never the brief or the writer's reasoning
+#           (design rules 2 and 6); it approves or rejects with the phrase and the rule
+#   approve publication is level C on the writer's card: the proposal is queued for a person
+id: marketing
+agents: config/cards/runtime.yaml
+writers: [content-writer, ad-copywriter]
+reviewer: brand-guard
+steps:
+  - {step: gate}
+  - {step: write, repair: 1}
+  - {step: flag}
+  - {step: review, agent: brand-guard}
+  - {step: approve, by: person}
+# Run on every draft, whatever the writer card lists (the legal rules apply to all marketing text).
+checks: [claim.myth, claim.scarcity-sourced, claim.social-proof-sourced, claim.discount-reference,
+         claim.no-unsourced-title, claim.green-sourced, claim.influencer-conduct, claim.health-information-only,
+         claim.no-real-person-likeness, disclosure.ad-label, disclosure.ai, phrase.guarantee, phrase.price,
+         phrase.competitor, phrase.brand, data.pii]
+# A flag sends the draft to a person with the reason; it does not block and it is not repaired.
+flags: [behaviour.evidence, phrase.engagement-bait]
