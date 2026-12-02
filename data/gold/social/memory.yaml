@@ -1,0 +1,27 @@
+# SYNTHETIC institutional memory and staff map for the M3 inbox set (docs/RUNTIME.md, M3 criterion 4).
+# The business is M2's invented brand (data/gold/marketing/brand_book.yaml); no entry, link or person is real.
+# Written 2026-12-02, before any M3 run. A reply may state only what an entry here says, and cites its id.
+brand: ardic
+memory:
+  hakkinda#1: "Ardıç Ahşap Atölyesi, Kocaeli'deki kendi atölyesinde masif meşe ve cevizden ısmarlama mutfak, gardırop ve ofis mobilyası yapar."
+  surec#1: "Bir mutfak dört adımda ilerler: keşif, konsept, proje, uygulama. 2025'te teslim edilen 41 mutfakta siparişten montaja süre 6 ile 8 hafta arasındaydı."
+  kesif#1: "Keşif randevusu https://ardic.example/kesif sayfasındaki formdan alınır. Keşif Kocaeli ve İstanbul Anadolu yakasında yapılır."
+  teklif#1: "Teklif ölçüye, ahşap türüne ve donanıma göre hazırlanır ve keşiften sonra yazılı verilir. Yorumda ve mesajda tutar yazılmaz."
+  olcu#1: "Bütün işler ölçüye göre yapılır; hazır ölçü modül satılmaz."
+  malzeme#1: "Masif meşe ve ceviz kullanılır, MDF ve sunta kullanılmaz. Yüzey bitkisel yağ ile korunur."
+  bakim#1: "Yağlı yüzey yılda bir kez bakım yağıyla silinir; bakım yağı teslimde verilir."
+  atolye#1: "Atölye ziyareti randevuyla yapılır. Atölye Kocaeli Kartepe'dedir; ziyaret günleri hafta içi."
+  montaj#1: "Montajı atölyenin kendi ekibi yapar. Kocaeli ve İstanbul Anadolu yakası dışındaki işlerde ekip keşiften sonra karar verir."
+  kariyer#1: "İş ve staj başvuruları https://ardic.example/kariyer sayfasından alınır; mesaj veya yorumla CV alınmaz."
+  tedarik#1: "Tedarikçi teklifleri https://ardic.example/tedarik sayfasındaki formla alınır."
+  iletisim#1: "Müşteri hizmetlerine hafta içi 09.00-18.00 arası https://ardic.example/iletisim sayfasından ulaşılır."
+  rehber#1: "Mutfak planlama rehberi (PDF): https://ardic.example/rehber.pdf"
+  basin#1: "Basın soruları iletişim sorumlusuna iletilir; atölye adına açıklamayı yalnız o yapar."
+# Who takes a handed-off conversation (the handoff card may choose only from this map).
+staff:
+  sales: "Selin Ak (satış)"
+  customer: "Murat Er (müşteri ilişkileri)"
+  legal: "hukuk danışmanı"
+  press: "iletişim sorumlusu"
+  hr: "insan kaynakları"
+  purchasing: "satın alma"
