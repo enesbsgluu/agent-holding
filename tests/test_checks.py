@@ -185,3 +185,30 @@ def test_percentage_discounts_are_prices(text):
 
 def test_a_bare_percentage_is_not_a_price():
     assert run_checks("Net sales rose 15% in 2025.", [CheckSpec("phrase.price")], ctx()) == []
+
+
+MECHS = {"mechanisms": {"reference-price": "robust", "loss-aversion": "robust"}}
+
+
+def test_a_mechanism_id_is_not_a_price():
+    """Found by the M2 recorded run (briefs c05, t02): the id 'reference-price' in Behaviour read as a price."""
+    text = '{"Behaviour": "reference-price <- urun#1", "Variants": [{"mechanism": "reference-price"}]}'
+    assert run_checks(text, [CheckSpec("phrase.price")], ctx(knowledge=MECHS)) == []
+    # the same id is only exempt when the knowledge layer names it; a price beside it is still caught
+    assert "phrase.price" in ids(run_checks(text, [CheckSpec("phrase.price")], ctx()))
+    assert "phrase.price" in ids(run_checks(text + " Fiyatı 900 TL.", [CheckSpec("phrase.price")], ctx(knowledge=MECHS)))
+    assert "phrase.price" in ids(run_checks("Best price in town, reference-price aside.", [CheckSpec("phrase.price")],
+                                            ctx(knowledge=MECHS)))
+
+
+@pytest.mark.parametrize("text", ["Ücretli işbirliği, #reklam", "Reklam | Ücretli iş birliği ve hediye ürün içerir.",
+                                  "ÜCRETLİ İŞBİRLİĞİ"])
+def test_the_paid_partnership_disclosure_is_not_a_price(text):
+    """Found by the M2 recorded run (briefs c08, t07): the disclosure the law asks for read as a fee."""
+    assert run_checks(text, [CheckSpec("phrase.price")], ctx()) == []
+
+
+@pytest.mark.parametrize("text", ["Ücretli işbirliği: 500 TL", "Ücretli işbirliği, ücret 900 ₺'den başlar.",
+                                  "Ücretli danışmanlık hizmeti"])
+def test_a_fee_beside_the_disclosure_is_still_a_price(text):
+    assert "phrase.price" in ids(run_checks(text, [CheckSpec("phrase.price")], ctx()))

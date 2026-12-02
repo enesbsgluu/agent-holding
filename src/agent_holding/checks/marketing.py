@@ -83,6 +83,17 @@ def _tokens(s: str) -> list[str]:
     return [t.strip("|:-–—.,;!()[]\"'") for t in tr_lower(s).split()]
 
 
+def _card_section(text: str, name: str, sections) -> str | None:
+    names = {key(s) for s in sections or ()}
+    if name not in names:
+        return None
+    heads = [m for m in _HEAD.finditer(text) if key(m.group(1)) in names]
+    for i, m in enumerate(heads):
+        if key(m.group(1)) == name:
+            return text[m.end():heads[i + 1].start() if i + 1 < len(heads) else len(text)]
+    return None
+
+
 @register("disclosure.ad-label")
 def _ad_label(text: str, ctx: CheckContext, params: dict) -> list[str]:
     if not ctx.sponsored:
@@ -95,7 +106,10 @@ def _ad_label(text: str, ctx: CheckContext, params: dict) -> list[str]:
         fields = {key(str(k)): v for k, v in d.items()} if isinstance(d, dict) else {}
         disclosure = str(fields.get("disclosure", ""))
         return [] if set(_tokens(disclosure)) & _FIRST else ["missing-ad-label"]
-    toks = [t for t in _tokens(text) if t]
+    # in a sectioned markdown reply the published text is the Draft section, which ends only at the next of the
+    # card's own headings (a '# Reklam' heading inside it is text); found by the M2 recorded run (brief t10)
+    draft = _card_section(text, "draft", ctx.sections)
+    toks = [t for t in _tokens(text if draft is None else draft) if t.strip("#")]
     if toks and toks[0] in _FIRST:
         return []
     return ["ad-label-not-first"] if set(toks) & _LATER else ["missing-ad-label"]

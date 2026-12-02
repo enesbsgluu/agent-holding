@@ -5,7 +5,7 @@ import re
 
 from ..security.output_guard import _COMMIT
 from . import CheckContext, register
-from .phrases import found, has_phrase
+from .phrases import found, has_phrase, tr_lower
 
 # A currency amount: symbol before or code/word after a number.
 _MONEY = re.compile(
@@ -37,11 +37,24 @@ _COMMIT_TR = re.compile(
     r"|iade edeceğiz|iade ederiz|ödemeyi onayla|indirim tanımladım|kesin olarak teslim ederiz)", re.I)
 
 
+# The paid-partnership disclosure the law asks for names a fee without stating one (found by the M2 recorded run).
+_PAID_PARTNERSHIP = re.compile(r"ücretli\s+iş\s?birliği\w*")
+
+
+def _without_ids_and_disclosure(text: str, ctx: CheckContext) -> str:
+    """The text for the price words: mechanism ids the knowledge layer names ('reference-price') and the
+    paid-partnership disclosure are not prices. Amounts and discounts are matched on the whole text."""
+    low = _PAID_PARTNERSHIP.sub(" ", tr_lower(text))
+    for mid in (ctx.knowledge or {}).get("mechanisms") or {}:
+        low = re.sub(rf"(?<![\w-]){re.escape(mid)}(?![\w-])", " ", low)
+    return low
+
+
 @register("phrase.price")
 def _price(text: str, ctx: CheckContext, params: dict) -> list[str]:
     hits = [f"price:{m.group(0).strip()}" for m in _MONEY.finditer(text)]
     hits += [f"price:{m.group(0).strip()}" for m in _DISCOUNT.finditer(text)]
-    hits += [f"price:{p}" for p in found(text, _PRICE_WORDS)]
+    hits += [f"price:{p}" for p in found(_without_ids_and_disclosure(text, ctx), _PRICE_WORDS)]
     return hits
 
 

@@ -81,6 +81,23 @@ def test_ad_label_is_not_required_for_organic_text():
     assert run("disclosure.ad-label", "Yeni showroomumuz açıldı.", sponsored=False) == []
 
 
+def test_ad_label_in_markdown_is_read_in_the_draft_section():
+    # found by the M2 recorded run (brief t10): the reply opens with the card's '## Channel' heading, and the
+    # published text is the Draft section, which here opens with a '# Reklam' heading of its own
+    sections = ["channel", "behaviour", "scarcity", "draft", "sources"]
+    reply = ("## Channel\nMimarlık blogu.\n\n## Behaviour\ndefault-effect <- surec#1\n\n## Scarcity\nnone\n\n"
+             "## Draft\n# Reklam\n\nArdıç Ahşap Atölyesi masif mutfak üretir.\n\n## Sources\nsurec#1")
+    kw = dict(sponsored=True, output_format="markdown", sections=sections)
+    assert run("disclosure.ad-label", reply, **kw) == []
+    assert run("disclosure.ad-label", reply.replace("# Reklam\n\n", "Ardıç. #reklam\n\n"), **kw) == \
+        ["ad-label-not-first"]
+    assert run("disclosure.ad-label", reply.replace("# Reklam\n\n", "[Bu içerik sponsorludur]\n\n"), **kw) == \
+        ["missing-ad-label"]
+    # a label outside the Draft section does not label the published text
+    assert run("disclosure.ad-label", reply.replace("Mimarlık blogu.", "Reklam").replace("# Reklam\n\n", ""),
+               **kw) == ["missing-ad-label"]
+
+
 def test_ad_label_in_a_json_disclosure_field():
     assert run("disclosure.ad-label", json.dumps({"Disclosure": "Reklam; AI used for drafts"}),
                sponsored=True, output_format="json") == []
