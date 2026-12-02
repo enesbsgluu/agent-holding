@@ -61,6 +61,25 @@ decides. An action that is not on the card is denied and logged, whatever the re
 A department is a pipeline of steps over cards, declared in configuration (which card runs, what it
 hands to the next, where a person approves). The finance pipeline is expressed the same way.
 
+## Design rules from decision research (added 2026-12-02)
+
+From `knowledge/behaviour/decision-science.yaml` (QANATONE's decision-architecture report, sources there):
+
+1. **Code over opinion.** Wherever a rule can be written, it is a check, not a model's judgment: mechanical
+   combination beats expert judgment on average (Grove 2000; Dawes 1979).
+2. **Independent reviewers.** A reviewer card does not see another reviewer's verdict before giving its own;
+   social influence narrows diversity without improving accuracy (Lorenz 2011).
+3. **Confidence and abstention.** Every reply carries a confidence. Low confidence, or two independent reviewers
+   disagreeing, sends the item to a person; disagreement is never averaged away (second-order confidence:
+   Kiani 2009, Fleming & Daw 2017; quorum logic: Seeley 2012).
+4. **Equal weights first.** Several reviewers or models are combined with equal weights; track-record weights
+   only after enough measured outcomes and only among reviewers of similar accuracy (Wang 2022; Kurvers 2016;
+   Bahrami 2010).
+5. **Same input, same output.** Temperature 0 and replayed recordings; noise, not bias, is the larger error
+   (Drugowitsch 2016).
+6. **The generator does not grade itself** (evaluation independence, Heng 2022).
+7. **Calibration is reported** next to accuracy, from the shadow ledger.
+
 ## Making `never` mechanical
 
 A `never` item is prose for the model and for reviewers. For the runtime, each card also lists

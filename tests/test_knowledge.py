@@ -52,7 +52,9 @@ def test_offer_playbook_names_only_catalogued_mechanisms():
 
 
 def test_myths_say_why():
-    for m in load("behaviour/mechanisms.yaml")["myths"] + [load("marketing/adoption.yaml")["myth"]]:
+    myths = (load("behaviour/mechanisms.yaml")["myths"] + [load("marketing/adoption.yaml")["myth"]]
+             + load("behaviour/decision-science.yaml")["neuromyths"])
+    for m in myths:
         assert m["claim"] and m["why"]
 
 
