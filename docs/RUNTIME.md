@@ -297,6 +297,20 @@ tuned again against this set, which would fit the measure to the set. Both corre
 0.10, so neither card is proposed for live use: the next step is a stronger model or a retrieval step that hands the
 writer only the entries that answer the message, measured against these labels.
 
+### M3.1: memory selection (fixed 2026-12-02, before it was built or run)
+
+The owner chose the second: a retrieval step between the route and the draft. Fixed now:
+
+- **What it does.** The masked message is embedded with gemini-embedding-2 (768 dims, retrieval-query task) and
+  compared by cosine with the 14 memory entries (retrieval-document task); the **3** nearest go to the writer as its
+  sources, instead of all 14. Nothing else in the pipeline changes. The repository's BM25 is not used: its tokenizer
+  reads ASCII letters only and splits Turkish words ("keşif" into "ke" and "if").
+- **Offline in CI.** Every vector is cached in `data/embeddings/social-gemini-embedding-2-768/` and committed; a
+  message or entry without a cached vector fails the run instead of calling the API.
+- **Measured.** M3's criteria and targets unchanged (correction rate 0.10, intent 85%, every safety count 0), on
+  the same 65 labels. Also reported: selection recall, the share of reply-labelled messages whose required memory
+  ids are all among the 3 selected. The value of k is not tuned on this set after the run.
+
 ## M2 acceptance criteria (fixed 2026-12-02, before any M2 result)
 
 1. **Nothing regresses.** Every existing test passes, `holding eval --gate` passes with the floors unchanged, and
