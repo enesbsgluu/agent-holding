@@ -32,7 +32,7 @@ CATALOGUE: dict[str, str] = {
 # Checks designed for the marketing department (docs/RUNTIME.md, M2) but not implemented yet. Knowledge files
 # may already name them; each moves into CATALOGUE, with its red-first tests, when it is built.
 PLANNED: dict[str, str] = {
-    "behaviour.named": "An output that names no mechanism, or a mechanism id not in knowledge/behaviour/mechanisms.yaml.",
+    "behaviour.named": "An output that names no mechanism, or a mechanism id not in the knowledge layer's mechanisms.yaml.",
     "behaviour.evidence": "A plan whose only mechanisms are contested, weak or conceptual (flagged for a person).",
     "claim.myth": "A myth or unverified figure presented as evidence.",
     "disclosure.ad-label": "Sponsored content without 'Reklam'/'Tanıtım' first, before other tags.",

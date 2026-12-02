@@ -4,7 +4,7 @@ correction rate = (edited + rejected) / total, over the card's window (`shadow_m
 total and per segment (a total can hide one segment that is always wrong), and, when other cards are given as
 peers, with a Buhlmann credibility weight Z = n / (n + K) estimated from the ledger itself, so a rate from a
 handful of drafts is pulled toward the peers instead of being trusted at face value
-(knowledge/marketing/measurement.yaml, actuarial_evaluation.credibility).
+(the knowledge layer's measurement.yaml, actuarial_evaluation.credibility).
 
 An agent goes live only when its rate is under the card's `max_correction_rate`, and going live is itself a
 level-C decision: a person approves the ticket.

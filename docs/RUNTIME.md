@@ -24,6 +24,7 @@ tools and a gold set, not a new orchestrator. Finance becomes one department amo
 | Tools | `config/tools.yaml`, each pinned in `tools.lock.json` | |
 | Gold sets | `data/gold/<department>/` | |
 | Real company data | never in this repository: a local folder named by `HOLDING_PRIVATE_DIR`, git-ignored | |
+| Knowledge layer (research distilled for the agents) | not in this repository: a private, encrypted repository, read through `HOLDING_KNOWLEDGE_DIR`; tests that need it are skipped without it | |
 
 The public repository holds only public or synthetic data. Synthetic data is labelled as such in
 its manifest. Nothing from a real client (names, messages, addresses) is committed.
@@ -63,7 +64,7 @@ hands to the next, where a person approves). The finance pipeline is expressed t
 
 ## Design rules from decision research (added 2026-12-02)
 
-From `knowledge/behaviour/decision-science.yaml` (QANATONE's decision-architecture report, sources there):
+From the knowledge layer's `behaviour/decision-science.yaml` (QANATONE's decision-architecture report, sources there):
 
 1. **Code over opinion.** Wherever a rule can be written, it is a check, not a model's judgment: mechanical
    combination beats expert judgment on average (Grove 2000; Dawes 1979).
@@ -108,7 +109,7 @@ ledger records each draft and what the person actually sent. The correction rate
 when the rate is under `max_correction_rate`; while in shadow mode every outward action (B or C on
 its card) is forced to C. Going live is itself a level-C decision.
 
-Added 2026-12-02 (actuarial habits, `knowledge/marketing/measurement.yaml` `actuarial_evaluation`): the ledger
+Added 2026-12-02 (actuarial habits, the knowledge layer's `marketing/measurement.yaml` `actuarial_evaluation`): the ledger
 reports the correction rate per segment (card, channel, language) as well as in total, since a total can hide
 opposite errors; a rate from few drafts is shown with its credibility weight Z = n / (n + K) next to the
 department mean, and no agent goes live on a raw small-sample rate; outcomes that arrive late (replies,
@@ -142,8 +143,8 @@ read in full before any card is written:
 
 | File | What it holds | Read from |
 |---|---|---|
-| `knowledge/behaviour/mechanisms.yaml` | ~45 mechanisms, each with evidence tier (robust, conditional, contested, weak, conceptual), legitimate use, dark use, sources; offer playbook for high- and low-ticket sales; content playbook; myths and unverified figures | the psychological-marketing report and its five research notes (persuasion, pricing, attention and narrative, perception biases, ethics and law) |
-| `knowledge/legal/tr-advertising-2026.yaml` | Turkish advertising rules after 2026-08-01, each mapped to a check; platform policy; open legal questions; dark-pattern taxonomy; the three-question ethics test | same; status `secondary` until the Official Gazette text is read |
+| `behaviour/mechanisms.yaml` | ~45 mechanisms, each with evidence tier (robust, conditional, contested, weak, conceptual), legitimate use, dark use, sources; offer playbook for high- and low-ticket sales; content playbook; myths and unverified figures | the psychological-marketing report and its five research notes (persuasion, pricing, attention and narrative, perception biases, ethics and law) |
+| `legal/tr-advertising-2026.yaml` | Turkish advertising rules after 2026-08-01, each mapped to a check; platform policy; open legal questions; dark-pattern taxonomy; the three-question ethics test | same; status `secondary` until the Official Gazette text is read |
 
 Every marketing output carries the doctrine's three lines, as fields the runtime checks:
 

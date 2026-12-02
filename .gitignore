@@ -9,3 +9,6 @@ audit*.jsonl
 
 # partial: the free-tier quota stopped the pass; commit when scripts/build_embeddings.py --embedder gemini completes
 data/embeddings/gemini-embedding-2-768/
+
+# The knowledge layer is private (encrypted repository); never commit it here
+knowledge/

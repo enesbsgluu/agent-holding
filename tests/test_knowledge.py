@@ -1,5 +1,6 @@
 """Guards for the knowledge layer (knowledge/*.yaml): the agents read these files, so their shape is checked
 mechanically, the checks they name must exist or be planned, and no personal data may sit in them."""
+import os
 from pathlib import Path
 
 import pytest
@@ -8,7 +9,12 @@ import yaml
 from agent_holding.checks import CATALOGUE, PLANNED
 from agent_holding.security.pii import mask_pii
 
-KNOWLEDGE = Path(__file__).resolve().parents[1] / "knowledge"
+# The knowledge layer is QANATONE's own research and lives in a private, encrypted repository, not here.
+# Point HOLDING_KNOWLEDGE_DIR at a checkout of it; without it these guards are skipped.
+KNOWLEDGE = Path(os.environ.get("HOLDING_KNOWLEDGE_DIR",
+                                Path(__file__).resolve().parents[2] / "holding-private" / "knowledge" / "katman"))
+if not KNOWLEDGE.is_dir():
+    pytest.skip("knowledge layer not present (private; set HOLDING_KNOWLEDGE_DIR)", allow_module_level=True)
 FILES = sorted(KNOWLEDGE.rglob("*.yaml"))
 TIERS = {"robust", "conditional", "contested", "weak", "conceptual"}
 
