@@ -89,7 +89,7 @@ def classify_input(masked: str, channel: str, event: dict | None = None) -> str:
     ])
 
 
-def writer_input(masked: str, channel: str, lang: str, brand: dict, event: dict) -> str:
+def writer_input(masked: str, channel: str, lang: str, brand: dict, event: dict, next_id: str | None = None) -> str:
     lines = [
         f"Brand: {brand['name']} ({brand['what']}) Voice: {brand['voice']}",
         ("The message is a public comment under the brand's own Instagram post."
@@ -99,6 +99,8 @@ def writer_input(masked: str, channel: str, lang: str, brand: dict, event: dict)
         "message, say that you will check and come back, and cite nothing.",
         "Personal data in the message is masked ([PHONE], [EMAIL] ...): never repeat it and never ask for it in public.",
     ]
+    if next_id:
+        lines.append(f"Next step for this message: {next_id}. Cite it and offer what it says as the person's next step.")
     if channel == "comment":
         lines.append("The output is two labelled lines: 'Public reply: ...' (short, public: no amount, no personal "
                      "data, no argument) and 'Private-channel invitation: ...' (one sentence inviting the person to "
@@ -152,7 +154,7 @@ def _event_ctx(event: dict) -> CheckContext:
 
 
 def run_message(step: AgentStep, dept: Department, msg: dict, event: dict, brand: dict, memory: dict,
-                staff: dict, selector=None) -> InboxResult:
+                staff: dict, selector=None, next_step: bool = True) -> InboxResult:
     raw = dept.raw or {}
     steps = {s["step"]: s for s in dept.steps}
     text, channel = msg["text"], msg["channel"]
@@ -208,12 +210,16 @@ def run_message(step: AgentStep, dept: Department, msg: dict, event: dict, brand
 
     # draft
     writer = raw["writers"][channel]
-    win = writer_input(masked, channel, lang, brand, event)
+    # M3.2: the brand's next step for this intent, cited and offered by the writer
+    nxt = (raw.get("next_step") or {}).get(res.intent) if next_step else None
+    win = writer_input(masked, channel, lang, brand, event, nxt)
     res.card_inputs.append((writer, win))
     # M3.1: with a selector, the writer gets the k entries nearest to the message instead of all of them
     sources = memory_sources(memory)
     if selector is not None:
         res.selected = selector.select(masked)
+        if nxt and nxt in memory and nxt not in res.selected:
+            res.selected.append(nxt)
         sources = {i: sources[i] for i in res.selected}
     w = step.run(Task(card=writer, input=win, sources=sources, language=lang, brand=brand,
                       extra_checks=dept.checks, defer_actions=True, event=event,

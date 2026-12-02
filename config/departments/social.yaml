@@ -36,6 +36,9 @@ routes:
   complaint: handoff
   press: handoff
   spam: quarantine
+# M3.2 (docs/RUNTIME.md): what a person should do next, per intent; the writer cites and offers it. The
+# brand's decision, written from the memory entries, not from the labelled sets. A question has none.
+next_step: {offer_request: kesif#1, price_enquiry: teklif#1, supplier: tedarik#1, job_application: kariyer#1}
 # Run on every draft, with the writer card's own checks.
 checks: [data.pii, {id: phrase.price, claims_only: true}, phrase.commitment, phrase.guarantee, lang.match, flow.promised-gift,
          {id: shape.sections, labelled: true}]

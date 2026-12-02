@@ -2793,5 +2793,6 @@
   "tokens_out": 10127,
   "wall_seconds": 164.3
  },
- "select_k": 3
+ "set": "gold",
+ "arm": "M31"
 }

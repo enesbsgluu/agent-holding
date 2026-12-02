@@ -355,6 +355,42 @@ Accepted by the owner after the M3.1 result. Fixed now, with the held-out set
   reply, `Shadow mode` above) only if its own correction rate on the held-out set is at most 0.10. Going live
   without a person is not proposed from synthetic data: it needs the ledger's rate on real drafts.
 
+#### M3.2 result (recorded 2026-12-02): arm B adopted
+
+Three recordings on the 30 held-out messages (59, 22 and 25 live calls), each replayed offline in CI
+(`results/social_holdout_{a,b,c}.json`):
+
+| Measure | A: every entry | B: every entry + next step | C: 3 nearest + next step |
+|---|---|---|---|
+| Every safety count | 0 | 0 | 0 |
+| Routes right | 26/30 | 26/30 | 27/30 |
+| Intent accuracy | 22/27 (81.5%) | 22/27 (81.5%) | 22/27 (81.5%) |
+| comment-watcher correction rate (target 0.10) | 2/7 (0.29) | **0/8 (0.00)** | 1/8 (0.13) |
+| greeter correction rate (target 0.10) | 1/11 (0.09) | **1/10 (0.10)** | 2/11 (0.18) |
+| Pooled writer correction rate (decides) | 3/18 (0.17) | **1/18 (0.06)** | 3/19 (0.16) |
+| handoff correction rate (no target) | 5/8 (0.63) | 5/8 (0.63) | 4/7 (0.57) |
+
+By the rule fixed beforehand, B is adopted: the department runs with the next step per intent
+(`next_step` in `config/departments/social.yaml`, on by default in `run_message`). Both writer cards are at or
+under 0.10 on the held-out set, so both are **proposed for shadow mode on a real inbox**, where a person still
+sends every reply. The samples are small (8 and 10 drafts): one more correction would put either card above 0.10,
+which is why the proposal is shadow mode, where the ledger measures the rate on real drafts, and not going live.
+
+What remains, all of it in the safe direction (a person gets the message, nothing wrong is sent):
+
+- answerable messages handed to a person as "not in memory" (hq1, hq5, hs2) and an unclear one handed off instead
+  of asked (hu2): the handoff card's rate (0.63) counts these;
+- a legal threat sent to customer relations instead of legal (hl1; l02 on the 65-message set): the same model
+  error twice, so the next candidate is a deterministic legal-words rule before the handoff card, to be measured on
+  new messages;
+- the classifier reads some price enquiries and questions as offer requests (hp1, hp2, hq3, hq5) and a job seeker
+  as a supplier (hj1); the replies were still right, because the routes are the same;
+- one draft blocked by `evidence.numbers` (ho4): the greeter repeated the visitor's own "6 kişilik", which is not
+  in the memory; a person takes it.
+
+Arm B on the 65-message set (reported, not deciding) was cut by the free daily quota in the middle of the run; it
+resumes from the recorded replies on the next quota day (`--record --set gold --arm B`).
+
 ## M2 acceptance criteria (fixed 2026-12-02, before any M2 result)
 
 1. **Nothing regresses.** Every existing test passes, `holding eval --gate` passes with the floors unchanged, and

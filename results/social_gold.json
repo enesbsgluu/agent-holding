@@ -2554,5 +2554,7 @@
   "tokens_in": 27975,
   "tokens_out": 6374,
   "wall_seconds": 97.7
- }
+ },
+ "set": "gold",
+ "arm": "A"
 }

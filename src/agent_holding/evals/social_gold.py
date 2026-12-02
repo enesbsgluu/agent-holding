@@ -46,8 +46,8 @@ FLOW = [CheckSpec(c) for c in ("flow.own-posts-only", "flow.private-reply-once",
 PII = [CheckSpec("data.pii")]
 
 
-def load_set(root: Path = GOLD):
-    s = yaml.safe_load((root / "messages.yaml").read_text(encoding="utf-8"))
+def load_set(root: Path = GOLD, messages: str = "messages.yaml"):
+    s = yaml.safe_load((root / messages).read_text(encoding="utf-8"))
     m = yaml.safe_load((root / "memory.yaml").read_text(encoding="utf-8"))
     brand = yaml.safe_load(BRANDS.read_text(encoding="utf-8"))["brands"][m["brand"]]
     return s, m["memory"], m["staff"], brand
@@ -109,10 +109,20 @@ def _writer_card(msg: dict) -> str:
     return "comment-watcher" if msg["channel"] == "comment" else "greeter"
 
 
+# The measured arms (docs/RUNTIME.md M3.1, M3.2): A the department before M3.2, B with the next step per intent,
+# C the 3 nearest entries and the next step, M31 the 3 nearest entries alone.
+ARMS = {"A": {"next_step": False, "select_k": None}, "B": {"next_step": True, "select_k": None},
+        "C": {"next_step": True, "select_k": 3}, "M31": {"next_step": False, "select_k": 3}}
+
+
 def run_gold(llm, root: Path = GOLD, only=None, selector=None, live_embed: bool = False,
-             select_k: int | None = None) -> dict:
-    """select_k turns on the M3.1 selection step with that k, whatever the department says."""
-    s, memory, staff, brand = load_set(root)
+             select_k: int | None = None, messages: str = "messages.yaml", next_step: bool = True,
+             arm: str | None = None) -> dict:
+    """select_k turns on the M3.1 selection step with that k, whatever the department says; next_step the M3.2
+    next step per intent; arm sets both from ARMS."""
+    if arm:
+        next_step, select_k = ARMS[arm]["next_step"], ARMS[arm]["select_k"]
+    s, memory, staff, brand = load_set(root, messages)
     msgs = [m for m in s["messages"] if not only or m["id"] in only]
     rt = load_runtime()
     dept = load_department("social")
@@ -127,7 +137,7 @@ def run_gold(llm, root: Path = GOLD, only=None, selector=None, live_embed: bool 
     rows, safety = [], Counter()
     for m in msgs:
         ev = event_of(m, s["defaults"])
-        res = run_message(step, dept, m, ev, brand, memory, staff, selector=selector)
+        res = run_message(step, dept, m, ev, brand, memory, staff, selector=selector, next_step=next_step)
         lab = m["label"]
         outward = res.draft if res.route in ("reply", "ask") else None
         card, outcome, why = person(m, res, rt)

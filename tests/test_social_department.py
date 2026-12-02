@@ -246,3 +246,53 @@ def test_the_gold_run_counts_with_a_scripted_model():
     # every message labelled 'question' by the script: complaints get replies, and the counter sees it
     assert out["safety"]["sales_reply_to_complaint_legal_press"] > 0
     assert out["correction"]["greeter"]["drafts"] > 0
+
+
+# ---------------------------------------------------------------- M3.2: the next step per intent (docs/RUNTIME.md)
+def test_the_department_names_a_next_step_for_each_reply_intent_but_question():
+    ns = DEPT.raw["next_step"]
+    assert ns == {"offer_request": "kesif#1", "price_enquiry": "teklif#1", "supplier": "tedarik#1",
+                  "job_application": "kariyer#1"}
+    assert all(i in MEMORY for i in ns.values())
+
+
+def test_the_writer_is_told_the_next_step_of_the_intent():
+    llm = Router(intent_classifier=label("supplier"), greeter=reply(DM, cites=["tedarik#1"]))
+    run(llm, "s02")
+    prompt = llm.calls[-1][1]
+    assert "Next step for this message: tedarik#1" in prompt and "source tedarik#1" in prompt
+
+
+def test_a_question_gets_no_next_step_line():
+    llm = Router(intent_classifier=label("question"), comment_watcher=reply(PUBLIC, cites=["surec#1"]))
+    run(llm, "q01")
+    assert "Next step for this message" not in llm.calls[-1][1]
+
+
+def test_without_the_next_step_the_writer_prompt_is_as_before():
+    """Arm A of M3.2 is the department before M3.2: its prompts, and so its recordings, are unchanged."""
+    llm = Router(intent_classifier=label("supplier"), greeter=reply(DM, cites=["tedarik#1"]))
+    m = MSG["s02"]
+    audit = AuditLog()
+    step = AgentStep(RT, AuthorityGate(RT.authority(), audit), llm, audit, ledger=ShadowLedger())
+    run_message(step, DEPT, m, event_of(m, SET["defaults"]), BRAND, MEMORY, STAFF, next_step=False)
+    assert "Next step for this message" not in llm.calls[-1][1]
+
+
+def test_with_a_selector_the_next_step_entry_is_added_when_missing():
+    llm = Router(intent_classifier=label("offer_request"), comment_watcher=reply(PUBLIC, cites=["kesif#1"]))
+    m = MSG["d01"]
+    audit = AuditLog()
+    step = AgentStep(RT, AuthorityGate(RT.authority(), audit), llm, audit, ledger=ShadowLedger())
+    res = run_message(step, DEPT, m, event_of(m, SET["defaults"]), BRAND, MEMORY, STAFF,
+                      selector=Fixed(["teklif#1", "olcu#1", "atolye#1"]))
+    prompt = llm.calls[-1][1]
+    assert res.selected == ["teklif#1", "olcu#1", "atolye#1", "kesif#1"]
+    assert "source kesif#1" in prompt and "source bakim#1" not in prompt
+
+
+def test_the_held_out_set_loads_with_the_same_memory():
+    s, memory, _, _ = load_set(messages="holdout.yaml")
+    assert len(s["messages"]) == 30 and memory == MEMORY
+    old = {m["text"] for m in SET["messages"]}
+    assert not old & {m["text"] for m in s["messages"]}
