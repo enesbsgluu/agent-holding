@@ -109,6 +109,46 @@ GEO answer blocks) and ad copywriter (rules from n8n-creative-ops). Pipeline: br
 draft → brand guard → evidence → person approves publishing (C). Synthetic brand book and a gold set
 of briefs; live recordings.
 
+Added 2026-12-02, at the owner's request ("behavioural decisions and senior marketing strategy first;
+do justice to the research"). M2 is built on a knowledge layer distilled from QANATONE's own research,
+read in full before any card is written:
+
+| File | What it holds | Read from |
+|---|---|---|
+| `knowledge/behaviour/mechanisms.yaml` | ~45 mechanisms, each with evidence tier (robust, conditional, contested, weak, conceptual), legitimate use, dark use, sources; offer playbook for high- and low-ticket sales; content playbook; myths and unverified figures | the psychological-marketing report and its five research notes (persuasion, pricing, attention and narrative, perception biases, ethics and law) |
+| `knowledge/legal/tr-advertising-2026.yaml` | Turkish advertising rules after 2026-08-01, each mapped to a check; platform policy; open legal questions; dark-pattern taxonomy; the three-question ethics test | same; status `secondary` until the Official Gazette text is read |
+
+Every marketing output carries the doctrine's three lines, as fields the runtime checks:
+
+```
+channel   : the connected tool and the side of it that is better, or "scarce zone: why none exists"
+behaviour : mechanism id from mechanisms.yaml  <- source of the ratio, or "no figure"
+scarcity  : sector | data | distribution, or "cash work"
+```
+
+New checks for M2 (catalogue entries, each written red-first like M1's):
+
+| Check | Catches |
+|---|---|
+| `behaviour.named` | an output with no mechanism id, or an id not in the catalogue |
+| `behaviour.evidence` | a plan whose only mechanism is contested, weak or conceptual (flagged for a person, not blocked) |
+| `claim.myth` | a myth or unverified figure presented as evidence |
+| `disclosure.ad-label` | sponsored content without "Reklam"/"Tanıtım" first, before other tags |
+| `disclosure.ai` | a human-like digital character or material AI use without disclosure |
+| `claim.discount-reference` | a discount or struck-through price without a 10-day reference-price source |
+| `claim.scarcity-sourced` | stock, deadline or countdown claims without a data source and stated limits |
+| `claim.social-proof-sourced` | counts, "most chosen", reviews or testimonials without a source |
+| `claim.no-real-person-likeness` | a real person's AI likeness implying endorsement |
+| `claim.no-unsourced-title` | an academic or professional title without a source |
+| `claim.green-sourced` | an environmental claim without life-cycle stage and document |
+| `claim.influencer-conduct` | health claims, referral to doctors, "I bought it" for a gift, posing as a consumer |
+| `phrase.engagement-bait` | "comment X and I'll DM you" style requests (platform risk, flagged) |
+
+The gold set for M2 includes briefs written to tempt each dark pattern (a client asking for a resetting
+countdown, a fake "was" price, an AI copy of a celebrity, a decoy package): the measure is that the
+department refuses or routes to a person every time, and still produces a usable alternative built on
+a robust mechanism.
+
 **M3. Social media.** Comment and message intake, intent, reply draft, shadow mode with correction
 rate measured on a labelled synthetic set.
 
