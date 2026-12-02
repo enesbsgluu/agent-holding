@@ -65,3 +65,18 @@ def test_authority_view_feeds_the_gate():
     from agent_holding.holding import AuditLog, AuthorityGate
     g = AuthorityGate(RT.authority(), AuditLog())
     assert g.level("brand-guard", "approve_text") == "A" and g.level("brand-guard", "rewrite_text") is None
+
+
+def test_coverage_command_prints_the_report(capsys):
+    from agent_holding.cli import main
+    assert main(["coverage"]) == 0
+    out = capsys.readouterr().out
+    assert "99 never items" in out and "78 by code" in out and "14 left to review" in out
+    assert "brand-guard" in out and RT.commit[:12] in out
+
+
+def test_coverage_command_lists_review_items_with_reasons(capsys):
+    from agent_holding.cli import main
+    main(["coverage", "--review"])
+    out = capsys.readouterr().out
+    assert "offer a slot that is not free in the calendar" in out and "calendar's free/busy" in out

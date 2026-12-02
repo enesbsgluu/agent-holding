@@ -120,6 +120,30 @@ def cmd_audit(a) -> int:
     return 0 if ok else 1
 
 
+def cmd_coverage(a) -> int:
+    """How each card's never items are enforced (docs/RUNTIME.md acceptance criterion 5): by code, partly by
+    code, by a planned check, or left to review. Reported, not a target."""
+    from .runtime import load_runtime
+    rt = load_runtime()
+    c = rt.coverage()
+    print(f"runtime.yaml from qanatone-agents {rt.commit[:12]}, {len(rt.cards)} cards")
+    print(f"{c['items']} never items: {c['code']} by code, {c['code_and_review']} partly by code and partly by review, "
+          f"{c['planned_check']} waiting for a planned check, {c['review']} left to review")
+    for cid, card in sorted(rt.cards.items()):
+        n = len(card.never)
+        by_code = sum(1 for i in card.never if i.enforced_by_code)
+        print(f"  {cid:<22} {by_code}/{n} by code; checks: {', '.join(x.id for x in card.checks()) or '-'}")
+    if a.review:
+        print("left to review:")
+        seen = set()
+        for card in rt.cards.values():
+            for i in card.never:
+                if not i.enforced_by_code and i.text not in seen:
+                    seen.add(i.text)
+                    print(f"  - {i.text}: {i.review or 'planned check ' + ', '.join(i.checks)}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="holding")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -147,6 +171,9 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("tools")
     p.add_argument("action", choices=["verify"])
     p.set_defaults(fn=cmd_tools)
+    p = sub.add_parser("coverage", help="how the cards' never items are enforced (by code or by review)")
+    p.add_argument("--review", action="store_true", help="also list the items left to review, with reasons")
+    p.set_defaults(fn=cmd_coverage)
     p = sub.add_parser("audit")
     p.add_argument("action", choices=["verify"])
     p.add_argument("file")

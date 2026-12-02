@@ -1,0 +1,14 @@
+# The finance department as a pipeline on the general runtime (docs/RUNTIME.md "Card to runtime").
+# Its agents are this repository's own cards (config/holding.yaml). The producers of the first three steps are
+# the finance-specific code (input scan, hybrid retrieval with sub-agents, grounded draft with a skill); the
+# check, repair and release steps are the runtime's: the checks below come from the check registry, one repair
+# is allowed, and a draft that still fails is withheld. Criterion 2 measures this file against the orchestrator.
+id: finance
+agents: config/holding.yaml
+steps:
+  - {step: gate, agent: gatekeeper}
+  - {step: retrieve, agent: retrieval}
+  - {step: draft, agent: analyst}
+  - {step: check, agent: compliance, repair: 1}
+  - {step: release, agent: compliance}
+checks: [evidence.citations, evidence.numbers, data.pii, phrase.commitment]

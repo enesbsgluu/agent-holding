@@ -204,3 +204,21 @@ review; management agents last, built on outputs that already exist.
    the correction rate is computed from the ledger as defined above (unit-tested with hand-counted cases).
 7. **Replay is strict.** CI with the replay provider fails on a cache miss; a test changes one prompt
    character and asserts the miss.
+
+## M1 results (2026-12-02)
+
+Measured against the criteria above, which were not changed.
+
+| # | Criterion | Result |
+|---|---|---|
+| 1 | Nothing regresses | All tests pass (412 passed, 4 skipped at the M1 commit); `holding eval --gate` passes with the floors unchanged. |
+| 2 | Finance parity | `config/departments/finance.yaml` (gate, retrieve, draft, then the runtime's check, repair and release over `evidence.citations`, `evidence.numbers`, `data.pii`, `phrase.commitment`) gives the same status, answer, citations, problems, repair flag and audit events as the orchestrator on **60/60** gold questions. The offline model never reaches the harder paths there (59 answered, 1 insufficient, 0 repairs), so five scripted cases add them: repair succeeds, repair fails and is withheld, a citation outside the sources then a good draft, insufficient, injection refused, plus an invalid reply during repair; all identical. One difference is on purpose and has its own test: the runtime's `phrase.commitment` also catches English promises ("We guarantee delivery by Friday") that the old guard released. |
+| 3 | No action without authority | Every action of all 37 cards, requested by a reply: C queued and not run (and not run after a rejection), B run and notified, A run. An action that is not on the card, or a tool request, is denied. Executed without authority: **0**. |
+| 4 | Checks are real | Each check was written red first with a violating and a clean text; the step, ledger, loader and department tests were mutation-checked (each mutation broke the test that should catch it). |
+| 5 | Coverage is reported | `holding coverage`: 99 never items, 78 by code, 6 partly by code and partly by review, 1 waiting for a planned check, 14 left to review (`--review` lists them with reasons). |
+| 6 | Shadow mode holds | A card not promoted live has its B and C actions queued (`forced: shadow-mode` in the audit); low or missing confidence queues every action. Correction rate per window and per segment is unit-tested with hand-counted cases; going live is a level-C ticket; a rate from few drafts is weighted by Buhlmann credibility against peer cards. |
+| 7 | Replay is strict | `ReplayLLM` raises on a miss and never writes; one changed prompt character, a changed stable prefix or temperature is a miss. |
+
+Found while building M1 and fixed: a reviewer card's `never` checks were running on its own verdict (brand-guard must quote the price it rejects); qanatone-agents' `never_map.yaml` now scopes them to the text under review (`scope: subject`). The first name for that field, `on`, was silently read as `true` by YAML 1.1. JSON sections are compared by normalised key, so `Verdict` and `verdict` are the same section.
+
+Not in M1: live recordings for the new cards (M2), the planned checks, and the per-card confidence floor (one runtime floor of 0.5 for now).
