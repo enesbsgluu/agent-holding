@@ -12,6 +12,23 @@ def key(section: str) -> str:
     return re.sub(r"[^0-9a-zçğıöşü]+", "_", section.lower()).strip("_")
 
 
+def message_sections(text: str, sections) -> dict[str, str]:
+    """A labelled message ('Public reply: ...' lines or '## Public reply' headings) split by the card's sections:
+    section key -> its text. A section starts only at one of the card's own labels; anything else is its text."""
+    names = {key(s) for s in sections}
+    label = re.compile(r"^\s*(?:#{1,4}\s*)?\**([^:\n*#]+?)\**\s*(?::|$)(.*)$")
+    out: dict[str, list[str]] = {}
+    cur = None
+    for line in text.splitlines():
+        m = label.match(line)
+        if m and key(m.group(1)) in names:
+            cur = key(m.group(1))
+            out[cur] = [m.group(2).strip()]
+        elif cur is not None:
+            out[cur].append(line.strip())
+    return {k: "\n".join(x for x in v if x).strip() for k, v in out.items()}
+
+
 @register("shape.sections")
 def _sections(text: str, ctx: CheckContext, params: dict) -> list[str]:
     fmt = ctx.output_format
@@ -31,7 +48,13 @@ def _sections(text: str, ctx: CheckContext, params: dict) -> list[str]:
         heads = {key(m.group(1)) for m in re.finditer(r"^#{1,4}\s+(.+?)\s*#*\s*$", text, re.M)}
         return [f"missing-section:{s}" for s in ctx.sections if key(s) not in heads]
     if fmt == "message":
-        return [] if text.strip() else ["empty-message"]
+        if not text.strip():
+            return ["empty-message"]
+        if not (params.get("labelled") and ctx.sections):
+            return []
+        got = message_sections(text, ctx.sections)
+        out = [f"missing-section:{s}" for s in ctx.sections if key(s) not in got]
+        return out + [f"empty-section:{s}" for s in ctx.sections if key(s) in got and not got[key(s)]]
     return [f"unknown-format:{fmt}"]
 
 

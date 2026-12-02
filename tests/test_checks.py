@@ -130,6 +130,27 @@ def test_markdown_sections_required():
     assert [v.detail for v in run_checks("## Scenario A\nx", spec, c)] == ["missing-section:Scenario B"]
 
 
+def test_labelled_message_sections():
+    """M3: an inbox draft's sections must be separable (the public reply is judged apart from the invitation).
+    Plain message cards are unchanged: the 'labelled' parameter is set by the social department only."""
+    from agent_holding.checks.shape import message_sections
+    secs = ["Public reply", "Private-channel invitation"]
+    c = ctx(output_format="message", sections=secs)
+    labelled = [CheckSpec("shape.sections", {"labelled": True})]
+    text = "Public reply: Teşekkürler, keşif sayfamıza bakabilirsiniz.\nPrivate-channel invitation: Detayları DM'den yazalım."
+    assert run_checks(text, labelled, c) == []
+    assert message_sections(text, secs) == {"public_reply": "Teşekkürler, keşif sayfamıza bakabilirsiniz.",
+                                           "private_channel_invitation": "Detayları DM'den yazalım."}
+    md = "## Public reply\nTeşekkürler.\n\n## Private-channel invitation\nDM'den yazalım."
+    assert run_checks(md, labelled, c) == []
+    assert message_sections(md, secs)["public_reply"] == "Teşekkürler."
+    assert [v.detail for v in run_checks("Teşekkürler, DM'den yazalım.", labelled, c)] == \
+        ["missing-section:Public reply", "missing-section:Private-channel invitation"]
+    assert [v.detail for v in run_checks("Public reply: x\nPrivate-channel invitation:  ", labelled, c)] == \
+        ["empty-section:Private-channel invitation"]
+    assert run_checks("Teşekkürler, DM'den yazalım.", [CheckSpec("shape.sections")], c) == []    # unchanged default
+
+
 def test_json_sections_are_exact_keys():
     spec = [CheckSpec("shape.sections")]
     c = ctx(output_format="json", sections=["Verdict", "Rule", "Phrase"])

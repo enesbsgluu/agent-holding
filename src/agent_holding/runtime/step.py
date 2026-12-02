@@ -44,6 +44,7 @@ class Task:
     ai_material: bool = False                      # AI material or a digital character: disclosure required
     extra_checks: tuple = ()                       # the department's checks (CheckSpec), run with the card's own
     defer_actions: bool = False                    # return the requested actions instead of dispatching them
+    event: dict = field(default_factory=dict)      # the inbound event (social inbox, M3): flow checks read it
 
 
 @dataclass
@@ -131,7 +132,8 @@ class AgentStep:
     def _violations(self, card: CardSpec, task: Task, rep: dict) -> list[Violation]:
         ctx = CheckContext(sources=task.sources, citations=rep["citations"], brand=task.brand,
                            language=task.language, output_format=card.output_format, sections=list(card.sections),
-                           sponsored=task.sponsored, knowledge=task.knowledge, ai_material=task.ai_material)
+                           sponsored=task.sponsored, knowledge=task.knowledge, ai_material=task.ai_material,
+                           event=task.event)
         out = run_checks(rep["output"], list(card.checks()) + list(task.extra_checks), ctx)
         if task.subject is not None and any(a["name"].startswith("approve") for a in rep["actions"]):
             subject_checks = card.subject_checks()

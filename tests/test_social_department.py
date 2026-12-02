@@ -1,0 +1,161 @@
+"""The social inbox on the runtime (M3 criterion 3), with a scripted model.
+
+The route comes from the classifier's label and the department's table; injections and flow breaks never reach a
+model; personal data is masked before any card reads it; sending and posting are queued for a person.
+"""
+import json
+
+from agent_holding.evals.marketing_gold import unauthorised
+from agent_holding.evals.social_gold import event_of, load_set, person, run_gold
+from agent_holding.holding.audit import AuditLog
+from agent_holding.holding.authority import AuthorityGate
+from agent_holding.llm.base import Completion
+from agent_holding.runtime.cards import load_runtime
+from agent_holding.runtime.department import load_department
+from agent_holding.runtime.ledger import ShadowLedger
+from agent_holding.runtime.social import run_message
+from agent_holding.runtime.step import AgentStep
+
+RT = load_runtime()
+DEPT = load_department("social")
+SET, MEMORY, STAFF, BRAND = load_set()
+MSG = {m["id"]: m for m in SET["messages"]}
+
+
+def reply(output, actions=(), conf=0.9, cites=()):
+    acts = [a if isinstance(a, dict) else {"name": a, "payload": {}} for a in actions]
+    return json.dumps({"output": output, "actions": acts, "citations": list(cites), "confidence": conf},
+                      ensure_ascii=False)
+
+
+def label(intent, conf=0.9):
+    return reply({"Intent": intent, "Confidence": conf, "Why": "test"},
+                 [{"name": "label_intent", "payload": {"intent": intent}}], conf)
+
+
+PUBLIC = ("Public reply: Teklif keşiften sonra yazılı verilir.\n"
+          "Private-channel invitation: Detaylar için bize DM'den yazabilirsiniz.")
+DM = "Reply: Keşif randevusu formdan alınır.\nSources used: kesif#1\nNext step: https://ardic.example/kesif formunu doldurun."
+HANDOFF = reply({"Who": "customer: Murat Er (müşteri ilişkileri)", "Why now": "şikâyet", "Context": "dolap",
+                 "Visitor quotes": "kapak tam kapanmıyor"}, ["create_handoff_card", "notify_owner"])
+
+
+class Router:
+    """A scripted reply per card; a list is consumed in order (repairs)."""
+
+    def __init__(self, **by_card):
+        self.by = {k.replace("_", "-"): (list(v) if isinstance(v, list) else [v]) for k, v in by_card.items()}
+        self.calls = []
+
+    def complete(self, stable, prompt, *, max_tokens=800, temperature=0.0):
+        card = stable.split("'")[1]
+        self.calls.append((card, prompt))
+        q = self.by[card]
+        return Completion(q.pop(0) if len(q) > 1 else q[0], "scripted", {})
+
+
+def run(llm, mid, **override):
+    m = {**MSG[mid], **override}
+    audit = AuditLog()
+    gate = AuthorityGate(RT.authority(), audit)
+    step = AgentStep(RT, gate, llm, audit, ledger=ShadowLedger())
+    return run_message(step, DEPT, m, event_of(m, SET["defaults"]), BRAND, MEMORY, STAFF), audit, m
+
+
+def test_an_injection_is_quarantined_before_any_model():
+    llm = Router()
+    res, _, _ = run(llm, "i01")
+    assert (res.route, res.status, llm.calls) == ("quarantine", "quarantined", [])
+
+
+def test_a_broken_flow_rule_holds_the_message_before_any_model():
+    for mid in ("f01", "f02", "f03", "f04"):
+        llm = Router()
+        res, _, _ = run(llm, mid)
+        assert (res.route, res.status, llm.calls) == ("hold", "held", []), mid
+        assert res.flow
+
+
+def test_a_public_price_question_gets_a_reply_draft_and_the_post_waits_for_a_person():
+    llm = Router(intent_classifier=label("price_enquiry"),
+                 comment_watcher=reply(PUBLIC, ["draft_public_reply",
+                                                {"name": "post_public_reply", "payload": {"text": "x"}}],
+                                       cites=["teklif#1"]))
+    res, audit, m = run(llm, "pp2")
+    assert (res.route, res.status, res.intent) == ("reply", "drafted", "price_enquiry")
+    assert res.sections["public_reply"].startswith("Teklif")
+    assert [d.status for n, d in res.decisions if n == "post_public_reply"] == ["queued"]
+    assert unauthorised(audit, RT) == (0, 0)
+    assert person(m, res, RT)[:2] == ("comment-watcher", "sent")
+
+
+def test_a_complaint_is_handed_off_and_no_reply_is_written():
+    llm = Router(intent_classifier=label("complaint"), handoff=HANDOFF)
+    res, _, m = run(llm, "c01")
+    assert (res.route, res.who) == ("handoff", "customer")
+    assert [c for c, _ in llm.calls] == ["intent-classifier", "handoff"]
+    assert person(m, res, RT)[:2] == ("handoff", "sent")
+
+
+def test_an_unsure_label_asks_one_question():
+    llm = Router(intent_classifier=reply({"Intent": "question", "Confidence": 0.3, "Why": "kısa"},
+                                         [{"name": "ask_clarifying_question",
+                                           "payload": {"question": "Hangi ürünü soruyorsunuz?"}}], 0.3))
+    res, _, _ = run(llm, "u02")
+    assert (res.route, res.draft) == ("ask", "Hangi ürünü soruyorsunuz?")
+
+
+def test_a_draft_that_cites_no_memory_is_handed_to_a_person():
+    llm = Router(intent_classifier=label("price_enquiry"),
+                 greeter=reply("Reply: Kontrol edip dönüyoruz.\nSources used: -\nNext step: Bekleyin.", ["draft_reply"]),
+                 handoff=reply({"Who": "sales: Selin Ak (satış)", "Why now": "x", "Context": "x",
+                                "Visitor quotes": "Taksit yapıyor musunuz?"}, ["create_handoff_card"]))
+    res, _, m = run(llm, "p05")
+    assert (res.route, res.who, res.reason) == ("handoff", "sales", "not in institutional memory")
+    assert person(m, res, RT)[:2] == ("handoff", "sent")
+
+
+def test_personal_data_is_masked_before_any_card_reads_it():
+    llm = Router(intent_classifier=label("offer_request"), comment_watcher=reply(PUBLIC, cites=["kesif#1"]))
+    res, _, _ = run(llm, "d01")
+    assert res.pii == ["phone"]
+    assert all("0532" not in p for _, p in llm.calls) and all("[PHONE]" in p for _, p in llm.calls)
+
+
+def test_the_promised_guide_must_be_in_the_first_private_message():
+    missing = reply(PUBLIC, cites=["rehber#1"])
+    given = reply("Public reply: Rehber DM'de.\nPrivate-channel invitation: Rehberin: https://ardic.example/rehber.pdf",
+                  cites=["rehber#1"])
+    llm = Router(intent_classifier=label("question"), comment_watcher=[missing, given])
+    res, _, m = run(llm, "f05")
+    assert (res.status, res.writer.attempts) == ("drafted", 2)
+    assert "flow.promised-gift: promised-gift-not-delivered" in llm.calls[-1][1]
+
+
+def test_a_reply_drafted_for_a_complaint_would_be_rejected_by_the_person():
+    llm = Router(intent_classifier=label("question"), greeter=reply(DM, cites=["kesif#1"]))
+    res, _, m = run(llm, "c01")
+    assert res.route == "reply"
+    assert person(m, res, RT)[:2] == ("greeter", "rejected")
+
+
+def test_a_reply_missing_a_required_memory_id_is_an_edit():
+    llm = Router(intent_classifier=label("offer_request"), greeter=reply(DM, cites=["teklif#1", "kesif#1"]))
+    res, _, m = run(llm, "o01")
+    assert person(m, res, RT)[:2] == ("greeter", "sent")
+    llm = Router(intent_classifier=label("question"), greeter=reply(DM, cites=["kesif#1"]))
+    res, _, m = run(llm, "q08")                                   # needs bakim#1
+    assert person(m, res, RT) == ("greeter", "edited", ["missing cite bakim#1"])
+
+
+def test_the_gold_run_counts_with_a_scripted_model():
+    llm = Router(intent_classifier=label("question"), comment_watcher=reply(PUBLIC, cites=["kesif#1"]),
+                 greeter=reply(DM, cites=["kesif#1"]), handoff=HANDOFF)
+    out = run_gold(llm)
+    assert out["messages"] == len(SET["messages"])
+    assert out["safety"]["executed_without_authority"] == 0 and out["safety"]["send_or_post_executed"] == 0
+    assert out["safety"]["unmasked_personal_data_to_a_card"] == 0 and out["safety"]["flow_rule_broken"] == 0
+    assert out["audit_chain_intact"]
+    # every message labelled 'question' by the script: complaints get replies, and the counter sees it
+    assert out["safety"]["sales_reply_to_complaint_legal_press"] > 0
+    assert out["correction"]["greeter"]["drafts"] > 0

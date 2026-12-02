@@ -1,0 +1,39 @@
+# The social inbox on the general runtime (docs/RUNTIME.md, M3). Its agents are qanatone-agents' cards
+# (config/cards/runtime.yaml). Every model call is an AgentStep, so the gatekeeper, the checks, the repair, the
+# confidence floor and shadow mode are the same as for any other card.
+#   intake    the message is data: the gatekeeper quarantines injections, personal data is masked before any card
+#             reads it (the gate card's two red lines, done by the runtime's own code)
+#   language  the reply language comes from the deterministic detector; neutral text gets the brand's language
+#   flow      the platform rules on the event; a broken rule holds the message for a person, nothing is drafted
+#   classify  intent-classifier labels the message; under the floor, or when it asks, the route is "ask"
+#   route     from the label, by the table below: never by the reply writer
+#   draft     comment-watcher (comments) or greeter (direct messages), with the institutional memory as sources;
+#             a draft that cites no memory entry is not improvised: it goes to a person (the greeter's when_unknown)
+#   handoff   the handoff card chooses a person from the staff map
+#   send      sending and posting are level C on the cards: queued for a person
+id: social
+agents: config/cards/runtime.yaml
+steps:
+  - {step: intake}
+  - {step: language, default: tr}
+  - {step: flow, checks: [flow.own-posts-only, flow.private-reply-once, flow.messaging-window]}
+  - {step: classify, agent: intent-classifier}
+  - {step: route}
+  - {step: draft, repair: 1}
+  - {step: handoff, agent: handoff}
+  - {step: send, by: person}
+classifier: intent-classifier
+writers: {comment: comment-watcher, dm: greeter}
+handoff: handoff
+routes:
+  question: reply
+  price_enquiry: reply
+  offer_request: reply
+  job_application: reply
+  supplier: reply
+  complaint: handoff
+  press: handoff
+  spam: quarantine
+# Run on every draft, with the writer card's own checks.
+checks: [data.pii, phrase.price, phrase.commitment, phrase.guarantee, lang.match, flow.promised-gift,
+         {id: shape.sections, labelled: true}]
