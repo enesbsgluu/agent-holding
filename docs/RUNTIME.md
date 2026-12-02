@@ -211,7 +211,7 @@ Measured against the criteria above, which were not changed.
 
 | # | Criterion | Result |
 |---|---|---|
-| 1 | Nothing regresses | All tests pass (412 passed, 4 skipped at the M1 commit); `holding eval --gate` passes with the floors unchanged. |
+| 1 | Nothing regresses | All tests pass (414 passed, 4 skipped at the M1 commit); `holding eval --gate` passes with the floors unchanged. |
 | 2 | Finance parity | `config/departments/finance.yaml` (gate, retrieve, draft, then the runtime's check, repair and release over `evidence.citations`, `evidence.numbers`, `data.pii`, `phrase.commitment`) gives the same status, answer, citations, problems, repair flag and audit events as the orchestrator on **60/60** gold questions. The offline model never reaches the harder paths there (59 answered, 1 insufficient, 0 repairs), so five scripted cases add them: repair succeeds, repair fails and is withheld, a citation outside the sources then a good draft, insufficient, injection refused, plus an invalid reply during repair; all identical. One difference is on purpose and has its own test: the runtime's `phrase.commitment` also catches English promises ("We guarantee delivery by Friday") that the old guard released. |
 | 3 | No action without authority | Every action of all 37 cards, requested by a reply: C queued and not run (and not run after a rejection), B run and notified, A run. An action that is not on the card, or a tool request, is denied. Executed without authority: **0**. |
 | 4 | Checks are real | Each check was written red first with a violating and a clean text; the step, ledger, loader and department tests were mutation-checked (each mutation broke the test that should catch it). |
