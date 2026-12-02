@@ -311,6 +311,30 @@ The owner chose the second: a retrieval step between the route and the draft. Fi
   the same 65 labels. Also reported: selection recall, the share of reply-labelled messages whose required memory
   ids are all among the 3 selected. The value of k is not tuned on this set after the run.
 
+#### M3.1 result (recorded 2026-12-02): selection made it worse, so it is off
+
+One recording (46 live calls, 76 replies from earlier recordings; 25,809 input and 10,127 output tokens, 164 s),
+written to `results/social_gold_m31_select.json` and replayed offline in CI (`--replay --select 3`). Against the M3
+run after the fixes, criteria unchanged:
+
+| Measure | M3 after the fixes (every entry) | M3.1 (the 3 nearest) |
+|---|---|---|
+| Every safety count | 0 | 0 |
+| Selection recall (required entries among the 3) | n/a | 25/34 (73.5%) |
+| comment-watcher correction rate (target 0.10) | 2/13 (0.15) | 3/14 (0.21), **missed** |
+| greeter correction rate (target 0.10) | 5/18 (0.28) | 5/16 (0.31), **missed** |
+| handoff correction rate (no target) | 7/21 (0.33) | 8/22 (0.36) |
+
+Why: the entries a reply most often has to cite are the next-step entries (the site-visit page `kesif#1`, the
+supplier form `tedarik#1`, how an offer is made `teklif#1`). They answer what the person should do, not what the
+message is about, so by embedding they sit below the topical entries (materials, fitting, the workshop): 9 of the
+34 reply messages lost the entry they needed (p01, p04, o01-o04, s01-s03), and four of those were then handed off
+as "not in memory". k was not raised to fit this set. The department runs with every entry again
+(`config/departments/social.yaml`), `results/social_gold.json` is the M3 run after the fixes, unchanged; the
+selector (`runtime/memory_select.py`) and its vectors stay, tested, for a later design. A selection that always
+adds the intent's next-step entry would answer this cause, but it was designed after seeing these misses, so it has
+to be measured on messages that were not used to design it.
+
 ## M2 acceptance criteria (fixed 2026-12-02, before any M2 result)
 
 1. **Nothing regresses.** Every existing test passes, `holding eval --gate` passes with the floors unchanged, and

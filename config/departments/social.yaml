@@ -19,6 +19,8 @@ steps:
   - {step: flow, checks: [flow.own-posts-only, flow.private-reply-once, flow.messaging-window]}
   - {step: classify, agent: intent-classifier}
   - {step: route}
+  # M3.1 measured a selection step here ({step: select, k: 3}: the 3 memory entries nearest to the message by
+  # embedding) and it did worse than giving the writer every entry (docs/RUNTIME.md, M3.1 result), so it is off
   - {step: draft, repair: 1}
   - {step: handoff, agent: handoff}
   - {step: send, by: person}

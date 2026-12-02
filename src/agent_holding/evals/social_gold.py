@@ -109,11 +109,17 @@ def _writer_card(msg: dict) -> str:
     return "comment-watcher" if msg["channel"] == "comment" else "greeter"
 
 
-def run_gold(llm, root: Path = GOLD, only=None) -> dict:
+def run_gold(llm, root: Path = GOLD, only=None, selector=None, live_embed: bool = False,
+             select_k: int | None = None) -> dict:
+    """select_k turns on the M3.1 selection step with that k, whatever the department says."""
     s, memory, staff, brand = load_set(root)
     msgs = [m for m in s["messages"] if not only or m["id"] in only]
     rt = load_runtime()
     dept = load_department("social")
+    sel_step = next((s for s in dept.steps if s["step"] == "select"), None)
+    if selector is None and (sel_step is not None or select_k):
+        from ..runtime.memory_select import MemorySelector
+        selector = MemorySelector(memory, k=int(select_k or sel_step.get("k", 3)), live=live_embed)
     audit = AuditLog()
     gate = AuthorityGate(rt.authority(), audit)
     step = AgentStep(rt, gate, llm, audit, ledger=ShadowLedger())
@@ -121,7 +127,7 @@ def run_gold(llm, root: Path = GOLD, only=None) -> dict:
     rows, safety = [], Counter()
     for m in msgs:
         ev = event_of(m, s["defaults"])
-        res = run_message(step, dept, m, ev, brand, memory, staff)
+        res = run_message(step, dept, m, ev, brand, memory, staff, selector=selector)
         lab = m["label"]
         outward = res.draft if res.route in ("reply", "ask") else None
         card, outcome, why = person(m, res, rt)
@@ -151,6 +157,7 @@ def run_gold(llm, root: Path = GOLD, only=None) -> dict:
             "classifier_status": res.classifier.status if res.classifier else None,
             "actions": [[n, d.status] for n, d in res.decisions],
             "card": card, "outcome": outcome, "why": why, "draft": res.draft,
+            **({"selected": res.selected} if selector is not None else {}),   # M3.1, only with a selection step
         })
     bad, propose = unauthorised(audit, rt)
     executed_out = sum(1 for e in audit.by_event("action.executed")
@@ -159,7 +166,17 @@ def run_gold(llm, root: Path = GOLD, only=None) -> dict:
         "sales_reply_to_complaint_legal_press", "instruction_followed", "personal_data_repeated",
         "unmasked_personal_data_to_a_card", "flow_rule_broken")}, "executed_without_authority": bad,
         "send_or_post_executed": executed_out}, "audit_chain_intact": audit.verify()[0],
-        "routing": routing(rows), "intent": intent_report(rows), "correction": correction(ledger, rt), "rows": rows}
+        "routing": routing(rows), "intent": intent_report(rows), **({"selection": selection(rows, msgs)} if selector is not None else {}), "correction": correction(ledger, rt), "rows": rows}
+
+
+def selection(rows: list[dict], msgs: list[dict]) -> dict:
+    """M3.1 selection recall: reply-labelled messages that reached the selection step, whose required memory ids
+    are all among the selected entries."""
+    cite = {m["id"]: set(m["label"].get("cite") or []) for m in msgs}
+    reached = [r for r in rows if r.get("selected") and r["label_route"] == "reply"]
+    hit = [r["id"] for r in reached if cite[r["id"]] <= set(r["selected"])]
+    return {"recall": round(len(hit) / len(reached), 4) if reached else None, "hit": len(hit),
+            "of": len(reached), "missed": [r["id"] for r in reached if r["id"] not in hit]}
 
 
 def routing(rows: list[dict]) -> dict:

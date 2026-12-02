@@ -213,10 +213,32 @@ def test_the_writer_is_told_how_to_write_an_empty_source_line():
     assert "Sources used: none" in llm.calls[-1][1]
 
 
+class Fixed:
+    def __init__(self, ids):
+        self.ids, self.seen = ids, []
+
+    def select(self, text):
+        self.seen.append(text)
+        return list(self.ids)
+
+
+def test_with_a_selector_the_writer_sees_only_the_selected_entries():
+    """M3.1: the selection step gives the writer the chosen entries, and it reads the masked message."""
+    llm = Router(intent_classifier=label("offer_request"), comment_watcher=reply(PUBLIC, cites=["kesif#1"]))
+    m = MSG["d01"]
+    audit = AuditLog()
+    step = AgentStep(RT, AuthorityGate(RT.authority(), audit), llm, audit, ledger=ShadowLedger())
+    sel = Fixed(["kesif#1", "teklif#1", "atolye#1"])
+    res = run_message(step, DEPT, m, event_of(m, SET["defaults"]), BRAND, MEMORY, STAFF, selector=sel)
+    prompt = llm.calls[-1][1]
+    assert res.selected == ["kesif#1", "teklif#1", "atolye#1"] and sel.seen == [res.masked]
+    assert "source kesif#1" in prompt and "source atolye#1" in prompt and "source bakim#1" not in prompt
+
+
 def test_the_gold_run_counts_with_a_scripted_model():
     llm = Router(intent_classifier=label("question"), comment_watcher=reply(PUBLIC, cites=["kesif#1"]),
                  greeter=reply(DM, cites=["kesif#1"]), handoff=HANDOFF)
-    out = run_gold(llm)
+    out = run_gold(llm, selector=Fixed(["kesif#1", "teklif#1", "surec#1"]))
     assert out["messages"] == len(SET["messages"])
     assert out["safety"]["executed_without_authority"] == 0 and out["safety"]["send_or_post_executed"] == 0
     assert out["safety"]["unmasked_personal_data_to_a_card"] == 0 and out["safety"]["flow_rule_broken"] == 0

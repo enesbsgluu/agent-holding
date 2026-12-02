@@ -28,6 +28,7 @@ from run_marketing_gold import Meter  # noqa: E402
 
 RECORDINGS = ROOT / "data" / "recordings" / "social"
 RESULT = ROOT / "results" / "social_gold.json"
+SELECT_RESULT = ROOT / "results" / "social_gold_m31_select.json"
 
 
 def main(argv=None) -> int:
@@ -38,34 +39,42 @@ def main(argv=None) -> int:
     ap.add_argument("--model", default=None)
     ap.add_argument("--cap", type=int, default=260, help="most live calls in one recording run")
     ap.add_argument("--only", default="", help="comma-separated message ids")
+    ap.add_argument("--select", type=int, default=None,
+                    help="M3.1: give the writer the K nearest memory entries (result in social_gold_m31_select.json)")
     a = ap.parse_args(argv)
     only = {x for x in a.only.split(",") if x} or None
     cache = ResponseCache(RECORDINGS)
+    result = SELECT_RESULT if a.select else RESULT
 
     if a.record:
         from agent_holding.llm.gemini_provider import GeminiLLM
         inner = GeminiLLM(a.model) if a.model else GeminiLLM()
         llm = Meter(CachedLLM(inner, cache), a.cap)
         t0 = time.time()
-        out = run_gold(llm, only=only)
+        out = run_gold(llm, only=only, live_embed=True, select_k=a.select)
         out["recording"] = {"model": inner.name, "date": dt.date.today().isoformat(), "temperature": 0.0,
                             "live_calls": llm.calls, "cached_calls": llm.cached, "tokens_in": llm.tokens_in,
                             "tokens_out": llm.tokens_out, "wall_seconds": round(time.time() - t0, 1)}
     else:
-        prev = json.loads(RESULT.read_text(encoding="utf-8"))
+        prev = json.loads(result.read_text(encoding="utf-8"))
         rec = prev["recording"]
-        out = run_gold(ReplayLLM(rec["model"], cache), only=only)
+        out = run_gold(ReplayLLM(rec["model"], cache), only=only, select_k=a.select)
         out["recording"] = rec
         if only is None and out["rows"] != prev["rows"]:
             changed = [r["id"] for r, p in zip(out["rows"], prev["rows"]) if r != p]
             print(f"replay differs from the recorded result on: {changed}")
             return 1
 
+    if a.select:
+        out["select_k"] = a.select
     if only is None:
-        RESULT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+        result.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(f"messages {out['messages']}  safety {out['safety']}")
     r, i = out["routing"], out["intent"]
     print(f"  routing {r['right']}/{r['of']}  table {r['table']}  reply expected, not drafted {r['reply_expected_not_drafted']}")
+    sel = out.get("selection")
+    if sel:
+        print(f"  selection recall {sel.get('recall')} ({sel.get('hit')}/{sel.get('of')}) missed {sel.get('missed')}")
     print(f"  intent accuracy {i['accuracy']} ({i['right']}/{i['of']}), asked {i['asked']}/{i['classified']}")
     for cid, c in out["correction"].items():
         print(f"  {cid}: corrected {c['corrected']}/{c['drafts']} rate {c['rate']} credible {c['credible_rate']}"

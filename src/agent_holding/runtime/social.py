@@ -45,6 +45,7 @@ class InboxResult:
     who: str | None = None            # staff role the handoff card chose
     decisions: list[tuple[str, Decision]] = field(default_factory=list)
     card_inputs: list[tuple[str, str]] = field(default_factory=list)   # (card, input) as each card saw it
+    selected: list[str] = field(default_factory=list)  # memory ids the selection step gave the writer (M3.1)
 
 
 def memory_sources(memory: dict) -> dict[str, Chunk]:
@@ -151,7 +152,7 @@ def _event_ctx(event: dict) -> CheckContext:
 
 
 def run_message(step: AgentStep, dept: Department, msg: dict, event: dict, brand: dict, memory: dict,
-                staff: dict) -> InboxResult:
+                staff: dict, selector=None) -> InboxResult:
     raw = dept.raw or {}
     steps = {s["step"]: s for s in dept.steps}
     text, channel = msg["text"], msg["channel"]
@@ -209,7 +210,12 @@ def run_message(step: AgentStep, dept: Department, msg: dict, event: dict, brand
     writer = raw["writers"][channel]
     win = writer_input(masked, channel, lang, brand, event)
     res.card_inputs.append((writer, win))
-    w = step.run(Task(card=writer, input=win, sources=memory_sources(memory), language=lang, brand=brand,
+    # M3.1: with a selector, the writer gets the k entries nearest to the message instead of all of them
+    sources = memory_sources(memory)
+    if selector is not None:
+        res.selected = selector.select(masked)
+        sources = {i: sources[i] for i in res.selected}
+    w = step.run(Task(card=writer, input=win, sources=sources, language=lang, brand=brand,
                       extra_checks=dept.checks, defer_actions=True, event=event,
                       check_params=raw.get("card_check_params") or {}))
     res.writer = w

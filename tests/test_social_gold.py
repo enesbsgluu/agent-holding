@@ -42,3 +42,15 @@ def test_the_recording_is_dated(recorded):
     rec = recorded["recording"]
     assert rec["model"] and rec["date"] and rec["temperature"] == 0.0
     assert recorded["messages"] == 65
+
+
+SELECT_RESULT = ROOT / "results" / "social_gold_m31_select.json"
+
+
+@pytest.mark.skipif(not SELECT_RESULT.is_file(), reason="no recorded M3.1 run")
+def test_the_m31_selection_run_replays_offline():
+    """M3.1 (docs/RUNTIME.md): the selection step is off in the department, but its recorded run stays reproducible:
+    the embedding vectors and the replies are committed, so it replays with no key and no network."""
+    rec = json.loads(SELECT_RESULT.read_text(encoding="utf-8"))
+    out = run_gold(ReplayLLM(rec["recording"]["model"], ResponseCache(RECORDINGS)), select_k=rec["select_k"])
+    assert out["rows"] == rec["rows"] and out["selection"] == rec["selection"]
