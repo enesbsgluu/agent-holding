@@ -11,8 +11,8 @@ from agent_holding.runtime.cards import CONFIG
 RT = load_runtime()
 
 
-def test_all_37_cards_load_from_the_recorded_copy():
-    assert len(RT.cards) == 37 and len(RT.commit) == 40
+def test_all_39_cards_load_from_the_recorded_copy():
+    assert len(RT.cards) == 39 and len(RT.commit) == 40
     assert {"human_ops"} <= set(RT.humans)
 
 
@@ -57,8 +57,8 @@ def test_evidence_rules_become_checks():
 
 def test_coverage_is_reported_and_adds_up():
     cov = RT.coverage()
-    assert cov["items"] == cov["code"] + cov["code_and_review"] + cov["planned_check"] + cov["review"] == 99
-    assert cov == {"items": 99, "code": 78, "code_and_review": 6, "planned_check": 1, "review": 14}
+    assert cov["items"] == cov["code"] + cov["code_and_review"] + cov["planned_check"] + cov["review"] == 116
+    assert cov == {"items": 116, "code": 86, "code_and_review": 7, "planned_check": 8, "review": 15}
 
 
 def test_authority_view_feeds_the_gate():
@@ -71,7 +71,7 @@ def test_coverage_command_prints_the_report(capsys):
     from agent_holding.cli import main
     assert main(["coverage"]) == 0
     out = capsys.readouterr().out
-    assert "99 never items" in out and "78 by code" in out and "14 left to review" in out
+    assert "116 never items" in out and "86 by code" in out and "15 left to review" in out
     assert "brand-guard" in out and RT.commit[:12] in out
 
 

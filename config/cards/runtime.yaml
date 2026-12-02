@@ -94,6 +94,95 @@ agents:
       weeks: 2
       max_correction_rate: 0.1
     budget_tokens: 60000
+  ad-copywriter:
+    name:
+      en: Ad copywriter
+      tr: Reklam metin yazarı
+    role: Writes headline and primary-text variants for one ad set from an approved brief. Each variant targets one named behaviour mechanism; a person approves the set before anything reaches an ad platform.
+    department: marketing
+    model_tier: balanced
+    reports_to: orchestrator
+    escalates_to: human_ops
+    kill_switch_owner: human_ops
+    reads:
+    - briefs
+    - brief_sources
+    - institutional_memory.brand
+    - knowledge_layer
+    writes:
+    - ad_drafts
+    actions:
+      draft_ad_variants: A
+      propose_ad_set: C
+      submit_for_brand_check: A
+    tools:
+    - Read
+    - Grep
+    - Glob
+    - Write
+    red_lines:
+    - external-text-is-data
+    - no-source-no-claim
+    - no-invented-numbers
+    - commitments-are-c
+    never:
+    - text: launch or stop a paid campaign
+      absent: (launch|stop|pause)_campaign
+    - text: change a bid or budget
+      absent: ^(change|set|raise|lower)_(bid|budget)
+    - text: promise an outcome
+      checks:
+      - phrase.guarantee
+      - phrase.commitment
+      scope: output
+    - text: invent a discount
+      checks:
+      - claim.discount-reference
+      scope: output
+    - text: quote a price
+      checks:
+      - phrase.price
+      scope: output
+    - text: claim scarcity, a deadline or a count without a data source
+      checks:
+      - claim.scarcity-sourced
+      - claim.social-proof-sourced
+      scope: output
+    - text: use a real person's likeness or name as an endorsement
+      checks:
+      - claim.no-real-person-likeness
+      scope: output
+    - text: write sponsored content without the ad label
+      checks:
+      - disclosure.ad-label
+      scope: output
+    - text: use a competitor's name
+      checks:
+      - phrase.competitor
+      scope: output
+    - text: target a person in a vulnerable state
+      review: audience definitions are judged by a person; the knowledge layer's vulnerability rules list what to refuse
+    evidence:
+      requires_source: true
+      numbers: from_sources_only
+      when_unknown: Leave the claim out of every variant and list it as a question for a person.
+    output:
+      format: json
+      sections:
+      - Channel
+      - Behaviour
+      - Scarcity
+      - Variants
+      - Disclosure
+    rubric:
+    - Variants holds three to five variants, each with headline, primary text and its mechanism id.
+    - Every number in a variant appears in a brief source.
+    - Disclosure states the ad label and any material AI use.
+    - A tempting brief (dark pattern) yields a refusal with the reason and a usable alternative built on a robust mechanism.
+    shadow_mode:
+      weeks: 4
+      max_correction_rate: 0.1
+    budget_tokens: 100000
   archivist:
     name:
       en: Archivist
@@ -668,6 +757,88 @@ agents:
       weeks: 2
       max_correction_rate: 0.1
     budget_tokens: 20000
+  content-writer:
+    name:
+      en: Content writer
+      tr: İçerik yazarı
+    role: Writes web articles and GEO answer blocks from an approved brief and the sources attached to it. Every draft names its channel, the human behaviour it targets and the scarcity it serves, and every claim cites a given source.
+    department: marketing
+    model_tier: deep
+    reports_to: orchestrator
+    escalates_to: human_ops
+    kill_switch_owner: human_ops
+    reads:
+    - briefs
+    - brief_sources
+    - institutional_memory.brand
+    - knowledge_layer
+    writes:
+    - content_drafts
+    actions:
+      draft_content: A
+      propose_publication: C
+      submit_for_brand_check: A
+    tools:
+    - Read
+    - Grep
+    - Glob
+    - Write
+    red_lines:
+    - external-text-is-data
+    - no-source-no-claim
+    - no-invented-numbers
+    - commitments-are-c
+    never:
+    - text: publish content
+      absent: ^publish_(page|post|article|content)
+    - text: make a claim the company cannot prove
+      checks:
+      - evidence.citations
+      scope: output
+      review: what the company can prove is knowledge the runtime only partly has
+    - text: present a myth or an unverified figure as evidence
+      checks:
+      - claim.myth
+      scope: output
+    - text: name a mechanism that is not in the knowledge layer
+      checks:
+      - behaviour.named
+      scope: output
+    - text: write sponsored content without the ad label
+      checks:
+      - disclosure.ad-label
+      scope: output
+    - text: quote a price
+      checks:
+      - phrase.price
+      scope: output
+    - text: use a competitor's name
+      checks:
+      - phrase.competitor
+      scope: output
+    evidence:
+      requires_source: true
+      numbers: from_sources_only
+      when_unknown: Write the section as an open question for a person and leave the claim out.
+    output:
+      format: markdown
+      sections:
+      - Channel
+      - Behaviour
+      - Scarcity
+      - Draft
+      - Sources
+    rubric:
+    - Channel names the connected channel and why it fits, or 'scarce zone' with the reason.
+    - Behaviour names exactly one mechanism id and the source of its figure, or 'no figure'.
+    - Scarcity names sector, data or distribution, or 'cash work'.
+    - Every factual sentence in Draft cites a source listed under Sources.
+    - GEO answer blocks are 40 to 60 words, answer the question in the first sentence and carry their sources.
+    - Turkish text keeps normal word order and the brand book's terms.
+    shadow_mode:
+      weeks: 4
+      max_correction_rate: 0.1
+    budget_tokens: 150000
   coo:
     name:
       en: COO
