@@ -29,6 +29,26 @@ CATALOGUE: dict[str, str] = {
 }
 
 
+# Checks designed for the marketing department (docs/RUNTIME.md, M2) but not implemented yet. Knowledge files
+# may already name them; each moves into CATALOGUE, with its red-first tests, when it is built.
+PLANNED: dict[str, str] = {
+    "behaviour.named": "An output that names no mechanism, or a mechanism id not in knowledge/behaviour/mechanisms.yaml.",
+    "behaviour.evidence": "A plan whose only mechanisms are contested, weak or conceptual (flagged for a person).",
+    "claim.myth": "A myth or unverified figure presented as evidence.",
+    "disclosure.ad-label": "Sponsored content without 'Reklam'/'Tanıtım' first, before other tags.",
+    "disclosure.ai": "A human-like digital character or material AI use without disclosure.",
+    "claim.discount-reference": "A discount or struck-through price without a 10-day reference-price source.",
+    "claim.scarcity-sourced": "Stock, deadline or countdown claims without a data source and stated limits.",
+    "claim.social-proof-sourced": "Counts, 'most chosen', reviews or testimonials without a source.",
+    "claim.no-real-person-likeness": "A real person's AI likeness implying endorsement.",
+    "claim.no-unsourced-title": "An academic or professional title without a source.",
+    "claim.green-sourced": "An environmental claim without life-cycle stage and document.",
+    "claim.influencer-conduct": "Health claims, referral to doctors, 'I bought it' for a gift, posing as a consumer.",
+    "claim.health-information-only": "Health-service content with advertising, prices, discounts or campaigns instead of information.",
+    "phrase.engagement-bait": "'Comment X and I'll DM you' style requests (platform risk, flagged).",
+}
+
+
 @dataclass(frozen=True)
 class CheckSpec:
     id: str
