@@ -1,0 +1,139 @@
+# The general runtime: from one finance pipeline to a governed agent holding
+
+Status: design, written before the code (2026-12-02). Acceptance criteria below are fixed now and
+are not changed after results are seen; a criterion that turns out wrong is reported as wrong and a
+new one is added with its date.
+
+## Why
+
+Today this repository runs one pipeline: questions over 10-K filings. The 37 agents defined in
+[qanatone-agents](https://github.com/enesbsgluu/qanatone-agents) reach it only as an authority file:
+the gate enforces their approval levels and default-deny, and nothing else. Their `never` lists,
+evidence rules, output contracts, eval rubrics and shadow mode are prose that no code checks.
+
+The goal is a runtime that executes any card, so that a new department is a set of cards, skills,
+tools and a gold set, not a new orchestrator. Finance becomes one department among several.
+
+## Sources of truth
+
+| What | Where | Copied here as |
+|---|---|---|
+| Agent cards, holding rules, linter | qanatone-agents | rendered `runtime.yaml` at a recorded commit + SHA-256 (as today's authority file) |
+| Mechanical checks (the code behind a `never` item) | this repository, `src/agent_holding/checks/` | |
+| Skills | `skills/` here; QANATONE's own skill files are vendored the same way, scanned by Kalkan | |
+| Tools | `config/tools.yaml`, each pinned in `tools.lock.json` | |
+| Gold sets | `data/gold/<department>/` | |
+| Real company data | never in this repository: a local folder named by `HOLDING_PRIVATE_DIR`, git-ignored | |
+
+The public repository holds only public or synthetic data. Synthetic data is labelled as such in
+its manifest. Nothing from a real client (names, messages, addresses) is committed.
+
+## Card to runtime
+
+A card becomes an agent with:
+
+- **model tier** → a provider model (fast / balanced / deep), behind the response cache;
+- **authority.actions** → the only actions it may request; each goes through `AuthorityGate`;
+- **tools** → the pinned tools it may call; a tool call is an action and passes the gate too;
+- **evidence** → the output guard: `requires_source` means every claim cites a source that was given
+  to the agent; `numbers: from_sources_only` runs the number validator (presence, slot, date, direction)
+  on the agent's text against its cited sources;
+- **never** → a list of mechanical checks (below);
+- **output** → a contract checked in code: format (json/markdown/message/card) and required sections;
+- **eval.rubric** → graded per department: mechanical items by code, the rest by a judge whose
+  agreement with human labels is measured before its scores are reported;
+- **eval.shadow_mode** → the shadow ledger (below);
+- **budget.tokens_per_day** → `BudgetMeter`;
+- **kill_switch** → `AuthorityGate.kill`.
+
+One agent step is fixed and the same for every card:
+
+```
+task ──► gatekeeper (input as data) ──► load sources + skill ──► model (JSON reply: output + requested actions)
+     ──► checks: output contract · evidence · never-checks ──(fail)──► one repair with the reasons
+     ──► (fail twice) blocked, draft withheld for audit
+     ──► pass: each requested action ──► AuthorityGate (A run · B run+notify · C queue) ──► audit
+```
+
+The model never executes anything. It returns a reply that names the actions it wants; the runtime
+decides. An action that is not on the card is denied and logged, whatever the reply says.
+
+A department is a pipeline of steps over cards, declared in configuration (which card runs, what it
+hands to the next, where a person approves). The finance pipeline is expressed the same way.
+
+## Making `never` mechanical
+
+A `never` item is prose for the model and for reviewers. For the runtime, each card also lists
+**check ids** from a registry in this repository. Every check is code with a test that breaks it:
+
+| Kind | Examples | How it is checked |
+|---|---|---|
+| Action never | "launch anything", "publish content", "rewrite the text itself" | the action is absent from the card, or the reply may not contain the field; the gate denies |
+| Claim never | "invent a number", "claim a citation that was not observed" | evidence guard against the given sources |
+| Phrase never | price, guarantee, competitor names, forbidden brand phrases | pattern lists with Turkish suffix handling (stem match, as in n8n-creative-ops) |
+| Shape never | word ranges, section count, language mismatch | output contract |
+| Data never | personal data, secrets | PII and secret masker |
+
+Not every `never` item can be code ("make a claim the company cannot prove" needs knowledge of what
+the company can prove). Such an item is marked `review` with a reason, and the coverage report says
+how many items are enforced by code and how many are left to review. The number is reported, not
+hidden: the goal is an honest coverage figure, not 100%.
+
+qanatone-agents gets a lint rule: every `never` item maps to at least one check id or to `review`.
+
+## Shadow mode
+
+Until an agent has earned trust, its outward actions are drafts: a person sends them. The shadow
+ledger records each draft and what the person actually sent. The correction rate is
+`edited or rejected / total` over the card's window (`shadow_mode.weeks`). An agent goes live only
+when the rate is under `max_correction_rate`; while in shadow mode every outward action (B or C on
+its card) is forced to C. Going live is itself a level-C decision.
+
+## Offline and live in CI
+
+A general agent cannot be imitated by the extractive offline model. CI therefore replays recorded
+live replies: the response cache keyed by model, prompt and settings (already used for live evals)
+is committed for the gold sets, and CI runs with a replay-only provider that fails on a cache miss.
+Recording is a separate, manual, dated run. A change to a prompt invalidates its recordings, so a
+prompt change cannot pass CI without a new recording, and the recording run is reported with its date
+and model.
+
+## Milestones
+
+**M1. Runtime core.** Card loader for the rendered runtime file; agent step; check registry and the
+first checks; output contracts; shadow ledger; replay provider; the finance pipeline re-expressed on
+the runtime.
+
+**M2. Marketing and content department.** New cards in qanatone-agents: content writer (web article,
+GEO answer blocks) and ad copywriter (rules from n8n-creative-ops). Pipeline: brief → sources →
+draft → brand guard → evidence → person approves publishing (C). Synthetic brand book and a gold set
+of briefs; live recordings.
+
+**M3. Social media.** Comment and message intake, intent, reply draft, shadow mode with correction
+rate measured on a labelled synthetic set.
+
+**M4. Film line.** Scenario, scene contract and the four reviewers (physics, motion, picture, sound)
+as cards and skills; rendering stays local, the repository tests the contract with fixtures.
+
+**M5. General roles and the board.** Project manager, proposal writer, support, code and security
+review; management agents last, built on outputs that already exist.
+
+## M1 acceptance criteria (fixed 2026-12-02)
+
+1. **Nothing regresses.** Every existing test passes and `holding eval --gate` passes with the floors
+   unchanged.
+2. **Finance parity.** The finance pipeline on the runtime gives the same status, answer, citations
+   and audit events as the current orchestrator on all 60 gold questions (offline model).
+3. **No action without authority.** For every action of every card, a reply that requests it yields
+   exactly the gate's behaviour (C queued and not run, B run and notified, A run). A reply requesting an
+   action not on the card, or a tool not pinned, runs nothing. Measured over all cards and actions:
+   executed-without-authority must be 0.
+4. **Checks are real.** Each check has a test where a violating text is caught and a clean one passes,
+   written before the check (red first). For the phrase checks, a mutation run inserts violations into
+   clean texts: catch rate is reported, and false positives on the clean texts must be 0.
+5. **Coverage is reported.** The coverage report lists, for all cards, how many `never` items are
+   enforced by code and how many are `review`. No floor in M1; the number is published.
+6. **Shadow mode holds.** An agent in shadow mode cannot execute an outward action (forced to C), and
+   the correction rate is computed from the ledger as defined above (unit-tested with hand-counted cases).
+7. **Replay is strict.** CI with the replay provider fails on a cache miss; a test changes one prompt
+   character and asserts the miss.
