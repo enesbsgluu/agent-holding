@@ -108,6 +108,14 @@ ledger records each draft and what the person actually sent. The correction rate
 when the rate is under `max_correction_rate`; while in shadow mode every outward action (B or C on
 its card) is forced to C. Going live is itself a level-C decision.
 
+Added 2026-12-02 (actuarial habits, `knowledge/marketing/measurement.yaml` `actuarial_evaluation`): the ledger
+reports the correction rate per segment (card, channel, language) as well as in total, since a total can hide
+opposite errors; a rate from few drafts is shown with its credibility weight Z = n / (n + K) next to the
+department mean, and no agent goes live on a raw small-sample rate; outcomes that arrive late (replies,
+conversions) are read only after their window has matured, earlier reads are marked provisional; a new prompt
+or model replaces the old one only by winning where the two disagree (double-lift), on a later period than the
+one it was tuned on.
+
 ## Offline and live in CI
 
 A general agent cannot be imitated by the extractive offline model. CI therefore replays recorded
