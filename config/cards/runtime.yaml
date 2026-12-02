@@ -46,6 +46,10 @@ check_ids:
   - claim.influencer-conduct
   - claim.health-information-only
   - phrase.engagement-bait
+  - flow.own-posts-only
+  - flow.private-reply-once
+  - flow.messaging-window
+  - flow.promised-gift
   planned: []
 agents:
   accounting-checker:

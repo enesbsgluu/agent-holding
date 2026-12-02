@@ -174,7 +174,9 @@ def test_catalogue_describes_every_check():
             # M2 criterion 2, built 2026-12-02 (tests/test_marketing_checks_m2.py)
             "behaviour.evidence", "disclosure.ai", "claim.discount-reference", "claim.no-unsourced-title",
             "claim.green-sourced", "claim.influencer-conduct", "claim.health-information-only",
-            "phrase.engagement-bait"} == set(CATALOGUE)
+            "phrase.engagement-bait",
+            # M3 criterion 2, social inbox flow rules (tests/test_flow_checks.py)
+            "flow.own-posts-only", "flow.private-reply-once", "flow.messaging-window", "flow.promised-gift"} == set(CATALOGUE)
 
 
 @pytest.mark.parametrize("text", ["Get 15% off this week.", "Now 20 % off all chairs.", "Sepette %25 indirim."])

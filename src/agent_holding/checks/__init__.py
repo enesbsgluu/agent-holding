@@ -41,6 +41,11 @@ CATALOGUE: dict[str, str] = {
     "claim.influencer-conduct": "Health claims, referral to doctors, 'I bought it' for a gift, posing as a consumer.",
     "claim.health-information-only": "Health-service content with advertising, prices, discounts or campaigns instead of information.",
     "phrase.engagement-bait": "'Comment X and I'll DM you' style requests (platform risk, flagged).",
+    # M3, social inbox: read the inbound event, not only the text
+    "flow.own-posts-only": "No automated reply to a comment on another account's post.",
+    "flow.private-reply-once": "One private reply per comment, and only within 7 days of the comment.",
+    "flow.messaging-window": "A direct message is answered only within 24 hours of the person's last message.",
+    "flow.promised-gift": "A guide promised for a comment is delivered in the first private message, with no unstated gate.",
 }
 
 
@@ -79,6 +84,7 @@ class CheckContext:
     sponsored: bool = False                                # paid or gifted content: the ad label is required
     knowledge: dict = field(default_factory=dict)          # from the private knowledge layer: mechanisms, myth_phrases
     ai_material: bool = False                              # the content uses AI material or a digital character
+    event: dict = field(default_factory=dict)              # the inbound event of the social inbox (M3), with its own "now"
 
 
 Check = Callable[[str, CheckContext, dict], list[str]]
@@ -103,7 +109,7 @@ def run_checks(text: str, specs: list[CheckSpec], ctx: CheckContext) -> list[Vio
     return out
 
 
-from . import evidence, language, marketing, marketing_rules, phrase_checks, shape  # noqa: E402,F401  (register the checks)
+from . import evidence, flow, language, marketing, marketing_rules, phrase_checks, shape  # noqa: E402,F401  (register the checks)
 
 missing = set(CATALOGUE) - set(REGISTRY)
 if missing:                                               # a catalogue entry without code is a bug
