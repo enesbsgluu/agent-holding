@@ -23,8 +23,9 @@ def _sections(text: str, ctx: CheckContext, params: dict) -> list[str]:
         if not isinstance(d, dict):
             return ["not-json-object"]
         want = [key(s) for s in ctx.sections]
-        out = [f"missing-field:{k}" for k in want if k not in d]
-        out += [f"unexpected-field:{k}" for k in d if k not in want]
+        got = [key(str(k)) for k in d]                    # 'Verdict' and 'verdict' name the same section
+        out = [f"missing-field:{k}" for k in want if k not in got]
+        out += [f"unexpected-field:{k}" for k in got if k not in want]
         return out
     if fmt == "markdown":
         heads = {key(m.group(1)) for m in re.finditer(r"^#{1,4}\s+(.+?)\s*#*\s*$", text, re.M)}

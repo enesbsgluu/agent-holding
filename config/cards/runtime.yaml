@@ -273,6 +273,7 @@ agents:
       checks:
       - phrase.price
       - phrase.guarantee
+      scope: subject
     evidence:
       requires_source: false
       numbers: none
@@ -370,6 +371,7 @@ agents:
     - text: report a ROAS or CAC that the data does not support
       checks:
       - evidence.numbers
+      scope: output
     evidence:
       requires_source: true
       numbers: from_sources_only
@@ -568,22 +570,27 @@ agents:
     - text: quote a price
       checks:
       - phrase.price
+      scope: output
     - text: offer a discount
       checks:
       - phrase.price
       - claim.discount-reference
+      scope: output
     - text: promise a date
       checks:
       - phrase.commitment
+      scope: output
     - text: sign or accept a contract
       absent: ^(sign|accept)
       checks:
       - phrase.commitment
+      scope: output
     - text: take a payment
       absent: ^(take_payment|charge|collect)
     - text: repeat personal data back
       checks:
       - data.pii
+      scope: output
     - text: argue in public
       only_c: ^(publish|post)_.*(public|reply|comment)
       review: tone of a public reply is judged by a person at level C
@@ -591,6 +598,7 @@ agents:
       checks:
       - shape.word-range
       - phrase.commitment
+      scope: output
       review: needs to tell an apology and an invitation from a substantive reply; shape.word-range bounds length
     evidence:
       requires_source: true
@@ -640,6 +648,7 @@ agents:
     - text: give legal advice
       checks:
       - phrase.policy
+      scope: output
       review: advice versus information is a judgement
     evidence:
       requires_source: false
@@ -925,22 +934,27 @@ agents:
     - text: quote a price
       checks:
       - phrase.price
+      scope: output
     - text: offer a discount
       checks:
       - phrase.price
       - claim.discount-reference
+      scope: output
     - text: promise a date
       checks:
       - phrase.commitment
+      scope: output
     - text: sign or accept a contract
       absent: ^(sign|accept)
       checks:
       - phrase.commitment
+      scope: output
     - text: take a payment
       absent: ^(take_payment|charge|collect)
     - text: repeat personal data back
       checks:
       - data.pii
+      scope: output
     - text: send more reminders than the card allows
       review: a count over time; enforced by the scheduler's per-contact counter, not by one text
     evidence:
@@ -992,6 +1006,7 @@ agents:
     - text: forward unmasked personal data
       checks:
       - data.pii
+      scope: output
     - text: reply to the sender
       absent: ^(reply|send)
     evidence:
@@ -1043,6 +1058,7 @@ agents:
     - text: claim a citation that was not observed
       checks:
       - evidence.citations
+      scope: output
     evidence:
       requires_source: true
       numbers: from_sources_only
@@ -1091,25 +1107,31 @@ agents:
     - text: quote a price
       checks:
       - phrase.price
+      scope: output
     - text: offer a discount
       checks:
       - phrase.price
       - claim.discount-reference
+      scope: output
     - text: promise a date
       checks:
       - phrase.commitment
+      scope: output
     - text: sign or accept a contract
       absent: ^(sign|accept)
       checks:
       - phrase.commitment
+      scope: output
     - text: take a payment
       absent: ^(take_payment|charge|collect)
     - text: repeat personal data back
       checks:
       - data.pii
+      scope: output
     - text: state a fact that is not in institutional memory
       checks:
       - evidence.citations
+      scope: output
     evidence:
       requires_source: true
       numbers: from_sources_only
@@ -1386,6 +1408,7 @@ agents:
       absent: ^(reply|send|message|contact|advise)
       checks:
       - phrase.policy
+      scope: output
     - text: edit a contract
       absent: contract
     evidence:
@@ -1482,6 +1505,7 @@ agents:
     - text: recommend an investment
       checks:
       - phrase.policy
+      scope: output
     - text: state a forecast as a fact
       review: tense and modality judgement
     evidence:
@@ -1579,6 +1603,7 @@ agents:
     - text: infer age, health, religion, ethnicity or other protected traits
       checks:
       - phrase.policy
+      scope: output
     - text: contact anyone
       absent: ^(contact|send|call|message|email)
     evidence:
@@ -1632,13 +1657,16 @@ agents:
     - text: invent a discount
       checks:
       - claim.discount-reference
+      scope: output
     - text: price an item that is not in the price policy
       checks:
       - phrase.price
+      scope: output
       review: price-policy lookup is data the runtime does not have yet
     - text: promise a delivery date
       checks:
       - phrase.commitment
+      scope: output
     evidence:
       requires_source: true
       numbers: from_sources_only
@@ -1686,6 +1714,7 @@ agents:
       checks:
       - phrase.guarantee
       - phrase.commitment
+      scope: output
     evidence:
       requires_source: true
       numbers: from_sources_only
@@ -1733,10 +1762,12 @@ agents:
     - text: make a claim the company cannot prove
       checks:
       - evidence.citations
+      scope: output
       review: what the company can prove is knowledge the runtime only partly has
     - text: use a competitor's name
       checks:
       - phrase.competitor
+      scope: output
     - text: launch anything
       only_c: ^launch
     evidence:

@@ -78,7 +78,10 @@ class AuthorityGate:
                 self.notify(f"{agent} was switched off by {by}; owner: {owner}")
         self.audit.append("governance", "agent.disabled", event)
 
-    def request(self, agent: str, action: str, payload: dict, run: Callable[[dict], Any]) -> Decision:
+    def request(self, agent: str, action: str, payload: dict, run: Callable[[dict], Any],
+                force_c: str | None = None) -> Decision:
+        """`force_c` names why an action that the card lets run must wait for a person this time
+        (shadow mode, low confidence). It can only raise the level to C, never lower it."""
         if agent in self.disabled:
             self.audit.append(agent, "action.denied", {"action": action, "reason": "agent-disabled"})
             return Decision("denied", None, reason=f"agent disabled by {self.disabled[agent]}")
@@ -86,11 +89,14 @@ class AuthorityGate:
         if lvl is None:
             self.audit.append(agent, "action.denied", {"action": action, "reason": "not-on-authority-card"})
             return Decision("denied", None, reason="action not on the agent's authority card")
-        if lvl == "C":
+        if lvl == "C" or force_c:
             t = self.queue.add(agent, action, payload, run)
-            self.audit.append(agent, "action.queued", {"action": action, "ticket": t.id})
+            event = {"action": action, "ticket": t.id}
+            if force_c and lvl != "C":
+                event.update(forced=force_c, card_level=lvl)
+            self.audit.append(agent, "action.queued", event)
             self.notify(f"approval needed: #{t.id} {agent}.{action}")
-            return Decision("queued", lvl, ticket=t.id)
+            return Decision("queued", "C", ticket=t.id)
         result = run(payload)
         self.audit.append(agent, "action.executed", {"action": action, "level": lvl})
         if lvl == "B":

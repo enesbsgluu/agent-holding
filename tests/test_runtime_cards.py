@@ -41,9 +41,10 @@ def test_check_ids_in_qanatone_agents_match_this_repository():
     assert set(doc["check_ids"]["planned"]) == set(PLANNED)
 
 
-def test_brand_guard_runs_price_and_guarantee_checks_and_has_no_rewrite_action():
+def test_brand_guard_checks_prices_in_the_text_it_reviews_not_in_its_own_verdict():
     card = RT.cards["brand-guard"]
-    assert {"phrase.price", "phrase.guarantee", "shape.sections"} <= {c.id for c in card.checks()}
+    assert {c.id for c in card.checks()} == {"shape.sections"}             # its verdict quotes the phrase
+    assert {c.id for c in card.subject_checks()} == {"phrase.price", "phrase.guarantee"}
     assert not any(a.startswith(("rewrite", "edit_text")) for a in card.actions)
 
 

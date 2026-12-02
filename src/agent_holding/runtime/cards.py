@@ -30,6 +30,7 @@ class NeverItem:
     only_c: str | None = None
     checks: tuple[str, ...] = ()
     review: str | None = None
+    scope: str = "output"         # output | subject (a reviewer's checks run on the text under review)
 
     @property
     def built_checks(self) -> tuple[str, ...]:
@@ -65,7 +66,8 @@ class CardSpec:
         output contract. Planned checks are not run (they are counted in the coverage report)."""
         ids: list[str] = []
         for item in self.never:
-            ids += item.built_checks
+            if item.scope == "output":
+                ids += item.built_checks
         if self.requires_source:
             ids.append("evidence.citations")
         if self.numbers == "from_sources_only":
@@ -74,6 +76,11 @@ class CardSpec:
             ids.append("shape.sections")
         seen: set[str] = set()
         return [CheckSpec(i) for i in ids if not (i in seen or seen.add(i))]
+
+    def subject_checks(self) -> list[CheckSpec]:
+        """Checks on the text under review, run when the reply asks to approve it."""
+        ids = [c for item in self.never if item.scope == "subject" for c in item.built_checks]
+        return [CheckSpec(i) for i in dict.fromkeys(ids)]
 
 
 @dataclass(frozen=True)
@@ -106,7 +113,8 @@ class Runtime:
 
 def _card(cid: str, a: dict) -> CardSpec:
     never = tuple(NeverItem(text=i["text"], absent=i.get("absent"), only_c=i.get("only_c"),
-                            checks=tuple(i.get("checks", [])), review=i.get("review")) for i in a["never"])
+                            checks=tuple(i.get("checks", [])), review=i.get("review"),
+                            scope=i.get("scope", "output")) for i in a["never"])
     for item in never:
         unknown = set(item.checks) - set(CATALOGUE) - set(PLANNED)
         if unknown:
