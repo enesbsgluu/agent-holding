@@ -35,5 +35,9 @@ routes:
   press: handoff
   spam: quarantine
 # Run on every draft, with the writer card's own checks.
-checks: [data.pii, phrase.price, phrase.commitment, phrase.guarantee, lang.match, flow.promised-gift,
+checks: [data.pii, {id: phrase.price, claims_only: true}, phrase.commitment, phrase.guarantee, lang.match, flow.promised-gift,
          {id: shape.sections, labelled: true}]
+# Params on the writer cards' own checks. phrase.price: the cards' never item is "quote a price"; in a reply the
+# word alone ("the price depends on size") is allowed, amounts, discounts and price claims are not (owner's
+# decision 2026-12-02, after the M3 recorded run; docs/RUNTIME.md).
+card_check_params: {phrase.price: {claims_only: true}}

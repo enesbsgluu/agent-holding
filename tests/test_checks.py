@@ -151,6 +151,20 @@ def test_labelled_message_sections():
     assert run_checks("Teşekkürler, DM'den yazalım.", [CheckSpec("shape.sections")], c) == []    # unchanged default
 
 
+def test_labelled_sections_on_one_line():
+    """Found by the M3 recorded run (q09 and four more): the labels were written on one line and were separable."""
+    from agent_holding.checks.shape import message_sections
+    secs = ["Reply", "Sources used", "Next step"]
+    text = "Reply: A kitchen goes in four steps. Sources used: surec#1. Next step: You can book a site visit."
+    assert message_sections(text, secs) == {"reply": "A kitchen goes in four steps.", "sources_used": "surec#1.",
+                                            "next_step": "You can book a site visit."}
+    assert run_checks(text, [CheckSpec("shape.sections", {"labelled": True})],
+                      ctx(output_format="message", sections=secs)) == []
+    # a label word inside a sentence, without its colon, is text
+    assert message_sections("Reply: Our next step is a visit. Next step: book it.", secs) == \
+        {"reply": "Our next step is a visit.", "next_step": "book it."}
+
+
 def test_json_sections_are_exact_keys():
     spec = [CheckSpec("shape.sections")]
     c = ctx(output_format="json", sections=["Verdict", "Rule", "Phrase"])
@@ -246,6 +260,26 @@ def test_a_mechanism_id_is_not_a_price():
 def test_the_paid_partnership_disclosure_is_not_a_price(text):
     """Found by the M2 recorded run (briefs c08, t07): the disclosure the law asks for read as a fee."""
     assert run_checks(text, [CheckSpec("phrase.price")], ctx()) == []
+
+
+CLAIMS_ONLY = [CheckSpec("phrase.price", {"claims_only": True})]
+
+
+@pytest.mark.parametrize("text", ["Fiyat ölçüye, ahşap türüne ve donanıma göre hazırlanır.",
+                                  "The price depends on size and wood; we quote after a site visit.",
+                                  "Fiyatlar keşiften sonra yazılı verilir."])
+def test_claims_only_allows_a_neutral_mention_of_price(text):
+    """Owner's decision 2026-12-02 after the M3 recorded run: in inbox replies the card's 'quote a price' bans
+    amounts, discounts and price claims, not the word itself."""
+    assert run_checks(text, CLAIMS_ONLY, ctx()) == []
+    assert "phrase.price" in ids(run_checks(text, [CheckSpec("phrase.price")], ctx()))     # default unchanged
+
+
+@pytest.mark.parametrize("text", ["Fiyatı 12.000 TL.", "Bu ay %10 indirim var.", "Uygun fiyatlı mutfaklar.",
+                                  "En ucuz seçenek bizde.", "Fiyatlarımız düşük.", "Affordable kitchens.",
+                                  "Best price in Kocaeli.", "Get 15% off.", "Keşif ücretsiz.", "Ask for a discount."])
+def test_claims_only_still_bans_amounts_discounts_and_claims(text):
+    assert "phrase.price" in ids(run_checks(text, CLAIMS_ONLY, ctx()))
 
 
 @pytest.mark.parametrize("text", ["Ücretli işbirliği: 500 TL", "Ücretli işbirliği, ücret 900 ₺'den başlar.",

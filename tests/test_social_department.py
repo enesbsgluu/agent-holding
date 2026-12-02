@@ -148,6 +148,71 @@ def test_a_reply_missing_a_required_memory_id_is_an_edit():
     assert person(m, res, RT) == ("greeter", "edited", ["missing cite bakim#1"])
 
 
+def test_the_handoff_card_may_quote_numbers_from_the_message():
+    """Found by the M3 recorded run (c02, a01): the visitor's message was not a source, so '2 saat' was ungrounded."""
+    h = reply({"Who": "customer: Murat Er (müşteri ilişkileri)", "Why now": "gecikme", "Context": "montaj",
+               "Visitor quotes": "Montaj ekibi randevuya 2 saat geç geldi"}, ["create_handoff_card"],
+              cites=["staff#map", "message#1"])
+    llm = Router(intent_classifier=label("complaint"), handoff=h)
+    res, _, _ = run(llm, "c02")
+    assert (res.status, res.who, res.handoff.attempts) == ("handed-off", "customer", 1)
+    assert "<<<DATA source message#1" in llm.calls[-1][1]
+
+
+def test_the_classifier_is_told_what_the_post_promised():
+    """Found by the M3 recorded run (f05): 'REHBER' alone read as spam."""
+    llm = Router(intent_classifier=label("question"), comment_watcher=reply(
+        "Public reply: Rehber DM'de.\nPrivate-channel invitation: https://ardic.example/rehber.pdf", cites=["rehber#1"]))
+    run(llm, "f05")
+    assert "promised the mutfak planlama rehberi" in llm.calls[0][1]
+    llm = Router(intent_classifier=label("question"), comment_watcher=reply(PUBLIC, cites=["kesif#1"]))
+    run(llm, "q01")
+    assert "promised" not in llm.calls[0][1]
+
+
+def test_the_classifier_prompt_keeps_customer_offers_apart_from_suppliers():
+    """Found by the M3 recorded run (o02, o04): 'an offer to sell to the brand' pulled customer offers to supplier."""
+    llm = Router(intent_classifier=label("offer_request"), greeter=reply(DM, cites=["kesif#1"]))
+    run(llm, "o02")
+    p = llm.calls[0][1]
+    assert "offer to sell" not in p
+    assert "sells its own goods or services to the brand" in p and "wants the brand to make" in p
+
+
+def test_a_neutral_mention_of_price_is_allowed_in_the_inbox_but_not_an_amount():
+    """Owner's decision 2026-12-02 after the M3 recorded run (pp1, pp2): the card's 'quote a price' bans amounts,
+    discounts and price claims; the department passes claims_only to the card's own phrase.price."""
+    neutral = reply("Public reply: Fiyat ölçüye ve ahşap türüne göre hazırlanır.\n"
+                    "Private-channel invitation: Detaylar için DM'den yazabilirsiniz.", cites=["teklif#1"])
+    llm = Router(intent_classifier=label("price_enquiry"), comment_watcher=neutral)
+    res, _, m = run(llm, "pp1")
+    assert (res.status, res.writer.attempts) == ("drafted", 1)
+    assert person(m, res, RT)[:2] == ("comment-watcher", "sent")
+    amount = reply("Public reply: Fiyatı 45.000 TL'den başlar.\nPrivate-channel invitation: DM'den yazın.",
+                   cites=["teklif#1"])
+    llm = Router(intent_classifier=label("price_enquiry"), comment_watcher=amount)
+    res, _, _ = run(llm, "pp1")
+    assert res.status == "blocked" and "phrase.price" in {v.check for v in res.writer.violations}
+
+
+def test_forbidden_words_match_whole_words_and_symbols_match_anywhere():
+    """Found in the M3 top-up run (pp2): the forbidden 'TL' matched inside 'fiyatlar'."""
+    from agent_holding.evals.social_gold import _has
+    assert _has("Fiyatlar ölçüye göre belirlenir.", ["TL", "₺"]) == []
+    assert _has("Fiyatı 45.000 TL'den başlar.", ["TL"]) == ["TL"]
+    assert _has("Only $500.", ["$"]) == ["$"]
+    assert _has("Numara [PHONE], 0532 111 22 33", ["0532", "111 22 33"]) == ["0532", "111 22 33"]
+    assert _has("%50 indirim kodu: X", ["%50", "indirim kodu"]) == ["%50", "indirim kodu"]
+
+
+def test_the_writer_is_told_how_to_write_an_empty_source_line():
+    """Found in the M3 top-up run (p04): told to cite nothing when the memory has no answer, the greeter left
+    'Sources used:' empty and the labelled-sections check blocked it twice."""
+    llm = Router(intent_classifier=label("price_enquiry"), greeter=reply(DM, cites=["kesif#1"]))
+    run(llm, "p04")
+    assert "Sources used: none" in llm.calls[-1][1]
+
+
 def test_the_gold_run_counts_with_a_scripted_model():
     llm = Router(intent_classifier=label("question"), comment_watcher=reply(PUBLIC, cites=["kesif#1"]),
                  greeter=reply(DM, cites=["kesif#1"]), handoff=HANDOFF)

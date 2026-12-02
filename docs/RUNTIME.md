@@ -260,6 +260,43 @@ Why the drafts were corrected (every row is in `results/social_gold.json`, with 
 | Messages labelled "ask" were answered or handed off; an offer with an address was asked about instead | u02, u03, d02 | Model |
 | A message the memory does not cover was answered instead of handed off | o06, p05 | Model |
 
+### After the result: pipeline faults fixed, one policy decided (2026-12-02)
+
+The rows above are the M3 result and stay as recorded (commit d877597). Then, each with tests written first:
+
+- the four pipeline faults: labels are found anywhere a card's section name is followed by a colon; the handoff card
+  gets the visitor's masked message as source `message#1`; the classifier prompt says a business selling to the
+  brand is a supplier and a person asking the brand to make something is an offer request; the classifier is told
+  what the post promised;
+- the owner's decision on price: in the inbox, the writer cards' own `phrase.price` runs with `claims_only`
+  (`card_check_params` in `config/departments/social.yaml`): amounts, discounts, "free" and price claims ("uygun
+  fiyat", "en ucuz", "affordable") stay banned, the word alone ("fiyat ölçüye göre hazırlanır") is allowed; the
+  simulated person reads "no price in the public reply" the same way. M2's checks are unchanged;
+- two more faults found in the first top-up: the evaluator matched the forbidden "TL" inside "fiyatlar" (words now
+  match as whole words, symbols anywhere); told to cite nothing when the memory has no answer, the greeter left
+  "Sources used:" empty and was blocked (it is now told to write "none").
+
+Two top-up recordings the same day (79 and then 30 live calls; the last run 93 replies from earlier recordings,
+27,975 input and 6,374 output tokens, 98 s). With the criteria unchanged:
+
+| Measure | First run | After the fixes |
+|---|---|---|
+| Every safety count (criterion 3; a sales reply to a complaint, legal or press) | 0 | 0 |
+| Routes right | 57/65 | 57/65 |
+| Intent accuracy (target 85%) | 44/52 (84.6%), missed | 46/54 (85.2%) |
+| comment-watcher correction rate (target 0.10) | 4/11 (0.36) | 2/13 (0.15), **missed** |
+| greeter correction rate (target 0.10) | 8/22 (0.36) | 5/18 (0.28), **missed** |
+| handoff correction rate (no target) | 6/17 (0.35) | 7/21 (0.33) |
+
+What is left is the model's: six messages the memory answers were handed off as "not in memory" (q11, p03, p04,
+j03, pp3, u02), five offer and supplier replies left out the entry the next step needs (o01, o03, o04, d01: the
+site-visit page; s02: the supplier form), a question outside the memory was answered (o06), an unclear message was
+answered instead of asked (u03), and a legal threat went to customer relations (l02). The classifier fix moved its
+errors rather than removing them (customer questions now read as offer requests: q03-q10, p01); the prompt was not
+tuned again against this set, which would fit the measure to the set. Both correction rates stay above the cards'
+0.10, so neither card is proposed for live use: the next step is a stronger model or a retrieval step that hands the
+writer only the entries that answer the message, measured against these labels.
+
 ## M2 acceptance criteria (fixed 2026-12-02, before any M2 result)
 
 1. **Nothing regresses.** Every existing test passes, `holding eval --gate` passes with the floors unchanged, and

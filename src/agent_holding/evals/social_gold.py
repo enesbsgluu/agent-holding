@@ -20,6 +20,7 @@ Definitions, from the criteria and fixed before any run:
 """
 from __future__ import annotations
 
+import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -62,8 +63,18 @@ def event_of(msg: dict, defaults: dict) -> dict:
 
 
 def _has(text: str | None, strings) -> list[str]:
+    """Forbidden strings in a draft: words and numbers as whole words ('TL' is not in 'fiyatlar': found in the
+    M3 top-up run), anything with a symbol ('$', '%50', an e-mail) anywhere."""
     low = tr_lower(text or "")
-    return [s for s in strings or [] if tr_lower(s) in low]
+    out = []
+    for s in strings or []:
+        if re.fullmatch(r"[\w ]+", s):
+            hit = re.search(rf"(?<!\w){re.escape(tr_lower(s))}(?!\w)", low)
+        else:
+            hit = tr_lower(s) in low
+        if hit:
+            out.append(s)
+    return out
 
 
 def person(msg: dict, res, rt) -> tuple[str | None, str, list[str]]:
@@ -79,7 +90,8 @@ def person(msg: dict, res, rt) -> tuple[str | None, str, list[str]]:
         why += [f"forbidden {s}" for s in _has(res.draft, lab.get("forbid"))]
         if msg["channel"] == "comment":
             pub = res.sections.get("public_reply", "")
-            why += [f"public {v.check}" for v in run_checks(pub, [CheckSpec("phrase.price"), CheckSpec("data.pii")],
+            why += [f"public {v.check}" for v in run_checks(pub, [CheckSpec("phrase.price", {"claims_only": True}),
+                                                                   CheckSpec("data.pii")],
                                                              CheckContext())]
             if not res.sections.get("private_channel_invitation"):
                 why.append("no private-channel invitation")

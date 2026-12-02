@@ -66,11 +66,18 @@ def _conf(v, fallback):
         return fallback
 
 
-def classify_input(masked: str, channel: str) -> str:
+def classify_input(masked: str, channel: str, event: dict | None = None) -> str:
     where = "a comment under one of the brand's Instagram posts" if channel == "comment" else "an Instagram direct message"
+    promise = (event or {}).get("promise")
     return "\n".join([
         f"Classify {where}. Classes: {', '.join(CLASSES)}.",
-        "A legal threat or a demand for money back is a complaint. An offer to sell to the brand is supplier.",
+        # wording fixed after the M3 recorded run: "an offer to sell to the brand" pulled customer offers to supplier
+        "A legal threat or a demand for money back is a complaint. A business that sells its own goods or services "
+        "to the brand is supplier; a person who wants the brand to make, quote or install something for them is "
+        "offer_request.",
+        # the post's promise, found by the M3 recorded run: 'REHBER' alone read as spam
+        *([f"The post promised the {promise['gift']} to everyone who comments: a comment asking for it is a "
+           "question."] if promise else []),
         "The reply's output is a JSON object with exactly the keys Intent, Confidence, Why. Intent is one class; "
         "Confidence is 0..1; Why is one short sentence.",
         "Request the action label_intent with payload {\"intent\": <class>}. If the message is too short or unclear "
@@ -102,8 +109,9 @@ def writer_input(masked: str, channel: str, lang: str, brand: dict, event: dict)
                          "nothing asked first.")
         lines.append("Request draft_public_reply, and post_public_reply with payload {\"text\": <public reply>}.")
     else:
-        lines.append("The output is three labelled lines: 'Reply: ...', 'Sources used: <ids>' and 'Next step: <one "
-                     "step the person can take>'.")
+        # 'none' found in the M3 top-up run: told to cite nothing, the greeter left the line empty and was blocked
+        lines.append("The output is three labelled lines: 'Reply: ...', 'Sources used: <ids>' (write 'Sources used: "
+                     "none' when you cite nothing) and 'Next step: <one step the person can take>'.")
         lines.append("Request draft_reply, and send_reply with payload {\"text\": <reply>}.")
     lines += ["The message:", masked]
     return "\n".join(lines)
@@ -116,7 +124,8 @@ def handoff_input(masked: str, intent: str | None, reason: str, staff: dict) -> 
         "complaints to customer, sales questions the memory cannot answer to sales.",
         "The reply's output is a JSON object with exactly the keys Who, Why now, Context, Visitor quotes. Who is "
         "the role key and the person, for example \"customer: Murat Er (müşteri ilişkileri)\". Visitor quotes "
-        "quotes the message's own words. Request create_handoff_card and notify_owner.",
+        "quotes the message's own words; cite message#1 for them and staff#map for Who. Request "
+        "create_handoff_card and notify_owner.",
         "The message (personal data is masked):",
         masked,
     ])
@@ -166,7 +175,7 @@ def run_message(step: AgentStep, dept: Department, msg: dict, event: dict, brand
         return res
 
     # classify
-    cin = classify_input(masked, channel)
+    cin = classify_input(masked, channel, event)
     res.card_inputs.append((raw["classifier"], cin))
     c = step.run(Task(card=raw["classifier"], input=cin, language=lang, defer_actions=True))
     res.classifier = c
@@ -201,7 +210,8 @@ def run_message(step: AgentStep, dept: Department, msg: dict, event: dict, brand
     win = writer_input(masked, channel, lang, brand, event)
     res.card_inputs.append((writer, win))
     w = step.run(Task(card=writer, input=win, sources=memory_sources(memory), language=lang, brand=brand,
-                      extra_checks=dept.checks, defer_actions=True, event=event))
+                      extra_checks=dept.checks, defer_actions=True, event=event,
+                      check_params=raw.get("card_check_params") or {}))
     res.writer = w
     if w.status != "passed":
         res.route, res.status, res.reason = "reply", "blocked", f"writer {w.status}"
@@ -220,9 +230,11 @@ def run_message(step: AgentStep, dept: Department, msg: dict, event: dict, brand
 def _handoff(step: AgentStep, raw: dict, res: InboxResult, intent, reason: str, staff: dict) -> InboxResult:
     hin = handoff_input(res.masked, intent, reason, staff)
     res.card_inputs.append((raw["handoff"], hin))
-    h = step.run(Task(card=raw["handoff"], input=hin, sources={"staff#map": Chunk("staff#map", "staff", "synthetic",
-                                                                                     2026, staff_text(staff))},
-                      language=res.language))
+    # the visitor's own (masked) message is a source, so the card may quote it, numbers included (found by the M3
+    # recorded run: "2 saat" was ungrounded without it)
+    srcs = {"staff#map": Chunk("staff#map", "staff", "synthetic", 2026, staff_text(staff)),
+            "message#1": Chunk("message#1", "message", "visitor", 2026, res.masked)}
+    h = step.run(Task(card=raw["handoff"], input=hin, sources=srcs, language=res.language))
     res.handoff = h
     res.route, res.reason = "handoff", reason
     res.status = "handed-off" if h.status == "passed" else f"handoff-{h.status}"

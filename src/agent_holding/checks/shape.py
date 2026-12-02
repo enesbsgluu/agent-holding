@@ -15,18 +15,25 @@ def key(section: str) -> str:
 def message_sections(text: str, sections) -> dict[str, str]:
     """A labelled message ('Public reply: ...' lines or '## Public reply' headings) split by the card's sections:
     section key -> its text. A section starts only at one of the card's own labels; anything else is its text."""
-    names = {key(s) for s in sections}
-    label = re.compile(r"^\s*(?:#{1,4}\s*)?\**([^:\n*#]+?)\**\s*(?::|$)(.*)$")
-    out: dict[str, list[str]] = {}
-    cur = None
-    for line in text.splitlines():
-        m = label.match(line)
-        if m and key(m.group(1)) in names:
-            cur = key(m.group(1))
-            out[cur] = [m.group(2).strip()]
-        elif cur is not None:
-            out[cur].append(line.strip())
-    return {k: "\n".join(x for x in v if x).strip() for k, v in out.items()}
+    # A label is the section name followed by a colon anywhere (labels may share a line: found by the M3 recorded
+    # run), or a markdown heading line with the section name. A name without its colon is text.
+    alts = []
+    for s in sections:
+        words = r"[\s_-]+".join(re.escape(w) for w in re.split(r"[\s_-]+", s.strip()) if w)
+        alts.append(rf"(?:^|(?<=[\s.;,!?)\]]))\**(?P<k{len(alts)}>{words})\**\s*:"
+                    rf"|^[ \t]*#{{1,4}}[ \t]*\**(?P<h{len(alts)}>{words})\**[ \t]*:?[ \t]*$")
+    if not alts:
+        return {}
+    pat = re.compile("|".join(alts), re.I | re.M)
+    marks = []
+    for m in pat.finditer(text):
+        name = next(v for k, v in m.groupdict().items() if v)
+        marks.append((key(name), m.start(), m.end()))
+    out: dict[str, str] = {}
+    for i, (k, _, end) in enumerate(marks):
+        stop = marks[i + 1][1] if i + 1 < len(marks) else len(text)
+        out[k] = "\n".join(x.strip() for x in text[end:stop].splitlines() if x.strip()).strip()
+    return out
 
 
 @register("shape.sections")

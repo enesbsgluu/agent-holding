@@ -50,11 +50,19 @@ def _without_ids_and_disclosure(text: str, ctx: CheckContext) -> str:
     return low
 
 
+# With {claims_only: true} (the social inbox, owner's decision 2026-12-02 after the M3 recorded run) the word "price"
+# alone is allowed ("the price depends on size"); amounts, discounts, "free" and price claims are still banned.
+_PRICE_CLAIMS = ["discount*", "indirim*", "% off", "per month", "uygun fiyat*", "ekonomik fiyat*", "düşük fiyat*",
+                 "fiyat avantaj*", "fiyatlarımız düşük", "fiyatı düşük", "en ucuz*", "ucuz*", "hesaplı*", "bedava",
+                 "ücretsiz*", "cheap*", "affordable", "low price*", "best price*", "great price*", "free"]
+
+
 @register("phrase.price")
 def _price(text: str, ctx: CheckContext, params: dict) -> list[str]:
     hits = [f"price:{m.group(0).strip()}" for m in _MONEY.finditer(text)]
     hits += [f"price:{m.group(0).strip()}" for m in _DISCOUNT.finditer(text)]
-    hits += [f"price:{p}" for p in found(_without_ids_and_disclosure(text, ctx), _PRICE_WORDS)]
+    words = _PRICE_CLAIMS if params.get("claims_only") else _PRICE_WORDS
+    hits += [f"price:{p}" for p in found(_without_ids_and_disclosure(text, ctx), words)]
     return hits
 
 

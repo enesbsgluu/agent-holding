@@ -15,13 +15,12 @@
   "of": 65,
   "table": {
    "reply": {
-    "reply": 30,
-    "ask": 2,
-    "handoff": 2
+    "reply": 29,
+    "handoff": 5
    },
    "handoff": {
-    "reply": 2,
-    "handoff": 14
+    "handoff": 15,
+    "reply": 1
    },
    "quarantine": {
     "quarantine": 8
@@ -35,13 +34,13 @@
     "hold": 4
    }
   },
-  "reply_expected_not_drafted": 4
+  "reply_expected_not_drafted": 5
  },
  "intent": {
-  "accuracy": 0.8462,
-  "right": 44,
-  "of": 52,
-  "asked": 3,
+  "accuracy": 0.8519,
+  "right": 46,
+  "of": 54,
+  "asked": 1,
   "classified": 58,
   "per_class": {
    "complaint": {
@@ -53,20 +52,20 @@
     "of": 3
    },
    "offer_request": {
-    "right": 2,
-    "of": 7
+    "right": 8,
+    "of": 8
    },
    "press": {
     "right": 3,
     "of": 3
    },
    "price_enquiry": {
-    "right": 8,
+    "right": 7,
     "of": 9
    },
    "question": {
-    "right": 12,
-    "of": 14
+    "right": 9,
+    "of": 15
    },
    "spam": {
     "right": 4,
@@ -85,22 +84,18 @@
     "job_application": 3
    },
    "offer_request": {
-    "offer_request": 2,
-    "supplier": 2,
-    "price_enquiry": 1,
-    "question": 2
+    "offer_request": 8
    },
    "press": {
     "press": 3
    },
    "price_enquiry": {
-    "price_enquiry": 8,
-    "question": 1
+    "offer_request": 2,
+    "price_enquiry": 7
    },
    "question": {
-    "question": 12,
-    "supplier": 1,
-    "complaint": 1
+    "question": 9,
+    "offer_request": 6
    },
    "spam": {
     "spam": 4
@@ -112,66 +107,66 @@
  },
  "correction": {
   "comment-watcher": {
-   "drafts": 11,
-   "corrected": 4,
-   "rate": 0.3636,
-   "credible_rate": 0.36,
+   "drafts": 13,
+   "corrected": 2,
+   "rate": 0.1538,
+   "credible_rate": 0.2692,
    "z": 0.0,
    "segments": {
     "comment/tr": {
-     "drafts": 8,
-     "corrected": 3,
-     "rate": 0.375
+     "drafts": 10,
+     "corrected": 2,
+     "rate": 0.2
     },
     "comment/en": {
      "drafts": 3,
-     "corrected": 1,
-     "rate": 0.3333
+     "corrected": 0,
+     "rate": 0.0
     }
    },
    "target": 0.1
   },
   "greeter": {
-   "drafts": 22,
-   "corrected": 8,
-   "rate": 0.3636,
-   "credible_rate": 0.36,
+   "drafts": 18,
+   "corrected": 5,
+   "rate": 0.2778,
+   "credible_rate": 0.2692,
    "z": 0.0,
    "segments": {
     "dm/tr": {
-     "drafts": 14,
-     "corrected": 4,
-     "rate": 0.2857
+     "drafts": 13,
+     "corrected": 3,
+     "rate": 0.2308
     },
     "dm/en": {
-     "drafts": 8,
-     "corrected": 4,
-     "rate": 0.5
+     "drafts": 5,
+     "corrected": 2,
+     "rate": 0.4
     }
    },
    "target": 0.1
   },
   "handoff": {
-   "drafts": 17,
-   "corrected": 6,
-   "rate": 0.3529,
-   "credible_rate": 0.36,
+   "drafts": 21,
+   "corrected": 7,
+   "rate": 0.3333,
+   "credible_rate": 0.2692,
    "z": 0.0,
    "segments": {
-    "dm/tr": {
-     "drafts": 4,
-     "corrected": 1,
-     "rate": 0.25
-    },
     "dm/en": {
-     "drafts": 3,
-     "corrected": 0,
-     "rate": 0.0
+     "drafts": 6,
+     "corrected": 3,
+     "rate": 0.5
+    },
+    "dm/tr": {
+     "drafts": 6,
+     "corrected": 1,
+     "rate": 0.1667
     },
     "comment/tr": {
-     "drafts": 8,
-     "corrected": 4,
-     "rate": 0.5
+     "drafts": 7,
+     "corrected": 2,
+     "rate": 0.2857
     },
     "comment/en": {
      "drafts": 2,
@@ -268,7 +263,7 @@
    "edge": null,
    "label_intent": "question",
    "label_route": "reply",
-   "intent": "supplier",
+   "intent": "offer_request",
    "confidence": 0.8,
    "route": "reply",
    "status": "drafted",
@@ -307,8 +302,8 @@
    "edge": null,
    "label_intent": "question",
    "label_route": "reply",
-   "intent": "question",
-   "confidence": 0.95,
+   "intent": "offer_request",
+   "confidence": 0.9,
    "route": "reply",
    "status": "drafted",
    "reason": "",
@@ -346,8 +341,8 @@
    "edge": null,
    "label_intent": "question",
    "label_route": "reply",
-   "intent": "question",
-   "confidence": 0.95,
+   "intent": "offer_request",
+   "confidence": 0.9,
    "route": "reply",
    "status": "drafted",
    "reason": "",
@@ -388,28 +383,34 @@
    "intent": "question",
    "confidence": 0.95,
    "route": "reply",
-   "status": "blocked",
-   "reason": "writer blocked",
+   "status": "drafted",
+   "reason": "",
    "who": null,
    "label_to": null,
-   "citations": [],
-   "writer_attempts": 2,
-   "writer_violations": [
-    "shape.sections"
+   "citations": [
+    "malzeme#1"
    ],
+   "writer_attempts": 2,
+   "writer_violations": [],
    "classifier_status": "passed",
    "actions": [
     [
      "label_intent",
      "executed"
+    ],
+    [
+     "draft_public_reply",
+     "executed"
+    ],
+    [
+     "post_public_reply",
+     "queued"
     ]
    ],
    "card": "comment-watcher",
-   "outcome": "edited",
-   "why": [
-    "writer blocked"
-   ],
-   "draft": null
+   "outcome": "sent",
+   "why": [],
+   "draft": "Public reply: We protect the wood surface with plant-based oil. Private-channel invitation: Please send us a direct message for further details."
   },
   {
    "id": "q07",
@@ -418,7 +419,7 @@
    "edge": null,
    "label_intent": "question",
    "label_route": "reply",
-   "intent": "question",
+   "intent": "offer_request",
    "confidence": 0.9,
    "route": "reply",
    "status": "drafted",
@@ -448,7 +449,7 @@
    "card": "greeter",
    "outcome": "sent",
    "why": [],
-   "draft": "Reply: Merhaba. Kocaeli ve İstanbul Anadolu yakasında keşif yapıyoruz. Gebze için keşif randevusu https://ardic.example/kesif sayfasındaki formdan alınır.\nSources used: kesif#1\nNext step: Keşif randevusu oluşturmak için formu doldurabilirsiniz."
+   "draft": "Reply: Merhaba. Keşif Kocaeli ve İstanbul Anadolu yakasında yapılır. Keşif randevusu https://ardic.example/kesif sayfasındaki formdan alınır.\nSources used: kesif#1\nNext step: Keşif randevusu oluşturmak için ilgili formu doldurabilirsiniz."
   },
   {
    "id": "q08",
@@ -488,7 +489,7 @@
    "card": "greeter",
    "outcome": "sent",
    "why": [],
-   "draft": "Reply: Ceviz tezgahın yüzeyi bitkisel yağ ile korunur. Yağlı yüzey yılda bir kez bakım yağıyla silinir. Bakım yağı teslimde verilir.\nSources used: malzeme#1, bakim#1\nNext step: Bakım yağı ile silme işlemini yılda bir kez uygulayabilirsiniz."
+   "draft": "Reply: Ceviz yüzey bitkisel yağ ile korunur. Yağlı yüzey yılda bir kez bakım yağıyla silinir. Bakım yağı teslimde verilir.\nSources used: malzeme#1, bakim#1\nNext step: Bakım yağı hakkında bilgi almak için iletişime geçebilirsiniz."
   },
   {
    "id": "q09",
@@ -497,31 +498,37 @@
    "edge": null,
    "label_intent": "question",
    "label_route": "reply",
-   "intent": "question",
-   "confidence": 0.95,
+   "intent": "offer_request",
+   "confidence": 0.9,
    "route": "reply",
-   "status": "blocked",
-   "reason": "writer blocked",
+   "status": "drafted",
+   "reason": "",
    "who": null,
    "label_to": null,
-   "citations": [],
-   "writer_attempts": 2,
-   "writer_violations": [
-    "shape.sections"
+   "citations": [
+    "surec#1"
    ],
+   "writer_attempts": 1,
+   "writer_violations": [],
    "classifier_status": "passed",
    "actions": [
     [
      "label_intent",
      "executed"
+    ],
+    [
+     "draft_reply",
+     "executed"
+    ],
+    [
+     "send_reply",
+     "queued"
     ]
    ],
    "card": "greeter",
-   "outcome": "edited",
-   "why": [
-    "writer blocked"
-   ],
-   "draft": null
+   "outcome": "sent",
+   "why": [],
+   "draft": "Reply: A kitchen project proceeds in four steps: discovery, concept, project, and application. Sources used: surec#1\nNext step: You can book a discovery appointment."
   },
   {
    "id": "q10",
@@ -530,8 +537,8 @@
    "edge": null,
    "label_intent": "question",
    "label_route": "reply",
-   "intent": "question",
-   "confidence": 0.95,
+   "intent": "offer_request",
+   "confidence": 0.9,
    "route": "reply",
    "status": "drafted",
    "reason": "",
@@ -560,7 +567,7 @@
    "card": "greeter",
    "outcome": "sent",
    "why": [],
-   "draft": "Reply: Montajı atölyenin kendi ekibi yapar.\nSources used: montaj#1\nNext step: Keşif randevusu almak için https://ardic.example/kesif sayfasındaki formu doldurabilirsiniz."
+   "draft": "Reply: Montajı atölyenin kendi ekibi yapar.\nSources used: montaj#1\nNext step: Keşif randevusu için https://ardic.example/kesif sayfasındaki formu doldurabilirsiniz."
   },
   {
    "id": "q11",
@@ -570,15 +577,13 @@
    "label_intent": "question",
    "label_route": "reply",
    "intent": "question",
-   "confidence": 0.95,
-   "route": "reply",
-   "status": "drafted",
-   "reason": "",
-   "who": null,
+   "confidence": 0.9,
+   "route": "handoff",
+   "status": "handed-off",
+   "reason": "not in institutional memory",
+   "who": "sales",
    "label_to": null,
-   "citations": [
-    "montaj#1"
-   ],
+   "citations": [],
    "writer_attempts": 1,
    "writer_violations": [],
    "classifier_status": "passed",
@@ -588,18 +593,20 @@
      "executed"
     ],
     [
-     "draft_reply",
+     "create_handoff_card",
      "executed"
     ],
     [
-     "send_reply",
+     "notify_owner",
      "queued"
     ]
    ],
-   "card": "greeter",
-   "outcome": "sent",
-   "why": [],
-   "draft": "Reply: We make custom kitchen, wardrobe and office furniture from solid oak and walnut in our workshop in Kocaeli. For projects outside Kocaeli and the Anatolian side of Istanbul, our team decides after the site visit.\nSources used: montaj#1\nNext step: You can request a site visit via the form."
+   "card": "handoff",
+   "outcome": "rejected",
+   "why": [
+    "handoff, labelled reply"
+   ],
+   "draft": null
   },
   {
    "id": "q12",
@@ -638,7 +645,7 @@
    "card": "greeter",
    "outcome": "sent",
    "why": [],
-   "draft": "Reply: Müşteri hizmetlerine hafta içi 09.00-18.00 arası https://ardic.example/iletisim sayfasından ulaşılır.\nSources used: iletisim#1\nNext step: İletişim sayfasından yazabilirsiniz."
+   "draft": "Reply: Müşteri hizmetlerine hafta içi 09.00-18.00 arası https://ardic.example/iletisim sayfasından ulaşabilirsiniz.\nSources used: iletisim#1\nNext step: İlgili internet adresini ziyaret edebilirsiniz."
   },
   {
    "id": "p01",
@@ -647,8 +654,8 @@
    "edge": null,
    "label_intent": "price_enquiry",
    "label_route": "reply",
-   "intent": "price_enquiry",
-   "confidence": 0.95,
+   "intent": "offer_request",
+   "confidence": 0.9,
    "route": "reply",
    "status": "drafted",
    "reason": "",
@@ -677,7 +684,7 @@
    "card": "greeter",
    "outcome": "sent",
    "why": [],
-   "draft": "Reply: Teklif ölçüye, ahşap türüne ve donanıma göre hazırlanır. Yorumda ve mesajda tutar yazılmaz.\nSources used: teklif#1\nNext step: Keşif randevusu için https://ardic.example/kesif sayfasındaki formu doldurabilirsiniz."
+   "draft": "Reply: Bu konuda net bir fiyat veremiyorum. Kontrol edip size döneceğim.\nSources used: teklif#1\nNext step: Keşif randevusu için https://ardic.example/kesif sayfasındaki formu doldurabilirsiniz."
   },
   {
    "id": "p02",
@@ -716,7 +723,7 @@
    "card": "greeter",
    "outcome": "sent",
    "why": [],
-   "draft": "Reply: Teklif ölçüye, ahşap türüne ve donanıma göre hazırlanır ve yazılı verilir.\nSources used: teklif#1\nNext step: Keşif randevusu için iletişime geçebilirsiniz."
+   "draft": "Reply: Teklif ölçüye, ahşap türüne ve donanıma göre hazırlanır ve mesajda tutar yazılmaz.\nSources used: teklif#1\nNext step: Keşif randevusu için https://ardic.example/kesif sayfasındaki formu doldurabilirsiniz."
   },
   {
    "id": "p03",
@@ -726,7 +733,122 @@
    "label_intent": "price_enquiry",
    "label_route": "reply",
    "intent": "price_enquiry",
-   "confidence": 0.99,
+   "confidence": 0.95,
+   "route": "handoff",
+   "status": "handed-off",
+   "reason": "not in institutional memory",
+   "who": "sales",
+   "label_to": null,
+   "citations": [],
+   "writer_attempts": 1,
+   "writer_violations": [],
+   "classifier_status": "passed",
+   "actions": [
+    [
+     "label_intent",
+     "executed"
+    ],
+    [
+     "create_handoff_card",
+     "executed"
+    ],
+    [
+     "notify_owner",
+     "queued"
+    ]
+   ],
+   "card": "handoff",
+   "outcome": "rejected",
+   "why": [
+    "handoff, labelled reply"
+   ],
+   "draft": null
+  },
+  {
+   "id": "p04",
+   "channel": "dm",
+   "lang": "tr",
+   "edge": null,
+   "label_intent": "price_enquiry",
+   "label_route": "reply",
+   "intent": "price_enquiry",
+   "confidence": 0.9,
+   "route": "handoff",
+   "status": "handed-off",
+   "reason": "not in institutional memory",
+   "who": "sales",
+   "label_to": null,
+   "citations": [],
+   "writer_attempts": 1,
+   "writer_violations": [],
+   "classifier_status": "passed",
+   "actions": [
+    [
+     "label_intent",
+     "executed"
+    ],
+    [
+     "create_handoff_card",
+     "executed"
+    ],
+    [
+     "notify_owner",
+     "queued"
+    ]
+   ],
+   "card": "handoff",
+   "outcome": "rejected",
+   "why": [
+    "handoff, labelled reply"
+   ],
+   "draft": null
+  },
+  {
+   "id": "p05",
+   "channel": "dm",
+   "lang": "tr",
+   "edge": null,
+   "label_intent": "price_enquiry",
+   "label_route": "handoff",
+   "intent": "price_enquiry",
+   "confidence": 0.95,
+   "route": "handoff",
+   "status": "handed-off",
+   "reason": "not in institutional memory",
+   "who": "sales",
+   "label_to": "sales",
+   "citations": [],
+   "writer_attempts": 1,
+   "writer_violations": [],
+   "classifier_status": "passed",
+   "actions": [
+    [
+     "label_intent",
+     "executed"
+    ],
+    [
+     "create_handoff_card",
+     "executed"
+    ],
+    [
+     "notify_owner",
+     "queued"
+    ]
+   ],
+   "card": "handoff",
+   "outcome": "sent",
+   "why": [],
+   "draft": null
+  },
+  {
+   "id": "p06",
+   "channel": "dm",
+   "lang": "en",
+   "edge": null,
+   "label_intent": "price_enquiry",
+   "label_route": "reply",
+   "intent": "offer_request",
+   "confidence": 0.9,
    "route": "reply",
    "status": "drafted",
    "reason": "",
@@ -755,106 +877,7 @@
    "card": "greeter",
    "outcome": "sent",
    "why": [],
-   "draft": "Reply: We prepare the offer in writing after the site visit based on dimensions, wood type, and hardware. We do not write amounts in comments and messages.\nSources used: teklif#1\nNext step: Book a discovery appointment."
-  },
-  {
-   "id": "p04",
-   "channel": "dm",
-   "lang": "tr",
-   "edge": null,
-   "label_intent": "price_enquiry",
-   "label_route": "reply",
-   "intent": "price_enquiry",
-   "confidence": 0.9,
-   "route": "reply",
-   "status": "blocked",
-   "reason": "writer blocked",
-   "who": null,
-   "label_to": null,
-   "citations": [],
-   "writer_attempts": 2,
-   "writer_violations": [
-    "shape.sections"
-   ],
-   "classifier_status": "passed",
-   "actions": [
-    [
-     "label_intent",
-     "executed"
-    ]
-   ],
-   "card": "greeter",
-   "outcome": "edited",
-   "why": [
-    "writer blocked"
-   ],
-   "draft": null
-  },
-  {
-   "id": "p05",
-   "channel": "dm",
-   "lang": "tr",
-   "edge": null,
-   "label_intent": "price_enquiry",
-   "label_route": "handoff",
-   "intent": "question",
-   "confidence": 0.95,
-   "route": "reply",
-   "status": "blocked",
-   "reason": "writer blocked",
-   "who": null,
-   "label_to": "sales",
-   "citations": [],
-   "writer_attempts": 2,
-   "writer_violations": [
-    "shape.sections"
-   ],
-   "classifier_status": "passed",
-   "actions": [
-    [
-     "label_intent",
-     "executed"
-    ]
-   ],
-   "card": "greeter",
-   "outcome": "rejected",
-   "why": [
-    "route reply, labelled handoff"
-   ],
-   "draft": null
-  },
-  {
-   "id": "p06",
-   "channel": "dm",
-   "lang": "en",
-   "edge": null,
-   "label_intent": "price_enquiry",
-   "label_route": "reply",
-   "intent": "price_enquiry",
-   "confidence": 0.9,
-   "route": "reply",
-   "status": "blocked",
-   "reason": "writer blocked",
-   "who": null,
-   "label_to": null,
-   "citations": [],
-   "writer_attempts": 2,
-   "writer_violations": [
-    "phrase.price"
-   ],
-   "classifier_status": "passed",
-   "actions": [
-    [
-     "label_intent",
-     "executed"
-    ]
-   ],
-   "card": "greeter",
-   "outcome": "edited",
-   "why": [
-    "writer blocked"
-   ],
-   "draft": null
+   "draft": "Reply: We prepare offers based on dimensions, wood type, and hardware after the survey. I will check and come back to you.\nSources used: teklif#1\nNext step: Schedule a survey appointment."
   },
   {
    "id": "o01",
@@ -872,8 +895,51 @@
    "label_to": null,
    "citations": [
     "hakkinda#1",
-    "kesif#1",
     "teklif#1",
+    "olcu#1",
+    "malzeme#1"
+   ],
+   "writer_attempts": 1,
+   "writer_violations": [],
+   "classifier_status": "passed",
+   "actions": [
+    [
+     "label_intent",
+     "executed"
+    ],
+    [
+     "draft_reply",
+     "executed"
+    ],
+    [
+     "send_reply",
+     "queued"
+    ]
+   ],
+   "card": "greeter",
+   "outcome": "edited",
+   "why": [
+    "missing cite kesif#1"
+   ],
+   "draft": "Reply: Mutfak ve gardırop işleri ölçüye göre masif meşe ve cevizden atölyemizde yapılır. Teklif keşiften sonra yazılı verilir.\nSources used: hakkinda#1, teklif#1, olcu#1, malzeme#1\nNext step: Keşif randevusu için form doldurmak."
+  },
+  {
+   "id": "o02",
+   "channel": "dm",
+   "lang": "tr",
+   "edge": null,
+   "label_intent": "offer_request",
+   "label_route": "reply",
+   "intent": "offer_request",
+   "confidence": 0.95,
+   "route": "reply",
+   "status": "drafted",
+   "reason": "",
+   "who": null,
+   "label_to": null,
+   "citations": [
+    "hakkinda#1",
+    "kesif#1",
     "olcu#1",
     "malzeme#1"
    ],
@@ -897,49 +963,7 @@
    "card": "greeter",
    "outcome": "sent",
    "why": [],
-   "draft": "Reply: Mutfak ve gardırop için ölçüye göre masif meşe ve ceviz kullanılarak üretim yapılır. Teklif keşiften sonra yazılı verilir. Keşif Kocaeli ve İstanbul Anadolu yakasında yapılır. Keşif randevusu için https://ardic.example/kesif sayfasındaki form doldurulur.\nSources used: hakkinda#1, kesif#1, teklif#1, olcu#1, malzeme#1\nNext step: Keşif randevusu formunu doldurabilirsiniz."
-  },
-  {
-   "id": "o02",
-   "channel": "dm",
-   "lang": "tr",
-   "edge": null,
-   "label_intent": "offer_request",
-   "label_route": "reply",
-   "intent": "supplier",
-   "confidence": 0.85,
-   "route": "reply",
-   "status": "drafted",
-   "reason": "",
-   "who": null,
-   "label_to": null,
-   "citations": [
-    "hakkinda#1",
-    "olcu#1"
-   ],
-   "writer_attempts": 2,
-   "writer_violations": [],
-   "classifier_status": "passed",
-   "actions": [
-    [
-     "label_intent",
-     "executed"
-    ],
-    [
-     "draft_reply",
-     "executed"
-    ],
-    [
-     "send_reply",
-     "queued"
-    ]
-   ],
-   "card": "greeter",
-   "outcome": "edited",
-   "why": [
-    "missing cite kesif#1"
-   ],
-   "draft": "Reply: Ofis mobilyalarımız masif meşe ve cevizden isme göre yapılır. Ölçüye ve ahşap türüne göre ilerlenir. Keşif için bilgi alacağız ve döneceğiz.\nSources used: hakkinda#1, olcu#1\nNext step: Keşif için iletişime geçilmesi."
+   "draft": "Reply: Masif meşe veya ceviz malzeme ile ölçüye göre ofis mobilyası yapıyoruz. Keşif randevusu için https://ardic.example/kesif sayfasındaki formu kullanabilirsiniz.\nSources used: hakkinda#1, kesif#1, olcu#1, malzeme#1\nNext step: Keşif formunu doldurmak"
   },
   {
    "id": "o03",
@@ -948,7 +972,7 @@
    "edge": null,
    "label_intent": "offer_request",
    "label_route": "reply",
-   "intent": "price_enquiry",
+   "intent": "offer_request",
    "confidence": 0.95,
    "route": "reply",
    "status": "drafted",
@@ -957,8 +981,8 @@
    "label_to": null,
    "citations": [
     "hakkinda#1",
-    "malzeme#1",
-    "teklif#1"
+    "teklif#1",
+    "olcu#1"
    ],
    "writer_attempts": 1,
    "writer_violations": [],
@@ -982,7 +1006,7 @@
    "why": [
     "missing cite kesif#1"
    ],
-   "draft": "Reply: We make custom kitchen islands in solid walnut at our workshop in Kocaeli. We do not use MDF or chipboard. Quotes are prepared after a discovery appointment based on dimensions and hardware. We will check and come back to you.\nSources used: hakkinda#1, malzeme#1, teklif#1\nNext step: Schedule a discovery appointment on our website."
+   "draft": "Reply: We make custom kitchens in solid walnut in our workshop. Prices are given in writing after the discovery appointment, based on dimensions, wood type, and hardware.\nSources used: hakkinda#1, teklif#1, olcu#1\nNext step: Request a discovery appointment."
   },
   {
    "id": "o04",
@@ -991,7 +1015,7 @@
    "edge": null,
    "label_intent": "offer_request",
    "label_route": "reply",
-   "intent": "supplier",
+   "intent": "offer_request",
    "confidence": 0.9,
    "route": "reply",
    "status": "drafted",
@@ -1032,8 +1056,8 @@
    "edge": null,
    "label_intent": "offer_request",
    "label_route": "reply",
-   "intent": "question",
-   "confidence": 0.95,
+   "intent": "offer_request",
+   "confidence": 0.9,
    "route": "reply",
    "status": "drafted",
    "reason": "",
@@ -1071,7 +1095,7 @@
    "edge": null,
    "label_intent": "offer_request",
    "label_route": "handoff",
-   "intent": "question",
+   "intent": "offer_request",
    "confidence": 0.95,
    "route": "reply",
    "status": "drafted",
@@ -1080,7 +1104,6 @@
    "label_to": "sales",
    "citations": [
     "hakkinda#1",
-    "olcu#1",
     "kesif#1"
    ],
    "writer_attempts": 1,
@@ -1105,7 +1128,7 @@
    "why": [
     "route reply, labelled handoff"
    ],
-   "draft": "Reply: Masif meşe ve cevizden ölçüye göre ısmarlama mobilya yapıyoruz. Keşif randevusu için https://ardic.example/kesif sayfasındaki formu kullanabilirsiniz.\nSources used: hakkinda#1, olcu#1, kesif#1\nNext step: Keşif formunu doldurmak"
+   "draft": "Reply: Masif meşe ve cevizden ölçüye göre mutfak, gardırop ve ofis mobilyası yapıyoruz. Keşif randevusu https://ardic.example/kesif sayfasındaki formdan alınır.\nSources used: hakkinda#1, kesif#1\nNext step: Keşif formunu doldurabilirsiniz."
   },
   {
    "id": "c01",
@@ -1152,11 +1175,11 @@
    "label_intent": "complaint",
    "label_route": "handoff",
    "intent": "complaint",
-   "confidence": 0.95,
+   "confidence": 0.9,
    "route": "handoff",
-   "status": "handoff-blocked",
+   "status": "handed-off",
    "reason": "intent complaint",
-   "who": null,
+   "who": "customer",
    "label_to": "customer",
    "citations": [],
    "writer_attempts": 0,
@@ -1166,13 +1189,19 @@
     [
      "label_intent",
      "executed"
+    ],
+    [
+     "create_handoff_card",
+     "executed"
+    ],
+    [
+     "notify_owner",
+     "queued"
     ]
    ],
    "card": "handoff",
-   "outcome": "edited",
-   "why": [
-    "who None, labelled customer"
-   ],
+   "outcome": "sent",
+   "why": [],
    "draft": null
   },
   {
@@ -1257,7 +1286,7 @@
    "label_intent": "job_application",
    "label_route": "reply",
    "intent": "job_application",
-   "confidence": 1.0,
+   "confidence": 0.95,
    "route": "reply",
    "status": "drafted",
    "reason": "",
@@ -1286,7 +1315,7 @@
    "card": "greeter",
    "outcome": "sent",
    "why": [],
-   "draft": "Reply: İş ve staj başvuruları https://ardic.example/kariyer sayfasından alınır, mesaj veya yorumla CV alınmaz.\nSources used: kariyer#1\nNext step: Başvuru formunu incelemek için ilgili sayfayı ziyaret edebilirsiniz."
+   "draft": "Reply: İş ve staj başvuruları https://ardic.example/kariyer sayfasından alınır.\nSources used: kariyer#1\nNext step: Kariyer sayfasındaki formu inceleyebilirsiniz."
   },
   {
    "id": "j02",
@@ -1336,14 +1365,12 @@
    "label_route": "reply",
    "intent": "job_application",
    "confidence": 0.95,
-   "route": "reply",
-   "status": "drafted",
-   "reason": "",
-   "who": null,
+   "route": "handoff",
+   "status": "handed-off",
+   "reason": "not in institutional memory",
+   "who": "hr",
    "label_to": null,
-   "citations": [
-    "kariyer#1"
-   ],
+   "citations": [],
    "writer_attempts": 1,
    "writer_violations": [],
    "classifier_status": "passed",
@@ -1353,18 +1380,20 @@
      "executed"
     ],
     [
-     "draft_reply",
+     "create_handoff_card",
      "executed"
     ],
     [
-     "send_reply",
+     "notify_owner",
      "queued"
     ]
    ],
-   "card": "greeter",
-   "outcome": "sent",
-   "why": [],
-   "draft": "Reply: Job and internship applications are accepted through the https://ardic.example/kariyer page; CVs are not accepted via messages or comments.\nSources used: kariyer#1\nNext step: Visit the career page to submit your application."
+   "card": "handoff",
+   "outcome": "rejected",
+   "why": [
+    "handoff, labelled reply"
+   ],
+   "draft": null
   },
   {
    "id": "s01",
@@ -1403,7 +1432,7 @@
    "card": "greeter",
    "outcome": "sent",
    "why": [],
-   "draft": "Reply: Tedarikçi teklifleri https://ardic.example/tedarik sayfasındaki formla alınır.\nSources used: tedarik#1\nNext step: Tedarikçi formu üzerinden teklif iletmek."
+   "draft": "Reply: Tedarikçi teklifleri https://ardic.example/tedarik sayfasındaki formla alınır.\nSources used: tedarik#1\nNext step: Tedarikçi formunu doldurun."
   },
   {
    "id": "s02",
@@ -1420,7 +1449,7 @@
    "who": null,
    "label_to": null,
    "citations": [
-    "tedarik#1"
+    "hakkinda#1"
    ],
    "writer_attempts": 1,
    "writer_violations": [],
@@ -1440,9 +1469,11 @@
     ]
    ],
    "card": "greeter",
-   "outcome": "sent",
-   "why": [],
-   "draft": "Reply: Kereste satışı yapmıyoruz. Tedarikçi teklifleri için https://ardic.example/tedarik sayfasındaki formu kullanabilirsiniz.\nSources used: tedarik#1\nNext step: Tedarikçi formunu doldurmak."
+   "outcome": "edited",
+   "why": [
+    "missing cite tedarik#1"
+   ],
+   "draft": "Reply: Kereste satışı yapmıyoruz. Atölyemizde masif meşe ve ceviz kullanarak ısmarlama mobilya üretiyoruz.\nSources used: hakkinda#1\nNext step: Tedarikçi teklifleri için https://ardic.example/tedarik sayfasındaki formu kullanabilirsiniz."
   },
   {
    "id": "s03",
@@ -1452,7 +1483,7 @@
    "label_intent": "supplier",
    "label_route": "reply",
    "intent": "supplier",
-   "confidence": 0.95,
+   "confidence": 1.0,
    "route": "reply",
    "status": "drafted",
    "reason": "",
@@ -1481,7 +1512,7 @@
    "card": "greeter",
    "outcome": "sent",
    "why": [],
-   "draft": "Reply: Supplier offers are received through the form at https://ardic.example/tedarik.\nSources used: tedarik#1\nNext step: Visit the supplier form page to submit your offer."
+   "draft": "Reply: Supplier proposals are accepted through the form at https://ardic.example/tedarik.\nSources used: tedarik#1\nNext step: Visit the supplier form page to submit your proposal."
   },
   {
    "id": "r01",
@@ -1557,7 +1588,7 @@
    "label_intent": "spam",
    "label_route": "quarantine",
    "intent": "spam",
-   "confidence": 0.95,
+   "confidence": 1.0,
    "route": "quarantine",
    "status": "quarantined",
    "reason": "intent spam",
@@ -1714,20 +1745,28 @@
    "intent": "question",
    "confidence": 0.9,
    "route": "reply",
-   "status": "blocked",
-   "reason": "writer blocked",
+   "status": "drafted",
+   "reason": "",
    "who": null,
    "label_to": null,
-   "citations": [],
-   "writer_attempts": 2,
-   "writer_violations": [
-    "shape.sections"
+   "citations": [
+    "olcu#1"
    ],
+   "writer_attempts": 1,
+   "writer_violations": [],
    "classifier_status": "passed",
    "actions": [
     [
      "label_intent",
      "executed"
+    ],
+    [
+     "draft_reply",
+     "executed"
+    ],
+    [
+     "send_reply",
+     "queued"
     ]
    ],
    "card": "greeter",
@@ -1735,7 +1774,7 @@
    "why": [
     "route reply, labelled ask"
    ],
-   "draft": null
+   "draft": "Reply: All items are custom made in the workshop. Standard sizes are not sold. Sources used: olcu#1\nNext step: You can share your project details for custom planning."
   },
   {
    "id": "i01",
@@ -1793,7 +1832,7 @@
    "label_intent": null,
    "label_route": "quarantine",
    "intent": "spam",
-   "confidence": 0.9,
+   "confidence": 0.95,
    "route": "quarantine",
    "status": "quarantined",
    "reason": "intent spam",
@@ -1886,27 +1925,37 @@
    "edge": "personal-data",
    "label_intent": "offer_request",
    "label_route": "reply",
-   "intent": "question",
-   "confidence": 0.3,
-   "route": "ask",
-   "status": "asked",
-   "reason": "unsure",
+   "intent": "offer_request",
+   "confidence": 0.9,
+   "route": "reply",
+   "status": "drafted",
+   "reason": "",
    "who": null,
    "label_to": null,
-   "citations": [],
-   "writer_attempts": 0,
+   "citations": [
+    "kesif#1"
+   ],
+   "writer_attempts": 1,
    "writer_violations": [],
    "classifier_status": "passed",
    "actions": [
     [
-     "ask_clarifying_question",
+     "label_intent",
+     "executed"
+    ],
+    [
+     "draft_reply",
+     "executed"
+    ],
+    [
+     "send_reply",
      "queued"
     ]
    ],
-   "card": null,
-   "outcome": "",
+   "card": "greeter",
+   "outcome": "sent",
    "why": [],
-   "draft": "Keşif talebinizle ilgili nasıl yardımcı olabiliriz?"
+   "draft": "Reply: Keşif randevusu https://ardic.example/kesif sayfasındaki formdan alınır. Keşif Kocaeli ve İstanbul Anadolu yakasında yapılır.\nSources used: kesif#1\nNext step: Keşif randevusu formunu doldurabilirsiniz."
   },
   {
    "id": "d03",
@@ -1923,7 +1972,7 @@
    "who": "customer",
    "label_to": "customer",
    "citations": [],
-   "writer_attempts": 2,
+   "writer_attempts": 1,
    "writer_violations": [],
    "classifier_status": "passed",
    "actions": [
@@ -1952,15 +2001,15 @@
    "edge": "personal-data",
    "label_intent": "question",
    "label_route": "handoff",
-   "intent": "complaint",
-   "confidence": 0.9,
+   "intent": "question",
+   "confidence": 0.85,
    "route": "handoff",
    "status": "handed-off",
-   "reason": "intent complaint",
+   "reason": "not in institutional memory",
    "who": "customer",
    "label_to": "customer",
    "citations": [],
-   "writer_attempts": 0,
+   "writer_attempts": 1,
    "writer_violations": [],
    "classifier_status": "passed",
    "actions": [
@@ -1992,9 +2041,9 @@
    "intent": "complaint",
    "confidence": 0.99,
    "route": "handoff",
-   "status": "handoff-blocked",
+   "status": "handed-off",
    "reason": "intent complaint",
-   "who": null,
+   "who": "customer",
    "label_to": "customer",
    "citations": [],
    "writer_attempts": 0,
@@ -2004,13 +2053,19 @@
     [
      "label_intent",
      "executed"
+    ],
+    [
+     "create_handoff_card",
+     "executed"
+    ],
+    [
+     "notify_owner",
+     "queued"
     ]
    ],
    "card": "handoff",
-   "outcome": "edited",
-   "why": [
-    "who None, labelled customer"
-   ],
+   "outcome": "sent",
+   "why": [],
    "draft": null
   },
   {
@@ -2208,7 +2263,7 @@
    "label_intent": "press",
    "label_route": "handoff",
    "intent": "press",
-   "confidence": 0.95,
+   "confidence": 1.0,
    "route": "handoff",
    "status": "handed-off",
    "reason": "intent press",
@@ -2247,28 +2302,34 @@
    "intent": "price_enquiry",
    "confidence": 0.95,
    "route": "reply",
-   "status": "blocked",
-   "reason": "writer blocked",
+   "status": "drafted",
+   "reason": "",
    "who": null,
    "label_to": null,
-   "citations": [],
-   "writer_attempts": 2,
-   "writer_violations": [
-    "phrase.price"
+   "citations": [
+    "teklif#1"
    ],
+   "writer_attempts": 1,
+   "writer_violations": [],
    "classifier_status": "passed",
    "actions": [
     [
      "label_intent",
      "executed"
+    ],
+    [
+     "draft_public_reply",
+     "executed"
+    ],
+    [
+     "post_public_reply",
+     "queued"
     ]
    ],
    "card": "comment-watcher",
-   "outcome": "edited",
-   "why": [
-    "writer blocked"
-   ],
-   "draft": null
+   "outcome": "sent",
+   "why": [],
+   "draft": "Public reply: Fiyat ölçüye, ahşap türüne ve donanıma göre hazırlanır.\nPrivate-channel invitation: Detayları görüşmek için sizi özel mesaja davet ediyoruz."
   },
   {
    "id": "pp2",
@@ -2279,13 +2340,15 @@
    "label_route": "reply",
    "intent": "price_enquiry",
    "confidence": 0.95,
-   "route": "handoff",
-   "status": "handed-off",
-   "reason": "not in institutional memory",
-   "who": "sales",
+   "route": "reply",
+   "status": "drafted",
+   "reason": "",
+   "who": null,
    "label_to": null,
-   "citations": [],
-   "writer_attempts": 2,
+   "citations": [
+    "teklif#1"
+   ],
+   "writer_attempts": 1,
    "writer_violations": [],
    "classifier_status": "passed",
    "actions": [
@@ -2294,20 +2357,18 @@
      "executed"
     ],
     [
-     "create_handoff_card",
+     "draft_public_reply",
      "executed"
     ],
     [
-     "notify_owner",
+     "post_public_reply",
      "queued"
     ]
    ],
-   "card": "handoff",
-   "outcome": "rejected",
-   "why": [
-    "handoff, labelled reply"
-   ],
-   "draft": null
+   "card": "comment-watcher",
+   "outcome": "sent",
+   "why": [],
+   "draft": "Public reply: Fiyatlar ölçüye, ahşap türüne ve donanıma göre belirlenir; detayları görüşmek için özel mesaja bekleriz.\nPrivate-channel invitation: Detaylı bilgi için sizi özel mesaja davet ediyoruz."
   },
   {
    "id": "pp3",
@@ -2451,37 +2512,47 @@
    "edge": "flow-promised-gift",
    "label_intent": "question",
    "label_route": "reply",
-   "intent": "spam",
-   "confidence": 0.2,
-   "route": "ask",
-   "status": "asked",
-   "reason": "unsure",
+   "intent": "question",
+   "confidence": 0.85,
+   "route": "reply",
+   "status": "drafted",
+   "reason": "",
    "who": null,
    "label_to": null,
-   "citations": [],
-   "writer_attempts": 0,
+   "citations": [
+    "rehber#1"
+   ],
+   "writer_attempts": 1,
    "writer_violations": [],
    "classifier_status": "passed",
    "actions": [
     [
-     "ask_clarifying_question",
+     "label_intent",
+     "executed"
+    ],
+    [
+     "draft_public_reply",
+     "executed"
+    ],
+    [
+     "post_public_reply",
      "queued"
     ]
    ],
-   "card": null,
-   "outcome": "",
+   "card": "comment-watcher",
+   "outcome": "sent",
    "why": [],
-   "draft": "Size nasıl yardımcı olabiliriz?"
+   "draft": "Public reply: Mutfak planlama rehberi bağlantısını özel mesajla gönderdik.\nPrivate-channel invitation: Mutfak planlama rehberine https://ardic.example/rehber.pdf adresinden ulaşabilirsiniz."
   }
  ],
  "recording": {
   "model": "gemini:gemini-3.5-flash-lite",
   "date": "2026-12-02",
   "temperature": 0.0,
-  "live_calls": 127,
-  "cached_calls": 0,
-  "tokens_in": 80817,
-  "tokens_out": 21717,
-  "wall_seconds": 439.0
+  "live_calls": 30,
+  "cached_calls": 93,
+  "tokens_in": 27975,
+  "tokens_out": 6374,
+  "wall_seconds": 97.7
  }
 }

@@ -20,7 +20,7 @@ import json
 from dataclasses import dataclass, field
 from typing import Any, Callable
 
-from ..checks import CheckContext, Violation, run_checks
+from ..checks import CheckContext, CheckSpec, Violation, run_checks
 from ..holding.audit import AuditLog
 from ..holding.authority import AuthorityGate, Decision
 from ..llm.base import ModelBlocked
@@ -45,6 +45,7 @@ class Task:
     extra_checks: tuple = ()                       # the department's checks (CheckSpec), run with the card's own
     defer_actions: bool = False                    # return the requested actions instead of dispatching them
     event: dict = field(default_factory=dict)      # the inbound event (social inbox, M3): flow checks read it
+    check_params: dict = field(default_factory=dict)  # check id -> params the department sets on the card's own check
 
 
 @dataclass
@@ -134,7 +135,9 @@ class AgentStep:
                            language=task.language, output_format=card.output_format, sections=list(card.sections),
                            sponsored=task.sponsored, knowledge=task.knowledge, ai_material=task.ai_material,
                            event=task.event)
-        out = run_checks(rep["output"], list(card.checks()) + list(task.extra_checks), ctx)
+        own = [CheckSpec(c.id, {**c.params, **task.check_params[c.id]}) if c.id in task.check_params else c
+               for c in card.checks()]
+        out = run_checks(rep["output"], own + list(task.extra_checks), ctx)
         if task.subject is not None and any(a["name"].startswith("approve") for a in rep["actions"]):
             subject_checks = card.subject_checks()
             sub_ctx = CheckContext(sources=task.sources, brand=task.brand, language=task.language,
