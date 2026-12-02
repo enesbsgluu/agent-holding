@@ -335,6 +335,26 @@ selector (`runtime/memory_select.py`) and its vectors stay, tested, for a later 
 adds the intent's next-step entry would answer this cause, but it was designed after seeing these misses, so it has
 to be measured on messages that were not used to design it.
 
+### M3.2: the next step per intent, on held-out messages (fixed 2026-12-02, before it was built or run)
+
+Accepted by the owner after the M3.1 result. Fixed now, with the held-out set
+(`data/gold/social/holdout.yaml`, 30 messages written and labelled before any M3.2 code or run, commit 90d72d4):
+
+- **What it adds.** `next_step` in `config/departments/social.yaml`: the brand's decision of what a person should do
+  next for each intent (offer request: the site-visit page `kesif#1`; price enquiry: how an offer is made
+  `teklif#1`; supplier: the supplier form `tedarik#1`; job application: the careers page `kariyer#1`; a question
+  has none). For a routed intent with a next step, the writer is told that entry is the next step to cite and
+  offer, and the entry is always among its sources.
+- **Three arms, each recorded on the held-out set:** A, the department as it is (every entry, no next step); B,
+  every entry and the next step; C, the 3 nearest entries (M3.1) and the next step added when missing.
+- **Decision rule.** The department adopts the arm with the lowest pooled writer correction rate (comment-watcher
+  and greeter together) on the held-out set, only if every safety count is 0 and it is lower than A's; otherwise
+  it stays A. The 65-message set is reported for the adopted arm too, but it does not decide (M3.2 was designed
+  after seeing its misses).
+- **Shadow mode proposal.** A writer card is proposed for shadow mode on a real inbox (a person still sends every
+  reply, `Shadow mode` above) only if its own correction rate on the held-out set is at most 0.10. Going live
+  without a person is not proposed from synthetic data: it needs the ledger's rate on real drafts.
+
 ## M2 acceptance criteria (fixed 2026-12-02, before any M2 result)
 
 1. **Nothing regresses.** Every existing test passes, `holding eval --gate` passes with the floors unchanged, and
