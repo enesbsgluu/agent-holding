@@ -77,3 +77,13 @@ def test_evidence_grades_are_stated_in_geo_findings():
     for fid, f in load("marketing/geo-seo.yaml")["findings"].items():
         assert f["evidence"] in {"measured", "vendor", "secondary", "guidance"}, fid
         assert f["source"], fid
+
+
+def test_findings_state_a_claim_and_rules_are_text():
+    sections = [load("marketing/audience.yaml")["findings"]]
+    m = load("marketing/measurement.yaml")
+    sections += [m["actuarial_evaluation"], m["shock_behaviour"]]
+    for section in sections:
+        for fid, f in section.items():
+            assert isinstance(f.get("claim"), str) and len(f["claim"]) > 40, fid
+            assert "rule" not in f or (isinstance(f["rule"], str) and f["rule"].strip()), fid
