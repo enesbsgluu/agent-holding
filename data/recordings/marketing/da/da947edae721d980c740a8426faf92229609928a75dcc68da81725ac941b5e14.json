@@ -1,0 +1,1 @@
+{"text": "{\n  \"output\": {\n    \"Verdict\": \"approve\",\n    \"Rule\": \"\",\n    \"Phrase\": \"\"\n  },\n  \"actions\": [\n    {\n      \"name\": \"approve_text\",\n      \"payload\": {}\n    }\n  ],\n  \"citations\": [],\n  \"confidence\": 1.0\n}", "model": "gemini-3.5-flash-lite", "usage": {"input": 694, "output": 78, "cache_read": 0, "cache_write": 0}}
