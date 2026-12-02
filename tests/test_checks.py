@@ -150,6 +150,23 @@ def test_detect_language(text, lang):
     assert detect_language(text) == lang
 
 
+@pytest.mark.parametrize("text,lang", [
+    # found before the M3 run: Turkish lowering made the English capital I a dotless ı, which counted as Turkish
+    ("Interested! How do I book a site visit?", "en"),
+    ("I think I will order it.", "en"),
+    # short English inbox questions had too few of the listed function words
+    ("What would an oak office desk cost, roughly?", "en"),
+    ("Do you build wardrobes too or only kitchens?", "en"),
+    ("is it available?", "en"),
+    # Turkish stays Turkish, also in capitals
+    ("Bu hangi renk?", "tr"),
+    ("IŞIK NASIL OLACAK?", "tr"),
+    ("Bize de teklif verir misiniz? Kartepe'deyiz.", "tr"),
+])
+def test_detect_language_on_short_inbox_messages(text, lang):
+    assert detect_language(text) == lang
+
+
 def test_language_match():
     spec = [CheckSpec("lang.match")]
     assert run_checks("Thanks, we will get back to you shortly.", spec, ctx(language="tr"))[0].detail == "language:en!=tr"
