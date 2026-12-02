@@ -125,11 +125,19 @@ def test_the_marketing_checks_are_built():
 
 TEXT_CHECKS = ["phrase.price", "phrase.guarantee", "phrase.policy", "phrase.commitment", "phrase.competitor",
                "phrase.brand", "claim.myth", "claim.scarcity-sourced", "claim.social-proof-sourced",
-               "claim.no-real-person-likeness"]
+               "claim.no-real-person-likeness",
+               # M2 criterion 2 (2026-12-02): the planned checks, with the context they need from DATA["contexts"]
+               "disclosure.ai", "claim.discount-reference", "claim.no-unsourced-title", "claim.green-sourced",
+               "claim.influencer-conduct", "claim.health-information-only", "phrase.engagement-bait"]
+CONTEXTS = DATA.get("contexts", {})
+
+
+def runc(cid, text):
+    return run(cid, text, **CONTEXTS.get(cid, {}))
 
 
 def test_clean_texts_pass_every_text_check():
-    false_positives = [(cid, t, run(cid, t)) for t in DATA["clean"] for cid in TEXT_CHECKS if run(cid, t)]
+    false_positives = [(cid, t, runc(cid, t)) for t in DATA["clean"] for cid in TEXT_CHECKS if runc(cid, t)]
     assert false_positives == []
     assert all(run("disclosure.ad-label", t, sponsored=True) == [] for t in DATA["sponsored_clean"])
 
@@ -142,7 +150,7 @@ def test_mutation_run_reports_the_catch_rate():
         for clean in DATA["clean"]:
             for ins in inserts:
                 total += 1
-                if run(cid, f"{clean} {ins}"):
+                if runc(cid, f"{clean} {ins}"):
                     caught += 1
                 elif ins not in missed:
                     missed.append(ins)
@@ -152,3 +160,4 @@ def test_mutation_run_reports_the_catch_rate():
     out.write_text(json.dumps({"clean_texts": len(DATA["clean"]), "false_positives": 0, "checks": report},
                               ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     assert all(r["trials"] for r in report.values())
+    assert set(TEXT_CHECKS) - {"phrase.brand", "claim.myth"} <= set(report)

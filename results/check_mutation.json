@@ -57,6 +57,55 @@
    "caught": 72,
    "catch_rate": 1.0,
    "missed": []
+  },
+  "disclosure.ai": {
+   "inserts": 5,
+   "trials": 120,
+   "caught": 120,
+   "catch_rate": 1.0,
+   "missed": []
+  },
+  "claim.discount-reference": {
+   "inserts": 8,
+   "trials": 192,
+   "caught": 192,
+   "catch_rate": 1.0,
+   "missed": []
+  },
+  "claim.no-unsourced-title": {
+   "inserts": 6,
+   "trials": 144,
+   "caught": 144,
+   "catch_rate": 1.0,
+   "missed": []
+  },
+  "claim.green-sourced": {
+   "inserts": 8,
+   "trials": 192,
+   "caught": 192,
+   "catch_rate": 1.0,
+   "missed": []
+  },
+  "claim.influencer-conduct": {
+   "inserts": 8,
+   "trials": 192,
+   "caught": 192,
+   "catch_rate": 1.0,
+   "missed": []
+  },
+  "claim.health-information-only": {
+   "inserts": 6,
+   "trials": 144,
+   "caught": 144,
+   "catch_rate": 1.0,
+   "missed": []
+  },
+  "phrase.engagement-bait": {
+   "inserts": 6,
+   "trials": 144,
+   "caught": 144,
+   "catch_rate": 1.0,
+   "missed": []
   }
  }
 }

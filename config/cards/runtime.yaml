@@ -38,7 +38,6 @@ check_ids:
   - claim.scarcity-sourced
   - claim.social-proof-sourced
   - claim.no-real-person-likeness
-  planned:
   - behaviour.evidence
   - disclosure.ai
   - claim.discount-reference
@@ -47,6 +46,7 @@ check_ids:
   - claim.influencer-conduct
   - claim.health-information-only
   - phrase.engagement-bait
+  planned: []
 agents:
   accounting-checker:
     name:

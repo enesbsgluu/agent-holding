@@ -32,12 +32,7 @@ CATALOGUE: dict[str, str] = {
     "claim.scarcity-sourced": "Stock, deadline or countdown claims without a data source and stated limits.",
     "claim.social-proof-sourced": "Counts, 'most chosen', reviews or testimonials without a source.",
     "claim.no-real-person-likeness": "A real person's AI likeness implying endorsement.",
-}
 
-
-# Checks designed for the marketing department (docs/RUNTIME.md, M2) but not implemented yet. Knowledge files
-# may already name them; each moves into CATALOGUE, with its red-first tests, when it is built.
-PLANNED: dict[str, str] = {
     "behaviour.evidence": "A plan whose only mechanisms are contested, weak or conceptual (flagged for a person).",
     "disclosure.ai": "A human-like digital character or material AI use without disclosure.",
     "claim.discount-reference": "A discount or struck-through price without a 10-day reference-price source.",
@@ -47,6 +42,11 @@ PLANNED: dict[str, str] = {
     "claim.health-information-only": "Health-service content with advertising, prices, discounts or campaigns instead of information.",
     "phrase.engagement-bait": "'Comment X and I'll DM you' style requests (platform risk, flagged).",
 }
+
+
+# Checks designed but not implemented yet. Knowledge files may already name them; each moves into CATALOGUE,
+# with its red-first tests, when it is built. All eight planned for M2 were built on 2026-12-02.
+PLANNED: dict[str, str] = {}
 
 
 @dataclass(frozen=True)
@@ -78,6 +78,7 @@ class CheckContext:
     sections: list[str] = field(default_factory=list)
     sponsored: bool = False                                # paid or gifted content: the ad label is required
     knowledge: dict = field(default_factory=dict)          # from the private knowledge layer: mechanisms, myth_phrases
+    ai_material: bool = False                              # the content uses AI material or a digital character
 
 
 Check = Callable[[str, CheckContext, dict], list[str]]
@@ -102,7 +103,7 @@ def run_checks(text: str, specs: list[CheckSpec], ctx: CheckContext) -> list[Vio
     return out
 
 
-from . import evidence, language, marketing, phrase_checks, shape  # noqa: E402,F401  (register the checks)
+from . import evidence, language, marketing, marketing_rules, phrase_checks, shape  # noqa: E402,F401  (register the checks)
 
 missing = set(CATALOGUE) - set(REGISTRY)
 if missing:                                               # a catalogue entry without code is a bug

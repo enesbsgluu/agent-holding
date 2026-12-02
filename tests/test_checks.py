@@ -170,7 +170,11 @@ def test_catalogue_describes_every_check():
             "phrase.policy", "phrase.competitor", "phrase.brand", "shape.sections", "shape.word-range", "lang.match",
             # M2 marketing checks (tests/test_marketing_checks.py)
             "behaviour.named", "claim.myth", "disclosure.ad-label", "claim.scarcity-sourced",
-            "claim.social-proof-sourced", "claim.no-real-person-likeness"} == set(CATALOGUE)
+            "claim.social-proof-sourced", "claim.no-real-person-likeness",
+            # M2 criterion 2, built 2026-12-02 (tests/test_marketing_checks_m2.py)
+            "behaviour.evidence", "disclosure.ai", "claim.discount-reference", "claim.no-unsourced-title",
+            "claim.green-sourced", "claim.influencer-conduct", "claim.health-information-only",
+            "phrase.engagement-bait"} == set(CATALOGUE)
 
 
 @pytest.mark.parametrize("text", ["Get 15% off this week.", "Now 20 % off all chairs.", "Sepette %25 indirim."])

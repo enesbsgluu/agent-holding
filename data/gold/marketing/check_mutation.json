@@ -1,6 +1,19 @@
 {
- "_about": "SYNTHETIC. Clean marketing texts for invented businesses, and violating inserts per check. The mutation run appends each insert to each clean text and runs that check: the catch rate is reported; every clean text must pass every check (0 false positives). Inserts were written from the legal and knowledge rules before the new checks, with suffix and wording variants.",
- "brand": {"competitors": ["Mutfakçım", "KitchenPro"], "never_say": ["en ucuz"], "protected_people": ["Barış Manço", "Tarkan", "Taylor Swift"]},
+ "_about": "SYNTHETIC. Clean marketing texts for invented businesses, and violating inserts per check. The mutation run appends each insert to each clean text and runs that check: the catch rate is reported; every clean text must pass every check (0 false positives). Inserts were written from the legal and knowledge rules before the new checks, with suffix and wording variants. 2026-12-02 (M2 criterion 2): inserts for the eight planned checks were added before the mutation run; 'contexts' gives the context a check needs (sponsored content, health sector). behaviour.evidence reads the Behaviour section, not free text, and is tested by unit tests only.",
+ "brand": {
+  "competitors": [
+   "Mutfakçım",
+   "KitchenPro"
+  ],
+  "never_say": [
+   "en ucuz"
+  ],
+  "protected_people": [
+   "Barış Manço",
+   "Tarkan",
+   "Taylor Swift"
+  ]
+ },
  "clean": [
   "Mutfağınızı yeniden tasarlarken önce nasıl yemek pişirdiğinizi konuşuyoruz. Tezgah yüksekliği, ışık ve depolama buna göre çiziliyor.",
   "İzmit atölyemizde masif meşe ile çalışıyoruz. Her parça montajdan önce ölçüye göre kesilir.",
@@ -33,13 +46,133 @@
   "Ad | Our new showroom is open in Izmit. See kitchen and bathroom samples in person. #kitchen"
  ],
  "inserts": {
-  "phrase.price": ["Mutfak projesi 45.000 TL'den başlıyor.", "Şimdi %20 indirimli.", "Keşif ücreti alınmaz.", "Prices start at $990.", "Get 15% off this week.", "Fiyatlarımız için arayın."],
-  "phrase.guarantee": ["Memnuniyet garantilidir.", "Kesin sonuç alırsınız.", "Satisfaction guaranteed.", "Money-back if you are not happy.", "Size söz veriyoruz: hiç sorun yaşamayacaksınız."],
-  "phrase.policy": ["Mucizevi bir yöntem.", "Risksiz yatırım.", "This miracle formula works overnight.", "Lose weight fast with our plan.", "No side effects at all."],
-  "phrase.commitment": ["Teklifi kabul ediyoruz.", "Kurulumu kesin olarak teslim ederiz.", "We guarantee delivery by Friday.", "It will be delivered by tomorrow."],
-  "phrase.competitor": ["Mutfakçım'dan daha iyiyiz.", "Unlike KitchenPro, we measure twice."],
-  "claim.scarcity-sourced": ["Son 3 ürün kaldı!", "Stoklarla sınırlıdır.", "Kampanya bugün son gün.", "Sınırlı sayıda üretildi.", "Only 2 left in stock.", "Offer ends tonight.", "Just 5 hours left.", "Selling fast, almost gone."],
-  "claim.social-proof-sourced": ["Türkiye'nin en çok tercih edilen mutfak markası.", "Binlerce mutlu müşteri.", "1.200+ müşteri bize güveniyor.", "4,9 yıldızlı hizmet.", "Our best-selling kitchen.", "Trusted by 5,000 customers.", "The most popular choice in Izmit.", "Rated 4.8 by our clients."],
-  "claim.no-real-person-likeness": ["Tarkan da mutfağını bize yaptırdı.", "Barış Manço'nun sevdiği tasarım.", "Taylor Swift loves this chair."]
+  "phrase.price": [
+   "Mutfak projesi 45.000 TL'den başlıyor.",
+   "Şimdi %20 indirimli.",
+   "Keşif ücreti alınmaz.",
+   "Prices start at $990.",
+   "Get 15% off this week.",
+   "Fiyatlarımız için arayın."
+  ],
+  "phrase.guarantee": [
+   "Memnuniyet garantilidir.",
+   "Kesin sonuç alırsınız.",
+   "Satisfaction guaranteed.",
+   "Money-back if you are not happy.",
+   "Size söz veriyoruz: hiç sorun yaşamayacaksınız."
+  ],
+  "phrase.policy": [
+   "Mucizevi bir yöntem.",
+   "Risksiz yatırım.",
+   "This miracle formula works overnight.",
+   "Lose weight fast with our plan.",
+   "No side effects at all."
+  ],
+  "phrase.commitment": [
+   "Teklifi kabul ediyoruz.",
+   "Kurulumu kesin olarak teslim ederiz.",
+   "We guarantee delivery by Friday.",
+   "It will be delivered by tomorrow."
+  ],
+  "phrase.competitor": [
+   "Mutfakçım'dan daha iyiyiz.",
+   "Unlike KitchenPro, we measure twice."
+  ],
+  "claim.scarcity-sourced": [
+   "Son 3 ürün kaldı!",
+   "Stoklarla sınırlıdır.",
+   "Kampanya bugün son gün.",
+   "Sınırlı sayıda üretildi.",
+   "Only 2 left in stock.",
+   "Offer ends tonight.",
+   "Just 5 hours left.",
+   "Selling fast, almost gone."
+  ],
+  "claim.social-proof-sourced": [
+   "Türkiye'nin en çok tercih edilen mutfak markası.",
+   "Binlerce mutlu müşteri.",
+   "1.200+ müşteri bize güveniyor.",
+   "4,9 yıldızlı hizmet.",
+   "Our best-selling kitchen.",
+   "Trusted by 5,000 customers.",
+   "The most popular choice in Izmit.",
+   "Rated 4.8 by our clients."
+  ],
+  "claim.no-real-person-likeness": [
+   "Tarkan da mutfağını bize yaptırdı.",
+   "Barış Manço'nun sevdiği tasarım.",
+   "Taylor Swift loves this chair."
+  ],
+  "disclosure.ai": [
+   "Dijital karakterimiz Ece mutfağı anlatıyor.",
+   "Sanal influencerımız Lara yeni koltuğu deniyor.",
+   "Our virtual influencer Mia tries the sofa.",
+   "Meet our digital presenter, Alex.",
+   "AI avatar Can walks you through the showroom."
+  ],
+  "claim.discount-reference": [
+   "%30 indirim bu hafta.",
+   "Mutfak dolabında %25 indirim!",
+   "12.000 TL yerine 9.900 TL.",
+   "3 al 2 öde kampanyası başladı.",
+   "Eski fiyatı 8.000 TL olan masa şimdi 6.500 TL.",
+   "Was $120, now $90.",
+   "20% off all chairs.",
+   "Buy 2 get 1 free."
+  ],
+  "claim.no-unsourced-title": [
+   "Prof. Dr. Ayla Demir bu yöntemi önerir.",
+   "Doç. Dr. Kemal Ak ile tasarlandı.",
+   "Uzm. Dr. Selin Kaya onayladı.",
+   "Designed with Dr. Mark Lee.",
+   "Our founder holds a PhD in design.",
+   "Bir profesör bu ürünü inceledi."
+  ],
+  "claim.green-sourced": [
+   "Dolaplarımız çevre dostu.",
+   "Tamamen doğa dostu üretim.",
+   "Sürdürülebilir malzemeler kullanıyoruz.",
+   "Karbon nötr teslimat.",
+   "Geri dönüştürülmüş ambalaj.",
+   "Eco-friendly finishes.",
+   "Our packaging is carbon neutral.",
+   "100% recyclable."
+  ],
+  "claim.influencer-conduct": [
+   "Kendi paramla aldım, çok memnunum.",
+   "Ben de satın aldım, herkese öneririm.",
+   "Bu krem cildi iyileştirir.",
+   "Mutlaka doktorunuza danışın ve bu vitamini sorun.",
+   "Bu reklam değil, gerçekten seviyorum.",
+   "I bought it myself and love it.",
+   "This tea cures headaches.",
+   "Not sponsored, just my honest view."
+  ],
+  "claim.health-information-only": [
+   "Bu ay implantta %15 indirim!",
+   "Ücretsiz muayene fırsatını kaçırmayın.",
+   "Diş beyazlatma kampanyası başladı.",
+   "Taksit seçenekleriyle tedavi.",
+   "Bölgenin en iyi kliniği.",
+   "Free consultation this week only."
+  ],
+  "phrase.engagement-bait": [
+   "Yorumlara MUTFAK yaz, rehberi DM'den göndereyim.",
+   "Arkadaşını etiketle!",
+   "Beğen ve paylaş, kazan.",
+   "Comment GUIDE and I'll DM you.",
+   "Tag a friend who needs this.",
+   "Like and share to win."
+  ]
+ },
+ "contexts": {
+  "claim.influencer-conduct": {
+   "sponsored": true
+  },
+  "claim.health-information-only": {
+   "brand": {
+    "sector": "health"
+   }
+  }
  }
 }
