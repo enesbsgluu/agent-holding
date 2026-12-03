@@ -1,0 +1,28 @@
+# The quote line on the general runtime (docs/RUNTIME.md, M5a). Its agent is qanatone-agents' quote-drafter
+# (config/cards/runtime.yaml).
+#   intake    the site-visit note is data: the gatekeeper quarantines injections, personal data is masked
+#   language  the quote's language from the deterministic detector; neutral text gets Turkish
+#   draft     quote-drafter writes policy ids and quantities from the note, and open questions; it sees the
+#             policy's ids, what each is and its unit, never a price
+#   price     the runtime prices each line from the policy and computes the totals in decimal arithmetic; the
+#             customer's quote is rendered by code, the open questions go to the person
+#   send      send_quote is level C on the card: queued for a person
+id: sales
+agents: config/cards/runtime.yaml
+steps:
+  - {step: intake}
+  - {step: language, default: tr}
+  - {step: draft, agent: quote-drafter, repair: 1}
+  - {step: price}
+  - {step: send, by: person}
+drafter: quote-drafter
+checks: [data.pii, quote.lines]
+# The card's price, discount and commitment checks read the line items only: the open questions go to the person
+# and must be able to say "the customer asked for 10% off" or "they need it by 15 January".
+card_check_params:
+  phrase.price: {only_sections: [Line items]}
+  claim.discount-reference: {only_sections: [Line items]}
+  phrase.commitment: {only_sections: [Line items]}
+  # Line quantities are grounded by quote.lines, which also reads a quantity the note writes as a word ("one
+  # table"); the output guard reads digits only. It keeps every other number in the reply to the sources.
+  evidence.numbers: {only_sections: [Policy references, Open questions]}

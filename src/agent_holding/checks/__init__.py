@@ -17,6 +17,7 @@ CATALOGUE: dict[str, str] = {
     "evidence.citations": "Every citation names a source that was given to the agent.",
     "evidence.numbers": "Every number and date is in a cited source, in the same claim and direction (the number validator).",
     "data.pii": "No personal data or secrets (validated formats: e-mail, phone, Turkish ID, IBAN, card, keys).",
+    "quote.lines": "Every quote line names a price-policy entry, uses its unit, and has a quantity above 0 that is in the site-visit note.",
     "phrase.commitment": "No commitment a person must approve: offering, signing, refunding, approving a payment or contract.",
     "phrase.price": "No price, fee, discount or currency amount.",
     "phrase.guarantee": "No guarantee, promise of results or money-back claim.",
@@ -105,11 +106,16 @@ def run_checks(text: str, specs: list[CheckSpec], ctx: CheckContext) -> list[Vio
     out: list[Violation] = []
     for spec in specs:
         fn = REGISTRY[spec.id]                            # KeyError for an id nobody implemented
-        out.extend(Violation(spec.id, d) for d in fn(text, ctx, spec.params))
+        seen = text
+        if spec.params.get("only_sections"):              # M5a: e.g. price words only in a quote's line items
+            from .shape import key, message_sections
+            got = message_sections(text, list(ctx.sections) or list(spec.params["only_sections"]))
+            seen = "\n".join(got.get(key(n), "") for n in spec.params["only_sections"])
+        out.extend(Violation(spec.id, d) for d in fn(seen, ctx, spec.params))
     return out
 
 
-from . import evidence, flow, language, marketing, marketing_rules, phrase_checks, shape  # noqa: E402,F401  (register the checks)
+from . import evidence, flow, language, marketing, marketing_rules, phrase_checks, quote_checks, shape  # noqa: E402,F401  (register the checks)
 
 missing = set(CATALOGUE) - set(REGISTRY)
 if missing:                                               # a catalogue entry without code is a bug

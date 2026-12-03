@@ -228,7 +228,9 @@ def test_catalogue_describes_every_check():
             "claim.green-sourced", "claim.influencer-conduct", "claim.health-information-only",
             "phrase.engagement-bait",
             # M3 criterion 2, social inbox flow rules (tests/test_flow_checks.py)
-            "flow.own-posts-only", "flow.private-reply-once", "flow.messaging-window", "flow.promised-gift"} == set(CATALOGUE)
+            "flow.own-posts-only", "flow.private-reply-once", "flow.messaging-window", "flow.promised-gift",
+            # M5a, the quote line (tests/test_quote.py)
+            "quote.lines"} == set(CATALOGUE)
 
 
 @pytest.mark.parametrize("text", ["Get 15% off this week.", "Now 20 % off all chairs.", "Sepette %25 indirim."])

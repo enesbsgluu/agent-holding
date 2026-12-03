@@ -50,6 +50,7 @@ check_ids:
   - flow.private-reply-once
   - flow.messaging-window
   - flow.promised-gift
+  - quote.lines
   planned: []
 agents:
   accounting-checker:

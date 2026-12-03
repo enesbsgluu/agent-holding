@@ -36,6 +36,7 @@ def load_department(name: str, root: Path = DEPARTMENTS) -> Department:
     known = {"gate", "retrieve", "draft", "check", "release",      # finance (producers are its own code)
              "write", "flag", "review", "approve"}                  # agent departments (runtime/marketing.py)
     known |= {"intake", "language", "flow", "classify", "route", "select", "handoff", "send"}  # social inbox (runtime/social.py)
+    known |= {"price"}                                               # quote line (runtime/quote.py)
     unknown = [s["step"] for s in steps if s["step"] not in known]
     if unknown:
         raise ValueError(f"{name}: unknown steps {unknown}")
