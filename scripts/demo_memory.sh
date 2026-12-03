@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Peak memory of the demo image under the free plan's 512 MB, for one set of container settings.
 #   scripts/demo_memory.sh <label> [docker -e options...]
-# Asks eighteen times (six questions not in the embedding cache, in three rounds from three visitor
-# addresses, so the per-visitor limit does not stop them), then prints the cgroup peak.
+# Asks eighteen times (six questions not in the embedding cache, in three rounds a minute apart, within
+# the demo's six questions a minute), then prints the cgroup peak.
 # With MEMORY_CEILING_MIB set, fails when the peak is above it.
 set -euo pipefail
 
@@ -26,10 +26,12 @@ questions=(
 answered=0
 asked=0
 for round in 1 2 3; do
+  [ "$round" = "1" ] || sleep 61
   for q in "${questions[@]}"; do
     asked=$((asked + 1))
     # a new suffix each round: a repeated question would be served from the query cache
-    code=$(curl -s -o /tmp/answer.json -w '%{http_code}' -X POST http://localhost:10000/api/ask       -H "Content-Type: application/json" -H "X-Forwarded-For: 10.0.0.$round"       -d "{\"question\":\"$q (round $round)\",\"live\":false}" || true)
+    code=$(curl -s -o /tmp/answer.json -w '%{http_code}' -X POST http://localhost:10000/api/ask \
+      -H "Content-Type: application/json" -d "{\"question\":\"$q (round $round)\",\"live\":false}" || true)
     [ "$code" = "200" ] && answered=$((answered + 1))
   done
 done
