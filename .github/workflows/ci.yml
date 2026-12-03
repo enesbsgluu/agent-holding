@@ -79,16 +79,9 @@ jobs:
           curl -sf -X POST http://localhost:10000/api/ask -H "Content-Type: application/json"             -d '{"question":"Why did Hershey net sales grow in 2010?","live":false}' | python3 -c "import json,sys; d=json.load(sys.stdin); print(d['status'], d['ms'], [s['name'] for s in d['spans']]); assert d['status']=='answered' and d['citations']"
           docker stats --no-stream demo
           docker rm -f demo
-      - name: Memory by setting (temporary measurement)
-        run: |
-          one="-e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1 -e MKL_NUM_THREADS=1 -e MALLOC_ARENA_MAX=2"
-          bash scripts/demo_memory.sh as-is || true
-          bash scripts/demo_memory.sh threads-1 $one || true
-          bash scripts/demo_memory.sh lean-model -e HOLDING_EMBED_LEAN=1 || true
-          bash scripts/demo_memory.sh both $one -e HOLDING_EMBED_LEAN=1 || true
-          bash scripts/demo_memory.sh many-threads -e OMP_NUM_THREADS=16 -e OPENBLAS_NUM_THREADS=16 || true
-          bash scripts/demo_memory.sh no-neural -e HOLDING_LOCAL_EMBED=0 || true
-          bash scripts/demo_memory.sh one-core $one -e HOLDING_EMBED_LEAN=1 --cpus=0.15 || true
+      - name: Demo image stays well under the free plan's 512 MB
+        # eighteen questions that are not in the embedding cache; the host kills the process at 512
+        run: MEMORY_CEILING_MIB=430 bash scripts/demo_memory.sh shipped
       - if: always()
         run: docker compose down -v; docker rm -f demo || true
 

@@ -8,6 +8,15 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     FASTEMBED_CACHE_PATH=/app/.fastembed \
     HOLDING_GEMINI_MODEL=gemini-3.5-flash-lite
 
+# The free plan gives 512 MB and a fraction of one core. As measured in CI (six uncached questions), the
+# defaults reached the limit; one thread everywhere, two malloc arenas and the lean embedding model
+# peaked at 388 MiB. The same vectors come out. CI holds the image to a ceiling (scripts/demo_memory.sh).
+ENV HOLDING_EMBED_LEAN=1 \
+    OMP_NUM_THREADS=1 \
+    OPENBLAS_NUM_THREADS=1 \
+    MKL_NUM_THREADS=1 \
+    MALLOC_ARENA_MAX=2
+
 WORKDIR /app
 COPY . .
 RUN pip install -e ".[web,otel,embed]"
