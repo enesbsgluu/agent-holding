@@ -1,0 +1,12 @@
+[workspace]
+members = ["grounding", "grounding-py"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "PolyForm-Noncommercial-1.0.0"
+publish = false
+
+[workspace.lints.rust]
+unsafe_code = "forbid"

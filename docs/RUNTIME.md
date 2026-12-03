@@ -216,6 +216,37 @@ where distributing a binary is its own problem).
    `cargo test`, builds the extension and runs the parity test and the full suite on it. The existing jobs
    stay without the extension.
 
+## M6 results (2026-12-03)
+
+Measured against the criteria above, which were not changed. Code in `rust/` (`grounding`: the pure crate;
+`grounding-py`: the PyO3 binding); Python picks the extension up when it is installed.
+
+| # | Criterion | Result |
+|---|---|---|
+| 1 | Parity | **0 mismatches**: every chunk text, the released answers with their mutations, the gold sets and recordings, 20,000 seeded fuzz pairs. |
+| 2 | Nothing regresses | 606 tests pass and 4 are skipped, with the extension and with `AGENT_HOLDING_PYTHON_ONLY=1`; gate output identical; mutation test 165/168 caught and 59/59 originals pass on both paths. |
+| 3 | Optional | No change to the image, the demo or the existing CI jobs. |
+| 4 | Fails closed | A panic becomes `RuntimeError`; `check_answer` returns `validator-error` and the answer is not released. |
+| 5 | Linear time | Hand-written scanner, no regular expression engine, `unsafe` forbidden. The slot comparison keeps the reference's shape: it grows with the square of the number of figures. |
+| 6 | Speed | Below. |
+| 7 | CI | Job `native` added; **not yet run** (the branch is not pushed). |
+
+Speed on one machine (Intel family 6 model 165, Python 3.12.10, best call in a one-second window):
+
+| Case | Python | Rust | Ratio |
+|---|---|---|---|
+| `check_answer`, mean over 59 released answers | 3.317 ms | 0.877 ms | 3.8x |
+| `misbound_numbers`, 200 chunks of source | 59.7 ms | 9.1 ms | 6.5x |
+| `numbers`, 1 MB of digits and commas | 18.4 ms | 7.2 ms | 2.6x |
+| `misbound_numbers`, 300 figures in one list | 3.55 ms | 0.30 ms | 11.9x |
+
+A model call takes seconds, so this does not change the latency of a request.
+
+Found while testing, beyond the criteria: a sweep over every code point showed 5,004 differences, all on
+characters that Python 3.12 (Unicode 15.0) does not know and the Rust tables do. Text with such a character
+is now read by the Python reference, so the result never depends on which side has the newer Unicode tables.
+A lone surrogate, which Rust strings cannot hold, takes the same route.
+
 ## M3 acceptance criteria (fixed 2026-12-02, before any M3 code or result)
 
 M3 joins cards that already exist (gate, intent-classifier, comment-watcher, greeter, handoff) into an inbox:

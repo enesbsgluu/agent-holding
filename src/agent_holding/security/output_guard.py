@@ -11,7 +11,10 @@ An answer passes only if:
 """
 from __future__ import annotations
 
+import functools
+import os
 import re
+import unicodedata
 from dataclasses import dataclass, field
 
 from ..types import Chunk
@@ -248,6 +251,13 @@ class GuardReport:
 
 
 def check_answer(answer_text: str, citations: list[str], given: dict[str, Chunk]) -> GuardReport:
+    try:
+        return _check_answer(answer_text, citations, given)
+    except NativeCheckError as exc:                  # not checked means not released
+        return GuardReport(False, [f"validator-error:{exc}"])
+
+
+def _check_answer(answer_text: str, citations: list[str], given: dict[str, Chunk]) -> GuardReport:
     problems: list[str] = []
     bad_cites = [c for c in citations if c not in given]
     if bad_cites:
@@ -275,3 +285,62 @@ def check_answer(answer_text: str, citations: list[str], given: dict[str, Chunk]
     if _COMMIT.search(answer_text):
         problems.append("red-line-commitment")
     return GuardReport(not problems, problems, ungrounded)
+
+
+# --- optional native implementation of the five grounding functions (rust/, M6) ---------------------
+# The functions above are the reference. When the `agent_holding_native` extension is installed they are
+# replaced by it; AGENT_HOLDING_PYTHON_ONLY=1 keeps the Python path.
+
+class NativeCheckError(RuntimeError):
+    """The native check failed, so the text was not checked."""
+
+
+PYTHON = {f.__name__: f for f in (numbers, bare_years, dates, misbound_numbers, direction_mismatches)}
+
+
+def _load_native():
+    if os.environ.get("AGENT_HOLDING_PYTHON_ONLY") == "1":
+        return None
+    try:
+        import agent_holding_native
+    except ImportError:
+        return None
+    return agent_holding_native
+
+
+_NON_ASCII = re.compile(r"[^\x00-\x7f]")
+
+
+def _newer_than_interpreter(text: str) -> bool:
+    """A character this Python does not know yet: the extension's Unicode tables may be newer
+    (Python 3.12 has Unicode 15.0), so only the reference can say how such a text reads here."""
+    return not text.isascii() and any(unicodedata.category(c) == "Cn" for c in set(_NON_ASCII.findall(text)))
+
+
+def _use(native, name: str):
+    fast, reference = getattr(native, name), PYTHON[name]
+
+    @functools.wraps(reference)
+    def call(*args, **kwargs):
+        if any(isinstance(a, str) and _newer_than_interpreter(a) for a in (*args, *kwargs.values())):
+            return reference(*args, **kwargs)
+        if name == "direction_mismatches":           # the extension takes `skip` positionally, as a set
+            skip = args[2] if len(args) > 2 else kwargs.pop("skip", frozenset())
+            args = (*args[:2], set(skip))
+        try:
+            return fast(*args, **kwargs)
+        except UnicodeError:                         # a lone surrogate cannot cross into Rust
+            return reference(*args, **kwargs)
+        except Exception as exc:
+            raise NativeCheckError(name) from exc
+
+    return call
+
+
+NATIVE = _load_native()
+if NATIVE is not None:
+    numbers = _use(NATIVE, "numbers")
+    bare_years = _use(NATIVE, "bare_years")
+    dates = _use(NATIVE, "dates")
+    misbound_numbers = _use(NATIVE, "misbound_numbers")
+    direction_mismatches = _use(NATIVE, "direction_mismatches")

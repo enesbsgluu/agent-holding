@@ -81,6 +81,33 @@ jobs:
       - if: always()
         run: docker compose down -v; docker rm -f demo || true
 
+  native:
+    # M6: the optional Rust grounding functions. The runner's rustup installs the toolchain pinned in
+    # rust/rust-toolchain.toml; then lint, test, build, and run parity and the whole suite on the extension.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Format, lint and unit tests
+        working-directory: rust
+        run: |
+          cargo fmt --check
+          cargo clippy --all-targets --locked -- -D warnings
+          cargo test --locked -p grounding
+      - run: pip install -e ".[dev,otel,vector,graph,web]"
+      - name: Build and install the extension
+        run: pip install ./rust/grounding-py
+      - name: The extension is the path in use
+        run: python -c "from agent_holding.security import output_guard as o; assert o.NATIVE is not None"
+      - name: Parity with the Python reference and the full suite on the extension
+        run: pytest -q
+      - name: Evaluations with regression floors on the extension
+        run: holding eval --gate
+
   kalkan:
     # static audit of the agent-facing files; findings go to the Security tab
     runs-on: ubuntu-latest
