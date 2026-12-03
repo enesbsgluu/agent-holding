@@ -151,6 +151,9 @@ def _answer(h, question: str) -> tuple[object, list[dict], list[dict]]:
 async def _lifespan(_app):
     _setup_tracing()
     _holding(False)                       # build the offline indexes before the first visitor
+    if os.environ.get("HOLDING_EMBED_LEAN") == "1":        # the small demo host: load the model now
+        from .retrieval.dense import warm_up
+        print(f"local embedding model loaded at start-up: {warm_up()}", flush=True)
     yield
 
 

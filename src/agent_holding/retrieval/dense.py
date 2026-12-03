@@ -83,8 +83,25 @@ def _local(model: str):
             from fastembed import TextEmbedding
         except ImportError as e:
             raise DenseUnavailable("query not in the embedding cache and fastembed is not installed") from e
-        _LOCAL_MODELS[model] = TextEmbedding(model)
+        _LOCAL_MODELS[model] = TextEmbedding(model, **_session_options())
     return _LOCAL_MODELS[model]
+
+
+def _session_options() -> dict:
+    """HOLDING_EMBED_LEAN=1, for a small host: one ONNX thread and no memory arena. The vectors are the
+    same; a host that shows many cores but gives a fraction of one otherwise reserves memory per thread."""
+    if os.environ.get("HOLDING_EMBED_LEAN") == "1":
+        return {"threads": 1, "enable_cpu_mem_arena": False}
+    return {}
+
+
+def warm_up(embedder: str = "bge-small") -> bool:
+    """Load the local model now, so that a host too small for it fails at start-up, not on a visitor."""
+    try:
+        embed(embedder, ["warm up"], "query")
+    except DenseUnavailable:
+        return False
+    return True
 
 
 def embed(embedder: str, texts: list[str], role: str) -> np.ndarray:
