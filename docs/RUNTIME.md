@@ -186,6 +186,36 @@ as cards and skills; rendering stays local, the repository tests the contract wi
 **M5. General roles and the board.** Project manager, proposal writer, support, code and security
 review; management agents last, built on outputs that already exist.
 
+**M6. Native layer.** The right language per job: Python keeps orchestration, model calls and evaluation;
+Rust takes code that parses untrusted input or sits on a hot path, bound with PyO3.
+
+## M6 acceptance criteria (fixed 2026-12-03, before any M6 code or result)
+
+Scope of this step: the number-grounding core of the output validator (`numbers`, `bare_years`, `dates`,
+`misbound_numbers`, `direction_mismatches` in `security/output_guard.py`), which reads untrusted model output.
+`check_answer`, the personal-data mask and the red-line pattern stay in Python. Two other candidates are not
+part of this step: vector search (the server path is Qdrant, already Rust; the exact path is numpy, and no
+measurement says it is a bottleneck) and the Kalkan core (a separate repository, shipped as a GitHub Action,
+where distributing a binary is its own problem).
+
+1. **Parity.** The Rust path and the Python path return identical results for all five functions over: every
+   chunk text, every released answer of the offline evaluation and every mutation of it, the draft and source
+   texts of the marketing, social and sales gold sets (Turkish included), and a seeded fuzz set of at least
+   20,000 inputs that includes non-ASCII digits, dotted and dotless I, and multi-byte characters around
+   every figure. Mismatches allowed: 0.
+2. **Nothing regresses.** Every existing test passes, `holding eval --gate` passes with the floors unchanged,
+   the mutation catch rate is unchanged and M1's finance parity stays 60/60, with the extension and without it.
+3. **Optional.** Without the extension the Python path runs and behaves as before; the image and the demo do
+   not need a Rust toolchain. An environment switch forces the Python path.
+4. **Fails closed.** No input panics the process. A failure inside the extension reaches Python as an ordinary
+   exception, and an answer that could not be checked is not released.
+5. **Linear time.** The matcher uses no backtracking regular expressions and no `unsafe` code.
+6. **Speed is reported, not gated.** Time per validated answer and on long adversarial inputs, both paths,
+   one machine, stated. A slower or equal result is reported as such: model calls dominate a request.
+7. **CI.** A separate job with pinned actions runs `cargo fmt --check`, `cargo clippy -D warnings`,
+   `cargo test`, builds the extension and runs the parity test and the full suite on it. The existing jobs
+   stay without the extension.
+
 ## M3 acceptance criteria (fixed 2026-12-02, before any M3 code or result)
 
 M3 joins cards that already exist (gate, intent-classifier, comment-watcher, greeter, handoff) into an inbox:
