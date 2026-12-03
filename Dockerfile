@@ -3,7 +3,7 @@
 #   docker run --rm agent-holding ask "Why did Hershey's net sales grow in 2010?"
 #   docker run --rm agent-holding eval --gate
 # Live models: pass GEMINI_API_KEY or ANTHROPIC_API_KEY with -e at run time; no key is baked into the image.
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
