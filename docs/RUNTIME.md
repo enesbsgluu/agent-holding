@@ -229,7 +229,7 @@ Measured against the criteria above, which were not changed. Code in `rust/` (`g
 | 4 | Fails closed | A panic becomes `RuntimeError`; `check_answer` returns `validator-error` and the answer is not released. |
 | 5 | Linear time | Hand-written scanner, no regular expression engine, `unsafe` forbidden. The slot comparison keeps the reference's shape: it grows with the square of the number of figures. |
 | 6 | Speed | Below. |
-| 7 | CI | Job `native` added; **not yet run** (the branch is not pushed). |
+| 7 | CI | Job `native` green on the branch and on main (2026-12-04, d59ec3a): 6 Rust unit tests; 589 passed and 3 skipped on the extension, the 8 parity tests included; the other four jobs green without it. |
 
 Speed on one machine (Intel family 6 model 165, Python 3.12.10, best call in a one-second window):
 
